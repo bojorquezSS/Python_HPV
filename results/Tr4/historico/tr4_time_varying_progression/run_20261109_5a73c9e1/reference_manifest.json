@@ -1,0 +1,21 @@
+{
+  "original": "G:\\Mi unidad\\4 - Simulación\\Python_HPV\\results\\tr4_temporal_weighted_calibration\\run_20261109_76b69df2\\B_temporal",
+  "files": {
+    "configuration.json": "865bfe546a5d2165e4b7bdced0a786c0146a539d76756e851a79f102fbe0332e",
+    "selected_solution.json": "69989ab10a2402ec731f74ee86caf3c9e3602518db683fc3695a57387bc7e777",
+    "scientific_diagnostics.json": "aeab3c57f4f5954d52eaf28e8953c28769c2b2cf6903a2b784b4636310b3c826",
+    "identifiability.json": "2655200b3dd31b59f1b1cbb22664a06e3d3da2ac7273a1a0554f38ff809d88c4",
+    "annual_predictions_2016_2023.csv": "aa580ab510fe94862a8bf38903b5c41314e48e0bb91e06c65bd861e8cf101631",
+    "trajectories.csv": "94e672da2033bdd32fcbd8bda4dcfaacce6e4e8d3aea1bf6c689e9dfaaa932bd",
+    "annual_accumulation_curves.csv": "4d3d69817b2f29b74c5f966ba21398342fbbf0e670fa84b3a06b363609b0be41",
+    "objective_contributions.csv": "1b0f56c82267b9a173d1dfb9992f0c2150bb247b7a76ab5c6bee93eed72d5149",
+    "candidate_precision_checks.json": "a320c13ad64e1bfd95306d75535a3807f04f07590effce84a9b374a9d3329ead",
+    "multistart.json": "26cbb90d816d3893c3823d0bfb1ec5a134ce17fed429d4f33a12b6975d072a83",
+    "computational_budget.json": "3bb5dc0c4ebaba15c4a56c263bf086f468dae4e529c2aaf254c8675fd3ee314e",
+    "diagnostic_budget.json": "7f4fe5cc17dde3e9a1783f9bd2dd1b6f53ad971b40788c9ebeee6314a6ba6f43",
+    "boundary_states.json": "97275eb0af569ae0976ffe221aec0aea942f9886622e0afaf7f4a676e7075439",
+    "numerical_checks.json": "3bfef289806f9ae44e56bda0dfc5c4de130f1d3921feca4618872b7c20b0a50f",
+    "candidate_parameters.csv": "2d24cc89f04d33ca0648d727e133a4208ea14e30900823c23476fece3bf43dc3"
+  },
+  "no_reference_refit": true
+}

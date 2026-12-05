@@ -1,0 +1,10 @@
+{
+  "src/hpv/models/tr4/four_transmission_blocks_experiment_E.py": "e123ac890ecc29112129b0af157822c7975c673ee0c6beff2a3e1128a969cb35",
+  "docs/tr4_four_transmission_blocks_experiment_E_protocol.md": "27877d7854dadad975aad462afff5e6707543f8f522339f571fc675afeb4ff66",
+  "src/hpv/models/tr4/four_transmission_blocks_experiment_E_report.py": "a7bbb0567c4361db0f7c42887bc9ff73bcda1f93a7c14b9c8c042a3851fbd1d0",
+  "tests/test_tr4_four_transmission_blocks_experiment_E.py": "ee2c73a35b457abfbc46f262652790f19394514bf676bb4898540b00e2561d2e",
+  "src/hpv/models/tr4/time_varying_progression_calibration.py": "b2c5f52579d808580bafc0824c014f20fbf2d3d7a47868b4113b34c35cb31814",
+  "src/hpv/models/tr4/epidemiological_seed_time_varying_progression_calibration.py": "4a2a0270b2fa7275c139e0737349a9c4814cd7fb68184922dfde73821fd7b18b",
+  "src/hpv/models/tr4/equations.py": "e6eeb48ab0482372a7bff2b1c6173980c9dba51ae7f9e08e23b343d4577ca0bc",
+  "src/hpv/parameters/initial_conditions.py": "bb3e4b87d1ce5533dc2a45963ba6ba32d4358fd12e46eea9cebf518b16ad20da"
+}

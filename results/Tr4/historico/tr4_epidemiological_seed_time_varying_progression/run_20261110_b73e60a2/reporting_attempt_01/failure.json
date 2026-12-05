@@ -1,0 +1,20 @@
+{
+  "error": "KeyError: reference_C in plotting LABELS",
+  "scope": "Reporting only after search, strict checks and selection completed. No optimization or integration repeated.",
+  "files_preserved": [
+    "parameter_comparison.csv",
+    "initial_condition_comparison.csv",
+    "metrics_by_indicator_period.csv",
+    "objective_period_contributions.csv",
+    "interannual_changes.csv",
+    "direction_agreement.csv",
+    "annual_comparison.csv",
+    "comparison_endpoint_checks.csv",
+    "forces_and_effective_susceptibility.csv",
+    "progression_competing_risks.csv",
+    "rates_by_year.csv",
+    "compartment_summary.csv",
+    "scientific_comparison.csv",
+    "figures"
+  ]
+}

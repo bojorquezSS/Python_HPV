@@ -1,0 +1,119 @@
+{
+  "environment": {
+    "python": "3.13.16 (tags/v3.13.16:cbc944f, Sep 30 2026, 19:17:50) [MSC v.1944 64 bit (AMD64)]",
+    "executable": "G:\\Mi unidad\\4 - Simulación\\Python_HPV\\.venv\\Scripts\\python.exe",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "date": "2026-11-04",
+    "timezone": "America/Hermosillo"
+  },
+  "stages": [
+    {
+      "stage": "protocol_tests",
+      "command": [
+        "G:\\Mi unidad\\4 - Simulación\\Python_HPV\\.venv\\Scripts\\python.exe",
+        "-B",
+        "G:\\Mi unidad\\4 - Simulación\\Python_HPV\\run_tests.py",
+        "test_historical_evidence_protocol",
+        "-v"
+      ],
+      "returncode": 0,
+      "elapsed_seconds": 34.140119000017876,
+      "log": "protocol_tests.log",
+      "tests": 34,
+      "unittest_seconds": 33.439,
+      "failures": [],
+      "errors": [],
+      "failed_methods": 0,
+      "passed": 34,
+      "skips": [],
+      "expected_failures": [],
+      "unexpected_successes": []
+    },
+    {
+      "stage": "compatibility_51",
+      "command": [
+        "G:\\Mi unidad\\4 - Simulación\\Python_HPV\\.venv\\Scripts\\python.exe",
+        "-B",
+        "G:\\Mi unidad\\4 - Simulación\\Python_HPV\\run_tests.py",
+        "test_assertion_mapping",
+        "test_documentary_evidence",
+        "test_integrity_catalog",
+        "test_historical_snapshot_integrity",
+        "test_source_revision_traceability",
+        "-v"
+      ],
+      "returncode": 0,
+      "elapsed_seconds": 30.0578626000206,
+      "log": "compatibility_51.log",
+      "tests": 51,
+      "unittest_seconds": 29.128,
+      "failures": [],
+      "errors": [],
+      "failed_methods": 0,
+      "passed": 51,
+      "skips": [],
+      "expected_failures": [],
+      "unexpected_successes": []
+    }
+  ],
+  "data_compatibility": {
+    "points": 55,
+    "instances": 609,
+    "historical_ids": 26,
+    "unique_pei_ids": 609,
+    "validation_issues": [],
+    "canonical_catalog_sha256": "b9c883c6e94882c21034a811e49a0d5145d6f4db34d84a4cfe3393304a485c09",
+    "vectors": {
+      "canonical_utf8": "{\"a\":\"\\u00f1\",\"z\":true}",
+      "typed_numbers": {
+        "type": "list",
+        "value": [
+          {
+            "type": "int",
+            "value": "1"
+          },
+          {
+            "type": "float",
+            "value": "0x1.0000000000000p+0"
+          },
+          {
+            "type": "float",
+            "value": "-0x0.0p+0"
+          }
+        ]
+      },
+      "example_instance_ids": [
+        {
+          "point": "M03.a",
+          "legacy_id": "[\"test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_all_model_files_unchanged\", \"M03.a\", \"tests/fixtures/initial_conditions_reorganization/manifest.json\", \"before_python_sha256/src/hpv/models/tr0/parameters.py\", \"src/hpv/models/tr0/parameters.py\", \"src/hpv/models/tr0/parameters.py\", \"before\", \"61178b40dcbd26d1bf32dc74b1ed96acde80edcde2168a72f1cbd3d7b81f11e6\"]",
+          "pei_id": "pei1:instance:16647ba41ef6ef549201b8e29c51e08abc20667bdfc8fd337a1b684bfaa7346d"
+        },
+        {
+          "point": "M17.a",
+          "legacy_id": "[\"test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged\", \"M17.a\", \"tests/fixtures/waning_month61/audit_before.json\", \"before_python_sha256/src/hpv/__init__.py\", \"src/hpv/__init__.py\", \"src/hpv/__init__.py\", \"before\", \"ae4857c034a684afdb30622cb42f0410df6e2ecb333b13cc95ff4b085290586e\"]",
+          "pei_id": "pei1:instance:13add94f8e4a3152d61368290055c67f47143e683cf3ad36385a5c1d06cbb479"
+        },
+        {
+          "point": "M04.c",
+          "legacy_id": "[\"test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_historical_manifests_preserved_and_new_source_hashes\", \"M04.c\", \"tests/fixtures/initial_conditions_reorganization/source_lineage.json\", \"new_python/src/hpv/parameters/initial_conditions.py\", \"src/hpv/parameters/initial_conditions.py\", \"src/hpv/parameters/initial_conditions.py\", \"new\", \"b6234fa7cf99bd5e5c266dbcc5502cb17623278ea6353b2d0531adb40a2566a7\"]",
+          "pei_id": "pei1:instance:a73f054f9f2e77b24e76fc99cbf27079aace235686ef78ab864e3e116d3838aa"
+        }
+      ]
+    }
+  },
+  "core_import_purity": true,
+  "prior_files_checked": 1115,
+  "changed_prior_files": [],
+  "protected_matching": 1224,
+  "existing_authorized_pilots": [
+    "tests/test_initial_conditions_reorganization.py",
+    "tests/test_waning_recalculation.py"
+  ],
+  "protected_unexpected": [],
+  "baseline_64_verified": true,
+  "full_suite_executed": false,
+  "numerical_regressions_executed": false,
+  "exit_policy_integrated": false,
+  "historical_checks_resolved": false,
+  "validation_success": true
+}

@@ -1,0 +1,22 @@
+{
+  "description": "Identidad actual de los archivos de la migracion; no sustituye expectativas historicas.",
+  "sha256": {
+    "pyproject.toml": "9cf1d6087f0646d6403d5780b5e2eecd4dfae4d032096fb5423adcd13cbde7ec",
+    "src/hpv/utils/integration.py": "5cc6b4b4a5d25e0461df05da88e573df200fce96b967dd20357083a3382ad255",
+    "src/hpv/models/tr0/simulation.py": "55b7013ffeb0db0d00fbfc17a2e19d127262147affc7c7d791f46e81c1deb6de",
+    "src/hpv/models/tr0/main.py": "e060b0cc3742671eb202318b0d7d83d9b42825156e03920233d4060b1e3bee3c",
+    "src/hpv/models/tr4/simulation.py": "a2aeeb798285fa0a6e19466d78c86299a58da3d00697b9cc8090eedd3534afd5",
+    "src/hpv/models/tr6/simulation.py": "fc740babe6dd3e1a576475aca6af6e555dc82c3b40c1d85584e88b2f6c452684",
+    "src/hpv/models/tr8/simulation.py": "4e26c5d3b82b07f638bc9a85b861f1e2740bbe1de1ad0d7e45c213c255dc59cd",
+    "tests/test_lsoda_integration.py": "34116115bccbe67536a093b3e40d89db25b23cc7668073eed1b82c1354e53b61",
+    "tests/test_tr0_main.py": "6da1292b61d45689d5722c63c04db4558db3a87486016c0ca20b418f39ecc3d3",
+    "tests/test_tr4_simulation.py": "43c16a5685bee56598f396f46d053bfaee893b593344af66d1954a6e2b8fb94d",
+    "tests/test_tr6_simulation.py": "f98363615c9c42b833cad49b85e7b7c3ef3ca091cddb0e6a70abf230410a7449",
+    "tests/test_tr8_simulation.py": "9e1abe7bdcf10167a2e2904e506a045a44be8f5e36e5cfea7c3d09b1edd90f0c",
+    "tests/test_demography_modes.py": "097b17175f58276acd7bd1452055a971d78fdf13b3e01a5cb6efb9943a66a391",
+    "tests/test_demography_differentiated.py": "dc3d5c412472ff53c8d403b886a704eef159df1eafc787cf167d88ed8fbc1d15",
+    "tests/tr6_tr8_baseline_support.py": "83d0a5157b3593a0997a871b892eb6e8afd874c4c0eaba4964f6afedf79d5951",
+    "tests/test_tr6_tr8_current_baseline.py": "44ff673a33539c778121aef5709a22f1fec5363c3b5b6c4d3789d29060db795b",
+    "tests/test_tr6_tr8_scientific_contracts.py": "a9b6baf283bcd8997f138b26cd42efb82581cf0409e83eecd09f55bb64ce5187"
+  }
+}

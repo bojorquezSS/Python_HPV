@@ -1,0 +1,8 @@
+{
+  "tests_passed": false,
+  "tests": 0,
+  "actual_simulations": 0,
+  "elapsed_seconds": 0.11493939999490976,
+  "reference_reproduction_errors": {},
+  "scope": "Four full fixed trajectories: new normal/strict and A/B frozen reproductions; no fitting"
+}

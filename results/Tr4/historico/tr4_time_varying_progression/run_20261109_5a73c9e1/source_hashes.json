@@ -1,0 +1,11 @@
+{
+  "src/hpv/models/tr4/time_varying_progression_calibration.py": "b2c5f52579d808580bafc0824c014f20fbf2d3d7a47868b4113b34c35cb31814",
+  "docs/tr4_time_varying_progression_protocol.md": "a60279b9054b6d2bbb7f1ed667c75612982188d0abc789036ddd8b1a742dfe3f",
+  "src/hpv/models/tr4/time_varying_progression_report.py": "5f1b53478c1f5a1375482a230a0e170caed059a246c36afdda42bfd8de786002",
+  "src/hpv/models/tr4/temporal_weighted_calibration.py": "48dc2c115e8aaaa51003959e6a0b7a7722a1625be3fb4a26782fc34bc1a2d820",
+  "src/hpv/models/tr4/time_varying_beta_calibration.py": "8d4a4596e34e76a2657e0138e7cdb709b666601c37f535207fb7d2117b6cbfa2",
+  "src/hpv/models/tr4/joint_temporal_calibration.py": "1fb85dde2dad739b0665e00b564105b359ac4c4ac1d8564afa45b6bf4ae7689b",
+  "src/hpv/models/tr4/equations.py": "e6eeb48ab0482372a7bff2b1c6173980c9dba51ae7f9e08e23b343d4577ca0bc",
+  "src/hpv/models/tr4/parameters.py": "29b07fcb579a43d384efac07dfac6fa03ab2ed07165af7f5022d13882a793391",
+  "tests/test_tr4_time_varying_progression.py": "c5d0cc1a34ad6d13aa7d2b52baf6e1a7b44d736f453590a1bb34ae4813393b34"
+}

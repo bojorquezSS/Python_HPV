@@ -1,0 +1,9 @@
+{
+  "src/hpv/models/tr4/fixed_epidemiological_initial_conditions_calibration.py": "30b55e469686c596c9b526f54d9e019c450f39959fc618c0237bbef660b1afc1",
+  "docs/tr4_fixed_epidemiological_initial_conditions_protocol.md": "c413fae1e21497fdc4f903099a02f045a84a5b6950656a62a60ff31073913575",
+  "src/hpv/models/tr4/fixed_epidemiological_initial_conditions_report.py": "051ebc63277f2970ae2e9f7e21af29cb818029a8f309b829e651beebc4a277da",
+  "tests/test_tr4_fixed_epidemiological_initial_conditions.py": "5899359cfd54e0781e307961842b3b49993ea9a59ec41c182ba587e894b6514e",
+  "src/hpv/parameters/initial_conditions.py": "bb3e4b87d1ce5533dc2a45963ba6ba32d4358fd12e46eea9cebf518b16ad20da",
+  "src/hpv/models/tr4/equations.py": "e6eeb48ab0482372a7bff2b1c6173980c9dba51ae7f9e08e23b343d4577ca0bc",
+  "src/hpv/models/tr4/temporal_weighted_calibration.py": "48dc2c115e8aaaa51003959e6a0b7a7722a1625be3fb4a26782fc34bc1a2d820"
+}

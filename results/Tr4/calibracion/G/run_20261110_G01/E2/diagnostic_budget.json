@@ -1,0 +1,14 @@
+{
+  "actual_simulations": 19,
+  "elapsed_seconds": 3.006591400015168,
+  "preflight": {
+    "actual_simulations": 0,
+    "elapsed_seconds": 0.0,
+    "tests_passed": true,
+    "scope": "Shared real-trajectory preflight charged entirely to E1; no repeated real integration"
+  },
+  "post_search_simulations": 19,
+  "max_simulations": 140,
+  "max_seconds": 60.0,
+  "scope": "Focused checks, six strict candidate trajectories and one 12-parameter local Jacobian; no broad sensitivity"
+}

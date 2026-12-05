@@ -1,0 +1,29 @@
+{
+  "id": "tr6_case0__original__h0p1",
+  "scenario": "tr6_case0",
+  "model": "tr6",
+  "case": 0,
+  "demography_mode": "original",
+  "step": 0.1,
+  "duration_years": 24.0,
+  "compartments": [
+    "Sf",
+    "Vf",
+    "If",
+    "L",
+    "H",
+    "Cf",
+    "Sm",
+    "Im"
+  ],
+  "configuration": "configurations/tr6_case0.json",
+  "storage": "external_csv_reference",
+  "path": "simulations/tr6_case0__original__h0p1.ref.json",
+  "external_path": "docs/constant_population_differentiated_2026-11-03/simulations/tr6_case_0/original/states_dt_0.1.csv",
+  "external_sha256": "50a2da8e2d9901f8e100381688d60d4f4c9b7b94c645ec1c9fd01b92200d90ec",
+  "csv_columns": {
+    "t": 0,
+    "year": 1,
+    "states_start": 2
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "If_start_mid_end": [
+    0.023999999999999997,
+    0.01275831939994234,
+    0.005775739581801531
+  ],
+  "If_min_grid": 0.005775739581801531,
+  "If_max_grid": 0.023999999999999997,
+  "If_mean": 0.0135062900450267,
+  "PL_start_mid_end": [
+    0.3952560489036934,
+    0.9874536058471957,
+    1.5796511627906977
+  ],
+  "PL_mean": 0.9874536058471937,
+  "LSIL_integral": 0.011511732225343956,
+  "cases_simulated": 260219.94413816603,
+  "cases_registered": 10798.0,
+  "covariance_PL_If": -0.0018251025812400755,
+  "accounting_terms": {
+    "initial_PL_times_initial_If": 0.009486145173688643,
+    "PL_change_at_fixed_initial_If": 0.014212741366644008,
+    "If_change_at_mean_PL": -0.010362051733752977,
+    "PL_If_covariance": -0.0018251025812400755
+  },
+  "passive_origin_contributions": {
+    "initial_If": 0.010850011225586768,
+    "initial_L": 0.0005459225152851526,
+    "initial_H": 5.0845258529084635e-06,
+    "new_infections_2016": 0.00011071395845785718
+  },
+  "necessary_bound": {
+    "coefficient": 0.4341438428580365,
+    "quadrature_error_estimate": 4.8199649034023794e-15,
+    "If0_max_necessary_for_LSIL2016": 0.0011002966143488025,
+    "formula": "qL_integral >= If0 * integral PL(t)*exp(-integral_0^t (PL+gamma_f+df)) dt",
+    "assumptions": "fixed historical progression/recovery/demography; all states and infection/regression inputs nonnegative"
+  },
+  "attribution_checks": {
+    "stock_reconstruction_max_error": 2.7554347692415604e-13,
+    "LSIL_reconstruction_abs_error": 1.6127030266765985e-13
+  }
+}

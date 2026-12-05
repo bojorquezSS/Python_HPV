@@ -1,0 +1,13 @@
+{
+  "unittest_returncode": 0,
+  "log": "validation_tr4.txt",
+  "compiled_files": [
+    "src\\hpv\\models\\tr4\\stage2_joint_least_squares.py",
+    "examples\\tr4_stage2_joint_report.py",
+    "tests\\test_tr4_stage2_joint.py"
+  ],
+  "function_comments_checked": 27,
+  "protected_hashes_match": true,
+  "protected_files": 335,
+  "A_B_C_objectives_equal_sum_of_indicator_SSE": true
+}

@@ -1,0 +1,7 @@
+filename,description
+HPV_f_E2_F2_SICAM.png,"HPV femenino: SICAM, E2 y F2 en un mismo eje, sin interpolación."
+LSIL_E2_F2_SICAM.png,"LSIL: SICAM, E2 y F2 en un mismo eje, sin interpolación."
+HSIL_E2_F2_SICAM.png,"HSIL: SICAM, E2 y F2 en un mismo eje, sin interpolación."
+CC_E2_F2_SICAM.png,"CC: SICAM, E2 y F2 en un mismo eje, sin interpolación."
+four_indicators_E2_F2_SICAM.png,Comparación conjunta de los cuatro indicadores en valores absolutos.
+normalized_shape_E2_F2_SICAM.png,Forma normalizada: base propia 2016 para HPV/LSIL/HSIL y 2017 para CC.

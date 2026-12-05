@@ -1,0 +1,64 @@
+{
+  "initial_state": {
+    "Sf": 0.9695223280906203,
+    "Vf": 0.027775595742206824,
+    "If": 1.213190345926439e-21,
+    "L": 0.0023322129104587095,
+    "H": 5.186325671412495e-05,
+    "Cf": 0.00031800000000000003,
+    "Sm": 0.95,
+    "Im": 0.05
+  },
+  "Bf0": 0.0023840761671728343,
+  "lambda_f0": 0.0005241473729627709,
+  "lambda_m0": 0.4192516808852942,
+  "sojourn_times_years": {
+    "If": 0.3131747692883106,
+    "L": 2.4419110012261354,
+    "H": 0.9202039921574301
+  },
+  "first_exit_progression_1y": {
+    "If": 0.7356858395939138,
+    "L": 0.054219576685768,
+    "H": 0.5142291472560987
+  },
+  "bibliographic_initial_reference": {
+    "If0": 0.024,
+    "L0": 0.0062832,
+    "H0": 0.0007176
+  },
+  "interpretation": "Numerical candidate conditional on Im0 and external recovery/regression. No hard clinical cutoff was invented; first-exit times are not lifetime cancer risks.",
+  "clinical_success_not_implied": true,
+  "beta_f2": 0.010848597411627066,
+  "beta_m2": 181.98888746026353,
+  "a2": 1.0348804526391873,
+  "Im_range": [
+    0.05,
+    0.3332255168837515
+  ],
+  "Vf_range": [
+    0.027775595742206824,
+    0.907678916264501
+  ],
+  "lambda_f_range": [
+    0.0005241473729627709,
+    0.003615029479953156
+  ],
+  "lambda_m_range": [
+    0.4192516808852943,
+    0.6999411331890482
+  ],
+  "numerical_boundary_flags": {
+    "If0": true,
+    "L0": false,
+    "H0": false,
+    "beta_f1": false,
+    "beta_m1": false,
+    "a2": false,
+    "PL": false,
+    "PH": false,
+    "PrC": false
+  },
+  "boundary_flag_note": "Numerical reporting threshold only; not a clinical cutoff",
+  "epidemiological_acceptance": "Not established by this experiment; explicit scientific review required"
+}

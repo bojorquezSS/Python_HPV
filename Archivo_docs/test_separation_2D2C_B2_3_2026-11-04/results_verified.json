@@ -1,0 +1,119 @@
+{
+  "environment": {
+    "python": "3.13.16 (tags/v3.13.16:cbc944f, Sep 30 2026, 19:17:50) [MSC v.1944 64 bit (AMD64)]",
+    "executable": "G:\\Mi unidad\\4 - Simulación\\Python_HPV\\.venv\\Scripts\\python.exe",
+    "platform": "Windows-11-10.0.26200-SP0"
+  },
+  "stages": [
+    {
+      "stage": "visibility_tests",
+      "command": [
+        "G:\\Mi unidad\\4 - Simulación\\Python_HPV\\.venv\\Scripts\\python.exe",
+        "-B",
+        "G:\\Mi unidad\\4 - Simulación\\Python_HPV\\run_tests.py",
+        "test_historical_visibility_support",
+        "-v"
+      ],
+      "returncode": 0,
+      "elapsed_seconds": 48.832455600000685,
+      "log": "visibility_tests_verified.log",
+      "tests": 25,
+      "unittest_seconds": 47.749,
+      "failures": [],
+      "errors": [],
+      "failed_methods": 0,
+      "passed": 25,
+      "skips": [],
+      "expected_failures": [],
+      "unexpected_successes": []
+    },
+    {
+      "stage": "compatibility_86",
+      "command": [
+        "G:\\Mi unidad\\4 - Simulación\\Python_HPV\\.venv\\Scripts\\python.exe",
+        "-B",
+        "G:\\Mi unidad\\4 - Simulación\\Python_HPV\\run_tests.py",
+        "test_historical_evidence_protocol",
+        "test_assertion_mapping",
+        "test_documentary_evidence",
+        "test_integrity_catalog",
+        "test_historical_snapshot_integrity",
+        "test_source_revision_traceability",
+        "-v"
+      ],
+      "returncode": 0,
+      "elapsed_seconds": 87.43258149997564,
+      "log": "compatibility_86_verified.log",
+      "tests": 86,
+      "unittest_seconds": 86.192,
+      "failures": [],
+      "errors": [],
+      "failed_methods": 0,
+      "passed": 86,
+      "skips": [],
+      "expected_failures": [],
+      "unexpected_successes": []
+    }
+  ],
+  "counts": {
+    "instances": 609,
+    "points": 55,
+    "historical_ids": 26,
+    "comparison": {
+      "coincide": 293,
+      "no_coincide": 260,
+      "no_evaluada": 56
+    },
+    "execution": {
+      "completada": 553,
+      "no_ejecutada": 56
+    },
+    "reasons": {
+      "original_branch_not_applicable": 35,
+      "functional_contract_pending_B2.4": 21
+    },
+    "obligations": {
+      "completada:coincide": 385,
+      "completada:no_coincide": 165,
+      "no_ejecutada:no_evaluada": 33,
+      "bloqueada:no_evaluada": 2
+    }
+  },
+  "evaluator_elapsed_seconds": 76.73784469999373,
+  "deterministic": true,
+  "evaluator_import_purity": true,
+  "b11_status_differences": [],
+  "prior_files_checked": 1128,
+  "changed_prior_files": [],
+  "additions_at_check": [
+    "docs/test_separation_2D2C_B2_3_2026-11-04/compatibility_86.log",
+    "docs/test_separation_2D2C_B2_3_2026-11-04/compatibility_86_verified.log",
+    "docs/test_separation_2D2C_B2_3_2026-11-04/informe.md",
+    "docs/test_separation_2D2C_B2_3_2026-11-04/observations_verified.json",
+    "docs/test_separation_2D2C_B2_3_2026-11-04/validate.py",
+    "docs/test_separation_2D2C_B2_3_2026-11-04/visibility_tests.log",
+    "docs/test_separation_2D2C_B2_3_2026-11-04/visibility_tests_final.log",
+    "docs/test_separation_2D2C_B2_3_2026-11-04/visibility_tests_verified.log",
+    "tests/historical_visibility_support.py",
+    "tests/test_historical_visibility_support.py"
+  ],
+  "protected_matching": 1224,
+  "existing_authorized_pilots": [
+    "tests/test_initial_conditions_reorganization.py",
+    "tests/test_waning_recalculation.py"
+  ],
+  "protected_unexpected": [],
+  "baseline_64_verified": true,
+  "comments_missing": [
+    {
+      "path": "tests/historical_visibility_support.py",
+      "line": 49,
+      "function": "catalog"
+    }
+  ],
+  "full_suite_executed": false,
+  "numerical_regressions_executed": false,
+  "historical_checks_resolved": false,
+  "exit_policy_integrated": false,
+  "validation_success": false
+}

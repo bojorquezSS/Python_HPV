@@ -1,0 +1,55 @@
+{
+  "passed": true,
+  "scope": "Frozen files only; no optimization or ODE integration",
+  "models": {
+    "F1": {
+      "search_integrations": 2424,
+      "search_seconds": 142.19891869998537,
+      "check_integrations": 27,
+      "check_seconds": 7.619622000027448,
+      "check_seconds_is_upper_bound": false,
+      "local_identifiability_status": "completed",
+      "converged": true
+    },
+    "F2": {
+      "search_integrations": 3809,
+      "search_seconds": 227.64994909998495,
+      "check_integrations": 21,
+      "check_seconds": 3.146692999987863,
+      "check_seconds_is_upper_bound": false,
+      "local_identifiability_status": "completed",
+      "converged": true
+    }
+  },
+  "observations": 31,
+  "free_parameters_per_variant": 14,
+  "focused_tests": 11,
+  "annual_endpoints": 128,
+  "retained_candidate_trajectories": 12,
+  "competitive_risks": 96,
+  "png_files": 13,
+  "adaptive_quadrature_threshold_verified": 1e-08,
+  "dense_grid_Simpson_max_error_cases": 6.063800537958741e-05,
+  "Simpson_note": "Diagnostic on saved fixed grid; adaptive solver quadrature is the precision acceptance criterion",
+  "preservation": {
+    "all_unchanged": true,
+    "historical_files": 2812,
+    "references_refitted": false
+  },
+  "report_sha256": "3388c63305747ca154d817d0a1a457281c19a5ded57039df0e2a4ee2fe72f17b",
+  "png_sha256": {
+    "annual_incidence_E1_F1_E2_F2_SICAM.png": "46417969baba051c45f14436d518ae17a48ef737fe98cffa17db839a2fa2e789",
+    "interannual_changes_E1_F1_E2_F2.png": "0db3a20e5251a475d3074c73c23be69390053874b76ce62c074cfcaaceb55084",
+    "HPV_f_annual_accumulation_E1_F1_E2_F2.png": "cb991c14a0d02e2b00c3f9157bc9bbe98f6bbe19cbb1cc7eafac1ae7138fe71b",
+    "LSIL_annual_accumulation_E1_F1_E2_F2.png": "38c3a0530af354f564c00692640ac75784c39d77bd7c757e2c3df272ec5787a4",
+    "HSIL_annual_accumulation_E1_F1_E2_F2.png": "044a86888b3e0a8c63df803f75c521fa4226a9222c65edcdf2f3892c6efc3662",
+    "CC_annual_accumulation_E1_F1_E2_F2.png": "5478fc15c38e57a8595ff7d9ac5f86d0f4936c6c348642099b6cb8cac3f2ec5e",
+    "eight_compartments_E1_F1_E2_F2.png": "ddf749fd640317ee595beb4c14a9976c0b7dba400b6f5c0648856d94f698025a",
+    "forces_of_infection_E1_F1_E2_F2.png": "834333f304f0ede469acaf22a02100c9904d3774fed8dba91b12a2619fabbd33",
+    "vaccination_effective_susceptibility_E1_F1_E2_F2.png": "e1278e7b756639413b291394a36e1206977b2ef95891d8d08b01edf70f6634f5",
+    "transmission_by_period_E1_F1_E2_F2.png": "65c01148ff41d8cb723548fa5d09e350b2ee57554c3683308cba70a075122265",
+    "progression_rates_by_period_E1_F1_E2_F2.png": "7bb427d8d8bc4bd11ce0b6caaefff1e53b4b61c6155f81ab1dd92d79f34f9c19",
+    "competitive_progression_probabilities_E1_F1_E2_F2.png": "44c19aaf14a5f9f084121b6824656324abb474e238401aa989485ccd14cbf724",
+    "central_seeds_vs_estimated_CI_F1_F2.png": "36480005ca18ca2d7de94e8decd218d482cd8984ee4aab3c5174c4de1788cb69"
+  }
+}

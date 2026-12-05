@@ -1,0 +1,840 @@
+{
+  "tests": 49,
+  "failures": [],
+  "errors": [],
+  "skips": [],
+  "passed": 49,
+  "elapsed_seconds": 30.50520799998776,
+  "environment": {
+    "certified": true,
+    "actual": {
+      "python": "3.13.16 (tags/v3.13.16:cbc944f, Sep 30 2026, 19:17:50) [MSC v.1944 64 bit (AMD64)]",
+      "python_version": "3.13.16",
+      "platform": "Windows-11-10.0.26200-SP0",
+      "numpy": "2.5.4",
+      "numpy_configuration": "{\n  \"Compilers\": {\n    \"c\": {\n      \"name\": \"msvc\",\n      \"linker\": \"link\",\n      \"version\": \"19.44.35229\",\n      \"commands\": \"cl\"\n    },\n    \"cython\": {\n      \"name\": \"cython\",\n      \"linker\": \"cython\",\n      \"version\": \"3.3.0\",\n      \"commands\": \"cython\"\n    },\n    \"c++\": {\n      \"name\": \"msvc\",\n      \"linker\": \"link\",\n      \"version\": \"19.44.35229\",\n      \"commands\": \"cl\"\n    }\n  },\n  \"Machine Information\": {\n    \"host\": {\n      \"cpu\": \"x86_64\",\n      \"family\": \"x86_64\",\n      \"endian\": \"little\",\n      \"system\": \"windows\"\n    },\n    \"build\": {\n      \"cpu\": \"x86_64\",\n      \"family\": \"x86_64\",\n      \"endian\": \"little\",\n      \"system\": \"windows\"\n    }\n  },\n  \"Build Dependencies\": {\n    \"blas\": {\n      \"name\": \"scipy-openblas\",\n      \"found\": true,\n      \"version\": \"0.3.34.106.0\",\n      \"detection method\": \"pkgconfig\",\n      \"include directory\": \"C:/Users/runneradmin/AppData/Local/Temp/cibw-run-_ivn3drs/cp313-win_amd64/build/venv/Lib/site-packages/scipy_openblas64/include\",\n      \"lib directory\": \"C:/Users/runneradmin/AppData/Local/Temp/cibw-run-_ivn3drs/cp313-win_amd64/build/venv/Lib/site-packages/scipy_openblas64/lib\",\n      \"openblas configuration\": \"OpenBLAS 0.3.34.106.0  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=24\",\n      \"pc file directory\": \"D:/a/numpy-release/numpy-release/.openblas\"\n    },\n    \"lapack\": {\n      \"name\": \"scipy-openblas\",\n      \"found\": true,\n      \"version\": \"0.3.34.106.0\",\n      \"detection method\": \"pkgconfig\",\n      \"include directory\": \"C:/Users/runneradmin/AppData/Local/Temp/cibw-run-_ivn3drs/cp313-win_amd64/build/venv/Lib/site-packages/scipy_openblas64/include\",\n      \"lib directory\": \"C:/Users/runneradmin/AppData/Local/Temp/cibw-run-_ivn3drs/cp313-win_amd64/build/venv/Lib/site-packages/scipy_openblas64/lib\",\n      \"openblas configuration\": \"OpenBLAS 0.3.34.106.0  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=24\",\n      \"pc file directory\": \"D:/a/numpy-release/numpy-release/.openblas\"\n    }\n  },\n  \"Python Information\": {\n    \"path\": \"C:\\\\Users\\\\runneradmin\\\\AppData\\\\Local\\\\Temp\\\\build-env-ynnkfyrr\\\\Scripts\\\\python.exe\",\n    \"version\": \"3.13\"\n  },\n  \"SIMD Extensions\": {\n    \"baseline\": [\n      \"X86_V2\"\n    ],\n    \"found\": [\n      \"X86_V3\"\n    ]\n  }\n}\n"
+    },
+    "differences": {}
+  },
+  "runs": {
+    "tr6_case0__constant_population__h0p025": {
+      "seconds": 0.4378011999942828,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr6_case0__constant_population__h0p05": {
+      "seconds": 0.22815380000974983,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr6_case0__constant_population__h0p1": {
+      "seconds": 0.11068909999448806,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr6_case0__constant_population_differentiated__h0p025": {
+      "seconds": 0.4534799999964889,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr6_case0__constant_population_differentiated__h0p05": {
+      "seconds": 0.2206859000143595,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr6_case0__constant_population_differentiated__h0p1": {
+      "seconds": 0.11436289999983273,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr6_case0__original__h0p025": {
+      "seconds": 0.4557883999950718,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr6_case0__original__h0p05": {
+      "seconds": 0.24009880001540296,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr6_case0__original__h0p1": {
+      "seconds": 0.1122453999996651,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr6_case1__constant_population__h0p025": {
+      "seconds": 0.42463219998171553,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr6_case1__constant_population__h0p05": {
+      "seconds": 0.2290021000080742,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr6_case1__constant_population__h0p1": {
+      "seconds": 0.14328580000437796,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr6_case1__constant_population_differentiated__h0p025": {
+      "seconds": 0.4681877000257373,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr6_case1__constant_population_differentiated__h0p05": {
+      "seconds": 0.24144079998950474,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr6_case1__constant_population_differentiated__h0p1": {
+      "seconds": 0.1317243000085,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr6_case1__original__h0p025": {
+      "seconds": 0.44429599997238256,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr6_case1__original__h0p05": {
+      "seconds": 0.222875200008275,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr6_case1__original__h0p1": {
+      "seconds": 0.10941429997910745,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr6_case1_diagnostic__constant_population__h0p05": {
+      "seconds": 0.21935249998932704,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr6_case1_diagnostic__constant_population_differentiated__h0p05": {
+      "seconds": 0.2097829999984242,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr8_case0__constant_population__h0p025": {
+      "seconds": 0.45649130002129823,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr8_case0__constant_population__h0p05": {
+      "seconds": 0.2403418000030797,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr8_case0__constant_population__h0p1": {
+      "seconds": 0.1166592999943532,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr8_case0__constant_population_differentiated__h0p025": {
+      "seconds": 0.467330999992555,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr8_case0__constant_population_differentiated__h0p05": {
+      "seconds": 0.2317994000040926,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr8_case0__constant_population_differentiated__h0p1": {
+      "seconds": 0.15016940000350587,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr8_case0__original__h0p025": {
+      "seconds": 0.4964900999912061,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr8_case0__original__h0p05": {
+      "seconds": 0.2839407999999821,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr8_case0__original__h0p1": {
+      "seconds": 0.12046289999852888,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr8_case1__constant_population__h0p025": {
+      "seconds": 0.46110630000475794,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr8_case1__constant_population__h0p05": {
+      "seconds": 0.23164270000415854,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr8_case1__constant_population__h0p1": {
+      "seconds": 0.11889669997617602,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr8_case1__constant_population_differentiated__h0p025": {
+      "seconds": 0.4637432000017725,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr8_case1__constant_population_differentiated__h0p05": {
+      "seconds": 0.24622899998212233,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr8_case1__constant_population_differentiated__h0p1": {
+      "seconds": 0.12056370000937022,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr8_case1__original__h0p025": {
+      "seconds": 0.474115899996832,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr8_case1__original__h0p05": {
+      "seconds": 0.2531361999863293,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr8_case1__original__h0p1": {
+      "seconds": 0.12148790000355802,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr8_case4__constant_population__h0p025": {
+      "seconds": 0.5554618000169285,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr8_case4__constant_population__h0p05": {
+      "seconds": 0.27008800001931377,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr8_case4__constant_population__h0p1": {
+      "seconds": 0.22212140000192448,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr8_case4__constant_population_differentiated__h0p025": {
+      "seconds": 0.48663510000915267,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr8_case4__constant_population_differentiated__h0p05": {
+      "seconds": 0.2696814999799244,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr8_case4__constant_population_differentiated__h0p1": {
+      "seconds": 0.16577379999216646,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr8_case4__original__h0p025": {
+      "seconds": 0.533346399985021,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr8_case4__original__h0p05": {
+      "seconds": 0.3203646999900229,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr8_case4__original__h0p1": {
+      "seconds": 0.16498599998885766,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr8_case4_diagnostic__constant_population__h0p05": {
+      "seconds": 0.29034130001673475,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr8_case4_diagnostic__constant_population_differentiated__h0p05": {
+      "seconds": 0.2854022999817971,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    }
+  },
+  "current_origins": [
+    {
+      "module": "hpv",
+      "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\__init__.py"
+    },
+    {
+      "module": "hpv.data",
+      "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\data\\__init__.py"
+    },
+    {
+      "module": "hpv.data.calculated",
+      "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\data\\calculated.py"
+    },
+    {
+      "module": "hpv.data.inputs",
+      "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\data\\inputs.py"
+    },
+    {
+      "module": "hpv.data.model_parameters",
+      "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\data\\model_parameters.py"
+    },
+    {
+      "module": "hpv.data.provenance",
+      "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\data\\provenance.py"
+    },
+    {
+      "module": "hpv.data.recalculate",
+      "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\data\\recalculate.py"
+    },
+    {
+      "module": "hpv.data.schema",
+      "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\data\\schema.py"
+    },
+    {
+      "module": "hpv.models",
+      "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\models\\__init__.py"
+    },
+    {
+      "module": "hpv.models.demography",
+      "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\models\\demography.py"
+    },
+    {
+      "module": "hpv.models.tr6",
+      "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\models\\tr6\\__init__.py"
+    },
+    {
+      "module": "hpv.models.tr6.equations",
+      "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\models\\tr6\\equations.py"
+    },
+    {
+      "module": "hpv.models.tr6.initial_conditions",
+      "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\models\\tr6\\initial_conditions.py"
+    },
+    {
+      "module": "hpv.models.tr6.parameters",
+      "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\models\\tr6\\parameters.py"
+    },
+    {
+      "module": "hpv.models.tr6.simulation",
+      "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\models\\tr6\\simulation.py"
+    },
+    {
+      "module": "hpv.models.tr8",
+      "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\models\\tr8\\__init__.py"
+    },
+    {
+      "module": "hpv.models.tr8.equations",
+      "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\models\\tr8\\equations.py"
+    },
+    {
+      "module": "hpv.models.tr8.initial_conditions",
+      "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\models\\tr8\\initial_conditions.py"
+    },
+    {
+      "module": "hpv.models.tr8.parameters",
+      "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\models\\tr8\\parameters.py"
+    },
+    {
+      "module": "hpv.models.tr8.simulation",
+      "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\models\\tr8\\simulation.py"
+    },
+    {
+      "module": "hpv.parameters",
+      "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\parameters\\__init__.py"
+    },
+    {
+      "module": "hpv.parameters.demography",
+      "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\parameters\\demography.py"
+    },
+    {
+      "module": "hpv.parameters.initial_conditions",
+      "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\parameters\\initial_conditions.py"
+    },
+    {
+      "module": "hpv.parameters.progression",
+      "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\parameters\\progression.py"
+    },
+    {
+      "module": "hpv.parameters.projections",
+      "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\parameters\\projections.py"
+    },
+    {
+      "module": "hpv.parameters.transmission",
+      "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\parameters\\transmission.py"
+    },
+    {
+      "module": "hpv.parameters.waning",
+      "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\parameters\\waning.py"
+    },
+    {
+      "module": "hpv.utils",
+      "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\utils\\__init__.py"
+    },
+    {
+      "module": "hpv.utils.colors",
+      "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\utils\\colors.py"
+    },
+    {
+      "module": "hpv.utils.integration",
+      "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\utils\\integration.py"
+    },
+    {
+      "module": "hpv.utils.numerics",
+      "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\utils\\numerics.py"
+    },
+    {
+      "module": "hpv.utils.vaccination",
+      "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\utils\\vaccination.py"
+    }
+  ],
+  "all_exact": true,
+  "baseline_modified": false,
+  "reference_regenerated": false
+}

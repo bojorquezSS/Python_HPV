@@ -1,0 +1,41 @@
+{
+  "version": "month61",
+  "method": "Independent MATLAB source and output snapshots; previous snapshots remain untouched.",
+  "files": {
+    "BD_param.m.txt": {
+      "source": "G:\\Mi unidad\\4 - Simulación\\Matlab\\4 - Perdida de inmunidad\\BD_param.m",
+      "sha256": "809c4ebd60d96682d1375049f561a39bfba1ed53d4afc3c49a621a0ad3873cc6",
+      "bytes": 1711
+    },
+    "Decaimiento_D_Anticuerpos.m.txt": {
+      "source": "G:\\Mi unidad\\4 - Simulación\\Matlab\\4 - Perdida de inmunidad\\Decaimiento_D_Anticuerpos.m",
+      "sha256": "07a8200483b5ee5291a4f30888be0bbfe0b37e6f3548131f9c99c7041f844d8c",
+      "bytes": 8005
+    },
+    "CaidaDeAnticuerpos.m.txt": {
+      "source": "G:\\Mi unidad\\4 - Simulación\\Matlab\\4 - Perdida de inmunidad\\CaidaDeAnticuerpos.m",
+      "sha256": "8bdd78f5d8762ee3633ca60aa36ee3ce58922272473f6006e3ff0b9ed97cceb0",
+      "bytes": 4715
+    },
+    "Auto_CaidaDeAnticuerpos.m.txt": {
+      "source": "G:\\Mi unidad\\4 - Simulación\\Matlab\\4 - Perdida de inmunidad\\Auto_CaidaDeAnticuerpos.m",
+      "sha256": "772765d0a599758872833a8a01077fcefd963559e4914d9f2149051a64293b8a",
+      "bytes": 2282
+    },
+    "k_8Grupos.mat": {
+      "source": "G:\\Mi unidad\\4 - Simulación\\Matlab\\4 - Perdida de inmunidad\\k_8Grupos.mat",
+      "sha256": "a669497d1daaebca4d3db36f75245ddf2621d5104da376dbe88f271a4b95302e",
+      "bytes": 290
+    },
+    "BD_params.mat": {
+      "source": "G:\\Mi unidad\\4 - Simulación\\Matlab\\4 - Perdida de inmunidad\\BD_params.mat",
+      "sha256": "82783a67fcd2a5d209364f8c9da88ba9a60a4040060c89f08c2335963d3cf95f",
+      "bytes": 1127
+    },
+    "BD_omegas.mat": {
+      "source": "G:\\Mi unidad\\4 - Simulación\\Matlab\\4 - Perdida de inmunidad\\BD_omegas.mat",
+      "sha256": "df90cc7d4337758abf56420024bfd1cbc52aa3668e100eb4f2169081ab7291d1",
+      "bytes": 281
+    }
+  }
+}

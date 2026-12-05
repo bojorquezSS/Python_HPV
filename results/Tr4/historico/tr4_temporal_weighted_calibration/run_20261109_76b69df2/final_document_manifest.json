@@ -1,0 +1,10 @@
+{
+  "results_report.md": "0d17297db00619d91c835b14364d2cb8b19e3e3cf0a53d8b91c0061cb8ca160c",
+  "expert_interpretation.md": "6e614317734f15591d68f6b28c532cf85b4c2fc47a1fad4fea0b5da2d643a39b",
+  "delivery_audit.json": "de794e21669c72375f6030e9d848f2945edd17f5fe8ecc708b5b39c0d518c3cf",
+  "preservation_check.json": "d0533c50c422bb7188b7bb7f5c2ef1afac859c50f67c47ba09ae600b30d9d072",
+  "report_matches_docs": true,
+  "audit_source_sha256": "813e54ea7f12e71638c4dda15445a5cca977f533300b0b341fe4d4d0cac0ad53",
+  "no_further_fitting": true,
+  "scientific_acceptance": "not established; concerns explicitly retained"
+}

@@ -1,0 +1,98 @@
+%% SBS 10/05/2026
+% =========================
+% Inputs: 
+%   t_data       -> tiempos experimentales
+%   GTM_data     -> datos de GTM
+%   IC_low       -> límite inferior IC95%
+%   IC_high      -> límite superior IC95%
+%   k            -> tasa de pérdida de inmunidad
+%   t_max        -> tiempo máximo de simulación
+%   nombreGrupo  -> nombre del grupo 
+% Ejemplo:
+%  f_Graf_CaidaAnticuerpos (t,td,GTM,ICL,ICH,0.02,120,'Grupo A',booster_time, booster_GTM)
+%%
+function f_Graf_CaidaAnticuerpos(grupo, nombreGrupo,e, t_data, GTM, ICL, ICH, t, model,  protect, t_cross, booster_time, booster_GTM)
+   % Extraer datos automáticamente
+  GTM_data  = GTM.(grupo);
+  IC_low    = ICL.(grupo);
+  IC_high   = ICH.(grupo);
+  GTM_model = model.(grupo);
+  t_cro     = t_cross.(grupo);
+
+  % Umbrales - Fijos
+  Up     = protect.Up;
+  Nat30  = protect.Nat;
+  Down   = protect.Down;
+
+  % Umbrales relativos
+  alpha1 = protect.alpha1.(grupo);
+  alpha5 = protect.alpha5.(grupo);
+
+
+  figure('Color','w','Position',[100 100 1000 600]);
+  hold on;
+
+  % Banda de intervalo de confianza
+  fill([t_data fliplr(t_data)],  [IC_low fliplr(IC_high)],  [0.85 0.85 0.85], 'EdgeColor','none');
+
+  % Datos experimentales
+  scatter(t_data, GTM_data, 80, 'filled');
+
+  % Graficar
+  plot(t, GTM_model, 'LineWidth',e.GroLin);
+  
+  % Lineas de umbrales
+  yline(Nat30 ,'r--', 'Reduction in the risk of reinfection: 30–36%.', 'LineWidth',e.GroLin) % Rojo
+  yline(alpha1 ,'b--', '1%', 'LineWidth',e.GroLin)                   % 1% del pico de anticuerpos - Azul/Cruce
+  yline(alpha5 ,'--', '5%', 'Color',[0 0.6 0], 'LineWidth',e.GroLin) % 5% del pico de anticuerpos - Verde
+
+  % Punto de cruce
+  xline(t_cro,'b--','Cross', 'LineWidth',e.GroLin);
+ 
+  % Booster (solo si existe)
+  if ~isempty(booster_time) && ~isempty(booster_GTM)
+      scatter(booster_time, booster_GTM, 150, 'filled');
+      xline(booster_time,'--','Booster');
+  end
+  
+  % Línea del pico
+  xline(7,'--','Pico')
+
+  % Línea donde terminan los datos reales
+  if isempty(booster_time)
+    xline(max(t_data),'--');
+  end
+
+  % Etiquetas
+
+  % Convertir x de meses a años
+  xt = xticks;
+  xticklabels(compose('%d', round(xt/12)))
+
+  xlabel('Time (years)', 'FontSize', e.tituxy);
+  ylabel('GTM (EU/ml)', 'FontSize', e.tituxy);
+
+  title(['Antibody decline in group ' nombreGrupo],'FontSize',e.tisubf);
+
+  legend('95% IC','Experimental data','Model', 'FontSize', e.Leyend);
+
+  grid on;
+
+  % Obtener límites actuales del eje x
+  xLimits = xlim;
+
+  % Banda horizontal de anticuerpos detectables
+  hBand = fill([xLimits(1) xLimits(2) xLimits(2) xLimits(1)], [Down Down Up Up], [1 0.85 0.85], ...
+               'EdgeColor','none', 'FaceAlpha',0.4,'DisplayName','Detectable range');
+
+  % Enviar banda al fondo
+  uistack(hBand,'bottom');
+
+  % Escala logarítmica recomendada para GTM
+  set(gca,'YScale','log');  
+
+  set(gcf, 'Color', 'w'); % fondo blanco
+    
+end
+
+%% FIN %%

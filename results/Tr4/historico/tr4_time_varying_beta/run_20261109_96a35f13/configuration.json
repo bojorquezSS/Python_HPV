@@ -1,0 +1,182 @@
+{
+  "names": [
+    "If0",
+    "L0",
+    "H0",
+    "beta_f1",
+    "beta_m1",
+    "a2",
+    "PL",
+    "PH",
+    "PrC"
+  ],
+  "conditioning": {
+    "vf0": 0.027775595742206824,
+    "cf0": 0.00031800000000000003,
+    "im0": 0.05,
+    "gamma_f": 0.72,
+    "gamma_m": 1.36,
+    "r_I": 0.32,
+    "r_L": 0.22,
+    "eV": 0.93
+  },
+  "budget": {
+    "starts": 6,
+    "max_simulations": 3000,
+    "max_seconds": 600.0,
+    "simulations_per_start": 500,
+    "block_nfev": [
+      10,
+      15,
+      35
+    ],
+    "strict_seconds": 60.0,
+    "diagnostic_max_simulations": 120
+  },
+  "family": "M1 only; shared a2 from 2019; continued through 2023",
+  "baseline": "G:\\Mi unidad\\4 - Simulación\\Python_HPV\\results\\tr4_joint_calibration\\run_20261109_1c0e0fe1",
+  "break_year": 2019,
+  "seeds": [
+    {
+      "label": "embedded_M0_a2_1",
+      "theta": [
+        5.130246883979845e-20,
+        0.004659615226553327,
+        2.7005722191754424e-05,
+        0.011103728135099022,
+        102.50521287858247,
+        1.0,
+        1.1997656579614298,
+        0.04441391833203755,
+        0.8025795826861821
+      ]
+    },
+    {
+      "label": "numeric_seed_1",
+      "theta": [
+        0.005587975618270032,
+        0.004935477926801468,
+        0.0010601417938070768,
+        0.1160402063619029,
+        9.347092861539549,
+        1.268236070688389,
+        0.22394959185012633,
+        0.3576016106566574,
+        0.12474559339022442
+      ]
+    },
+    {
+      "label": "numeric_seed_2",
+      "theta": [
+        0.00562688597968589,
+        0.002214724204476384,
+        8.341330571056236e-05,
+        0.16287729440890975,
+        15.201821325326467,
+        0.41613986654315127,
+        0.14811834472885677,
+        0.31369536913172497,
+        0.0393042207952169
+      ]
+    },
+    {
+      "label": "numeric_seed_3",
+      "theta": [
+        0.011710301890918106,
+        0.00556531834192773,
+        0.0010031210272434127,
+        0.17390507901240326,
+        0.33742585644507883,
+        1.302739975184026,
+        0.09080839624504113,
+        0.06295714588570378,
+        0.0690673899223566
+      ]
+    },
+    {
+      "label": "numeric_seed_4",
+      "theta": [
+        0.0033657032254495066,
+        0.0032961864451482863,
+        0.00023917140567781934,
+        0.09802245201249511,
+        4.225063838223105,
+        1.0040603702761322,
+        0.13958605301324956,
+        0.04231379913628981,
+        0.033626503533586184
+      ]
+    },
+    {
+      "label": "numeric_seed_5",
+      "theta": [
+        0.0141826916678933,
+        0.0008600988613730665,
+        0.00018052867267488596,
+        0.2996860134256662,
+        16.6864864165688,
+        1.5310338301043067,
+        0.039084689528213014,
+        0.05440911830222494,
+        0.010220074628043405
+      ]
+    }
+  ],
+  "rng_seed": 20261109,
+  "method": "least_squares/trf; LSODA",
+  "training_years": [
+    2016,
+    2021
+  ],
+  "validation_years": [
+    2022,
+    2023
+  ],
+  "training_observations": 23,
+  "validation_observations": 8,
+  "selection_rule": "Admissible, numerically verified joint-block converged candidates first; lowest training objective within that category; otherwise lowest admissible training objective explicitly provisional; deterministic seed-order tie break. Clinical problems are reported, not converted to new post-hoc thresholds.",
+  "loss": "linear",
+  "weights_per_indicator": [
+    1,
+    1,
+    1,
+    1
+  ],
+  "metric_units": {
+    "MAPE": "fraction",
+    "relative_error": "fraction",
+    "NRMSE": "RMSE / training mean",
+    "NMAE": "MAE / training mean"
+  },
+  "objective": "sum_j mean_y(((prediction-observed)/training_mean_j)^2), 23 training cells",
+  "rate_upper_bounds": "none; nonnegative mathematical domain",
+  "coordinate_scales": [
+    0.01,
+    0.005,
+    0.001,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "rate_encoding_scales": [
+    0.1,
+    1.0,
+    1.0,
+    0.1,
+    0.1,
+    0.05
+  ],
+  "versions": {
+    "python": "3.13.16",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1"
+  },
+  "rtol": 1e-09,
+  "atol": 1e-12,
+  "vaccination_population": "quinquenio_15_19",
+  "demography_mode": "constant_population_differentiated",
+  "created_utc": "2026-11-09T21:51:01.348390+00:00"
+}

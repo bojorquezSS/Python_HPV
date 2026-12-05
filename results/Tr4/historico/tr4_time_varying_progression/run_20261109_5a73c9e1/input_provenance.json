@@ -1,0 +1,36 @@
+{
+  "mC_train": 3.8224568549774696e-05,
+  "mCAs_train": 8.54092544305432e-05,
+  "muC_external": 0.1228421625364792,
+  "mortality_window": [
+    2017,
+    2021
+  ],
+  "vaccination_population": "quinquenio_15_19",
+  "no_SICAM_derived_rates": true,
+  "initial_reference": {
+    "If0": 0.024,
+    "L0": 0.0062832,
+    "H0": 0.0007176
+  },
+  "design": "descriptive fit; all 2016-2023 used; no validation set",
+  "fit_years": [
+    2016,
+    2023
+  ],
+  "observations": 31,
+  "historical_fit_seeds_used": true,
+  "synthetic_male_incidence_used": false,
+  "external_provider_segments": [
+    [
+      2016,
+      2021
+    ],
+    [
+      2022,
+      2023
+    ]
+  ],
+  "closure_2021_preserved": true,
+  "closure_2023_preserved": true
+}

@@ -1,0 +1,74 @@
+%% %% SBS 19/10/2026
+
+close all
+clear
+clc
+
+
+%% ==============================================
+% VALIDACIÓN DE INCIDENCIA DE CC - MODELO Tr0
+% ===============================================
+
+% Requiere s, X0 y param definidos en el Workspace.
+% Utiliza la parametrización mexicana de 2022.
+
+%% ==============================================
+% 0. Cargar parámetros
+% ===============================================
+
+load('BD_param.mat');
+
+%% 1. Modelo determinista
+
+paramDet = param;
+paramDet.sigma = 0;
+
+s.sim = 1;
+
+[M,nM] = modTr0(s,X0,paramDet);
+
+%% 2. Extraer resultados
+
+t  = nM.t(:,1);
+If = M.If(:,1);
+
+prC = paramDet.prC;
+
+escala = 1e5;
+
+%% 3. Flujo instantáneo de incidencia
+
+IncCC = prC .* If;
+
+% Flujo anualizado por 100,000 mujeres iniciales
+IncCC_100mil = IncCC .* escala;
+
+%% 4. Casos nuevos por intervalos anuales
+
+Tfinal = floor(t(end));
+
+anios = (0:Tfinal-1)';
+CasosCC = zeros(Tfinal,1);
+
+for j = 1:Tfinal
+
+    % Intervalo [j-1,j] en años
+    ta = anios(j);
+    tb = ta+1;
+
+    % Incluir los extremos mediante interpolación
+    tt = [ta; t(t>ta & t<tb); tb];
+
+    It = interp1(t,IncCC,tt,'linear');
+
+    % Integral numérica
+    CasosCC(j) = trapz(tt,It)*escala;
+
+end
+
+%% 5. Mostrar resultados
+
+Tabla_CC = table(anios,CasosCC, ...
+    'VariableNames',{'Tiempo','Casos_CC_100mil'});
+
+disp(Tabla_CC);

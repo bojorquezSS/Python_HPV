@@ -1,0 +1,17 @@
+model,indicator,concordant,adjacent_pairs,indeterminate
+reference_A,HPV_f,6,7,0
+reference_A,LSIL,6,7,0
+reference_A,HSIL,4,7,0
+reference_A,CC,5,6,0
+reference_B,HPV_f,6,7,0
+reference_B,LSIL,6,7,0
+reference_B,HSIL,4,7,0
+reference_B,CC,5,6,0
+reference_C,HPV_f,4,7,0
+reference_C,LSIL,2,7,0
+reference_C,HSIL,3,7,0
+reference_C,CC,1,6,0
+D_epidemiological_seed_M3,HPV_f,6,7,0
+D_epidemiological_seed_M3,LSIL,6,7,0
+D_epidemiological_seed_M3,HSIL,4,7,0
+D_epidemiological_seed_M3,CC,5,6,0

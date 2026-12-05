@@ -1,0 +1,21 @@
+{
+  "checked_files": 627,
+  "changed": [
+    "src/hpv/models/demography.py",
+    "src/hpv/models/tr4/equations.py",
+    "src/hpv/models/tr4/simulation.py",
+    "src/hpv/models/tr6/equations.py",
+    "src/hpv/models/tr6/simulation.py",
+    "src/hpv/models/tr8/equations.py",
+    "src/hpv/models/tr8/simulation.py",
+    "examples/tr4_deterministic.py",
+    "examples/tr6_deterministic.py",
+    "examples/tr8_deterministic.py",
+    "examples/compare_demography_modes.py",
+    "tests/test_demography_modes.py"
+  ],
+  "unchanged_files": 615,
+  "prior_docs_unchanged": true,
+  "Tr0_unchanged": true,
+  "central_parameters_unchanged": true
+}

@@ -1,0 +1,34 @@
+{
+  "deterministic": {
+    "R0_original": 0.0035490984094627906,
+    "death_indicator_original": 0.0015004989897703356,
+    "Cf_final": 0.0005356026158111747,
+    "samples": 251,
+    "sigma": 0,
+    "beta_mode": "matlab_reproduction"
+  },
+  "stochastic_0001": {
+    "R0_original": 0.0035490984094627906,
+    "death_indicator_original": 0.001500498989770459,
+    "Cf_final": 0.0005347541091158211,
+    "samples": 251,
+    "sigma": 0.0003,
+    "beta_mode": "matlab_reproduction"
+  },
+  "stochastic_0002": {
+    "R0_original": 0.0035490984094627906,
+    "death_indicator_original": 0.001500498989770104,
+    "Cf_final": 0.0005358314212753185,
+    "samples": 251,
+    "sigma": 0.0003,
+    "beta_mode": "matlab_reproduction"
+  },
+  "stochastic_0003": {
+    "R0_original": 0.0035490984094627906,
+    "death_indicator_original": 0.0015004989897701435,
+    "Cf_final": 0.0005363421995489211,
+    "samples": 251,
+    "sigma": 0.0003,
+    "beta_mode": "matlab_reproduction"
+  }
+}

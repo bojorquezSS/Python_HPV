@@ -1,0 +1,31 @@
+{
+  "all_passed": true,
+  "focused_tests": 38,
+  "design": "all 31 observations fitted; no independent validation",
+  "only_experimental_difference": "weights; identical seeds, scales, conditions and numeric settings",
+  "sources_and_design_frozen": true,
+  "historical_outputs_preserved": true,
+  "annual_endpoints_checked": 64,
+  "endpoint_max_difference_cases": 0.0,
+  "interannual_pairs_per_candidate": 27,
+  "figures_png_and_pdf": 8,
+  "arms": {
+    "A_uniform": {
+      "J_bal": 0.19972634011058188,
+      "J_raw": 0.19972634011058188,
+      "converged": true,
+      "starts_converged": 6,
+      "integrations": 1694,
+      "diagnostic_integrations": 16
+    },
+    "B_temporal": {
+      "J_bal": 0.13505250600090407,
+      "J_raw": 0.12818742676815847,
+      "converged": true,
+      "starts_converged": 6,
+      "integrations": 1789,
+      "diagnostic_integrations": 16
+    }
+  },
+  "scope": "Saved artifacts and arithmetic only; no additional integration or optimization"
+}

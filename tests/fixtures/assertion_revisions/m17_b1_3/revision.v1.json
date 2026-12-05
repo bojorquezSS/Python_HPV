@@ -1,0 +1,1059 @@
+{
+  "schema_version": 1,
+  "point": "M17.a",
+  "method": "test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged",
+  "file": "tests/test_waning_recalculation.py",
+  "version": "M17-B1.3",
+  "original_file": "tests/fixtures/assertion_revisions/m17_b1_3/original_test_file.py.txt",
+  "original_method": "tests/fixtures/assertion_revisions/m17_b1_3/original_method.py.txt",
+  "previous_support": "tests/fixtures/assertion_revisions/m17_b1_3/previous_assertion_support.py.txt",
+  "previous_m03_test": "tests/fixtures/assertion_revisions/m17_b1_3/previous_m03_test.py.txt",
+  "original_file_sha256": "f940ef54ed59cbd801cb544f8afbe6f59e8070f30e987d13289e9003acc3118b",
+  "pilot_file_sha256": "10b1488b7cc82056f1dd47d7f0744bb9397b512c952205e49278a3b51d54c8cb",
+  "original_method_sha256": "b533e8f924e0a8c70bd69f5e040dd340cd30b741df810b66892c0c776a8931a8",
+  "pilot_method_sha256": "00ef27497f41a76198d5e1deee0c8c416a567073a403369485896b3cd4cfeac8",
+  "original_method_ast": "FunctionDef(name='test_other_production_modules_are_unchanged', args=arguments(args=[arg(arg='self')]), body=[Assign(targets=[Name(id='old', ctx=Store())], value=Call(func=Attribute(value=Name(id='json', ctx=Load()), attr='loads', ctx=Load()), args=[Call(func=Attribute(value=BinOp(left=Name(id='FIXTURE', ctx=Load()), op=Div(), right=Constant(value='audit_before.json')), attr='read_text', ctx=Load()), keywords=[keyword(arg='encoding', value=Constant(value='utf-8'))])])), Assign(targets=[Name(id='allowed', ctx=Store())], value=Set(elts=[Constant(value='src/hpv/parameters/waning.py'), Constant(value='src/hpv/data/inputs.py'), Constant(value='src/hpv/data/recalculate.py'), Constant(value='src/hpv/data/provenance.py'), Constant(value='src/hpv/visualization/antibodies.py'), Constant(value='src/hpv/models/tr6/parameters.py'), Constant(value='src/hpv/models/tr8/parameters.py')])), For(target=Tuple(elts=[Name(id='name', ctx=Store()), Name(id='digest', ctx=Store())], ctx=Store()), iter=Call(func=Attribute(value=Subscript(value=Name(id='old', ctx=Load()), slice=Constant(value='before_python_sha256'), ctx=Load()), attr='items', ctx=Load())), body=[If(test=Compare(left=Name(id='name', ctx=Load()), ops=[NotIn()], comparators=[Name(id='allowed', ctx=Load())]), body=[Expr(value=Call(func=Attribute(value=Name(id='self', ctx=Load()), attr='assertEqual', ctx=Load()), args=[Call(func=Attribute(value=Call(func=Attribute(value=Name(id='hashlib', ctx=Load()), attr='sha256', ctx=Load()), args=[Call(func=Attribute(value=BinOp(left=Name(id='ROOT', ctx=Load()), op=Div(), right=Name(id='name', ctx=Load())), attr='read_bytes', ctx=Load()))]), attr='hexdigest', ctx=Load())), Name(id='digest', ctx=Load()), Name(id='name', ctx=Load())]))])])])",
+  "pilot_method_ast": "FunctionDef(name='test_other_production_modules_are_unchanged', args=arguments(args=[arg(arg='self')]), body=[Assign(targets=[Name(id='old', ctx=Store())], value=Call(func=Attribute(value=Name(id='json', ctx=Load()), attr='loads', ctx=Load()), args=[Call(func=Attribute(value=BinOp(left=Name(id='FIXTURE', ctx=Load()), op=Div(), right=Constant(value='audit_before.json')), attr='read_text', ctx=Load()), keywords=[keyword(arg='encoding', value=Constant(value='utf-8'))])])), Assign(targets=[Name(id='allowed', ctx=Store())], value=Set(elts=[Constant(value='src/hpv/parameters/waning.py'), Constant(value='src/hpv/data/inputs.py'), Constant(value='src/hpv/data/recalculate.py'), Constant(value='src/hpv/data/provenance.py'), Constant(value='src/hpv/visualization/antibodies.py'), Constant(value='src/hpv/models/tr6/parameters.py'), Constant(value='src/hpv/models/tr8/parameters.py')])), For(target=Tuple(elts=[Name(id='name', ctx=Store()), Name(id='digest', ctx=Store())], ctx=Store()), iter=Call(func=Attribute(value=Subscript(value=Name(id='old', ctx=Load()), slice=Constant(value='before_python_sha256'), ctx=Load()), attr='items', ctx=Load())), body=[If(test=Compare(left=Name(id='name', ctx=Load()), ops=[NotIn()], comparators=[Name(id='allowed', ctx=Load())]), body=[With(items=[withitem(context_expr=Call(func=Attribute(value=Name(id='self', ctx=Load()), attr='subTest', ctx=Load()), keywords=[keyword(arg='point', value=Constant(value='M17.a')), keyword(arg='path', value=Name(id='name', ctx=Load()))]))], body=[Expr(value=Call(func=Attribute(value=Name(id='self', ctx=Load()), attr='assertEqual', ctx=Load()), args=[Call(func=Attribute(value=Call(func=Attribute(value=Name(id='hashlib', ctx=Load()), attr='sha256', ctx=Load()), args=[Call(func=Attribute(value=BinOp(left=Name(id='ROOT', ctx=Load()), op=Div(), right=Name(id='name', ctx=Load())), attr='read_bytes', ctx=Load()))]), attr='hexdigest', ctx=Load())), Name(id='digest', ctx=Load()), Name(id='name', ctx=Load())]))])])])])",
+  "previous_support_sha256": "69e073967167f8908c4183481a6207aad7c9cfb7f03bdb1aa937751cabdcb127",
+  "previous_m03_test_sha256": "e68e0ab5988e9884e43064eff15dcc9c62f9f88e254b5bfae19fb6eef1d073ce",
+  "manifest": "tests/fixtures/waning_month61/audit_before.json",
+  "manifest_sha256": "c90be24d65f789fde86104a02aa4ff395526c10341232a41b4c5fec2bf1047d0",
+  "exceptions": [
+    "src/hpv/data/inputs.py",
+    "src/hpv/data/provenance.py",
+    "src/hpv/data/recalculate.py",
+    "src/hpv/models/tr6/parameters.py",
+    "src/hpv/models/tr8/parameters.py",
+    "src/hpv/parameters/waning.py",
+    "src/hpv/visualization/antibodies.py"
+  ],
+  "input_entries": 45,
+  "excluded_entries": [
+    {
+      "path": "src/hpv/data/inputs.py",
+      "sha256": "eaca031ab49bb9ca33ead432b5834ea728bd28ce87e56aec831d92a44879b261"
+    },
+    {
+      "path": "src/hpv/data/provenance.py",
+      "sha256": "ed7c5ff0116cd728ef45fb45f072c047e6bc608691870a23dd819e2b38a60853"
+    },
+    {
+      "path": "src/hpv/data/recalculate.py",
+      "sha256": "748a155e56b316c4eae97f0aedf79f72df55adc6cc4241bdcc38c37e0d86d34d"
+    },
+    {
+      "path": "src/hpv/models/tr6/parameters.py",
+      "sha256": "f6bb35286f7452483c5b99d0e743063fa90a2bfcbd780b06501d25558e39ee80"
+    },
+    {
+      "path": "src/hpv/models/tr8/parameters.py",
+      "sha256": "00538a2adb28efb4a337de4fa3bae6cdb6726886629fd9a8b406db669c4aa0e8"
+    },
+    {
+      "path": "src/hpv/parameters/waning.py",
+      "sha256": "f4599e24c95964f28ae50c49972de468f217d7538809349aa52945df4fb6ae67"
+    },
+    {
+      "path": "src/hpv/visualization/antibodies.py",
+      "sha256": "b6bbf2eff008deb2da5de810a49903c15eab2a965681a44c828b80e9cd879672"
+    }
+  ],
+  "instances": [
+    {
+      "dependencies": [],
+      "e_tranche": null,
+      "enabled": true,
+      "expected": "ae4857c034a684afdb30622cb42f0410df6e2ecb333b13cc95ff4b085290586e",
+      "expected_sha256": "ae4857c034a684afdb30622cb42f0410df6e2ecb333b13cc95ff4b085290586e",
+      "guard_paths": [],
+      "id": "[\"test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged\", \"M17.a\", \"tests/fixtures/waning_month61/audit_before.json\", \"before_python_sha256/src/hpv/__init__.py\", \"src/hpv/__init__.py\", \"src/hpv/__init__.py\", \"before\", \"ae4857c034a684afdb30622cb42f0410df6e2ecb333b13cc95ff4b085290586e\"]",
+      "key": "src/hpv/__init__.py",
+      "manifest": "tests/fixtures/waning_month61/audit_before.json",
+      "method": "test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged",
+      "operation": "sha256",
+      "original_execution": "no_observado_en_B1.1",
+      "original_expression": "self.assertEqual(hashlib.sha256((ROOT/name).read_bytes()).hexdigest(),digest,name)",
+      "path": "src/hpv/__init__.py",
+      "point": "M17.a",
+      "purposes": [
+        "T"
+      ],
+      "section": "before_python_sha256/src/hpv/__init__.py",
+      "stage": "before"
+    },
+    {
+      "dependencies": [],
+      "e_tranche": null,
+      "enabled": true,
+      "expected": "4966dbc10726bae9d3c1fe0ed8de468b34f85ac14db1237f1a7b3e4604e23ccb",
+      "expected_sha256": "4966dbc10726bae9d3c1fe0ed8de468b34f85ac14db1237f1a7b3e4604e23ccb",
+      "guard_paths": [],
+      "id": "[\"test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged\", \"M17.a\", \"tests/fixtures/waning_month61/audit_before.json\", \"before_python_sha256/src/hpv/data/__init__.py\", \"src/hpv/data/__init__.py\", \"src/hpv/data/__init__.py\", \"before\", \"4966dbc10726bae9d3c1fe0ed8de468b34f85ac14db1237f1a7b3e4604e23ccb\"]",
+      "key": "src/hpv/data/__init__.py",
+      "manifest": "tests/fixtures/waning_month61/audit_before.json",
+      "method": "test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged",
+      "operation": "sha256",
+      "original_execution": "no_observado_en_B1.1",
+      "original_expression": "self.assertEqual(hashlib.sha256((ROOT/name).read_bytes()).hexdigest(),digest,name)",
+      "path": "src/hpv/data/__init__.py",
+      "point": "M17.a",
+      "purposes": [
+        "T"
+      ],
+      "section": "before_python_sha256/src/hpv/data/__init__.py",
+      "stage": "before"
+    },
+    {
+      "dependencies": [],
+      "e_tranche": null,
+      "enabled": true,
+      "expected": "410ad2d2278cb62daec1172add364d95d603b246c690008163f0129349e6f3a4",
+      "expected_sha256": "410ad2d2278cb62daec1172add364d95d603b246c690008163f0129349e6f3a4",
+      "guard_paths": [],
+      "id": "[\"test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged\", \"M17.a\", \"tests/fixtures/waning_month61/audit_before.json\", \"before_python_sha256/src/hpv/data/calculated.py\", \"src/hpv/data/calculated.py\", \"src/hpv/data/calculated.py\", \"before\", \"410ad2d2278cb62daec1172add364d95d603b246c690008163f0129349e6f3a4\"]",
+      "key": "src/hpv/data/calculated.py",
+      "manifest": "tests/fixtures/waning_month61/audit_before.json",
+      "method": "test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged",
+      "operation": "sha256",
+      "original_execution": "no_observado_en_B1.1",
+      "original_expression": "self.assertEqual(hashlib.sha256((ROOT/name).read_bytes()).hexdigest(),digest,name)",
+      "path": "src/hpv/data/calculated.py",
+      "point": "M17.a",
+      "purposes": [
+        "T"
+      ],
+      "section": "before_python_sha256/src/hpv/data/calculated.py",
+      "stage": "before"
+    },
+    {
+      "dependencies": [],
+      "e_tranche": null,
+      "enabled": true,
+      "expected": "e5f25badac8f13f79f6d7b40abb7fe350b86cb5a7712179180d8618e39e6c871",
+      "expected_sha256": "e5f25badac8f13f79f6d7b40abb7fe350b86cb5a7712179180d8618e39e6c871",
+      "guard_paths": [],
+      "id": "[\"test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged\", \"M17.a\", \"tests/fixtures/waning_month61/audit_before.json\", \"before_python_sha256/src/hpv/data/model_parameters.py\", \"src/hpv/data/model_parameters.py\", \"src/hpv/data/model_parameters.py\", \"before\", \"e5f25badac8f13f79f6d7b40abb7fe350b86cb5a7712179180d8618e39e6c871\"]",
+      "key": "src/hpv/data/model_parameters.py",
+      "manifest": "tests/fixtures/waning_month61/audit_before.json",
+      "method": "test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged",
+      "operation": "sha256",
+      "original_execution": "no_observado_en_B1.1",
+      "original_expression": "self.assertEqual(hashlib.sha256((ROOT/name).read_bytes()).hexdigest(),digest,name)",
+      "path": "src/hpv/data/model_parameters.py",
+      "point": "M17.a",
+      "purposes": [
+        "T"
+      ],
+      "section": "before_python_sha256/src/hpv/data/model_parameters.py",
+      "stage": "before"
+    },
+    {
+      "dependencies": [],
+      "e_tranche": null,
+      "enabled": true,
+      "expected": "633cafb3660ae7e1869418d74da77a2d64ddb4ec2a9dfa6c342c1def13e672cd",
+      "expected_sha256": "633cafb3660ae7e1869418d74da77a2d64ddb4ec2a9dfa6c342c1def13e672cd",
+      "guard_paths": [],
+      "id": "[\"test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged\", \"M17.a\", \"tests/fixtures/waning_month61/audit_before.json\", \"before_python_sha256/src/hpv/data/schema.py\", \"src/hpv/data/schema.py\", \"src/hpv/data/schema.py\", \"before\", \"633cafb3660ae7e1869418d74da77a2d64ddb4ec2a9dfa6c342c1def13e672cd\"]",
+      "key": "src/hpv/data/schema.py",
+      "manifest": "tests/fixtures/waning_month61/audit_before.json",
+      "method": "test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged",
+      "operation": "sha256",
+      "original_execution": "no_observado_en_B1.1",
+      "original_expression": "self.assertEqual(hashlib.sha256((ROOT/name).read_bytes()).hexdigest(),digest,name)",
+      "path": "src/hpv/data/schema.py",
+      "point": "M17.a",
+      "purposes": [
+        "T"
+      ],
+      "section": "before_python_sha256/src/hpv/data/schema.py",
+      "stage": "before"
+    },
+    {
+      "dependencies": [],
+      "e_tranche": null,
+      "enabled": true,
+      "expected": "7439474654ff38263491354bbed092c9824c2b90801ac54c5481ecd82aee5b96",
+      "expected_sha256": "7439474654ff38263491354bbed092c9824c2b90801ac54c5481ecd82aee5b96",
+      "guard_paths": [],
+      "id": "[\"test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged\", \"M17.a\", \"tests/fixtures/waning_month61/audit_before.json\", \"before_python_sha256/src/hpv/models/__init__.py\", \"src/hpv/models/__init__.py\", \"src/hpv/models/__init__.py\", \"before\", \"7439474654ff38263491354bbed092c9824c2b90801ac54c5481ecd82aee5b96\"]",
+      "key": "src/hpv/models/__init__.py",
+      "manifest": "tests/fixtures/waning_month61/audit_before.json",
+      "method": "test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged",
+      "operation": "sha256",
+      "original_execution": "no_observado_en_B1.1",
+      "original_expression": "self.assertEqual(hashlib.sha256((ROOT/name).read_bytes()).hexdigest(),digest,name)",
+      "path": "src/hpv/models/__init__.py",
+      "point": "M17.a",
+      "purposes": [
+        "T"
+      ],
+      "section": "before_python_sha256/src/hpv/models/__init__.py",
+      "stage": "before"
+    },
+    {
+      "dependencies": [],
+      "e_tranche": null,
+      "enabled": true,
+      "expected": "27a5fd460bb8e56e83c4be521e5e4ceb010ddcecfde60066f41948a5e633e7a5",
+      "expected_sha256": "27a5fd460bb8e56e83c4be521e5e4ceb010ddcecfde60066f41948a5e633e7a5",
+      "guard_paths": [],
+      "id": "[\"test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged\", \"M17.a\", \"tests/fixtures/waning_month61/audit_before.json\", \"before_python_sha256/src/hpv/models/tr0/__init__.py\", \"src/hpv/models/tr0/__init__.py\", \"src/hpv/models/tr0/__init__.py\", \"before\", \"27a5fd460bb8e56e83c4be521e5e4ceb010ddcecfde60066f41948a5e633e7a5\"]",
+      "key": "src/hpv/models/tr0/__init__.py",
+      "manifest": "tests/fixtures/waning_month61/audit_before.json",
+      "method": "test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged",
+      "operation": "sha256",
+      "original_execution": "no_observado_en_B1.1",
+      "original_expression": "self.assertEqual(hashlib.sha256((ROOT/name).read_bytes()).hexdigest(),digest,name)",
+      "path": "src/hpv/models/tr0/__init__.py",
+      "point": "M17.a",
+      "purposes": [
+        "T"
+      ],
+      "section": "before_python_sha256/src/hpv/models/tr0/__init__.py",
+      "stage": "before"
+    },
+    {
+      "dependencies": [],
+      "e_tranche": "E18",
+      "enabled": true,
+      "expected": "75a7cb6c1763bba936319ba0732441c6f70d6b74633e2b76b54b2606bb605b5d",
+      "expected_sha256": "75a7cb6c1763bba936319ba0732441c6f70d6b74633e2b76b54b2606bb605b5d",
+      "guard_paths": [],
+      "id": "[\"test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged\", \"M17.a\", \"tests/fixtures/waning_month61/audit_before.json\", \"before_python_sha256/src/hpv/models/tr0/diagnostics.py\", \"src/hpv/models/tr0/diagnostics.py\", \"src/hpv/models/tr0/diagnostics.py\", \"before\", \"75a7cb6c1763bba936319ba0732441c6f70d6b74633e2b76b54b2606bb605b5d\"]",
+      "key": "src/hpv/models/tr0/diagnostics.py",
+      "manifest": "tests/fixtures/waning_month61/audit_before.json",
+      "method": "test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged",
+      "operation": "sha256",
+      "original_execution": "no_observado_en_B1.1",
+      "original_expression": "self.assertEqual(hashlib.sha256((ROOT/name).read_bytes()).hexdigest(),digest,name)",
+      "path": "src/hpv/models/tr0/diagnostics.py",
+      "point": "M17.a",
+      "purposes": [
+        "T"
+      ],
+      "section": "before_python_sha256/src/hpv/models/tr0/diagnostics.py",
+      "stage": "before"
+    },
+    {
+      "dependencies": [],
+      "e_tranche": "E16",
+      "enabled": true,
+      "expected": "a9572af21d6daf3d331148dc6b9764f9b7f7579f6fd88eb6d3543748fbb183fc",
+      "expected_sha256": "a9572af21d6daf3d331148dc6b9764f9b7f7579f6fd88eb6d3543748fbb183fc",
+      "guard_paths": [],
+      "id": "[\"test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged\", \"M17.a\", \"tests/fixtures/waning_month61/audit_before.json\", \"before_python_sha256/src/hpv/models/tr0/equations.py\", \"src/hpv/models/tr0/equations.py\", \"src/hpv/models/tr0/equations.py\", \"before\", \"a9572af21d6daf3d331148dc6b9764f9b7f7579f6fd88eb6d3543748fbb183fc\"]",
+      "key": "src/hpv/models/tr0/equations.py",
+      "manifest": "tests/fixtures/waning_month61/audit_before.json",
+      "method": "test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged",
+      "operation": "sha256",
+      "original_execution": "no_observado_en_B1.1",
+      "original_expression": "self.assertEqual(hashlib.sha256((ROOT/name).read_bytes()).hexdigest(),digest,name)",
+      "path": "src/hpv/models/tr0/equations.py",
+      "point": "M17.a",
+      "purposes": [
+        "T"
+      ],
+      "section": "before_python_sha256/src/hpv/models/tr0/equations.py",
+      "stage": "before"
+    },
+    {
+      "dependencies": [],
+      "e_tranche": "E13",
+      "enabled": true,
+      "expected": "40cf992e68ce723edc97f1e15f21da92fee1a5fe5d7669a0d11b4be8d8fd9990",
+      "expected_sha256": "40cf992e68ce723edc97f1e15f21da92fee1a5fe5d7669a0d11b4be8d8fd9990",
+      "guard_paths": [],
+      "id": "[\"test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged\", \"M17.a\", \"tests/fixtures/waning_month61/audit_before.json\", \"before_python_sha256/src/hpv/models/tr0/initial_conditions.py\", \"src/hpv/models/tr0/initial_conditions.py\", \"src/hpv/models/tr0/initial_conditions.py\", \"before\", \"40cf992e68ce723edc97f1e15f21da92fee1a5fe5d7669a0d11b4be8d8fd9990\"]",
+      "key": "src/hpv/models/tr0/initial_conditions.py",
+      "manifest": "tests/fixtures/waning_month61/audit_before.json",
+      "method": "test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged",
+      "operation": "sha256",
+      "original_execution": "no_observado_en_B1.1",
+      "original_expression": "self.assertEqual(hashlib.sha256((ROOT/name).read_bytes()).hexdigest(),digest,name)",
+      "path": "src/hpv/models/tr0/initial_conditions.py",
+      "point": "M17.a",
+      "purposes": [
+        "T"
+      ],
+      "section": "before_python_sha256/src/hpv/models/tr0/initial_conditions.py",
+      "stage": "before"
+    },
+    {
+      "dependencies": [],
+      "e_tranche": "E20",
+      "enabled": true,
+      "expected": "a03aa0644cceffc7bda4cf4ab83b571c3efcd0e2645543b5d70be31bc9ba2966",
+      "expected_sha256": "a03aa0644cceffc7bda4cf4ab83b571c3efcd0e2645543b5d70be31bc9ba2966",
+      "guard_paths": [],
+      "id": "[\"test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged\", \"M17.a\", \"tests/fixtures/waning_month61/audit_before.json\", \"before_python_sha256/src/hpv/models/tr0/main.py\", \"src/hpv/models/tr0/main.py\", \"src/hpv/models/tr0/main.py\", \"before\", \"a03aa0644cceffc7bda4cf4ab83b571c3efcd0e2645543b5d70be31bc9ba2966\"]",
+      "key": "src/hpv/models/tr0/main.py",
+      "manifest": "tests/fixtures/waning_month61/audit_before.json",
+      "method": "test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged",
+      "operation": "sha256",
+      "original_execution": "no_observado_en_B1.1",
+      "original_expression": "self.assertEqual(hashlib.sha256((ROOT/name).read_bytes()).hexdigest(),digest,name)",
+      "path": "src/hpv/models/tr0/main.py",
+      "point": "M17.a",
+      "purposes": [
+        "T"
+      ],
+      "section": "before_python_sha256/src/hpv/models/tr0/main.py",
+      "stage": "before"
+    },
+    {
+      "dependencies": [],
+      "e_tranche": "E15",
+      "enabled": true,
+      "expected": "61178b40dcbd26d1bf32dc74b1ed96acde80edcde2168a72f1cbd3d7b81f11e6",
+      "expected_sha256": "61178b40dcbd26d1bf32dc74b1ed96acde80edcde2168a72f1cbd3d7b81f11e6",
+      "guard_paths": [],
+      "id": "[\"test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged\", \"M17.a\", \"tests/fixtures/waning_month61/audit_before.json\", \"before_python_sha256/src/hpv/models/tr0/parameters.py\", \"src/hpv/models/tr0/parameters.py\", \"src/hpv/models/tr0/parameters.py\", \"before\", \"61178b40dcbd26d1bf32dc74b1ed96acde80edcde2168a72f1cbd3d7b81f11e6\"]",
+      "key": "src/hpv/models/tr0/parameters.py",
+      "manifest": "tests/fixtures/waning_month61/audit_before.json",
+      "method": "test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged",
+      "operation": "sha256",
+      "original_execution": "no_observado_en_B1.1",
+      "original_expression": "self.assertEqual(hashlib.sha256((ROOT/name).read_bytes()).hexdigest(),digest,name)",
+      "path": "src/hpv/models/tr0/parameters.py",
+      "point": "M17.a",
+      "purposes": [
+        "T"
+      ],
+      "section": "before_python_sha256/src/hpv/models/tr0/parameters.py",
+      "stage": "before"
+    },
+    {
+      "dependencies": [],
+      "e_tranche": "E19",
+      "enabled": true,
+      "expected": "0275a485ae8fcac61bb3ceafb238845211d56081158d6006f99853028d440eb1",
+      "expected_sha256": "0275a485ae8fcac61bb3ceafb238845211d56081158d6006f99853028d440eb1",
+      "guard_paths": [],
+      "id": "[\"test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged\", \"M17.a\", \"tests/fixtures/waning_month61/audit_before.json\", \"before_python_sha256/src/hpv/models/tr0/plotting.py\", \"src/hpv/models/tr0/plotting.py\", \"src/hpv/models/tr0/plotting.py\", \"before\", \"0275a485ae8fcac61bb3ceafb238845211d56081158d6006f99853028d440eb1\"]",
+      "key": "src/hpv/models/tr0/plotting.py",
+      "manifest": "tests/fixtures/waning_month61/audit_before.json",
+      "method": "test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged",
+      "operation": "sha256",
+      "original_execution": "no_observado_en_B1.1",
+      "original_expression": "self.assertEqual(hashlib.sha256((ROOT/name).read_bytes()).hexdigest(),digest,name)",
+      "path": "src/hpv/models/tr0/plotting.py",
+      "point": "M17.a",
+      "purposes": [
+        "T"
+      ],
+      "section": "before_python_sha256/src/hpv/models/tr0/plotting.py",
+      "stage": "before"
+    },
+    {
+      "dependencies": [],
+      "e_tranche": "E17",
+      "enabled": true,
+      "expected": "5f23e5b5e5f8cb957e5c15632abb3dfebbe6b4088eee89e4316ad0ad725c5e6e",
+      "expected_sha256": "5f23e5b5e5f8cb957e5c15632abb3dfebbe6b4088eee89e4316ad0ad725c5e6e",
+      "guard_paths": [],
+      "id": "[\"test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged\", \"M17.a\", \"tests/fixtures/waning_month61/audit_before.json\", \"before_python_sha256/src/hpv/models/tr0/simulation.py\", \"src/hpv/models/tr0/simulation.py\", \"src/hpv/models/tr0/simulation.py\", \"before\", \"5f23e5b5e5f8cb957e5c15632abb3dfebbe6b4088eee89e4316ad0ad725c5e6e\"]",
+      "key": "src/hpv/models/tr0/simulation.py",
+      "manifest": "tests/fixtures/waning_month61/audit_before.json",
+      "method": "test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged",
+      "operation": "sha256",
+      "original_execution": "no_observado_en_B1.1",
+      "original_expression": "self.assertEqual(hashlib.sha256((ROOT/name).read_bytes()).hexdigest(),digest,name)",
+      "path": "src/hpv/models/tr0/simulation.py",
+      "point": "M17.a",
+      "purposes": [
+        "T"
+      ],
+      "section": "before_python_sha256/src/hpv/models/tr0/simulation.py",
+      "stage": "before"
+    },
+    {
+      "dependencies": [],
+      "e_tranche": "E14",
+      "enabled": true,
+      "expected": "440e1106bda854ba51cf598a3e67cdd8f268451d4b7c7421152efc9b981a057f",
+      "expected_sha256": "440e1106bda854ba51cf598a3e67cdd8f268451d4b7c7421152efc9b981a057f",
+      "guard_paths": [],
+      "id": "[\"test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged\", \"M17.a\", \"tests/fixtures/waning_month61/audit_before.json\", \"before_python_sha256/src/hpv/models/tr0/vaccination.py\", \"src/hpv/models/tr0/vaccination.py\", \"src/hpv/models/tr0/vaccination.py\", \"before\", \"440e1106bda854ba51cf598a3e67cdd8f268451d4b7c7421152efc9b981a057f\"]",
+      "key": "src/hpv/models/tr0/vaccination.py",
+      "manifest": "tests/fixtures/waning_month61/audit_before.json",
+      "method": "test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged",
+      "operation": "sha256",
+      "original_execution": "no_observado_en_B1.1",
+      "original_expression": "self.assertEqual(hashlib.sha256((ROOT/name).read_bytes()).hexdigest(),digest,name)",
+      "path": "src/hpv/models/tr0/vaccination.py",
+      "point": "M17.a",
+      "purposes": [
+        "T"
+      ],
+      "section": "before_python_sha256/src/hpv/models/tr0/vaccination.py",
+      "stage": "before"
+    },
+    {
+      "dependencies": [],
+      "e_tranche": "E21",
+      "enabled": true,
+      "expected": "5e62e7b8271adc19f105485488d15ebdca1e82107cd8cc0f51ddac2ab16cf8d8",
+      "expected_sha256": "5e62e7b8271adc19f105485488d15ebdca1e82107cd8cc0f51ddac2ab16cf8d8",
+      "guard_paths": [],
+      "id": "[\"test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged\", \"M17.a\", \"tests/fixtures/waning_month61/audit_before.json\", \"before_python_sha256/src/hpv/models/tr4/__init__.py\", \"src/hpv/models/tr4/__init__.py\", \"src/hpv/models/tr4/__init__.py\", \"before\", \"5e62e7b8271adc19f105485488d15ebdca1e82107cd8cc0f51ddac2ab16cf8d8\"]",
+      "key": "src/hpv/models/tr4/__init__.py",
+      "manifest": "tests/fixtures/waning_month61/audit_before.json",
+      "method": "test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged",
+      "operation": "sha256",
+      "original_execution": "no_observado_en_B1.1",
+      "original_expression": "self.assertEqual(hashlib.sha256((ROOT/name).read_bytes()).hexdigest(),digest,name)",
+      "path": "src/hpv/models/tr4/__init__.py",
+      "point": "M17.a",
+      "purposes": [
+        "T"
+      ],
+      "section": "before_python_sha256/src/hpv/models/tr4/__init__.py",
+      "stage": "before"
+    },
+    {
+      "dependencies": [],
+      "e_tranche": "E24",
+      "enabled": true,
+      "expected": "62f286f7aaee83d902e88ca0331b5f2aba5562e3260e764396bfe7524a534586",
+      "expected_sha256": "62f286f7aaee83d902e88ca0331b5f2aba5562e3260e764396bfe7524a534586",
+      "guard_paths": [],
+      "id": "[\"test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged\", \"M17.a\", \"tests/fixtures/waning_month61/audit_before.json\", \"before_python_sha256/src/hpv/models/tr4/equations.py\", \"src/hpv/models/tr4/equations.py\", \"src/hpv/models/tr4/equations.py\", \"before\", \"62f286f7aaee83d902e88ca0331b5f2aba5562e3260e764396bfe7524a534586\"]",
+      "key": "src/hpv/models/tr4/equations.py",
+      "manifest": "tests/fixtures/waning_month61/audit_before.json",
+      "method": "test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged",
+      "operation": "sha256",
+      "original_execution": "no_observado_en_B1.1",
+      "original_expression": "self.assertEqual(hashlib.sha256((ROOT/name).read_bytes()).hexdigest(),digest,name)",
+      "path": "src/hpv/models/tr4/equations.py",
+      "point": "M17.a",
+      "purposes": [
+        "T"
+      ],
+      "section": "before_python_sha256/src/hpv/models/tr4/equations.py",
+      "stage": "before"
+    },
+    {
+      "dependencies": [],
+      "e_tranche": "E23",
+      "enabled": true,
+      "expected": "8ed2721a0dc54447b5035e88aee6b99c6300f08ae307b6c344856e046c861a5f",
+      "expected_sha256": "8ed2721a0dc54447b5035e88aee6b99c6300f08ae307b6c344856e046c861a5f",
+      "guard_paths": [],
+      "id": "[\"test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged\", \"M17.a\", \"tests/fixtures/waning_month61/audit_before.json\", \"before_python_sha256/src/hpv/models/tr4/initial_conditions.py\", \"src/hpv/models/tr4/initial_conditions.py\", \"src/hpv/models/tr4/initial_conditions.py\", \"before\", \"8ed2721a0dc54447b5035e88aee6b99c6300f08ae307b6c344856e046c861a5f\"]",
+      "key": "src/hpv/models/tr4/initial_conditions.py",
+      "manifest": "tests/fixtures/waning_month61/audit_before.json",
+      "method": "test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged",
+      "operation": "sha256",
+      "original_execution": "no_observado_en_B1.1",
+      "original_expression": "self.assertEqual(hashlib.sha256((ROOT/name).read_bytes()).hexdigest(),digest,name)",
+      "path": "src/hpv/models/tr4/initial_conditions.py",
+      "point": "M17.a",
+      "purposes": [
+        "T"
+      ],
+      "section": "before_python_sha256/src/hpv/models/tr4/initial_conditions.py",
+      "stage": "before"
+    },
+    {
+      "dependencies": [],
+      "e_tranche": "E22",
+      "enabled": true,
+      "expected": "2513cd0714e27d06d57c72101bb3ab2094609bdf139337a3411d4035bd81f24a",
+      "expected_sha256": "2513cd0714e27d06d57c72101bb3ab2094609bdf139337a3411d4035bd81f24a",
+      "guard_paths": [],
+      "id": "[\"test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged\", \"M17.a\", \"tests/fixtures/waning_month61/audit_before.json\", \"before_python_sha256/src/hpv/models/tr4/parameters.py\", \"src/hpv/models/tr4/parameters.py\", \"src/hpv/models/tr4/parameters.py\", \"before\", \"2513cd0714e27d06d57c72101bb3ab2094609bdf139337a3411d4035bd81f24a\"]",
+      "key": "src/hpv/models/tr4/parameters.py",
+      "manifest": "tests/fixtures/waning_month61/audit_before.json",
+      "method": "test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged",
+      "operation": "sha256",
+      "original_execution": "no_observado_en_B1.1",
+      "original_expression": "self.assertEqual(hashlib.sha256((ROOT/name).read_bytes()).hexdigest(),digest,name)",
+      "path": "src/hpv/models/tr4/parameters.py",
+      "point": "M17.a",
+      "purposes": [
+        "T"
+      ],
+      "section": "before_python_sha256/src/hpv/models/tr4/parameters.py",
+      "stage": "before"
+    },
+    {
+      "dependencies": [],
+      "e_tranche": "E27",
+      "enabled": true,
+      "expected": "84fe49c863f77bd42058f83a9f70b859f18214cd562620c280b284bf8fadcd41",
+      "expected_sha256": "84fe49c863f77bd42058f83a9f70b859f18214cd562620c280b284bf8fadcd41",
+      "guard_paths": [],
+      "id": "[\"test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged\", \"M17.a\", \"tests/fixtures/waning_month61/audit_before.json\", \"before_python_sha256/src/hpv/models/tr6/__init__.py\", \"src/hpv/models/tr6/__init__.py\", \"src/hpv/models/tr6/__init__.py\", \"before\", \"84fe49c863f77bd42058f83a9f70b859f18214cd562620c280b284bf8fadcd41\"]",
+      "key": "src/hpv/models/tr6/__init__.py",
+      "manifest": "tests/fixtures/waning_month61/audit_before.json",
+      "method": "test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged",
+      "operation": "sha256",
+      "original_execution": "no_observado_en_B1.1",
+      "original_expression": "self.assertEqual(hashlib.sha256((ROOT/name).read_bytes()).hexdigest(),digest,name)",
+      "path": "src/hpv/models/tr6/__init__.py",
+      "point": "M17.a",
+      "purposes": [
+        "T"
+      ],
+      "section": "before_python_sha256/src/hpv/models/tr6/__init__.py",
+      "stage": "before"
+    },
+    {
+      "dependencies": [],
+      "e_tranche": "E26",
+      "enabled": true,
+      "expected": "9719cfd09282313b40c539a7e6c53446c0bab2f97b99183744f9a66cdbb54710",
+      "expected_sha256": "9719cfd09282313b40c539a7e6c53446c0bab2f97b99183744f9a66cdbb54710",
+      "guard_paths": [],
+      "id": "[\"test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged\", \"M17.a\", \"tests/fixtures/waning_month61/audit_before.json\", \"before_python_sha256/src/hpv/models/tr6/equations.py\", \"src/hpv/models/tr6/equations.py\", \"src/hpv/models/tr6/equations.py\", \"before\", \"9719cfd09282313b40c539a7e6c53446c0bab2f97b99183744f9a66cdbb54710\"]",
+      "key": "src/hpv/models/tr6/equations.py",
+      "manifest": "tests/fixtures/waning_month61/audit_before.json",
+      "method": "test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged",
+      "operation": "sha256",
+      "original_execution": "no_observado_en_B1.1",
+      "original_expression": "self.assertEqual(hashlib.sha256((ROOT/name).read_bytes()).hexdigest(),digest,name)",
+      "path": "src/hpv/models/tr6/equations.py",
+      "point": "M17.a",
+      "purposes": [
+        "T"
+      ],
+      "section": "before_python_sha256/src/hpv/models/tr6/equations.py",
+      "stage": "before"
+    },
+    {
+      "dependencies": [],
+      "e_tranche": "E25",
+      "enabled": true,
+      "expected": "97777c9d10e58c8ad9fdacf42617c4c6df81e2e295af3490c386f7a7592064c7",
+      "expected_sha256": "97777c9d10e58c8ad9fdacf42617c4c6df81e2e295af3490c386f7a7592064c7",
+      "guard_paths": [],
+      "id": "[\"test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged\", \"M17.a\", \"tests/fixtures/waning_month61/audit_before.json\", \"before_python_sha256/src/hpv/models/tr6/initial_conditions.py\", \"src/hpv/models/tr6/initial_conditions.py\", \"src/hpv/models/tr6/initial_conditions.py\", \"before\", \"97777c9d10e58c8ad9fdacf42617c4c6df81e2e295af3490c386f7a7592064c7\"]",
+      "key": "src/hpv/models/tr6/initial_conditions.py",
+      "manifest": "tests/fixtures/waning_month61/audit_before.json",
+      "method": "test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged",
+      "operation": "sha256",
+      "original_execution": "no_observado_en_B1.1",
+      "original_expression": "self.assertEqual(hashlib.sha256((ROOT/name).read_bytes()).hexdigest(),digest,name)",
+      "path": "src/hpv/models/tr6/initial_conditions.py",
+      "point": "M17.a",
+      "purposes": [
+        "T"
+      ],
+      "section": "before_python_sha256/src/hpv/models/tr6/initial_conditions.py",
+      "stage": "before"
+    },
+    {
+      "dependencies": [],
+      "e_tranche": null,
+      "enabled": true,
+      "expected": "dd4a0a785fe83875a94997e3116d1ce2f282ca9243967958f7c1351b5e62f22a",
+      "expected_sha256": "dd4a0a785fe83875a94997e3116d1ce2f282ca9243967958f7c1351b5e62f22a",
+      "guard_paths": [],
+      "id": "[\"test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged\", \"M17.a\", \"tests/fixtures/waning_month61/audit_before.json\", \"before_python_sha256/src/hpv/models/tr8/__init__.py\", \"src/hpv/models/tr8/__init__.py\", \"src/hpv/models/tr8/__init__.py\", \"before\", \"dd4a0a785fe83875a94997e3116d1ce2f282ca9243967958f7c1351b5e62f22a\"]",
+      "key": "src/hpv/models/tr8/__init__.py",
+      "manifest": "tests/fixtures/waning_month61/audit_before.json",
+      "method": "test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged",
+      "operation": "sha256",
+      "original_execution": "no_observado_en_B1.1",
+      "original_expression": "self.assertEqual(hashlib.sha256((ROOT/name).read_bytes()).hexdigest(),digest,name)",
+      "path": "src/hpv/models/tr8/__init__.py",
+      "point": "M17.a",
+      "purposes": [
+        "T"
+      ],
+      "section": "before_python_sha256/src/hpv/models/tr8/__init__.py",
+      "stage": "before"
+    },
+    {
+      "dependencies": [],
+      "e_tranche": null,
+      "enabled": true,
+      "expected": "43d28b4b73ae1d415235fc7e67b6d7e65c0d02997dce2d41935bf7cd8c97b008",
+      "expected_sha256": "43d28b4b73ae1d415235fc7e67b6d7e65c0d02997dce2d41935bf7cd8c97b008",
+      "guard_paths": [],
+      "id": "[\"test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged\", \"M17.a\", \"tests/fixtures/waning_month61/audit_before.json\", \"before_python_sha256/src/hpv/models/tr8/equations.py\", \"src/hpv/models/tr8/equations.py\", \"src/hpv/models/tr8/equations.py\", \"before\", \"43d28b4b73ae1d415235fc7e67b6d7e65c0d02997dce2d41935bf7cd8c97b008\"]",
+      "key": "src/hpv/models/tr8/equations.py",
+      "manifest": "tests/fixtures/waning_month61/audit_before.json",
+      "method": "test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged",
+      "operation": "sha256",
+      "original_execution": "no_observado_en_B1.1",
+      "original_expression": "self.assertEqual(hashlib.sha256((ROOT/name).read_bytes()).hexdigest(),digest,name)",
+      "path": "src/hpv/models/tr8/equations.py",
+      "point": "M17.a",
+      "purposes": [
+        "T"
+      ],
+      "section": "before_python_sha256/src/hpv/models/tr8/equations.py",
+      "stage": "before"
+    },
+    {
+      "dependencies": [],
+      "e_tranche": null,
+      "enabled": true,
+      "expected": "3ae71e5e71ba734cc789e46cc1f761270c47580651067b8cd8e86b639a845e3a",
+      "expected_sha256": "3ae71e5e71ba734cc789e46cc1f761270c47580651067b8cd8e86b639a845e3a",
+      "guard_paths": [],
+      "id": "[\"test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged\", \"M17.a\", \"tests/fixtures/waning_month61/audit_before.json\", \"before_python_sha256/src/hpv/models/tr8/initial_conditions.py\", \"src/hpv/models/tr8/initial_conditions.py\", \"src/hpv/models/tr8/initial_conditions.py\", \"before\", \"3ae71e5e71ba734cc789e46cc1f761270c47580651067b8cd8e86b639a845e3a\"]",
+      "key": "src/hpv/models/tr8/initial_conditions.py",
+      "manifest": "tests/fixtures/waning_month61/audit_before.json",
+      "method": "test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged",
+      "operation": "sha256",
+      "original_execution": "no_observado_en_B1.1",
+      "original_expression": "self.assertEqual(hashlib.sha256((ROOT/name).read_bytes()).hexdigest(),digest,name)",
+      "path": "src/hpv/models/tr8/initial_conditions.py",
+      "point": "M17.a",
+      "purposes": [
+        "T"
+      ],
+      "section": "before_python_sha256/src/hpv/models/tr8/initial_conditions.py",
+      "stage": "before"
+    },
+    {
+      "dependencies": [],
+      "e_tranche": null,
+      "enabled": true,
+      "expected": "ecbd281febfb5733d012d4de6d908cf6ae39ed47b8fb4cb3173f33f6db7207d4",
+      "expected_sha256": "ecbd281febfb5733d012d4de6d908cf6ae39ed47b8fb4cb3173f33f6db7207d4",
+      "guard_paths": [],
+      "id": "[\"test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged\", \"M17.a\", \"tests/fixtures/waning_month61/audit_before.json\", \"before_python_sha256/src/hpv/parameters/__init__.py\", \"src/hpv/parameters/__init__.py\", \"src/hpv/parameters/__init__.py\", \"before\", \"ecbd281febfb5733d012d4de6d908cf6ae39ed47b8fb4cb3173f33f6db7207d4\"]",
+      "key": "src/hpv/parameters/__init__.py",
+      "manifest": "tests/fixtures/waning_month61/audit_before.json",
+      "method": "test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged",
+      "operation": "sha256",
+      "original_execution": "no_observado_en_B1.1",
+      "original_expression": "self.assertEqual(hashlib.sha256((ROOT/name).read_bytes()).hexdigest(),digest,name)",
+      "path": "src/hpv/parameters/__init__.py",
+      "point": "M17.a",
+      "purposes": [
+        "T"
+      ],
+      "section": "before_python_sha256/src/hpv/parameters/__init__.py",
+      "stage": "before"
+    },
+    {
+      "dependencies": [],
+      "e_tranche": null,
+      "enabled": true,
+      "expected": "e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e",
+      "expected_sha256": "e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e",
+      "guard_paths": [],
+      "id": "[\"test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged\", \"M17.a\", \"tests/fixtures/waning_month61/audit_before.json\", \"before_python_sha256/src/hpv/parameters/demography.py\", \"src/hpv/parameters/demography.py\", \"src/hpv/parameters/demography.py\", \"before\", \"e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e\"]",
+      "key": "src/hpv/parameters/demography.py",
+      "manifest": "tests/fixtures/waning_month61/audit_before.json",
+      "method": "test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged",
+      "operation": "sha256",
+      "original_execution": "no_observado_en_B1.1",
+      "original_expression": "self.assertEqual(hashlib.sha256((ROOT/name).read_bytes()).hexdigest(),digest,name)",
+      "path": "src/hpv/parameters/demography.py",
+      "point": "M17.a",
+      "purposes": [
+        "T"
+      ],
+      "section": "before_python_sha256/src/hpv/parameters/demography.py",
+      "stage": "before"
+    },
+    {
+      "dependencies": [],
+      "e_tranche": null,
+      "enabled": true,
+      "expected": "bb3e4b87d1ce5533dc2a45963ba6ba32d4358fd12e46eea9cebf518b16ad20da",
+      "expected_sha256": "bb3e4b87d1ce5533dc2a45963ba6ba32d4358fd12e46eea9cebf518b16ad20da",
+      "guard_paths": [],
+      "id": "[\"test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged\", \"M17.a\", \"tests/fixtures/waning_month61/audit_before.json\", \"before_python_sha256/src/hpv/parameters/initial_conditions.py\", \"src/hpv/parameters/initial_conditions.py\", \"src/hpv/parameters/initial_conditions.py\", \"before\", \"bb3e4b87d1ce5533dc2a45963ba6ba32d4358fd12e46eea9cebf518b16ad20da\"]",
+      "key": "src/hpv/parameters/initial_conditions.py",
+      "manifest": "tests/fixtures/waning_month61/audit_before.json",
+      "method": "test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged",
+      "operation": "sha256",
+      "original_execution": "no_observado_en_B1.1",
+      "original_expression": "self.assertEqual(hashlib.sha256((ROOT/name).read_bytes()).hexdigest(),digest,name)",
+      "path": "src/hpv/parameters/initial_conditions.py",
+      "point": "M17.a",
+      "purposes": [
+        "T"
+      ],
+      "section": "before_python_sha256/src/hpv/parameters/initial_conditions.py",
+      "stage": "before"
+    },
+    {
+      "dependencies": [],
+      "e_tranche": null,
+      "enabled": true,
+      "expected": "0c2398cb73addf77ba9ac6536051f70f573e6448d690cae30e4f50ac97fce82e",
+      "expected_sha256": "0c2398cb73addf77ba9ac6536051f70f573e6448d690cae30e4f50ac97fce82e",
+      "guard_paths": [],
+      "id": "[\"test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged\", \"M17.a\", \"tests/fixtures/waning_month61/audit_before.json\", \"before_python_sha256/src/hpv/parameters/progression.py\", \"src/hpv/parameters/progression.py\", \"src/hpv/parameters/progression.py\", \"before\", \"0c2398cb73addf77ba9ac6536051f70f573e6448d690cae30e4f50ac97fce82e\"]",
+      "key": "src/hpv/parameters/progression.py",
+      "manifest": "tests/fixtures/waning_month61/audit_before.json",
+      "method": "test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged",
+      "operation": "sha256",
+      "original_execution": "no_observado_en_B1.1",
+      "original_expression": "self.assertEqual(hashlib.sha256((ROOT/name).read_bytes()).hexdigest(),digest,name)",
+      "path": "src/hpv/parameters/progression.py",
+      "point": "M17.a",
+      "purposes": [
+        "T"
+      ],
+      "section": "before_python_sha256/src/hpv/parameters/progression.py",
+      "stage": "before"
+    },
+    {
+      "dependencies": [],
+      "e_tranche": null,
+      "enabled": true,
+      "expected": "c6761241561fc204af10c675adff764d2574ec8c9881a0b625fd424cce574bab",
+      "expected_sha256": "c6761241561fc204af10c675adff764d2574ec8c9881a0b625fd424cce574bab",
+      "guard_paths": [],
+      "id": "[\"test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged\", \"M17.a\", \"tests/fixtures/waning_month61/audit_before.json\", \"before_python_sha256/src/hpv/parameters/projections.py\", \"src/hpv/parameters/projections.py\", \"src/hpv/parameters/projections.py\", \"before\", \"c6761241561fc204af10c675adff764d2574ec8c9881a0b625fd424cce574bab\"]",
+      "key": "src/hpv/parameters/projections.py",
+      "manifest": "tests/fixtures/waning_month61/audit_before.json",
+      "method": "test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged",
+      "operation": "sha256",
+      "original_execution": "no_observado_en_B1.1",
+      "original_expression": "self.assertEqual(hashlib.sha256((ROOT/name).read_bytes()).hexdigest(),digest,name)",
+      "path": "src/hpv/parameters/projections.py",
+      "point": "M17.a",
+      "purposes": [
+        "T"
+      ],
+      "section": "before_python_sha256/src/hpv/parameters/projections.py",
+      "stage": "before"
+    },
+    {
+      "dependencies": [],
+      "e_tranche": null,
+      "enabled": true,
+      "expected": "4feb6945aae4b448d2f809cf183493411dab531410ea90dba040c01741a8809c",
+      "expected_sha256": "4feb6945aae4b448d2f809cf183493411dab531410ea90dba040c01741a8809c",
+      "guard_paths": [],
+      "id": "[\"test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged\", \"M17.a\", \"tests/fixtures/waning_month61/audit_before.json\", \"before_python_sha256/src/hpv/parameters/transmission.py\", \"src/hpv/parameters/transmission.py\", \"src/hpv/parameters/transmission.py\", \"before\", \"4feb6945aae4b448d2f809cf183493411dab531410ea90dba040c01741a8809c\"]",
+      "key": "src/hpv/parameters/transmission.py",
+      "manifest": "tests/fixtures/waning_month61/audit_before.json",
+      "method": "test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged",
+      "operation": "sha256",
+      "original_execution": "no_observado_en_B1.1",
+      "original_expression": "self.assertEqual(hashlib.sha256((ROOT/name).read_bytes()).hexdigest(),digest,name)",
+      "path": "src/hpv/parameters/transmission.py",
+      "point": "M17.a",
+      "purposes": [
+        "T"
+      ],
+      "section": "before_python_sha256/src/hpv/parameters/transmission.py",
+      "stage": "before"
+    },
+    {
+      "dependencies": [],
+      "e_tranche": "E11",
+      "enabled": true,
+      "expected": "b89983f82199b06170a9f1cab8607d89f1d3c2ced2d03562f9035409a881fff1",
+      "expected_sha256": "b89983f82199b06170a9f1cab8607d89f1d3c2ced2d03562f9035409a881fff1",
+      "guard_paths": [],
+      "id": "[\"test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged\", \"M17.a\", \"tests/fixtures/waning_month61/audit_before.json\", \"before_python_sha256/src/hpv/utils/__init__.py\", \"src/hpv/utils/__init__.py\", \"src/hpv/utils/__init__.py\", \"before\", \"b89983f82199b06170a9f1cab8607d89f1d3c2ced2d03562f9035409a881fff1\"]",
+      "key": "src/hpv/utils/__init__.py",
+      "manifest": "tests/fixtures/waning_month61/audit_before.json",
+      "method": "test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged",
+      "operation": "sha256",
+      "original_execution": "no_observado_en_B1.1",
+      "original_expression": "self.assertEqual(hashlib.sha256((ROOT/name).read_bytes()).hexdigest(),digest,name)",
+      "path": "src/hpv/utils/__init__.py",
+      "point": "M17.a",
+      "purposes": [
+        "T"
+      ],
+      "section": "before_python_sha256/src/hpv/utils/__init__.py",
+      "stage": "before"
+    },
+    {
+      "dependencies": [],
+      "e_tranche": "E09",
+      "enabled": true,
+      "expected": "62a466e73920894f743e9501c586263f987cbb00a1ab0bdc8c5cc3345f9f0623",
+      "expected_sha256": "62a466e73920894f743e9501c586263f987cbb00a1ab0bdc8c5cc3345f9f0623",
+      "guard_paths": [],
+      "id": "[\"test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged\", \"M17.a\", \"tests/fixtures/waning_month61/audit_before.json\", \"before_python_sha256/src/hpv/utils/colors.py\", \"src/hpv/utils/colors.py\", \"src/hpv/utils/colors.py\", \"before\", \"62a466e73920894f743e9501c586263f987cbb00a1ab0bdc8c5cc3345f9f0623\"]",
+      "key": "src/hpv/utils/colors.py",
+      "manifest": "tests/fixtures/waning_month61/audit_before.json",
+      "method": "test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged",
+      "operation": "sha256",
+      "original_execution": "no_observado_en_B1.1",
+      "original_expression": "self.assertEqual(hashlib.sha256((ROOT/name).read_bytes()).hexdigest(),digest,name)",
+      "path": "src/hpv/utils/colors.py",
+      "point": "M17.a",
+      "purposes": [
+        "T"
+      ],
+      "section": "before_python_sha256/src/hpv/utils/colors.py",
+      "stage": "before"
+    },
+    {
+      "dependencies": [],
+      "e_tranche": "E12",
+      "enabled": true,
+      "expected": "4a665ab9d86511a369462a7f4f2df7c60014dd48395b8bf533dbce3b226fdec7",
+      "expected_sha256": "4a665ab9d86511a369462a7f4f2df7c60014dd48395b8bf533dbce3b226fdec7",
+      "guard_paths": [],
+      "id": "[\"test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged\", \"M17.a\", \"tests/fixtures/waning_month61/audit_before.json\", \"before_python_sha256/src/hpv/utils/metrics.py\", \"src/hpv/utils/metrics.py\", \"src/hpv/utils/metrics.py\", \"before\", \"4a665ab9d86511a369462a7f4f2df7c60014dd48395b8bf533dbce3b226fdec7\"]",
+      "key": "src/hpv/utils/metrics.py",
+      "manifest": "tests/fixtures/waning_month61/audit_before.json",
+      "method": "test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged",
+      "operation": "sha256",
+      "original_execution": "no_observado_en_B1.1",
+      "original_expression": "self.assertEqual(hashlib.sha256((ROOT/name).read_bytes()).hexdigest(),digest,name)",
+      "path": "src/hpv/utils/metrics.py",
+      "point": "M17.a",
+      "purposes": [
+        "T"
+      ],
+      "section": "before_python_sha256/src/hpv/utils/metrics.py",
+      "stage": "before"
+    },
+    {
+      "dependencies": [],
+      "e_tranche": "E08",
+      "enabled": true,
+      "expected": "2535668afc4615052df172f33004e8a209075274a42f1faecce6bd5da1f43a13",
+      "expected_sha256": "2535668afc4615052df172f33004e8a209075274a42f1faecce6bd5da1f43a13",
+      "guard_paths": [],
+      "id": "[\"test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged\", \"M17.a\", \"tests/fixtures/waning_month61/audit_before.json\", \"before_python_sha256/src/hpv/utils/numerics.py\", \"src/hpv/utils/numerics.py\", \"src/hpv/utils/numerics.py\", \"before\", \"2535668afc4615052df172f33004e8a209075274a42f1faecce6bd5da1f43a13\"]",
+      "key": "src/hpv/utils/numerics.py",
+      "manifest": "tests/fixtures/waning_month61/audit_before.json",
+      "method": "test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged",
+      "operation": "sha256",
+      "original_execution": "no_observado_en_B1.1",
+      "original_expression": "self.assertEqual(hashlib.sha256((ROOT/name).read_bytes()).hexdigest(),digest,name)",
+      "path": "src/hpv/utils/numerics.py",
+      "point": "M17.a",
+      "purposes": [
+        "T"
+      ],
+      "section": "before_python_sha256/src/hpv/utils/numerics.py",
+      "stage": "before"
+    },
+    {
+      "dependencies": [],
+      "e_tranche": "E10",
+      "enabled": true,
+      "expected": "7c4331d0d95baf468bbb8563678cc2a91d6dfca1bb2fa6fb927a7a839a1d4757",
+      "expected_sha256": "7c4331d0d95baf468bbb8563678cc2a91d6dfca1bb2fa6fb927a7a839a1d4757",
+      "guard_paths": [],
+      "id": "[\"test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged\", \"M17.a\", \"tests/fixtures/waning_month61/audit_before.json\", \"before_python_sha256/src/hpv/utils/plotting.py\", \"src/hpv/utils/plotting.py\", \"src/hpv/utils/plotting.py\", \"before\", \"7c4331d0d95baf468bbb8563678cc2a91d6dfca1bb2fa6fb927a7a839a1d4757\"]",
+      "key": "src/hpv/utils/plotting.py",
+      "manifest": "tests/fixtures/waning_month61/audit_before.json",
+      "method": "test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged",
+      "operation": "sha256",
+      "original_execution": "no_observado_en_B1.1",
+      "original_expression": "self.assertEqual(hashlib.sha256((ROOT/name).read_bytes()).hexdigest(),digest,name)",
+      "path": "src/hpv/utils/plotting.py",
+      "point": "M17.a",
+      "purposes": [
+        "T"
+      ],
+      "section": "before_python_sha256/src/hpv/utils/plotting.py",
+      "stage": "before"
+    },
+    {
+      "dependencies": [],
+      "e_tranche": "E07",
+      "enabled": true,
+      "expected": "5a7b0f382799f62364ae43c115188e2acfafb80c79d38cf10eb418cf7258e27e",
+      "expected_sha256": "5a7b0f382799f62364ae43c115188e2acfafb80c79d38cf10eb418cf7258e27e",
+      "guard_paths": [],
+      "id": "[\"test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged\", \"M17.a\", \"tests/fixtures/waning_month61/audit_before.json\", \"before_python_sha256/src/hpv/utils/vaccination.py\", \"src/hpv/utils/vaccination.py\", \"src/hpv/utils/vaccination.py\", \"before\", \"5a7b0f382799f62364ae43c115188e2acfafb80c79d38cf10eb418cf7258e27e\"]",
+      "key": "src/hpv/utils/vaccination.py",
+      "manifest": "tests/fixtures/waning_month61/audit_before.json",
+      "method": "test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged",
+      "operation": "sha256",
+      "original_execution": "no_observado_en_B1.1",
+      "original_expression": "self.assertEqual(hashlib.sha256((ROOT/name).read_bytes()).hexdigest(),digest,name)",
+      "path": "src/hpv/utils/vaccination.py",
+      "point": "M17.a",
+      "purposes": [
+        "T"
+      ],
+      "section": "before_python_sha256/src/hpv/utils/vaccination.py",
+      "stage": "before"
+    },
+    {
+      "dependencies": [],
+      "e_tranche": null,
+      "enabled": true,
+      "expected": "e1f25bd2b969c0f50da9bcfb99da20074ed4215fb878ae1548fd2dd2ffec39a8",
+      "expected_sha256": "e1f25bd2b969c0f50da9bcfb99da20074ed4215fb878ae1548fd2dd2ffec39a8",
+      "guard_paths": [],
+      "id": "[\"test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged\", \"M17.a\", \"tests/fixtures/waning_month61/audit_before.json\", \"before_python_sha256/src/hpv/visualization/__init__.py\", \"src/hpv/visualization/__init__.py\", \"src/hpv/visualization/__init__.py\", \"before\", \"e1f25bd2b969c0f50da9bcfb99da20074ed4215fb878ae1548fd2dd2ffec39a8\"]",
+      "key": "src/hpv/visualization/__init__.py",
+      "manifest": "tests/fixtures/waning_month61/audit_before.json",
+      "method": "test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged",
+      "operation": "sha256",
+      "original_execution": "no_observado_en_B1.1",
+      "original_expression": "self.assertEqual(hashlib.sha256((ROOT/name).read_bytes()).hexdigest(),digest,name)",
+      "path": "src/hpv/visualization/__init__.py",
+      "point": "M17.a",
+      "purposes": [
+        "T"
+      ],
+      "section": "before_python_sha256/src/hpv/visualization/__init__.py",
+      "stage": "before"
+    }
+  ],
+  "original_outcomes": [
+    {
+      "path": "src/hpv/__init__.py",
+      "status": "coincide"
+    },
+    {
+      "path": "src/hpv/parameters/demography.py",
+      "status": "coincide"
+    },
+    {
+      "path": "src/hpv/parameters/__init__.py",
+      "status": "coincide"
+    },
+    {
+      "path": "src/hpv/parameters/transmission.py",
+      "status": "coincide"
+    },
+    {
+      "path": "src/hpv/parameters/progression.py",
+      "status": "no_coincide"
+    },
+    {
+      "path": "src/hpv/parameters/projections.py",
+      "status": "coincide"
+    },
+    {
+      "path": "src/hpv/parameters/initial_conditions.py",
+      "status": "coincide"
+    },
+    {
+      "path": "src/hpv/data/schema.py",
+      "status": "coincide"
+    },
+    {
+      "path": "src/hpv/data/model_parameters.py",
+      "status": "coincide"
+    },
+    {
+      "path": "src/hpv/data/calculated.py",
+      "status": "coincide"
+    },
+    {
+      "path": "src/hpv/data/__init__.py",
+      "status": "no_coincide"
+    },
+    {
+      "path": "src/hpv/models/__init__.py",
+      "status": "coincide"
+    },
+    {
+      "path": "src/hpv/utils/vaccination.py",
+      "status": "no_coincide"
+    },
+    {
+      "path": "src/hpv/utils/numerics.py",
+      "status": "no_coincide"
+    },
+    {
+      "path": "src/hpv/utils/colors.py",
+      "status": "no_coincide"
+    },
+    {
+      "path": "src/hpv/utils/plotting.py",
+      "status": "no_coincide"
+    },
+    {
+      "path": "src/hpv/utils/__init__.py",
+      "status": "no_coincide"
+    },
+    {
+      "path": "src/hpv/utils/metrics.py",
+      "status": "no_coincide"
+    },
+    {
+      "path": "src/hpv/visualization/__init__.py",
+      "status": "coincide"
+    },
+    {
+      "path": "src/hpv/models/tr0/__init__.py",
+      "status": "no_coincide"
+    },
+    {
+      "path": "src/hpv/models/tr0/initial_conditions.py",
+      "status": "no_coincide"
+    },
+    {
+      "path": "src/hpv/models/tr0/vaccination.py",
+      "status": "no_coincide"
+    },
+    {
+      "path": "src/hpv/models/tr0/parameters.py",
+      "status": "no_coincide"
+    },
+    {
+      "path": "src/hpv/models/tr0/equations.py",
+      "status": "no_coincide"
+    },
+    {
+      "path": "src/hpv/models/tr0/simulation.py",
+      "status": "no_coincide"
+    },
+    {
+      "path": "src/hpv/models/tr0/diagnostics.py",
+      "status": "no_coincide"
+    },
+    {
+      "path": "src/hpv/models/tr0/plotting.py",
+      "status": "no_coincide"
+    },
+    {
+      "path": "src/hpv/models/tr0/main.py",
+      "status": "no_coincide"
+    },
+    {
+      "path": "src/hpv/models/tr4/__init__.py",
+      "status": "no_coincide"
+    },
+    {
+      "path": "src/hpv/models/tr4/parameters.py",
+      "status": "no_coincide"
+    },
+    {
+      "path": "src/hpv/models/tr4/initial_conditions.py",
+      "status": "no_coincide"
+    },
+    {
+      "path": "src/hpv/models/tr4/equations.py",
+      "status": "no_coincide"
+    },
+    {
+      "path": "src/hpv/models/tr6/initial_conditions.py",
+      "status": "no_coincide"
+    },
+    {
+      "path": "src/hpv/models/tr6/equations.py",
+      "status": "no_coincide"
+    },
+    {
+      "path": "src/hpv/models/tr6/__init__.py",
+      "status": "no_coincide"
+    },
+    {
+      "path": "src/hpv/models/tr8/initial_conditions.py",
+      "status": "no_coincide"
+    },
+    {
+      "path": "src/hpv/models/tr8/equations.py",
+      "status": "no_coincide"
+    },
+    {
+      "path": "src/hpv/models/tr8/__init__.py",
+      "status": "no_coincide"
+    }
+  ],
+  "historical_model_approval": false,
+  "authority": "Instrucci?n del usuario B1.3: visibilidad M17 y trazabilidad cerrada; sin aprobaci?n A/C/E.",
+  "original_ast_sha256": "4f93eee53062d72fa346ccd1677c7f1db4a79c308be1382a19f8ed45f352bf3f",
+  "pilot_ast_sha256": "7830254ed7446b9ae4919e036b98fafd227818914bf1afdaa8f8faa14af530d2",
+  "pilot_support_sha256": "a30007a38ec602515e608d0ed7be85ab047b1e7e54d16020c26dde719e169346",
+  "extended_m03_test_sha256": "77f8c9d289e04230d5a3bb11a9c8d6486b94169222b112713f5f037b231fce7b"
+}

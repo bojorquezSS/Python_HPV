@@ -1,0 +1,111 @@
+{
+  "tests_run": 267,
+  "failure_records": 21,
+  "errors": 0,
+  "skips": 0,
+  "failed_methods": {
+    "test_reference_matches_current_matlab_files_when_available": 1,
+    "test_all_associated_comments_preserved_verbatim": 1,
+    "test_all_model_files_unchanged": 1,
+    "test_historical_manifests_preserved_and_new_source_hashes": 1,
+    "test_earlier_module_hashes_and_matlab_references_remain_unchanged": 6,
+    "test_reference_and_existing_module_integrity": 1,
+    "test_original_sources_and_existing_modules_unchanged": 1,
+    "test_all_previous_sources_and_packaging_unchanged": 1,
+    "test_all_previous_python_and_matlab_sources_unchanged": 1,
+    "test_source_snapshot": 2,
+    "test_hash_lineage_sources_and_all_utility_files": 1,
+    "test_snapshot_integrity_and_earlier_modules_unchanged": 4
+  },
+  "functional_scope": {
+    "tests": 121,
+    "failures": 0,
+    "errors": 0
+  },
+  "failures": [
+    {
+      "test": "test_reference_matches_current_matlab_files_when_available (test_demography.DemographyEquivalenceTests.test_reference_matches_current_matlab_files_when_available) (file='main_BD_ParamRev2016_2040.m.txt')",
+      "last_line": ""
+    },
+    {
+      "test": "test_all_associated_comments_preserved_verbatim (test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_all_associated_comments_preserved_verbatim)",
+      "last_line": "AssertionError: Counter({'# OJO REVIZAR UBICACIÓN DE ESTA CI.': 1, '# Programa masculino no introducido hasta 2025.': 1, '# escala100milH: 100,000 habitantes.': 1, '# 2016 R344 y 341; 2017-2023 - R442.': 1, '# ¿Normalizar? No (comentario original; se conserva la operación).': 1, '# Mantener ambas operaciones, sin simplificar el recorrido numérico.': 1, '# N0_z y vacunación proceden de demography; infección de transmission.': 1}) is not false"
+    },
+    {
+      "test": "test_all_model_files_unchanged (test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_all_model_files_unchanged)",
+      "last_line": " : src/hpv/models/tr6/parameters.py"
+    },
+    {
+      "test": "test_historical_manifests_preserved_and_new_source_hashes (test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_historical_manifests_preserved_and_new_source_hashes)",
+      "last_line": " : src/hpv/parameters/demography.py"
+    },
+    {
+      "test": "test_earlier_module_hashes_and_matlab_references_remain_unchanged (test_projections.ProjectionEquivalenceTests.test_earlier_module_hashes_and_matlab_references_remain_unchanged) (module='demography.py')",
+      "last_line": " : Source changed after recorded relocation: src/hpv/parameters/demography.py"
+    },
+    {
+      "test": "test_earlier_module_hashes_and_matlab_references_remain_unchanged (test_projections.ProjectionEquivalenceTests.test_earlier_module_hashes_and_matlab_references_remain_unchanged) (module='__init__.py')",
+      "last_line": " : Source changed after recorded relocation: src/hpv/parameters/__init__.py"
+    },
+    {
+      "test": "test_earlier_module_hashes_and_matlab_references_remain_unchanged (test_projections.ProjectionEquivalenceTests.test_earlier_module_hashes_and_matlab_references_remain_unchanged) (module='transmission.py')",
+      "last_line": " : Source changed after recorded relocation: src/hpv/parameters/transmission.py"
+    },
+    {
+      "test": "test_earlier_module_hashes_and_matlab_references_remain_unchanged (test_projections.ProjectionEquivalenceTests.test_earlier_module_hashes_and_matlab_references_remain_unchanged) (module='progression.py')",
+      "last_line": " : Source changed after recorded relocation: src/hpv/parameters/progression.py"
+    },
+    {
+      "test": "test_earlier_module_hashes_and_matlab_references_remain_unchanged (test_projections.ProjectionEquivalenceTests.test_earlier_module_hashes_and_matlab_references_remain_unchanged) (module='waning.py')",
+      "last_line": " : Source changed after recorded relocation: src/hpv/parameters/waning.py"
+    },
+    {
+      "test": "test_earlier_module_hashes_and_matlab_references_remain_unchanged (test_projections.ProjectionEquivalenceTests.test_earlier_module_hashes_and_matlab_references_remain_unchanged)",
+      "last_line": ""
+    },
+    {
+      "test": "test_reference_and_existing_module_integrity (test_tr0.Tr0Tests.test_reference_and_existing_module_integrity)",
+      "last_line": " : Source changed after recorded relocation: src/hpv/parameters/demography.py"
+    },
+    {
+      "test": "test_original_sources_and_existing_modules_unchanged (test_tr0_diagnostics.Tr0DiagnosticsTests.test_original_sources_and_existing_modules_unchanged)",
+      "last_line": " : Source changed after recorded relocation: src/hpv/parameters/demography.py"
+    },
+    {
+      "test": "test_all_previous_sources_and_packaging_unchanged (test_tr0_main.Tr0MainTests.test_all_previous_sources_and_packaging_unchanged)",
+      "last_line": " : Source changed after recorded relocation: src/hpv/parameters/demography.py"
+    },
+    {
+      "test": "test_all_previous_python_and_matlab_sources_unchanged (test_tr0_plotting.Tr0PlottingTests.test_all_previous_python_and_matlab_sources_unchanged)",
+      "last_line": " : Source changed after recorded relocation: src/hpv/parameters/demography.py"
+    },
+    {
+      "test": "test_source_snapshot (test_tr6.Tr6Tests.test_source_snapshot)",
+      "last_line": " : Source changed after recorded relocation: src/hpv/parameters/demography.py"
+    },
+    {
+      "test": "test_source_snapshot (test_tr8.Tr8Tests.test_source_snapshot)",
+      "last_line": " : Source changed after recorded relocation: src/hpv/parameters/demography.py"
+    },
+    {
+      "test": "test_hash_lineage_sources_and_all_utility_files (test_utils.UtilitiesTests.test_hash_lineage_sources_and_all_utility_files)",
+      "last_line": " : Source changed after recorded relocation: src/hpv/parameters/progression.py"
+    },
+    {
+      "test": "test_snapshot_integrity_and_earlier_modules_unchanged (test_waning.WaningEquivalenceTests.test_snapshot_integrity_and_earlier_modules_unchanged) (module='demography.py')",
+      "last_line": " : Source changed after recorded relocation: src/hpv/parameters/demography.py"
+    },
+    {
+      "test": "test_snapshot_integrity_and_earlier_modules_unchanged (test_waning.WaningEquivalenceTests.test_snapshot_integrity_and_earlier_modules_unchanged) (module='__init__.py')",
+      "last_line": " : Source changed after recorded relocation: src/hpv/parameters/__init__.py"
+    },
+    {
+      "test": "test_snapshot_integrity_and_earlier_modules_unchanged (test_waning.WaningEquivalenceTests.test_snapshot_integrity_and_earlier_modules_unchanged) (module='transmission.py')",
+      "last_line": " : Source changed after recorded relocation: src/hpv/parameters/transmission.py"
+    },
+    {
+      "test": "test_snapshot_integrity_and_earlier_modules_unchanged (test_waning.WaningEquivalenceTests.test_snapshot_integrity_and_earlier_modules_unchanged) (module='progression.py')",
+      "last_line": " : Source changed after recorded relocation: src/hpv/parameters/progression.py"
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "files": [
+    {
+      "path": "src/hpv/utils/result_paths.py",
+      "before_sha256": "8665bcdb330b47bc4700dda6925f7388165e50c558f5c9468d104a26a47d600c",
+      "after_sha256": "0de387783899f5deacdcfe5a44cf3492c2e9baad68549cd30b9985c2740e383b",
+      "reason": "Result route resolution only"
+    },
+    {
+      "path": "src/hpv/models/tr4/stage2_discrepancy_diagnostics.py",
+      "before_sha256": "43a9a7919874c3d148ece8740695973f2cb9413d250982beeb654b9fe48bce6b",
+      "after_sha256": "68d46da63ff4cde721f2fcd78c62607a7ecfcf1f3409f9c3adf2b60b2b21b18c",
+      "reason": "Result route resolution only"
+    },
+    {
+      "path": "src/hpv/models/tr4/stage2_pl_calibration.py",
+      "before_sha256": "43d76a2a806a7cb324e4f88e4d093a562c06137729d4d4db1b54426b8d3d72c1",
+      "after_sha256": "2782b87f0b1db1ad2173e24ce142a61b9a0e9ac6cbf99e97e77e3e9d7ee5ac58",
+      "reason": "Result route resolution only"
+    },
+    {
+      "path": "src/hpv/models/tr4/stage2_joint_least_squares.py",
+      "before_sha256": "3978a3eade056bec05fe07efe446bcc0a00ec7f2a3f096e99ba7da2b08bbfc6c",
+      "after_sha256": "08a2fa0c0fbb9c59d626b841555c74bb746b4458598f048fbf6d924d05d3bdc7",
+      "reason": "Result route resolution only"
+    },
+    {
+      "path": "src/hpv/models/tr4/stage2_constrained_calibration.py",
+      "before_sha256": "4a1042c0062ae669d36fada9753623ff9becf347c9ed3f1ea5238f6fb681f30a",
+      "after_sha256": "1259cb27677728189240e7e364dea7abd78f6f621b17c2bf0846706d2ae6e471",
+      "reason": "Result route resolution only"
+    },
+    {
+      "path": "src/hpv/models/tr4/constant_progression_calibration.py",
+      "before_sha256": "f0f5967c8ef250f73bd0c4595e360ba7e8745462699e75ce841f5066b439e609",
+      "after_sha256": "0082c08fca1ad5c6a11f73770f7b3706366908c6d61e7b98a8ac2e9de5c0a4bc",
+      "reason": "Result route resolution only"
+    },
+    {
+      "path": "src/hpv/models/tr4/time_varying_beta_calibration.py",
+      "before_sha256": "8d4a4596e34e76a2657e0138e7cdb709b666601c37f535207fb7d2117b6cbfa2",
+      "after_sha256": "3731a723575ae6ae49720a015efcd7377784e4f22907ad5f91128f8a21110da0",
+      "reason": "Result route resolution only"
+    },
+    {
+      "path": "src/hpv/models/tr4/temporal_weighted_calibration.py",
+      "before_sha256": "48dc2c115e8aaaa51003959e6a0b7a7722a1625be3fb4a26782fc34bc1a2d820",
+      "after_sha256": "bcb30a0b4bbcb37e235ebbe66b3717529963922090a5ce0bc90477c388d9faaa",
+      "reason": "Result route resolution only"
+    },
+    {
+      "path": "src/hpv/models/tr4/zero_initial_vaccination_calibration.py",
+      "before_sha256": "ce31907bf4e33f577661988425f84100bd8b7ee616e7e09e332bdfe7e714ee47",
+      "after_sha256": "259b3e2a99d3938c4474e92d9591eb0f8dcad06bba36835c1bd88a685645a750",
+      "reason": "Result route resolution only"
+    },
+    {
+      "path": "src/hpv/models/tr4/fixed_epidemiological_initial_conditions_calibration.py",
+      "before_sha256": "30b55e469686c596c9b526f54d9e019c450f39959fc618c0237bbef660b1afc1",
+      "after_sha256": "2a128136e5764f6f6c12ce28f3e9e1af330a5a23a344aff36b4d4da63a8dde0d",
+      "reason": "Result route resolution only"
+    },
+    {
+      "path": "src/hpv/models/tr4/epidemiological_seed_time_varying_progression_calibration.py",
+      "before_sha256": "4a2a0270b2fa7275c139e0737349a9c4814cd7fb68184922dfde73821fd7b18b",
+      "after_sha256": "8270908cea1e97a147d0120eb1d2efca65b0b2779d6e37fe29438b77af935bf3",
+      "reason": "Result route resolution only"
+    },
+    {
+      "path": "src/hpv/models/tr4/selected_simulation.py",
+      "before_sha256": "1d56e548b674f65d27a9e9cfa8e7ee22ff219363b67716973fcb0d0adad19ccf",
+      "after_sha256": "014e911fca2c3e4b86b8fc8ba74156bed4909ecb368529c7b819a234cb24c7e0",
+      "reason": "Result route resolution only"
+    },
+    {
+      "path": "examples/tr4_deterministic.py",
+      "before_sha256": "b07cb1719c0e789a221194ba068bdfb2290be569fd8c8184c2801e7fb456d8ab",
+      "after_sha256": "1c99bf50dcc83792bf2b1cf9162665fb211e18d16adb1ea67baae89407048af1",
+      "reason": "Result route resolution only"
+    },
+    {
+      "path": "examples/tr4_constant_progression_consistency_audit.py",
+      "before_sha256": "c85c29fdcd3d661c31467dc5163f4565868b0ac6a89f3c1df02e91c4b61584d3",
+      "after_sha256": "70fbb767ef31416c14ef0bef7c3f20f9f78a5903daa3edadf5717edea2f4d89e",
+      "reason": "Result route resolution only"
+    },
+    {
+      "path": "examples/tr4_vaccination_scientific_audit.py",
+      "before_sha256": "56141c8594fa7224a82dfa2f39c4c3aa0b5ddfb7f919a71e59609eaab78ae98f",
+      "after_sha256": "31bbf3e5154a1ddc059f25fd2ff54f9e18a8096ab9b332ce9107a26c4eb7ef93",
+      "reason": "Result route resolution only"
+    },
+    {
+      "path": "examples/tr4_vaccination_quinquennial_study.py",
+      "before_sha256": "281f52a27bce3103abce83bd839fe8dc775d165e72ba935ef5f5a4ef39eddf0d",
+      "after_sha256": "37744b0f46b62f2d3a93f7293fc82303ed0836dd7b55d32f0c340b598a1433b7",
+      "reason": "Result route resolution only"
+    },
+    {
+      "path": "examples/tr4_vaccination_population_validation.py",
+      "before_sha256": "149be305168410295a57fb57318f770de75278e013fe82bfb001a05f83bb3e21",
+      "after_sha256": "6dcd1b5516fa8805d8ba8bb01dc503d909f8a6748d6563c4dc2d5db74f031cc1",
+      "reason": "Result route resolution only"
+    },
+    {
+      "path": "examples/audit_tr4_epidemiological_plausibility.py",
+      "before_sha256": "64e8e38f3fe2f3e3779c941b3abafb06b6616f173f1266467597b74bae8e17a2",
+      "after_sha256": "74bc59ce751ae6cb04e216f9582f586a40c97406bb1c18d1ca48a598f8164d27",
+      "reason": "Result route resolution only"
+    },
+    {
+      "path": "examples/tr4_initial_conditions_progression_compatibility_audit.py",
+      "before_sha256": "ca8c1dbc22689bcb86152e8d2434d2e86799d8708e45742b01e0dabc427058c6",
+      "after_sha256": "0f3d0d5d90c18c49ccf9cc51ed557cba1c1f7d9710fbe5076d5ced7f90346162",
+      "reason": "Result route resolution only"
+    },
+    {
+      "path": "examples/tr4_E2_F2_trajectory_comparison.py",
+      "before_sha256": "7cf8277009b4c15da09627f16acbc24bd67f466d0fb6496e5e2ef7abf3e73a94",
+      "after_sha256": "650ca9bcc516a192a63270be4d20dd018dbbdc6bd72956d5313f32a9b3407c46",
+      "reason": "Result route resolution only"
+    },
+    {
+      "path": "examples/audit_tr4_E2_F2_trajectory_comparison.py",
+      "before_sha256": "1d40e7d2b3ba127a3eed7ef6df2d639d7c5696d46d97be38deb9994c89fbb088",
+      "after_sha256": "af32387de6217b69cae68e781a37f517e878848f619cfb65da729524c2c2a808",
+      "reason": "Result route resolution only"
+    },
+    {
+      "path": "tests/test_tr4_stage2_discrepancy.py",
+      "before_sha256": "711d0a7906361fe7c885c141184aa482582a5db7f86a6cef785db1d034b87c21",
+      "after_sha256": "4446d0e456dddc03ccc63b301c7219afd19e08003e49d54767885a81b003145b",
+      "reason": "Result route resolution only"
+    },
+    {
+      "path": "tests/test_tr4_stage2_pl_calibration.py",
+      "before_sha256": "8cb8fd996ea3dac79a39ecabac6bc7b2a02c91d1f193221d55c6bccc53e91dfd",
+      "after_sha256": "aecbe404a006b4d87cf9c6511e64286ba920d8c0885c93080b0a01d07a45c906",
+      "reason": "Result route resolution only"
+    },
+    {
+      "path": "tests/test_tr4_stage2_joint.py",
+      "before_sha256": "020ec2eeab50a34ff2f1f41bb65506e4d6300d45037ee19483208b7eb8d9ebb3",
+      "after_sha256": "771e943965d3c5b38b68e6886a35f5092fb052a965c4998faab4aef6bf086d2e",
+      "reason": "Result route resolution only"
+    },
+    {
+      "path": "tests/test_tr4_stage2_constrained.py",
+      "before_sha256": "9f4964ecf005b196d1d61758dbc25280cbac14d5837a841f1faf46d9a79bbf42",
+      "after_sha256": "3a6084a043d5e34d804ce5207e07be5f233aa32859006718e34724dc08d45ab5",
+      "reason": "Result route resolution only"
+    },
+    {
+      "path": "tests/test_tr4_constant_progression.py",
+      "before_sha256": "72db1b02ef61031c86ac3d1e193debaaa85b8e5539787f574ea2b28b1e89af38",
+      "after_sha256": "0470845ad08c98b3a8f05cdfea77e8ec14f2a219c181551ec2499f8a07c96f7c",
+      "reason": "Result route resolution only"
+    },
+    {
+      "path": "tests/test_tr4_selected_simulation.py",
+      "before_sha256": "9eb3f7e56c419f4352758d4422b96e020847bfe671b611ba2e72c6b2dd9072db",
+      "after_sha256": "41691769235d3520bfffedd6c4d090d58b24658924a8385011ac63b06d1afebb",
+      "reason": "Result route resolution only"
+    },
+    {
+      "path": "tests/test_result_relocation.py",
+      "before_sha256": "71979323a70bdb21682c5a5ca45625a97004ac868188cce9b53c5d65b5e9ec1e",
+      "after_sha256": "b97fb563da30e6dece7480ec5ff8f5a91b5ec60c240877eefd6c65d8632178a2",
+      "reason": "Result route resolution only"
+    }
+  ],
+  "pinned_F_G_sources_unchanged": true
+}

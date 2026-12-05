@@ -1,0 +1,12 @@
+filename,description
+annual_incidence_M1B_vs_Vf0_zero.png,Incidencias anuales de los dos candidatos frente a SICAM.
+interannual_changes_M1B_vs_Vf0_zero.png,Cambios interanuales de ambos modelos y SICAM.
+HPV_f_annual_accumulation_M1B_vs_Vf0_zero.png,"HPV femenino: acumulación intranual, ocho paneles y referencia SICAM anual."
+LSIL_annual_accumulation_M1B_vs_Vf0_zero.png,"LSIL: acumulación intranual, ocho paneles y referencia SICAM anual."
+HSIL_annual_accumulation_M1B_vs_Vf0_zero.png,"HSIL: acumulación intranual, ocho paneles y referencia SICAM anual."
+CC_annual_accumulation_M1B_vs_Vf0_zero.png,"CC: acumulación intranual, ocho paneles y referencia SICAM anual."
+eight_compartments_M1B_vs_Vf0_zero.png,Trayectorias de los ocho compartimentos normalizados por sexo.
+forces_of_infection_M1B_vs_Vf0_zero.png,Fuerzas de infección femenina y masculina calculadas sobre los estados guardados.
+progression_probabilities_M1B_vs_Vf0_zero.png,Probabilidades anuales de primera progresión con recuperación/regresión y egreso competidores.
+vaccination_effective_susceptibility_M1B_vs_Vf0_zero.png,Vf y susceptibles efectivos; incluye la diferencia inicial y la acumulación posterior.
+transmission_progression_rates_M1B_vs_Vf0_zero.png,"Betas por periodo, a2 y las tres tasas de progresión constantes."

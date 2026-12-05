@@ -1,0 +1,48 @@
+{
+  "initial_state": {
+    "Sf": 0.966586852926644,
+    "Vf": 0.027775595742206824,
+    "If": 2.884805057694914e-39,
+    "L": 0.005319550060161608,
+    "H": 1.27098752165761e-09,
+    "Cf": 0.00031800000000000003,
+    "Sm": 0.95,
+    "Im": 0.05
+  },
+  "Bf0": 0.0053195513311491294,
+  "lambda_f0": 0.0005245490946481892,
+  "lambda_m0": 0.5100791616753827,
+  "sojourn_times_years": {
+    "If": 0.5471792848310801,
+    "L": 2.598464685432451,
+    "H": 0.9329552234657782
+  },
+  "first_exit_progression_1y": {
+    "If": 0.4978147072017094,
+    "L": 0.03436809347284666,
+    "H": 0.5082709287024207
+  },
+  "bibliographic_initial_reference": {
+    "If0": 0.024,
+    "L0": 0.0062832,
+    "H0": 0.0007176
+  },
+  "interpretation": "Numerical candidate conditional on Im0 and external recovery/regression. No hard clinical cutoff was invented; first-exit times are not lifetime cancer risks.",
+  "clinical_success_not_implied": true,
+  "beta_f2": 0.011688043127442994,
+  "beta_m2": 106.82877431260991,
+  "a2": 1.1141038319093917,
+  "training_Im_range": [
+    0.05,
+    0.28001695725972464
+  ],
+  "training_lambda_f_range": [
+    0.0005245490946481892,
+    0.0032536032715342277
+  ],
+  "training_lambda_m_range": [
+    0.43385989264134717,
+    0.5588375589067173
+  ],
+  "pre_holdout_assessment": "Lower training error is not clinical validation. Initial boundary, male reservoir, competitive progression risks and directional compensation must be interpreted before attributing a2 to biological transmission."
+}

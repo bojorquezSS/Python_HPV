@@ -1,0 +1,15 @@
+{
+  "report": "G:\\Mi unidad\\4 - Simulación\\Python_HPV\\docs\\tr4_initial_conditions_progression_compatibility.md",
+  "report_sha256": "de98df7046e09d988a58cf1b1b3cc2beeceaf4ea74379d841cb150b957666192",
+  "report_lines": 363,
+  "local_links_checked": 3,
+  "historical_files_unchanged": 2230,
+  "probability_rows": 24,
+  "decomposition_rows": 16,
+  "supplemental_sources_unchanged": true,
+  "Jbal_lower_bounds_verified": true,
+  "new_ODE_integrations": 0,
+  "new_optimizations": 0,
+  "new_parameter_sweeps": 0,
+  "new_figures": 0
+}

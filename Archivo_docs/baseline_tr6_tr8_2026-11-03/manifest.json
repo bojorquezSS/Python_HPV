@@ -1,0 +1,2282 @@
+{
+  "schema_version": 1,
+  "baseline": "current_tr6_tr8_independent",
+  "established_date": "2026-11-03",
+  "timezone": "America/Hermosillo",
+  "historical_continuity_claim": false,
+  "environment": {
+    "python": "3.13.16 (tags/v3.13.16:cbc944f, Sep 30 2026, 19:17:50) [MSC v.1944 64 bit (AMD64)]",
+    "python_version": "3.13.16",
+    "executable": "G:\\Mi unidad\\4 - Simulación\\Python_HPV\\.venv\\Scripts\\python.exe",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "packages": {
+      "numpy": "2.5.4",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    },
+    "numpy_configuration": "{\n  \"Compilers\": {\n    \"c\": {\n      \"name\": \"msvc\",\n      \"linker\": \"link\",\n      \"version\": \"19.44.35229\",\n      \"commands\": \"cl\"\n    },\n    \"cython\": {\n      \"name\": \"cython\",\n      \"linker\": \"cython\",\n      \"version\": \"3.3.0\",\n      \"commands\": \"cython\"\n    },\n    \"c++\": {\n      \"name\": \"msvc\",\n      \"linker\": \"link\",\n      \"version\": \"19.44.35229\",\n      \"commands\": \"cl\"\n    }\n  },\n  \"Machine Information\": {\n    \"host\": {\n      \"cpu\": \"x86_64\",\n      \"family\": \"x86_64\",\n      \"endian\": \"little\",\n      \"system\": \"windows\"\n    },\n    \"build\": {\n      \"cpu\": \"x86_64\",\n      \"family\": \"x86_64\",\n      \"endian\": \"little\",\n      \"system\": \"windows\"\n    }\n  },\n  \"Build Dependencies\": {\n    \"blas\": {\n      \"name\": \"scipy-openblas\",\n      \"found\": true,\n      \"version\": \"0.3.34.106.0\",\n      \"detection method\": \"pkgconfig\",\n      \"include directory\": \"C:/Users/runneradmin/AppData/Local/Temp/cibw-run-_ivn3drs/cp313-win_amd64/build/venv/Lib/site-packages/scipy_openblas64/include\",\n      \"lib directory\": \"C:/Users/runneradmin/AppData/Local/Temp/cibw-run-_ivn3drs/cp313-win_amd64/build/venv/Lib/site-packages/scipy_openblas64/lib\",\n      \"openblas configuration\": \"OpenBLAS 0.3.34.106.0  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=24\",\n      \"pc file directory\": \"D:/a/numpy-release/numpy-release/.openblas\"\n    },\n    \"lapack\": {\n      \"name\": \"scipy-openblas\",\n      \"found\": true,\n      \"version\": \"0.3.34.106.0\",\n      \"detection method\": \"pkgconfig\",\n      \"include directory\": \"C:/Users/runneradmin/AppData/Local/Temp/cibw-run-_ivn3drs/cp313-win_amd64/build/venv/Lib/site-packages/scipy_openblas64/include\",\n      \"lib directory\": \"C:/Users/runneradmin/AppData/Local/Temp/cibw-run-_ivn3drs/cp313-win_amd64/build/venv/Lib/site-packages/scipy_openblas64/lib\",\n      \"openblas configuration\": \"OpenBLAS 0.3.34.106.0  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=24\",\n      \"pc file directory\": \"D:/a/numpy-release/numpy-release/.openblas\"\n    }\n  },\n  \"Python Information\": {\n    \"path\": \"C:\\\\Users\\\\runneradmin\\\\AppData\\\\Local\\\\Temp\\\\build-env-ynnkfyrr\\\\Scripts\\\\python.exe\",\n    \"version\": \"3.13\"\n  },\n  \"SIMD Extensions\": {\n    \"baseline\": [\n      \"X86_V2\"\n    ],\n    \"found\": [\n      \"X86_V3\"\n    ]\n  }\n}\n",
+    "runtime_required": [
+      "Python",
+      "numpy"
+    ],
+    "reference_reading": "numpy CSV/NPZ; no MATLAB runtime"
+  },
+  "numerical_configuration": {
+    "method": "RK4",
+    "start_year": 2016,
+    "end_year": 2040,
+    "steps": [
+      0.1,
+      0.05,
+      0.025
+    ],
+    "diagnostic_steps": [
+      0.05
+    ],
+    "annual_boundary_policy": "split; left-limit final RK4 stage",
+    "default_demography_mode": "original",
+    "modes": [
+      "original",
+      "constant_population",
+      "constant_population_differentiated"
+    ],
+    "omega_selection": {
+      "group": "A16",
+      "alpha": 0.01,
+      "variant": "central",
+      "source": "group"
+    },
+    "stored_result_equality": {
+      "rtol": 0.0,
+      "atol": 0.0
+    }
+  },
+  "production_sources": [
+    {
+      "path": "pyproject.toml",
+      "sha256": "da3530d932c4ca7e8694c54654b06002e286fd70cac96ed7e9c55999a27fd43f",
+      "bytes": 481,
+      "category": "project_configuration",
+      "archive": "source_snapshot.zip"
+    },
+    {
+      "path": "src/hpv/__init__.py",
+      "sha256": "ae4857c034a684afdb30622cb42f0410df6e2ecb333b13cc95ff4b085290586e",
+      "bytes": 58,
+      "category": "production_source",
+      "archive": "source_snapshot.zip"
+    },
+    {
+      "path": "src/hpv/data/__init__.py",
+      "sha256": "47246914f0a7689da20c4e1c9610ff783dc40ab2ef3ff98c27284eda02dcf12d",
+      "bytes": 2088,
+      "category": "production_source",
+      "archive": "source_snapshot.zip"
+    },
+    {
+      "path": "src/hpv/data/calculated.py",
+      "sha256": "410ad2d2278cb62daec1172add364d95d603b246c690008163f0129349e6f3a4",
+      "bytes": 6179,
+      "category": "production_source",
+      "archive": "source_snapshot.zip"
+    },
+    {
+      "path": "src/hpv/data/inputs.py",
+      "sha256": "2bcb8232e44c0b1530628a2a3451eba7e174aec53c48666738d037b6692cc15e",
+      "bytes": 8659,
+      "category": "production_source",
+      "archive": "source_snapshot.zip"
+    },
+    {
+      "path": "src/hpv/data/model_parameters.py",
+      "sha256": "e5f25badac8f13f79f6d7b40abb7fe350b86cb5a7712179180d8618e39e6c871",
+      "bytes": 1202,
+      "category": "production_source",
+      "archive": "source_snapshot.zip"
+    },
+    {
+      "path": "src/hpv/data/provenance.py",
+      "sha256": "5ff4f9dc4fe603407ea8177fb604959b2c071910c45992b5c5a1c122a244d240",
+      "bytes": 22304,
+      "category": "production_source",
+      "archive": "source_snapshot.zip"
+    },
+    {
+      "path": "src/hpv/data/recalculate.py",
+      "sha256": "22db7742d05ae569772af4aa57b9558e1b0711300bdb7c9154ddec90e6bc3334",
+      "bytes": 7053,
+      "category": "production_source",
+      "archive": "source_snapshot.zip"
+    },
+    {
+      "path": "src/hpv/data/schema.py",
+      "sha256": "633cafb3660ae7e1869418d74da77a2d64ddb4ec2a9dfa6c342c1def13e672cd",
+      "bytes": 2963,
+      "category": "production_source",
+      "archive": "source_snapshot.zip"
+    },
+    {
+      "path": "src/hpv/models/__init__.py",
+      "sha256": "7439474654ff38263491354bbed092c9824c2b90801ac54c5481ecd82aee5b96",
+      "bytes": 65,
+      "category": "production_source",
+      "archive": "source_snapshot.zip"
+    },
+    {
+      "path": "src/hpv/models/demography.py",
+      "sha256": "39ac187a747b13f681eadf2658680daa5ec625a1f788092a62900a792bf9b85e",
+      "bytes": 1297,
+      "category": "production_source",
+      "archive": "source_snapshot.zip"
+    },
+    {
+      "path": "src/hpv/models/tr6/__init__.py",
+      "sha256": "ed8750341c451727d8740b670c00ca7c01a1917486d4ae3081dee57f52a0e161",
+      "bytes": 1836,
+      "category": "production_source",
+      "archive": "source_snapshot.zip"
+    },
+    {
+      "path": "src/hpv/models/tr6/equations.py",
+      "sha256": "1363fdb8734551dea33bd1482ce4787c4146078a08ff11c61c87b70233b14b87",
+      "bytes": 6220,
+      "category": "production_source",
+      "archive": "source_snapshot.zip"
+    },
+    {
+      "path": "src/hpv/models/tr6/initial_conditions.py",
+      "sha256": "c482813ef83d96bcfdf6cb7ee9d5bba0815050294b6c5c29d61add922ac88a5f",
+      "bytes": 4145,
+      "category": "production_source",
+      "archive": "source_snapshot.zip"
+    },
+    {
+      "path": "src/hpv/models/tr6/parameters.py",
+      "sha256": "9223bccb21d9d31b05e84b73727679992380e2bd5cba86531b419856a39c5f30",
+      "bytes": 22336,
+      "category": "production_source",
+      "archive": "source_snapshot.zip"
+    },
+    {
+      "path": "src/hpv/models/tr6/simulation.py",
+      "sha256": "4da42226e30a71623b491c13adff78ba07dc017e0fafa4eba74c8d119bd68b88",
+      "bytes": 5199,
+      "category": "production_source",
+      "archive": "source_snapshot.zip"
+    },
+    {
+      "path": "src/hpv/models/tr8/__init__.py",
+      "sha256": "f298dd403b4ee93518657565aa9a60f6c60cafc4333bd254689b40bb18218481",
+      "bytes": 1793,
+      "category": "production_source",
+      "archive": "source_snapshot.zip"
+    },
+    {
+      "path": "src/hpv/models/tr8/equations.py",
+      "sha256": "2346b295593c9bc66088c51663e8d3d51ac3f8f64393f9e7ff2d1c16c22c90e8",
+      "bytes": 6504,
+      "category": "production_source",
+      "archive": "source_snapshot.zip"
+    },
+    {
+      "path": "src/hpv/models/tr8/initial_conditions.py",
+      "sha256": "8bbc5f15e610c6cd15c061ade51fdcabbd46868e8bd33c3f2503006a75536180",
+      "bytes": 7091,
+      "category": "production_source",
+      "archive": "source_snapshot.zip"
+    },
+    {
+      "path": "src/hpv/models/tr8/parameters.py",
+      "sha256": "f68c26ae671784d8610ed504a9a0352fa405ca79213ab0b100c8dd85b594a7cc",
+      "bytes": 23417,
+      "category": "production_source",
+      "archive": "source_snapshot.zip"
+    },
+    {
+      "path": "src/hpv/models/tr8/simulation.py",
+      "sha256": "2f4d34cf59ce38d6db563f066c65f7d048ee0bea71fc538d5dd0a7f0926925c1",
+      "bytes": 6447,
+      "category": "production_source",
+      "archive": "source_snapshot.zip"
+    },
+    {
+      "path": "src/hpv/parameters/__init__.py",
+      "sha256": "ecbd281febfb5733d012d4de6d908cf6ae39ed47b8fb4cb3173f33f6db7207d4",
+      "bytes": 1665,
+      "category": "production_source",
+      "archive": "source_snapshot.zip"
+    },
+    {
+      "path": "src/hpv/parameters/demography.py",
+      "sha256": "e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e",
+      "bytes": 18113,
+      "category": "production_source",
+      "archive": "source_snapshot.zip"
+    },
+    {
+      "path": "src/hpv/parameters/initial_conditions.py",
+      "sha256": "bb3e4b87d1ce5533dc2a45963ba6ba32d4358fd12e46eea9cebf518b16ad20da",
+      "bytes": 6850,
+      "category": "production_source",
+      "archive": "source_snapshot.zip"
+    },
+    {
+      "path": "src/hpv/parameters/progression.py",
+      "sha256": "1aa333ee93372dc69b453c9ba027f25c8fe765f9813ba1c7358c400db1070081",
+      "bytes": 7759,
+      "category": "production_source",
+      "archive": "source_snapshot.zip"
+    },
+    {
+      "path": "src/hpv/parameters/projections.py",
+      "sha256": "c6761241561fc204af10c675adff764d2574ec8c9881a0b625fd424cce574bab",
+      "bytes": 13245,
+      "category": "production_source",
+      "archive": "source_snapshot.zip"
+    },
+    {
+      "path": "src/hpv/parameters/transmission.py",
+      "sha256": "4feb6945aae4b448d2f809cf183493411dab531410ea90dba040c01741a8809c",
+      "bytes": 9199,
+      "category": "production_source",
+      "archive": "source_snapshot.zip"
+    },
+    {
+      "path": "src/hpv/parameters/waning.py",
+      "sha256": "c80227f8564644a75ac8c399ba34b2f618aa3586bf913f451899f09a57cc27c3",
+      "bytes": 18837,
+      "category": "production_source",
+      "archive": "source_snapshot.zip"
+    },
+    {
+      "path": "src/hpv/utils/__init__.py",
+      "sha256": "9920ef5ab85fc76cafd1a9b90c2106cd66810b893f7bad2f59cbeb4ad7b59081",
+      "bytes": 1765,
+      "category": "production_source",
+      "archive": "source_snapshot.zip"
+    },
+    {
+      "path": "src/hpv/utils/colors.py",
+      "sha256": "803e93ffa063bd47a58b41d97ce8583ded2703448c182488136b3ebff7c2bd81",
+      "bytes": 2810,
+      "category": "production_source",
+      "archive": "source_snapshot.zip"
+    },
+    {
+      "path": "src/hpv/utils/integration.py",
+      "sha256": "cc1f71423f82a564caa8eda4be8bbb43840bad223e521f51ca54c7ab05d76cd4",
+      "bytes": 931,
+      "category": "production_source",
+      "archive": "source_snapshot.zip"
+    },
+    {
+      "path": "src/hpv/utils/metrics.py",
+      "sha256": "329597abdc1117ba336f325d9af2f1e006bc2e4e75e35d4659397d974843274b",
+      "bytes": 3492,
+      "category": "production_source",
+      "archive": "source_snapshot.zip"
+    },
+    {
+      "path": "src/hpv/utils/numerics.py",
+      "sha256": "d09bf93e3b4417c6c0f8a1e14cbf5f75a55acf739edb5cb8d2940a3d1a2347b3",
+      "bytes": 1512,
+      "category": "production_source",
+      "archive": "source_snapshot.zip"
+    },
+    {
+      "path": "src/hpv/utils/plotting.py",
+      "sha256": "6b5be47c8b31a85394ddf76ff1da03fba192ca75647b02288fd978e740430a48",
+      "bytes": 7579,
+      "category": "production_source",
+      "archive": "source_snapshot.zip"
+    },
+    {
+      "path": "src/hpv/utils/vaccination.py",
+      "sha256": "f192730ac2bdce8cabc8fd701253f9d7feb9a1b075437108bf58cec152a7a337",
+      "bytes": 8872,
+      "category": "production_source",
+      "archive": "source_snapshot.zip"
+    }
+  ],
+  "loaded_hpv_modules": [
+    {
+      "module": "hpv",
+      "source": "src/hpv/__init__.py"
+    },
+    {
+      "module": "hpv.parameters",
+      "source": "src/hpv/parameters/__init__.py"
+    },
+    {
+      "module": "hpv.utils.vaccination",
+      "source": "src/hpv/utils/vaccination.py"
+    },
+    {
+      "module": "hpv.utils.numerics",
+      "source": "src/hpv/utils/numerics.py"
+    },
+    {
+      "module": "hpv.utils.colors",
+      "source": "src/hpv/utils/colors.py"
+    },
+    {
+      "module": "hpv.utils",
+      "source": "src/hpv/utils/__init__.py"
+    },
+    {
+      "module": "hpv.parameters.demography",
+      "source": "src/hpv/parameters/demography.py"
+    },
+    {
+      "module": "hpv.parameters.transmission",
+      "source": "src/hpv/parameters/transmission.py"
+    },
+    {
+      "module": "hpv.parameters.initial_conditions",
+      "source": "src/hpv/parameters/initial_conditions.py"
+    },
+    {
+      "module": "hpv.parameters.progression",
+      "source": "src/hpv/parameters/progression.py"
+    },
+    {
+      "module": "hpv.parameters.waning",
+      "source": "src/hpv/parameters/waning.py"
+    },
+    {
+      "module": "hpv.parameters.projections",
+      "source": "src/hpv/parameters/projections.py"
+    },
+    {
+      "module": "hpv.data.schema",
+      "source": "src/hpv/data/schema.py"
+    },
+    {
+      "module": "hpv.data.provenance",
+      "source": "src/hpv/data/provenance.py"
+    },
+    {
+      "module": "hpv.data.inputs",
+      "source": "src/hpv/data/inputs.py"
+    },
+    {
+      "module": "hpv.data.calculated",
+      "source": "src/hpv/data/calculated.py"
+    },
+    {
+      "module": "hpv.data.recalculate",
+      "source": "src/hpv/data/recalculate.py"
+    },
+    {
+      "module": "hpv.data.model_parameters",
+      "source": "src/hpv/data/model_parameters.py"
+    },
+    {
+      "module": "hpv.data",
+      "source": "src/hpv/data/__init__.py"
+    },
+    {
+      "module": "hpv.models",
+      "source": "src/hpv/models/__init__.py"
+    },
+    {
+      "module": "hpv.models.tr6.initial_conditions",
+      "source": "src/hpv/models/tr6/initial_conditions.py"
+    },
+    {
+      "module": "hpv.models.tr6.parameters",
+      "source": "src/hpv/models/tr6/parameters.py"
+    },
+    {
+      "module": "hpv.models.demography",
+      "source": "src/hpv/models/demography.py"
+    },
+    {
+      "module": "hpv.models.tr6.equations",
+      "source": "src/hpv/models/tr6/equations.py"
+    },
+    {
+      "module": "hpv.models.tr6",
+      "source": "src/hpv/models/tr6/__init__.py"
+    },
+    {
+      "module": "hpv.utils.integration",
+      "source": "src/hpv/utils/integration.py"
+    },
+    {
+      "module": "hpv.models.tr6.simulation",
+      "source": "src/hpv/models/tr6/simulation.py"
+    },
+    {
+      "module": "hpv.models.tr8.initial_conditions",
+      "source": "src/hpv/models/tr8/initial_conditions.py"
+    },
+    {
+      "module": "hpv.models.tr8.parameters",
+      "source": "src/hpv/models/tr8/parameters.py"
+    },
+    {
+      "module": "hpv.models.tr8.equations",
+      "source": "src/hpv/models/tr8/equations.py"
+    },
+    {
+      "module": "hpv.models.tr8",
+      "source": "src/hpv/models/tr8/__init__.py"
+    },
+    {
+      "module": "hpv.models.tr8.simulation",
+      "source": "src/hpv/models/tr8/simulation.py"
+    }
+  ],
+  "contextual_evidence": [
+    {
+      "path": "tests/test_demography_modes.py",
+      "sha256": "5c47879fa57c6988b20d33dda9f543d771611c23d540b7cdc55f6e7567efda21",
+      "category": "test_not_modified"
+    },
+    {
+      "path": "tests/test_demography_differentiated.py",
+      "sha256": "dd90c1665467217b83afa46b6d8f56045802a02104b31f6a18a5087b2e642cb5",
+      "category": "test_not_modified"
+    },
+    {
+      "path": "tests/test_tr6_simulation.py",
+      "sha256": "d7294b1ba44ac3c56d5bef808f96bb12a656f4d06ee68fd4b1553839234c0340",
+      "category": "test_not_modified"
+    },
+    {
+      "path": "tests/test_tr8_simulation.py",
+      "sha256": "c6673f26c04262a1774da285a1d4e8af269e985e56acfc32d52867d3c78e17e2",
+      "category": "test_not_modified"
+    },
+    {
+      "path": "tests/test_tr6_corrected.py",
+      "sha256": "134ff9d0642ff4993cd9b6c0be32c2c33e14fb7e23d116df2a8205bcfae8ae7e",
+      "category": "test_not_modified"
+    },
+    {
+      "path": "tests/test_tr8_corrected.py",
+      "sha256": "c75846796573087b0167021f3c5bc4482f75221da8782cf760c53e296240b040",
+      "category": "test_not_modified"
+    },
+    {
+      "path": "docs/integrity_audit_2026-11-03/informe.md",
+      "sha256": "be1627afcd727211c25a9cd1913d463dd08d917d11be69c2e38d8145602b07a0",
+      "category": "previous_documentation_not_modified"
+    },
+    {
+      "path": "docs/constant_population_differentiated_2026-11-03/informe.md",
+      "sha256": "4aa5fb05dc677a1b9b4815295c28449cdbc68639c88f38e2d790af4b977c0c85",
+      "category": "previous_documentation_not_modified"
+    }
+  ],
+  "runs": [
+    {
+      "id": "tr6_case0__original__h0p1",
+      "scenario": "tr6_case0",
+      "model": "tr6",
+      "case": 0,
+      "demography_mode": "original",
+      "step": 0.1,
+      "duration_years": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Im"
+      ],
+      "configuration": "configurations/tr6_case0.json",
+      "storage": "external_csv_reference",
+      "path": "simulations/tr6_case0__original__h0p1.ref.json",
+      "external_path": "docs/constant_population_differentiated_2026-11-03/simulations/tr6_case_0/original/states_dt_0.1.csv",
+      "external_sha256": "50a2da8e2d9901f8e100381688d60d4f4c9b7b94c645ec1c9fd01b92200d90ec",
+      "csv_columns": {
+        "t": 0,
+        "year": 1,
+        "states_start": 2
+      }
+    },
+    {
+      "id": "tr6_case0__original__h0p05",
+      "scenario": "tr6_case0",
+      "model": "tr6",
+      "case": 0,
+      "demography_mode": "original",
+      "step": 0.05,
+      "duration_years": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Im"
+      ],
+      "configuration": "configurations/tr6_case0.json",
+      "storage": "external_csv_reference",
+      "path": "simulations/tr6_case0__original__h0p05.ref.json",
+      "external_path": "docs/constant_population_differentiated_2026-11-03/simulations/tr6_case_0/original/states_dt_0.05.csv",
+      "external_sha256": "d425cefca35e30202f2ca61c95bea08ef8cb740361b6102845e4fbc419df1957",
+      "csv_columns": {
+        "t": 0,
+        "year": 1,
+        "states_start": 2
+      }
+    },
+    {
+      "id": "tr6_case0__original__h0p025",
+      "scenario": "tr6_case0",
+      "model": "tr6",
+      "case": 0,
+      "demography_mode": "original",
+      "step": 0.025,
+      "duration_years": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Im"
+      ],
+      "configuration": "configurations/tr6_case0.json",
+      "storage": "external_csv_reference",
+      "path": "simulations/tr6_case0__original__h0p025.ref.json",
+      "external_path": "docs/constant_population_differentiated_2026-11-03/simulations/tr6_case_0/original/states_dt_0.025.csv",
+      "external_sha256": "1b124e21a72735de867de89acae0c806996c28d4963b47232e38f33f22f62dd2",
+      "csv_columns": {
+        "t": 0,
+        "year": 1,
+        "states_start": 2
+      }
+    },
+    {
+      "id": "tr6_case0__constant_population__h0p1",
+      "scenario": "tr6_case0",
+      "model": "tr6",
+      "case": 0,
+      "demography_mode": "constant_population",
+      "step": 0.1,
+      "duration_years": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Im"
+      ],
+      "configuration": "configurations/tr6_case0.json",
+      "storage": "external_csv_reference",
+      "path": "simulations/tr6_case0__constant_population__h0p1.ref.json",
+      "external_path": "docs/constant_population_differentiated_2026-11-03/simulations/tr6_case_0/constant_population/states_dt_0.1.csv",
+      "external_sha256": "12c5b2fd8e13b0392308a247ed838352d93d7d6f9744cf3262ef113b2bc6a80a",
+      "csv_columns": {
+        "t": 0,
+        "year": 1,
+        "states_start": 2
+      }
+    },
+    {
+      "id": "tr6_case0__constant_population__h0p05",
+      "scenario": "tr6_case0",
+      "model": "tr6",
+      "case": 0,
+      "demography_mode": "constant_population",
+      "step": 0.05,
+      "duration_years": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Im"
+      ],
+      "configuration": "configurations/tr6_case0.json",
+      "storage": "external_csv_reference",
+      "path": "simulations/tr6_case0__constant_population__h0p05.ref.json",
+      "external_path": "docs/constant_population_differentiated_2026-11-03/simulations/tr6_case_0/constant_population/states_dt_0.05.csv",
+      "external_sha256": "6f1453fcb59517fd333c2b69b322c098abb8f364855e0efc8f7bd062f04b308b",
+      "csv_columns": {
+        "t": 0,
+        "year": 1,
+        "states_start": 2
+      }
+    },
+    {
+      "id": "tr6_case0__constant_population__h0p025",
+      "scenario": "tr6_case0",
+      "model": "tr6",
+      "case": 0,
+      "demography_mode": "constant_population",
+      "step": 0.025,
+      "duration_years": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Im"
+      ],
+      "configuration": "configurations/tr6_case0.json",
+      "storage": "external_csv_reference",
+      "path": "simulations/tr6_case0__constant_population__h0p025.ref.json",
+      "external_path": "docs/constant_population_differentiated_2026-11-03/simulations/tr6_case_0/constant_population/states_dt_0.025.csv",
+      "external_sha256": "aa89ade78f219b548cbcf4fcd238e06c12a277ac8224d1de11d9e390fe60e990",
+      "csv_columns": {
+        "t": 0,
+        "year": 1,
+        "states_start": 2
+      }
+    },
+    {
+      "id": "tr6_case0__constant_population_differentiated__h0p1",
+      "scenario": "tr6_case0",
+      "model": "tr6",
+      "case": 0,
+      "demography_mode": "constant_population_differentiated",
+      "step": 0.1,
+      "duration_years": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Im"
+      ],
+      "configuration": "configurations/tr6_case0.json",
+      "storage": "external_csv_reference",
+      "path": "simulations/tr6_case0__constant_population_differentiated__h0p1.ref.json",
+      "external_path": "docs/constant_population_differentiated_2026-11-03/simulations/tr6_case_0/constant_population_differentiated/states_dt_0.1.csv",
+      "external_sha256": "fb49db207d0e0f2f96d3025f0f479116accd901df4483168e4aa082e087bb323",
+      "csv_columns": {
+        "t": 0,
+        "year": 1,
+        "states_start": 2
+      }
+    },
+    {
+      "id": "tr6_case0__constant_population_differentiated__h0p05",
+      "scenario": "tr6_case0",
+      "model": "tr6",
+      "case": 0,
+      "demography_mode": "constant_population_differentiated",
+      "step": 0.05,
+      "duration_years": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Im"
+      ],
+      "configuration": "configurations/tr6_case0.json",
+      "storage": "external_csv_reference",
+      "path": "simulations/tr6_case0__constant_population_differentiated__h0p05.ref.json",
+      "external_path": "docs/constant_population_differentiated_2026-11-03/simulations/tr6_case_0/constant_population_differentiated/states_dt_0.05.csv",
+      "external_sha256": "f950b9fe69fcde8c62e4f8a21f43b4af2ca47758880e15c401f82cfeb99e0a58",
+      "csv_columns": {
+        "t": 0,
+        "year": 1,
+        "states_start": 2
+      }
+    },
+    {
+      "id": "tr6_case0__constant_population_differentiated__h0p025",
+      "scenario": "tr6_case0",
+      "model": "tr6",
+      "case": 0,
+      "demography_mode": "constant_population_differentiated",
+      "step": 0.025,
+      "duration_years": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Im"
+      ],
+      "configuration": "configurations/tr6_case0.json",
+      "storage": "external_csv_reference",
+      "path": "simulations/tr6_case0__constant_population_differentiated__h0p025.ref.json",
+      "external_path": "docs/constant_population_differentiated_2026-11-03/simulations/tr6_case_0/constant_population_differentiated/states_dt_0.025.csv",
+      "external_sha256": "66914a3dd66dcc5c35b0000e006fbc1afba9d9c7949feee014272344d105ccaf",
+      "csv_columns": {
+        "t": 0,
+        "year": 1,
+        "states_start": 2
+      }
+    },
+    {
+      "id": "tr8_case0__original__h0p1",
+      "scenario": "tr8_case0",
+      "model": "tr8",
+      "case": 0,
+      "demography_mode": "original",
+      "step": 0.1,
+      "duration_years": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Vm",
+        "Im"
+      ],
+      "configuration": "configurations/tr8_case0.json",
+      "storage": "external_csv_reference",
+      "path": "simulations/tr8_case0__original__h0p1.ref.json",
+      "external_path": "docs/constant_population_differentiated_2026-11-03/simulations/tr8_case_0/original/states_dt_0.1.csv",
+      "external_sha256": "ddcc657a5ee24814a73366274af32921cc17d38f7e1749ea9213c643a059f15f",
+      "csv_columns": {
+        "t": 0,
+        "year": 1,
+        "states_start": 2
+      }
+    },
+    {
+      "id": "tr8_case0__original__h0p05",
+      "scenario": "tr8_case0",
+      "model": "tr8",
+      "case": 0,
+      "demography_mode": "original",
+      "step": 0.05,
+      "duration_years": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Vm",
+        "Im"
+      ],
+      "configuration": "configurations/tr8_case0.json",
+      "storage": "external_csv_reference",
+      "path": "simulations/tr8_case0__original__h0p05.ref.json",
+      "external_path": "docs/constant_population_differentiated_2026-11-03/simulations/tr8_case_0/original/states_dt_0.05.csv",
+      "external_sha256": "2fdbd35bdf7056996b802959772c412cf25fe9636e148ee3918602a45d4d10bc",
+      "csv_columns": {
+        "t": 0,
+        "year": 1,
+        "states_start": 2
+      }
+    },
+    {
+      "id": "tr8_case0__original__h0p025",
+      "scenario": "tr8_case0",
+      "model": "tr8",
+      "case": 0,
+      "demography_mode": "original",
+      "step": 0.025,
+      "duration_years": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Vm",
+        "Im"
+      ],
+      "configuration": "configurations/tr8_case0.json",
+      "storage": "external_csv_reference",
+      "path": "simulations/tr8_case0__original__h0p025.ref.json",
+      "external_path": "docs/constant_population_differentiated_2026-11-03/simulations/tr8_case_0/original/states_dt_0.025.csv",
+      "external_sha256": "bb5dc7c072e41f7954395fd929430570f4faab6504519990acbc763e63afeca7",
+      "csv_columns": {
+        "t": 0,
+        "year": 1,
+        "states_start": 2
+      }
+    },
+    {
+      "id": "tr8_case0__constant_population__h0p1",
+      "scenario": "tr8_case0",
+      "model": "tr8",
+      "case": 0,
+      "demography_mode": "constant_population",
+      "step": 0.1,
+      "duration_years": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Vm",
+        "Im"
+      ],
+      "configuration": "configurations/tr8_case0.json",
+      "storage": "external_csv_reference",
+      "path": "simulations/tr8_case0__constant_population__h0p1.ref.json",
+      "external_path": "docs/constant_population_differentiated_2026-11-03/simulations/tr8_case_0/constant_population/states_dt_0.1.csv",
+      "external_sha256": "0349c9d9a83c626d0ee78a5c018eb4fbe83f2dba9d0a9e174d817459b98baea2",
+      "csv_columns": {
+        "t": 0,
+        "year": 1,
+        "states_start": 2
+      }
+    },
+    {
+      "id": "tr8_case0__constant_population__h0p05",
+      "scenario": "tr8_case0",
+      "model": "tr8",
+      "case": 0,
+      "demography_mode": "constant_population",
+      "step": 0.05,
+      "duration_years": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Vm",
+        "Im"
+      ],
+      "configuration": "configurations/tr8_case0.json",
+      "storage": "external_csv_reference",
+      "path": "simulations/tr8_case0__constant_population__h0p05.ref.json",
+      "external_path": "docs/constant_population_differentiated_2026-11-03/simulations/tr8_case_0/constant_population/states_dt_0.05.csv",
+      "external_sha256": "01bec87ca72911a7d4dab72066b56c35dcfcad1862c711ba0eed99245e68a962",
+      "csv_columns": {
+        "t": 0,
+        "year": 1,
+        "states_start": 2
+      }
+    },
+    {
+      "id": "tr8_case0__constant_population__h0p025",
+      "scenario": "tr8_case0",
+      "model": "tr8",
+      "case": 0,
+      "demography_mode": "constant_population",
+      "step": 0.025,
+      "duration_years": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Vm",
+        "Im"
+      ],
+      "configuration": "configurations/tr8_case0.json",
+      "storage": "external_csv_reference",
+      "path": "simulations/tr8_case0__constant_population__h0p025.ref.json",
+      "external_path": "docs/constant_population_differentiated_2026-11-03/simulations/tr8_case_0/constant_population/states_dt_0.025.csv",
+      "external_sha256": "3a9845421300f64e149cc0b44fcae31911aadb910721614cc612c57282cc3544",
+      "csv_columns": {
+        "t": 0,
+        "year": 1,
+        "states_start": 2
+      }
+    },
+    {
+      "id": "tr8_case0__constant_population_differentiated__h0p1",
+      "scenario": "tr8_case0",
+      "model": "tr8",
+      "case": 0,
+      "demography_mode": "constant_population_differentiated",
+      "step": 0.1,
+      "duration_years": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Vm",
+        "Im"
+      ],
+      "configuration": "configurations/tr8_case0.json",
+      "storage": "external_csv_reference",
+      "path": "simulations/tr8_case0__constant_population_differentiated__h0p1.ref.json",
+      "external_path": "docs/constant_population_differentiated_2026-11-03/simulations/tr8_case_0/constant_population_differentiated/states_dt_0.1.csv",
+      "external_sha256": "fc8c3b02b68495f78c4e2371ee4479d7ec7b33f5c0afbbdceec50fe2d8785dca",
+      "csv_columns": {
+        "t": 0,
+        "year": 1,
+        "states_start": 2
+      }
+    },
+    {
+      "id": "tr8_case0__constant_population_differentiated__h0p05",
+      "scenario": "tr8_case0",
+      "model": "tr8",
+      "case": 0,
+      "demography_mode": "constant_population_differentiated",
+      "step": 0.05,
+      "duration_years": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Vm",
+        "Im"
+      ],
+      "configuration": "configurations/tr8_case0.json",
+      "storage": "external_csv_reference",
+      "path": "simulations/tr8_case0__constant_population_differentiated__h0p05.ref.json",
+      "external_path": "docs/constant_population_differentiated_2026-11-03/simulations/tr8_case_0/constant_population_differentiated/states_dt_0.05.csv",
+      "external_sha256": "9ea4b4364dcbb13dd3cc748754bee4c5c7c1f5192c4cc0f82c66477a74a6752f",
+      "csv_columns": {
+        "t": 0,
+        "year": 1,
+        "states_start": 2
+      }
+    },
+    {
+      "id": "tr8_case0__constant_population_differentiated__h0p025",
+      "scenario": "tr8_case0",
+      "model": "tr8",
+      "case": 0,
+      "demography_mode": "constant_population_differentiated",
+      "step": 0.025,
+      "duration_years": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Vm",
+        "Im"
+      ],
+      "configuration": "configurations/tr8_case0.json",
+      "storage": "external_csv_reference",
+      "path": "simulations/tr8_case0__constant_population_differentiated__h0p025.ref.json",
+      "external_path": "docs/constant_population_differentiated_2026-11-03/simulations/tr8_case_0/constant_population_differentiated/states_dt_0.025.csv",
+      "external_sha256": "f274ed5306bd9a1b53d62162cc8421b5bd06a3024a668c65c934211c41e083e3",
+      "csv_columns": {
+        "t": 0,
+        "year": 1,
+        "states_start": 2
+      }
+    },
+    {
+      "id": "tr6_case1__original__h0p1",
+      "scenario": "tr6_case1",
+      "model": "tr6",
+      "case": 1,
+      "demography_mode": "original",
+      "step": 0.1,
+      "duration_years": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Im"
+      ],
+      "configuration": "configurations/tr6_case1.json",
+      "storage": "owned_npz",
+      "path": "simulations/tr6_case1__original__h0p1.npz",
+      "array_keys": [
+        "t",
+        "states",
+        "totals",
+        "deviations"
+      ]
+    },
+    {
+      "id": "tr6_case1__original__h0p05",
+      "scenario": "tr6_case1",
+      "model": "tr6",
+      "case": 1,
+      "demography_mode": "original",
+      "step": 0.05,
+      "duration_years": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Im"
+      ],
+      "configuration": "configurations/tr6_case1.json",
+      "storage": "owned_npz",
+      "path": "simulations/tr6_case1__original__h0p05.npz",
+      "array_keys": [
+        "t",
+        "states",
+        "totals",
+        "deviations"
+      ]
+    },
+    {
+      "id": "tr6_case1__original__h0p025",
+      "scenario": "tr6_case1",
+      "model": "tr6",
+      "case": 1,
+      "demography_mode": "original",
+      "step": 0.025,
+      "duration_years": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Im"
+      ],
+      "configuration": "configurations/tr6_case1.json",
+      "storage": "owned_npz",
+      "path": "simulations/tr6_case1__original__h0p025.npz",
+      "array_keys": [
+        "t",
+        "states",
+        "totals",
+        "deviations"
+      ]
+    },
+    {
+      "id": "tr6_case1__constant_population__h0p1",
+      "scenario": "tr6_case1",
+      "model": "tr6",
+      "case": 1,
+      "demography_mode": "constant_population",
+      "step": 0.1,
+      "duration_years": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Im"
+      ],
+      "configuration": "configurations/tr6_case1.json",
+      "storage": "owned_npz",
+      "path": "simulations/tr6_case1__constant_population__h0p1.npz",
+      "array_keys": [
+        "t",
+        "states",
+        "totals",
+        "deviations"
+      ]
+    },
+    {
+      "id": "tr6_case1__constant_population__h0p05",
+      "scenario": "tr6_case1",
+      "model": "tr6",
+      "case": 1,
+      "demography_mode": "constant_population",
+      "step": 0.05,
+      "duration_years": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Im"
+      ],
+      "configuration": "configurations/tr6_case1.json",
+      "storage": "owned_npz",
+      "path": "simulations/tr6_case1__constant_population__h0p05.npz",
+      "array_keys": [
+        "t",
+        "states",
+        "totals",
+        "deviations"
+      ]
+    },
+    {
+      "id": "tr6_case1__constant_population__h0p025",
+      "scenario": "tr6_case1",
+      "model": "tr6",
+      "case": 1,
+      "demography_mode": "constant_population",
+      "step": 0.025,
+      "duration_years": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Im"
+      ],
+      "configuration": "configurations/tr6_case1.json",
+      "storage": "owned_npz",
+      "path": "simulations/tr6_case1__constant_population__h0p025.npz",
+      "array_keys": [
+        "t",
+        "states",
+        "totals",
+        "deviations"
+      ]
+    },
+    {
+      "id": "tr6_case1__constant_population_differentiated__h0p1",
+      "scenario": "tr6_case1",
+      "model": "tr6",
+      "case": 1,
+      "demography_mode": "constant_population_differentiated",
+      "step": 0.1,
+      "duration_years": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Im"
+      ],
+      "configuration": "configurations/tr6_case1.json",
+      "storage": "owned_npz",
+      "path": "simulations/tr6_case1__constant_population_differentiated__h0p1.npz",
+      "array_keys": [
+        "t",
+        "states",
+        "totals",
+        "deviations"
+      ]
+    },
+    {
+      "id": "tr6_case1__constant_population_differentiated__h0p05",
+      "scenario": "tr6_case1",
+      "model": "tr6",
+      "case": 1,
+      "demography_mode": "constant_population_differentiated",
+      "step": 0.05,
+      "duration_years": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Im"
+      ],
+      "configuration": "configurations/tr6_case1.json",
+      "storage": "owned_npz",
+      "path": "simulations/tr6_case1__constant_population_differentiated__h0p05.npz",
+      "array_keys": [
+        "t",
+        "states",
+        "totals",
+        "deviations"
+      ]
+    },
+    {
+      "id": "tr6_case1__constant_population_differentiated__h0p025",
+      "scenario": "tr6_case1",
+      "model": "tr6",
+      "case": 1,
+      "demography_mode": "constant_population_differentiated",
+      "step": 0.025,
+      "duration_years": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Im"
+      ],
+      "configuration": "configurations/tr6_case1.json",
+      "storage": "owned_npz",
+      "path": "simulations/tr6_case1__constant_population_differentiated__h0p025.npz",
+      "array_keys": [
+        "t",
+        "states",
+        "totals",
+        "deviations"
+      ]
+    },
+    {
+      "id": "tr8_case1__original__h0p1",
+      "scenario": "tr8_case1",
+      "model": "tr8",
+      "case": 1,
+      "demography_mode": "original",
+      "step": 0.1,
+      "duration_years": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Vm",
+        "Im"
+      ],
+      "configuration": "configurations/tr8_case1.json",
+      "storage": "owned_npz",
+      "path": "simulations/tr8_case1__original__h0p1.npz",
+      "array_keys": [
+        "t",
+        "states",
+        "totals",
+        "deviations"
+      ]
+    },
+    {
+      "id": "tr8_case1__original__h0p05",
+      "scenario": "tr8_case1",
+      "model": "tr8",
+      "case": 1,
+      "demography_mode": "original",
+      "step": 0.05,
+      "duration_years": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Vm",
+        "Im"
+      ],
+      "configuration": "configurations/tr8_case1.json",
+      "storage": "owned_npz",
+      "path": "simulations/tr8_case1__original__h0p05.npz",
+      "array_keys": [
+        "t",
+        "states",
+        "totals",
+        "deviations"
+      ]
+    },
+    {
+      "id": "tr8_case1__original__h0p025",
+      "scenario": "tr8_case1",
+      "model": "tr8",
+      "case": 1,
+      "demography_mode": "original",
+      "step": 0.025,
+      "duration_years": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Vm",
+        "Im"
+      ],
+      "configuration": "configurations/tr8_case1.json",
+      "storage": "owned_npz",
+      "path": "simulations/tr8_case1__original__h0p025.npz",
+      "array_keys": [
+        "t",
+        "states",
+        "totals",
+        "deviations"
+      ]
+    },
+    {
+      "id": "tr8_case1__constant_population__h0p1",
+      "scenario": "tr8_case1",
+      "model": "tr8",
+      "case": 1,
+      "demography_mode": "constant_population",
+      "step": 0.1,
+      "duration_years": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Vm",
+        "Im"
+      ],
+      "configuration": "configurations/tr8_case1.json",
+      "storage": "owned_npz",
+      "path": "simulations/tr8_case1__constant_population__h0p1.npz",
+      "array_keys": [
+        "t",
+        "states",
+        "totals",
+        "deviations"
+      ]
+    },
+    {
+      "id": "tr8_case1__constant_population__h0p05",
+      "scenario": "tr8_case1",
+      "model": "tr8",
+      "case": 1,
+      "demography_mode": "constant_population",
+      "step": 0.05,
+      "duration_years": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Vm",
+        "Im"
+      ],
+      "configuration": "configurations/tr8_case1.json",
+      "storage": "owned_npz",
+      "path": "simulations/tr8_case1__constant_population__h0p05.npz",
+      "array_keys": [
+        "t",
+        "states",
+        "totals",
+        "deviations"
+      ]
+    },
+    {
+      "id": "tr8_case1__constant_population__h0p025",
+      "scenario": "tr8_case1",
+      "model": "tr8",
+      "case": 1,
+      "demography_mode": "constant_population",
+      "step": 0.025,
+      "duration_years": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Vm",
+        "Im"
+      ],
+      "configuration": "configurations/tr8_case1.json",
+      "storage": "owned_npz",
+      "path": "simulations/tr8_case1__constant_population__h0p025.npz",
+      "array_keys": [
+        "t",
+        "states",
+        "totals",
+        "deviations"
+      ]
+    },
+    {
+      "id": "tr8_case1__constant_population_differentiated__h0p1",
+      "scenario": "tr8_case1",
+      "model": "tr8",
+      "case": 1,
+      "demography_mode": "constant_population_differentiated",
+      "step": 0.1,
+      "duration_years": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Vm",
+        "Im"
+      ],
+      "configuration": "configurations/tr8_case1.json",
+      "storage": "owned_npz",
+      "path": "simulations/tr8_case1__constant_population_differentiated__h0p1.npz",
+      "array_keys": [
+        "t",
+        "states",
+        "totals",
+        "deviations"
+      ]
+    },
+    {
+      "id": "tr8_case1__constant_population_differentiated__h0p05",
+      "scenario": "tr8_case1",
+      "model": "tr8",
+      "case": 1,
+      "demography_mode": "constant_population_differentiated",
+      "step": 0.05,
+      "duration_years": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Vm",
+        "Im"
+      ],
+      "configuration": "configurations/tr8_case1.json",
+      "storage": "owned_npz",
+      "path": "simulations/tr8_case1__constant_population_differentiated__h0p05.npz",
+      "array_keys": [
+        "t",
+        "states",
+        "totals",
+        "deviations"
+      ]
+    },
+    {
+      "id": "tr8_case1__constant_population_differentiated__h0p025",
+      "scenario": "tr8_case1",
+      "model": "tr8",
+      "case": 1,
+      "demography_mode": "constant_population_differentiated",
+      "step": 0.025,
+      "duration_years": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Vm",
+        "Im"
+      ],
+      "configuration": "configurations/tr8_case1.json",
+      "storage": "owned_npz",
+      "path": "simulations/tr8_case1__constant_population_differentiated__h0p025.npz",
+      "array_keys": [
+        "t",
+        "states",
+        "totals",
+        "deviations"
+      ]
+    },
+    {
+      "id": "tr8_case4__original__h0p1",
+      "scenario": "tr8_case4",
+      "model": "tr8",
+      "case": 4,
+      "demography_mode": "original",
+      "step": 0.1,
+      "duration_years": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Vm",
+        "Im"
+      ],
+      "configuration": "configurations/tr8_case4.json",
+      "storage": "external_csv_reference",
+      "path": "simulations/tr8_case4__original__h0p1.ref.json",
+      "external_path": "docs/constant_population_differentiated_2026-11-03/simulations/tr8_case_4/original/states_dt_0.1.csv",
+      "external_sha256": "1c1f1a71983e6bce647124dce5de7573d623c0a40d4e66ee2796fa6f85051ffb",
+      "csv_columns": {
+        "t": 0,
+        "year": 1,
+        "states_start": 2
+      }
+    },
+    {
+      "id": "tr8_case4__original__h0p05",
+      "scenario": "tr8_case4",
+      "model": "tr8",
+      "case": 4,
+      "demography_mode": "original",
+      "step": 0.05,
+      "duration_years": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Vm",
+        "Im"
+      ],
+      "configuration": "configurations/tr8_case4.json",
+      "storage": "external_csv_reference",
+      "path": "simulations/tr8_case4__original__h0p05.ref.json",
+      "external_path": "docs/constant_population_differentiated_2026-11-03/simulations/tr8_case_4/original/states_dt_0.05.csv",
+      "external_sha256": "97acd7db34aec9242a268459d74a5c80851673cf2c0d85d51417fbd872afd818",
+      "csv_columns": {
+        "t": 0,
+        "year": 1,
+        "states_start": 2
+      }
+    },
+    {
+      "id": "tr8_case4__original__h0p025",
+      "scenario": "tr8_case4",
+      "model": "tr8",
+      "case": 4,
+      "demography_mode": "original",
+      "step": 0.025,
+      "duration_years": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Vm",
+        "Im"
+      ],
+      "configuration": "configurations/tr8_case4.json",
+      "storage": "external_csv_reference",
+      "path": "simulations/tr8_case4__original__h0p025.ref.json",
+      "external_path": "docs/constant_population_differentiated_2026-11-03/simulations/tr8_case_4/original/states_dt_0.025.csv",
+      "external_sha256": "bd728480d1b2c76b875bab500b1a60b7df794ab140d73efe8b05986e7a4b7a85",
+      "csv_columns": {
+        "t": 0,
+        "year": 1,
+        "states_start": 2
+      }
+    },
+    {
+      "id": "tr8_case4__constant_population__h0p1",
+      "scenario": "tr8_case4",
+      "model": "tr8",
+      "case": 4,
+      "demography_mode": "constant_population",
+      "step": 0.1,
+      "duration_years": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Vm",
+        "Im"
+      ],
+      "configuration": "configurations/tr8_case4.json",
+      "storage": "external_csv_reference",
+      "path": "simulations/tr8_case4__constant_population__h0p1.ref.json",
+      "external_path": "docs/constant_population_differentiated_2026-11-03/simulations/tr8_case_4/constant_population/states_dt_0.1.csv",
+      "external_sha256": "efb33ab494120c986b50eb863e92a3d2b16296da632da30441d6fbe7a2ccbe34",
+      "csv_columns": {
+        "t": 0,
+        "year": 1,
+        "states_start": 2
+      }
+    },
+    {
+      "id": "tr8_case4__constant_population__h0p05",
+      "scenario": "tr8_case4",
+      "model": "tr8",
+      "case": 4,
+      "demography_mode": "constant_population",
+      "step": 0.05,
+      "duration_years": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Vm",
+        "Im"
+      ],
+      "configuration": "configurations/tr8_case4.json",
+      "storage": "external_csv_reference",
+      "path": "simulations/tr8_case4__constant_population__h0p05.ref.json",
+      "external_path": "docs/constant_population_differentiated_2026-11-03/simulations/tr8_case_4/constant_population/states_dt_0.05.csv",
+      "external_sha256": "6b188aa6bca5b7a8fe6d26650c35d973e9ab467e8b4a6baff5c2b89235651299",
+      "csv_columns": {
+        "t": 0,
+        "year": 1,
+        "states_start": 2
+      }
+    },
+    {
+      "id": "tr8_case4__constant_population__h0p025",
+      "scenario": "tr8_case4",
+      "model": "tr8",
+      "case": 4,
+      "demography_mode": "constant_population",
+      "step": 0.025,
+      "duration_years": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Vm",
+        "Im"
+      ],
+      "configuration": "configurations/tr8_case4.json",
+      "storage": "external_csv_reference",
+      "path": "simulations/tr8_case4__constant_population__h0p025.ref.json",
+      "external_path": "docs/constant_population_differentiated_2026-11-03/simulations/tr8_case_4/constant_population/states_dt_0.025.csv",
+      "external_sha256": "55a3617ef480d189ca3fe66da06f6116a59543cc0ad50f02028ac1ea34ea02d2",
+      "csv_columns": {
+        "t": 0,
+        "year": 1,
+        "states_start": 2
+      }
+    },
+    {
+      "id": "tr8_case4__constant_population_differentiated__h0p1",
+      "scenario": "tr8_case4",
+      "model": "tr8",
+      "case": 4,
+      "demography_mode": "constant_population_differentiated",
+      "step": 0.1,
+      "duration_years": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Vm",
+        "Im"
+      ],
+      "configuration": "configurations/tr8_case4.json",
+      "storage": "external_csv_reference",
+      "path": "simulations/tr8_case4__constant_population_differentiated__h0p1.ref.json",
+      "external_path": "docs/constant_population_differentiated_2026-11-03/simulations/tr8_case_4/constant_population_differentiated/states_dt_0.1.csv",
+      "external_sha256": "121dce541bfadab80099cebee20361c6ce13b7090e12805ed758be298a9e22ea",
+      "csv_columns": {
+        "t": 0,
+        "year": 1,
+        "states_start": 2
+      }
+    },
+    {
+      "id": "tr8_case4__constant_population_differentiated__h0p05",
+      "scenario": "tr8_case4",
+      "model": "tr8",
+      "case": 4,
+      "demography_mode": "constant_population_differentiated",
+      "step": 0.05,
+      "duration_years": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Vm",
+        "Im"
+      ],
+      "configuration": "configurations/tr8_case4.json",
+      "storage": "external_csv_reference",
+      "path": "simulations/tr8_case4__constant_population_differentiated__h0p05.ref.json",
+      "external_path": "docs/constant_population_differentiated_2026-11-03/simulations/tr8_case_4/constant_population_differentiated/states_dt_0.05.csv",
+      "external_sha256": "5d1408cc623c37dee2bc89413aaa466160fb848e2c77ec8a1411f75af4065de0",
+      "csv_columns": {
+        "t": 0,
+        "year": 1,
+        "states_start": 2
+      }
+    },
+    {
+      "id": "tr8_case4__constant_population_differentiated__h0p025",
+      "scenario": "tr8_case4",
+      "model": "tr8",
+      "case": 4,
+      "demography_mode": "constant_population_differentiated",
+      "step": 0.025,
+      "duration_years": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Vm",
+        "Im"
+      ],
+      "configuration": "configurations/tr8_case4.json",
+      "storage": "external_csv_reference",
+      "path": "simulations/tr8_case4__constant_population_differentiated__h0p025.ref.json",
+      "external_path": "docs/constant_population_differentiated_2026-11-03/simulations/tr8_case_4/constant_population_differentiated/states_dt_0.025.csv",
+      "external_sha256": "76ccae08a68cf3e09530730fcfd38bd8f51c191d44ed85437a98796b8eb732b3",
+      "csv_columns": {
+        "t": 0,
+        "year": 1,
+        "states_start": 2
+      }
+    },
+    {
+      "id": "tr6_case1_diagnostic__constant_population__h0p05",
+      "scenario": "tr6_case1_diagnostic",
+      "model": "tr6",
+      "case": 1,
+      "demography_mode": "constant_population",
+      "step": 0.05,
+      "duration_years": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Im"
+      ],
+      "configuration": "configurations/tr6_case1_diagnostic.json",
+      "storage": "owned_npz",
+      "path": "simulations/tr6_case1_diagnostic__constant_population__h0p05.npz",
+      "array_keys": [
+        "t",
+        "states",
+        "totals",
+        "deviations"
+      ]
+    },
+    {
+      "id": "tr6_case1_diagnostic__constant_population_differentiated__h0p05",
+      "scenario": "tr6_case1_diagnostic",
+      "model": "tr6",
+      "case": 1,
+      "demography_mode": "constant_population_differentiated",
+      "step": 0.05,
+      "duration_years": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Im"
+      ],
+      "configuration": "configurations/tr6_case1_diagnostic.json",
+      "storage": "owned_npz",
+      "path": "simulations/tr6_case1_diagnostic__constant_population_differentiated__h0p05.npz",
+      "array_keys": [
+        "t",
+        "states",
+        "totals",
+        "deviations"
+      ]
+    },
+    {
+      "id": "tr8_case4_diagnostic__constant_population__h0p05",
+      "scenario": "tr8_case4_diagnostic",
+      "model": "tr8",
+      "case": 4,
+      "demography_mode": "constant_population",
+      "step": 0.05,
+      "duration_years": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Vm",
+        "Im"
+      ],
+      "configuration": "configurations/tr8_case4_diagnostic.json",
+      "storage": "owned_npz",
+      "path": "simulations/tr8_case4_diagnostic__constant_population__h0p05.npz",
+      "array_keys": [
+        "t",
+        "states",
+        "totals",
+        "deviations"
+      ]
+    },
+    {
+      "id": "tr8_case4_diagnostic__constant_population_differentiated__h0p05",
+      "scenario": "tr8_case4_diagnostic",
+      "model": "tr8",
+      "case": 4,
+      "demography_mode": "constant_population_differentiated",
+      "step": 0.05,
+      "duration_years": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Vm",
+        "Im"
+      ],
+      "configuration": "configurations/tr8_case4_diagnostic.json",
+      "storage": "owned_npz",
+      "path": "simulations/tr8_case4_diagnostic__constant_population_differentiated__h0p05.npz",
+      "array_keys": [
+        "t",
+        "states",
+        "totals",
+        "deviations"
+      ]
+    }
+  ],
+  "self_hash_policy": "manifest.json and manifest.sha256 excluded from internal artifact hashes",
+  "artifacts": [
+    {
+      "path": "baseline.py",
+      "sha256": "d37db331d1e10bdd61dd1cf923b156b00000fb86bdfcfc265e4e7b4fa605e41c",
+      "bytes": 32666
+    },
+    {
+      "path": "central_inputs.json",
+      "sha256": "8587c3d31490e84bb7685aa578ac202b2a7dcfa7d7584fc58906bd2ca3ca1903",
+      "bytes": 68839
+    },
+    {
+      "path": "configurations/tr6_case0.json",
+      "sha256": "0d73388c8217d707f06da35212df372caa601b49b5c9c29c522c381f01b5e271",
+      "bytes": 164565
+    },
+    {
+      "path": "configurations/tr6_case1.json",
+      "sha256": "f39efa3af603067c7efafb0bd71e5b84d50722b2b593a71d55230b4a43b15d06",
+      "bytes": 165111
+    },
+    {
+      "path": "configurations/tr6_case1_diagnostic.json",
+      "sha256": "ee5b16c67216a8d48819964b64b28fbc81e2b74e80b1e22d445a942f8df9e9fb",
+      "bytes": 162374
+    },
+    {
+      "path": "configurations/tr8_case0.json",
+      "sha256": "81aba034b6183a69b6f3d156f3881ca6a7b569924d3d6c4331b7f3ebbab6c74c",
+      "bytes": 166600
+    },
+    {
+      "path": "configurations/tr8_case1.json",
+      "sha256": "074b61ee169c3bdd050897f646c1c0846873e5fea818e3e8c8812fb8c10ca5a1",
+      "bytes": 167146
+    },
+    {
+      "path": "configurations/tr8_case4.json",
+      "sha256": "b24dbcd76c91b3f160ea1eac2a9b2c32f94c93e5ccf5b7fd3e02b4039129d84b",
+      "bytes": 167656
+    },
+    {
+      "path": "configurations/tr8_case4_diagnostic.json",
+      "sha256": "86d913edf8ef2b78735cf26b370baac99dab70b7f62f734a81f7c80e1d79a4a8",
+      "bytes": 164834
+    },
+    {
+      "path": "informe.md",
+      "sha256": "eb9b3e5ed352577e9455f0406f412af49b37c20efd03631c15855ac54b41c151",
+      "bytes": 13761
+    },
+    {
+      "path": "protected_inventory.json",
+      "sha256": "135907cb6d9a508b931574cf0661dee086b7c8d76e8c8d811be7815ffc71847d",
+      "bytes": 183342
+    },
+    {
+      "path": "simulations/tr6_case0__constant_population__h0p025.ref.json",
+      "sha256": "ca37d334ab6b0066f6c142be6f731e02d422965f28fef7beef7be6396d62751a",
+      "bytes": 791
+    },
+    {
+      "path": "simulations/tr6_case0__constant_population__h0p05.ref.json",
+      "sha256": "9defcf54b31104167be19cf38993e96b1a33078d33fb5b83e08f28deb0cb9022",
+      "bytes": 787
+    },
+    {
+      "path": "simulations/tr6_case0__constant_population__h0p1.ref.json",
+      "sha256": "eb83bc22b43c3316a8e54173d107177569de37a35c64e56f0c822ad2f5ca8424",
+      "bytes": 783
+    },
+    {
+      "path": "simulations/tr6_case0__constant_population_differentiated__h0p025.ref.json",
+      "sha256": "b4af5776829be0c9c55a2e0336e3d5129a19ee3a0d3fff06c9a635f47a31bcd2",
+      "bytes": 851
+    },
+    {
+      "path": "simulations/tr6_case0__constant_population_differentiated__h0p05.ref.json",
+      "sha256": "5e2b7fbc7d73a3e9c0133b9e327320c916a47f624671b36ef6ac1c5a58506c64",
+      "bytes": 847
+    },
+    {
+      "path": "simulations/tr6_case0__constant_population_differentiated__h0p1.ref.json",
+      "sha256": "423309159a4604c373e1745bb957764f5baa3b31fc34cf79165f1f2dc6392cfb",
+      "bytes": 843
+    },
+    {
+      "path": "simulations/tr6_case0__original__h0p025.ref.json",
+      "sha256": "215bf405973fbefbf6e41e9a20d240250bd420da8434ad764af2f0b9416bb8f4",
+      "bytes": 747
+    },
+    {
+      "path": "simulations/tr6_case0__original__h0p05.ref.json",
+      "sha256": "f7c2b6512627e364a447f2da54a59552f46031594a3b90daf7536e39b8555c60",
+      "bytes": 743
+    },
+    {
+      "path": "simulations/tr6_case0__original__h0p1.ref.json",
+      "sha256": "901f9b0cb297f4f1b8c2d933b65674437eac29b43a20d69b77de041c8d9b7740",
+      "bytes": 739
+    },
+    {
+      "path": "simulations/tr6_case1__constant_population__h0p025.npz",
+      "sha256": "6a668328d5ebcd2518a782cde7cdf2bee8b4284f00becde48241b52b7be419a2",
+      "bytes": 60300
+    },
+    {
+      "path": "simulations/tr6_case1__constant_population__h0p05.npz",
+      "sha256": "438a299cefb92fc050f319e29837f0a033f5724be711c0e5d36bcadbf851013e",
+      "bytes": 31035
+    },
+    {
+      "path": "simulations/tr6_case1__constant_population__h0p1.npz",
+      "sha256": "cafef43d3ce69ad22fad840d7e0e53ef203a51acbb30b520c63751fdffef9e69",
+      "bytes": 16280
+    },
+    {
+      "path": "simulations/tr6_case1__constant_population_differentiated__h0p025.npz",
+      "sha256": "2c061c7209b80d445b74490bee4729827c77fec9030ed109beb35674ec364c5f",
+      "bytes": 60274
+    },
+    {
+      "path": "simulations/tr6_case1__constant_population_differentiated__h0p05.npz",
+      "sha256": "5b8830bd2c3eb6fb74644977d977f587da505ca2ce9cb95b519feb938f7a42c9",
+      "bytes": 31025
+    },
+    {
+      "path": "simulations/tr6_case1__constant_population_differentiated__h0p1.npz",
+      "sha256": "750c62d46c03711f188a31e149455f46b918dd07af8d91386140e0b7ef3e5643",
+      "bytes": 16217
+    },
+    {
+      "path": "simulations/tr6_case1__original__h0p025.npz",
+      "sha256": "beeb9c076d318fadd30040a419637e0b0d18079607a3f18e454bf1c949a89a6d",
+      "bytes": 85775
+    },
+    {
+      "path": "simulations/tr6_case1__original__h0p05.npz",
+      "sha256": "66182520f0f42cded990174d00975a980811c7aa9ff39f36928eca4ab8f1b8f0",
+      "bytes": 44265
+    },
+    {
+      "path": "simulations/tr6_case1__original__h0p1.npz",
+      "sha256": "a0524839916318840a18063838b161d5be457ca0d208194fd482a37ccfeb6123",
+      "bytes": 22897
+    },
+    {
+      "path": "simulations/tr6_case1_diagnostic__constant_population__h0p05.npz",
+      "sha256": "cd763fcc24ddcdf240bb0911bc4db6930a71d3422d649dc5af7ac8bd68b764c0",
+      "bytes": 31288
+    },
+    {
+      "path": "simulations/tr6_case1_diagnostic__constant_population_differentiated__h0p05.npz",
+      "sha256": "10bb8ebd6497a19bd4c1badfd1f278d76044b4914bd66fcdb486e92bd0701511",
+      "bytes": 31310
+    },
+    {
+      "path": "simulations/tr8_case0__constant_population__h0p025.ref.json",
+      "sha256": "8f3aca7c1573b118e53ce71cbe37d355607634037ad692e305b8bd44893efe86",
+      "bytes": 802
+    },
+    {
+      "path": "simulations/tr8_case0__constant_population__h0p05.ref.json",
+      "sha256": "a778eaafef1a726d5c62b6989e69d7c33b078e8c659a15cb6820f8d3bcac3308",
+      "bytes": 798
+    },
+    {
+      "path": "simulations/tr8_case0__constant_population__h0p1.ref.json",
+      "sha256": "26f65e25732d87cfb19a2720c35519868387203e40f36ccdb134ffad9772d160",
+      "bytes": 794
+    },
+    {
+      "path": "simulations/tr8_case0__constant_population_differentiated__h0p025.ref.json",
+      "sha256": "10bf7ed3256a77fc21320abbc022a080ca14ce2d1cf00707ca5e8396318e8a21",
+      "bytes": 862
+    },
+    {
+      "path": "simulations/tr8_case0__constant_population_differentiated__h0p05.ref.json",
+      "sha256": "7099e92117dfcc010e67410f88c416c0b5655b6787b866c48b2f485c051631e5",
+      "bytes": 858
+    },
+    {
+      "path": "simulations/tr8_case0__constant_population_differentiated__h0p1.ref.json",
+      "sha256": "0a7980a99738e3dfb6fdfa2456bd0a651b8948007f4e7357fe9e48a799d05059",
+      "bytes": 854
+    },
+    {
+      "path": "simulations/tr8_case0__original__h0p025.ref.json",
+      "sha256": "6ed3c29fd3fde3787412ddda4304dd747bbb886ae8309001059e048ffda68b90",
+      "bytes": 758
+    },
+    {
+      "path": "simulations/tr8_case0__original__h0p05.ref.json",
+      "sha256": "cdaae137304465de65e998fdf057055f0b78f3ebed382c532a2915c390fb3d66",
+      "bytes": 754
+    },
+    {
+      "path": "simulations/tr8_case0__original__h0p1.ref.json",
+      "sha256": "f219a88383b1c42fdc0a3f6f6b95f75e5841cd6963d3a3af1855821800695daa",
+      "bytes": 750
+    },
+    {
+      "path": "simulations/tr8_case1__constant_population__h0p025.npz",
+      "sha256": "9965e439142b9b7141ca4b9205b07067bc8c53f6393571a38a58f3e55aefcac6",
+      "bytes": 60798
+    },
+    {
+      "path": "simulations/tr8_case1__constant_population__h0p05.npz",
+      "sha256": "b6786c5494ced618c23f013eecdf64958597802600d4d4f233086cd0ac97ae8a",
+      "bytes": 31275
+    },
+    {
+      "path": "simulations/tr8_case1__constant_population__h0p1.npz",
+      "sha256": "3fcc244783c2566a982af41bc6c377bcf875cbe20219f3665496fe82a1c81d7d",
+      "bytes": 16396
+    },
+    {
+      "path": "simulations/tr8_case1__constant_population_differentiated__h0p025.npz",
+      "sha256": "2514408ed918f21499d80f83a041d4a1265d8b4c9fc64cc19fda5580c2eb0fd3",
+      "bytes": 60783
+    },
+    {
+      "path": "simulations/tr8_case1__constant_population_differentiated__h0p05.npz",
+      "sha256": "d1b788cfe73d55a2f2c9306413292bb21eef7a9df1b7c39789b50d0eb31b9edd",
+      "bytes": 31266
+    },
+    {
+      "path": "simulations/tr8_case1__constant_population_differentiated__h0p1.npz",
+      "sha256": "1f94b7a9019c5933866b6e66cfb1d01732a3828b74930cc21ff2fd48e60e8b72",
+      "bytes": 16330
+    },
+    {
+      "path": "simulations/tr8_case1__original__h0p025.npz",
+      "sha256": "5e9ce82f40c82aa337a3ee4f08369957a0c30f9a214814a06abd1ea9e03cb5e0",
+      "bytes": 86415
+    },
+    {
+      "path": "simulations/tr8_case1__original__h0p05.npz",
+      "sha256": "f8c9ce69a8ef2f10d261218589ebf6a8d7909b3b43c1fc8bb59a7e29f771f684",
+      "bytes": 44561
+    },
+    {
+      "path": "simulations/tr8_case1__original__h0p1.npz",
+      "sha256": "2302f0083865009d81abfd07ff17c6af98fc2fcf4e12daeaf046aff048fb819f",
+      "bytes": 23038
+    },
+    {
+      "path": "simulations/tr8_case4__constant_population__h0p025.ref.json",
+      "sha256": "dcc4839b68275e7abae622f3e62ee18837de5783b62a54e2a62720acff46ac92",
+      "bytes": 802
+    },
+    {
+      "path": "simulations/tr8_case4__constant_population__h0p05.ref.json",
+      "sha256": "ef0276d6eca76fdd786e045a253ee2988d1c0f7b1960765b6bbb12812577144b",
+      "bytes": 798
+    },
+    {
+      "path": "simulations/tr8_case4__constant_population__h0p1.ref.json",
+      "sha256": "7e51faf144594de63f1769a85f0770be7dfa73d6827854f546e1b12782c3bd2d",
+      "bytes": 794
+    },
+    {
+      "path": "simulations/tr8_case4__constant_population_differentiated__h0p025.ref.json",
+      "sha256": "b7176bef83ee7535cb163f5cbbf6330107930bc2996b0800a60a415ce557da65",
+      "bytes": 862
+    },
+    {
+      "path": "simulations/tr8_case4__constant_population_differentiated__h0p05.ref.json",
+      "sha256": "9451fa40397f2063e2a9c9e1e2109813f5a435bd749234d90cec92e7da7d287f",
+      "bytes": 858
+    },
+    {
+      "path": "simulations/tr8_case4__constant_population_differentiated__h0p1.ref.json",
+      "sha256": "2968e257699b741ebe6937f4886226267034d507db34dcc7205086a027f713f4",
+      "bytes": 854
+    },
+    {
+      "path": "simulations/tr8_case4__original__h0p025.ref.json",
+      "sha256": "be58ad32bd9734eb5483c5519518cb57e3bdbbbf49ecd65cbc0f39707d354e86",
+      "bytes": 758
+    },
+    {
+      "path": "simulations/tr8_case4__original__h0p05.ref.json",
+      "sha256": "2c75cf891bdd5f8a69286524c05f4c0953955009a9f8912c761caa2039ab5f36",
+      "bytes": 754
+    },
+    {
+      "path": "simulations/tr8_case4__original__h0p1.ref.json",
+      "sha256": "a54c078a2ba9712280de290ce7832a69a469f5d7fbb142e046fb666cba6c3d2d",
+      "bytes": 750
+    },
+    {
+      "path": "simulations/tr8_case4_diagnostic__constant_population__h0p05.npz",
+      "sha256": "4a26eae5686bcdad744dad215f8f992607587c15bed01976a30a4ecd092ca64e",
+      "bytes": 34195
+    },
+    {
+      "path": "simulations/tr8_case4_diagnostic__constant_population_differentiated__h0p05.npz",
+      "sha256": "b240285195b5ce67ee6620c187f69fe099606662819f75c7672a8dac27f7a735",
+      "bytes": 34210
+    },
+    {
+      "path": "source_snapshot.zip",
+      "sha256": "42aae2f60e12f147be2ad20fbef2af74364b064cae2967f33df9ed77b015b8c1",
+      "bytes": 88706
+    },
+    {
+      "path": "verification.json",
+      "sha256": "d547f1a28617f1022d8fd60c2cbe9c0f7dfbfd766858afb2b04894483d406ab8",
+      "bytes": 80132
+    }
+  ],
+  "new_files": [
+    "baseline.py",
+    "central_inputs.json",
+    "configurations/tr6_case0.json",
+    "configurations/tr6_case1.json",
+    "configurations/tr6_case1_diagnostic.json",
+    "configurations/tr8_case0.json",
+    "configurations/tr8_case1.json",
+    "configurations/tr8_case4.json",
+    "configurations/tr8_case4_diagnostic.json",
+    "informe.md",
+    "manifest.json",
+    "manifest.sha256",
+    "protected_inventory.json",
+    "simulations/tr6_case0__constant_population__h0p025.ref.json",
+    "simulations/tr6_case0__constant_population__h0p05.ref.json",
+    "simulations/tr6_case0__constant_population__h0p1.ref.json",
+    "simulations/tr6_case0__constant_population_differentiated__h0p025.ref.json",
+    "simulations/tr6_case0__constant_population_differentiated__h0p05.ref.json",
+    "simulations/tr6_case0__constant_population_differentiated__h0p1.ref.json",
+    "simulations/tr6_case0__original__h0p025.ref.json",
+    "simulations/tr6_case0__original__h0p05.ref.json",
+    "simulations/tr6_case0__original__h0p1.ref.json",
+    "simulations/tr6_case1__constant_population__h0p025.npz",
+    "simulations/tr6_case1__constant_population__h0p05.npz",
+    "simulations/tr6_case1__constant_population__h0p1.npz",
+    "simulations/tr6_case1__constant_population_differentiated__h0p025.npz",
+    "simulations/tr6_case1__constant_population_differentiated__h0p05.npz",
+    "simulations/tr6_case1__constant_population_differentiated__h0p1.npz",
+    "simulations/tr6_case1__original__h0p025.npz",
+    "simulations/tr6_case1__original__h0p05.npz",
+    "simulations/tr6_case1__original__h0p1.npz",
+    "simulations/tr6_case1_diagnostic__constant_population__h0p05.npz",
+    "simulations/tr6_case1_diagnostic__constant_population_differentiated__h0p05.npz",
+    "simulations/tr8_case0__constant_population__h0p025.ref.json",
+    "simulations/tr8_case0__constant_population__h0p05.ref.json",
+    "simulations/tr8_case0__constant_population__h0p1.ref.json",
+    "simulations/tr8_case0__constant_population_differentiated__h0p025.ref.json",
+    "simulations/tr8_case0__constant_population_differentiated__h0p05.ref.json",
+    "simulations/tr8_case0__constant_population_differentiated__h0p1.ref.json",
+    "simulations/tr8_case0__original__h0p025.ref.json",
+    "simulations/tr8_case0__original__h0p05.ref.json",
+    "simulations/tr8_case0__original__h0p1.ref.json",
+    "simulations/tr8_case1__constant_population__h0p025.npz",
+    "simulations/tr8_case1__constant_population__h0p05.npz",
+    "simulations/tr8_case1__constant_population__h0p1.npz",
+    "simulations/tr8_case1__constant_population_differentiated__h0p025.npz",
+    "simulations/tr8_case1__constant_population_differentiated__h0p05.npz",
+    "simulations/tr8_case1__constant_population_differentiated__h0p1.npz",
+    "simulations/tr8_case1__original__h0p025.npz",
+    "simulations/tr8_case1__original__h0p05.npz",
+    "simulations/tr8_case1__original__h0p1.npz",
+    "simulations/tr8_case4__constant_population__h0p025.ref.json",
+    "simulations/tr8_case4__constant_population__h0p05.ref.json",
+    "simulations/tr8_case4__constant_population__h0p1.ref.json",
+    "simulations/tr8_case4__constant_population_differentiated__h0p025.ref.json",
+    "simulations/tr8_case4__constant_population_differentiated__h0p05.ref.json",
+    "simulations/tr8_case4__constant_population_differentiated__h0p1.ref.json",
+    "simulations/tr8_case4__original__h0p025.ref.json",
+    "simulations/tr8_case4__original__h0p05.ref.json",
+    "simulations/tr8_case4__original__h0p1.ref.json",
+    "simulations/tr8_case4_diagnostic__constant_population__h0p05.npz",
+    "simulations/tr8_case4_diagnostic__constant_population_differentiated__h0p05.npz",
+    "source_snapshot.zip",
+    "verification.json"
+  ]
+}

@@ -1,0 +1,52 @@
+%% SBS - 09/04/2026
+% =========================
+% Inputs: 
+%   params    = estructura que contiene todos los parametros.
+% =========================
+% Uotputs
+%   R0
+% =========================
+% Ejemplo: R0 = f_P6_calcular_R0(p);
+% =========================
+%  function R0 = f_P6_calcular_R0(params);
+function R0 = F_Paso6_calcular_R0(params,x0)
+
+    % Desempaquetar parámetros
+    betaF = params.beta_f;
+    betaM = params.beta_m;
+    gamma = params.gamma_f;
+    eV    = params.eV;
+    dF    = params.dF;
+    dM    = params.dM;
+    kF    = params.kF;   % vector
+    kM    = params.kM;   % vector
+    bF    = params.bF;
+    bM    = params.bM;
+    prC   = params.prC;
+
+    N0F   = x0.N0F;
+    N0M   = x0.N0M;
+
+    fprintf('\n ===> Calculo de R0 para %d escenarios\n', length(kF));
+
+    % =========================
+    % DFE (vectorizado)
+    % =========================
+    Sf = (bF * N0F) ./ (kF + dF);
+    Vf = (kF ./ dF) .* Sf;
+
+    Sm = (bM * N0M) ./ (kM + dM);
+    Vm = (kM ./ dM) .* Sm;
+
+    Nf = Sf + Vf;
+    Nm = Sm + Vm;
+
+    % =========================
+    % R0 (elemento a elemento)
+    % =========================
+    R0 = sqrt( ...
+        ((betaF .* (Sf + (1 - eV).*Vf)) ./ (Nm .* dM)) .* ...
+        ((betaM .* (Sm + (1 - eV).*Vm)) ./ (Nf .* (prC + gamma + dF))) ...
+    );
+
+end

@@ -1,0 +1,42 @@
+{
+  "selected": "strict_vaccinated_seed",
+  "selected_converged": false,
+  "J": 3.3111150950327484,
+  "reference_J": 4.088670929142995,
+  "J_reduction_percent": 19.01732488589455,
+  "main_converged": 4,
+  "strict_converged": 0,
+  "near_1percent_candidates": [
+    "previous_central",
+    "vaccinated_seed",
+    "male_reservoir_seed",
+    "simplex_seed_20261105",
+    "strict_male_reservoir_seed",
+    "strict_simplex_seed_20261105",
+    "strict_vaccinated_seed"
+  ],
+  "near_5percent_candidates": [
+    "previous_central",
+    "previous_joint",
+    "small_reservoir",
+    "vaccinated_seed",
+    "cancer_stock_seed",
+    "male_reservoir_seed",
+    "fast_progression_seed",
+    "simplex_seed_20261105",
+    "strict_male_reservoir_seed",
+    "strict_simplex_seed_20261105",
+    "strict_vaccinated_seed"
+  ],
+  "correct_annual_directions": 19,
+  "reference_correct_annual_directions": 21,
+  "improved_indicator_SSE": [
+    "HPV_f",
+    "LSIL",
+    "HSIL"
+  ],
+  "worsened_indicator_SSE": [
+    "CC"
+  ],
+  "interpretation": "Finite multi-start ensemble is descriptive. No epidemiological validation or confidence interval is implied."
+}

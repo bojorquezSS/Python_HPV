@@ -1,0 +1,104 @@
+{
+  "label": "independent_3",
+  "order": 5,
+  "theta_initial": [
+    0.14033582372297868,
+    0.15087419900306825,
+    1.9883834644305203,
+    0.2468925480760373,
+    0.1075737972361601,
+    0.20934931505852683
+  ],
+  "theta": [
+    0.007766236483629856,
+    36.01898395211394,
+    2.222193341004647,
+    0.12607760416745492,
+    0.046784017374584985,
+    0.2348038549301856
+  ],
+  "J_bal": 1.5559972601235075,
+  "success": true,
+  "message": "`ftol` termination condition is satisfied.",
+  "status": 2,
+  "blocks": [
+    {
+      "label": "rates",
+      "theta_initial": [
+        0.14033582372297868,
+        0.15087419900306825,
+        1.9883834644305203,
+        0.2468925480760373,
+        0.1075737972361601,
+        0.20934931505852683
+      ],
+      "theta": [
+        0.0071244672502333685,
+        40.306536001237035,
+        2.2197144323112483,
+        0.12497359276143692,
+        0.04683120955722986,
+        0.2344690608682679
+      ],
+      "J_bal": 1.5562396059780483,
+      "success": false,
+      "status": 0,
+      "message": "The maximum number of function evaluations is exceeded.",
+      "nfev": 15,
+      "njev": 11,
+      "optimality": 0.1677019954108727,
+      "active_mask": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "actual_simulations": 81,
+      "elapsed_seconds": 2.2398805000120774,
+      "budget_exhausted": true,
+      "numerical_failure": false
+    },
+    {
+      "label": "joint_six_rates",
+      "theta_initial": [
+        0.0071244672502333685,
+        40.306536001237035,
+        2.2197144323112483,
+        0.12497359276143692,
+        0.04683120955722986,
+        0.2344690608682679
+      ],
+      "theta": [
+        0.007766236483629856,
+        36.01898395211394,
+        2.222193341004647,
+        0.12607760416745492,
+        0.046784017374584985,
+        0.2348038549301856
+      ],
+      "J_bal": 1.5559972601235075,
+      "success": true,
+      "status": 2,
+      "message": "`ftol` termination condition is satisfied.",
+      "nfev": 10,
+      "njev": 5,
+      "optimality": 0.0002814038012146636,
+      "active_mask": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "actual_simulations": 34,
+      "elapsed_seconds": 0.9580251999432221,
+      "budget_exhausted": false,
+      "numerical_failure": false
+    }
+  ],
+  "actual_simulations": 115,
+  "elapsed_seconds": 3.198043000069447
+}

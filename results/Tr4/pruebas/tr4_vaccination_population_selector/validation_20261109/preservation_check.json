@@ -1,0 +1,12 @@
+{
+  "changed_authorized_files": [
+    "src\\hpv\\models\\tr4\\__init__.py",
+    "src\\hpv\\models\\tr4\\parameters.py",
+    "tests\\test_tr4.py",
+    "tests\\test_tr4_simulation.py",
+    "examples\\tr4_deterministic.py"
+  ],
+  "unchanged_previous_files": 1657,
+  "archived_configurations_and_results_unchanged": true,
+  "equations_initial_conditions_shared_vaccination_Tr6_Tr8_MATLAB_unchanged": true
+}

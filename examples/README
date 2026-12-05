@@ -1,0 +1,136 @@
+# Ejecución de modelos — Python_HPV
+
+## 1. Objetivo
+
+Esta carpeta contiene los programas para ejecutar y visualizar los modelos matemáticos de HPV y CC.
+
+Los ejecutores utilizan las formulaciones implementadas en `src/hpv/` y almacenan sus resultados en `results/`.
+
+## 2. Preparación de la terminal
+
+Abrir la terminal PowerShell de VS Code y ejecutar:
+
+```powershell
+Set-Location -LiteralPath 'G:\Mi unidad\4 - Simulación\Python_HPV'
+$env:PYTHONPATH = "$PWD\src"
+$pythonHPV = '.\.venv\Scripts\python.exe'
+```
+
+Esta preparación se realiza una vez por sesión de terminal.
+
+## 3. Simulación de modelos
+
+### Tr0
+
+```powershell
+& $pythonHPV -B .\examples\tr0_visualization.py --output-dir results/Tr0/visualizacion_vscode
+```
+
+Ejecuta los siete escenarios de vacunación y genera visualizaciones deterministas y estocásticas. Utiliza Euler–Maruyama, con duración de 25 años y paso de 0.1 años.
+
+### Tr4
+
+```powershell
+& $pythonHPV -B .\examples\tr4_deterministic.py --demography-mode original --vaccination-population quinquenio_15_19 --output results/Tr4/simulaciones/vscode_base
+```
+
+Ejecuta el modelo base Tr4 durante 2016–2040.
+
+### Tr6
+
+```powershell
+& $pythonHPV -B .\examples\tr6_deterministic.py --omega-group A16 --omega-alpha 0.01 --omega-variant central --omega-source group --output results/Tr6/simulaciones/vscode_base
+```
+
+Ejecuta Tr6 con pérdida de protección femenina.
+
+Para consultar los valores disponibles de omega:
+
+```powershell
+& $pythonHPV -B .\examples\tr6_deterministic.py --list-omega
+```
+
+### Tr8
+
+```powershell
+& $pythonHPV -B .\examples\tr8_deterministic.py --case 0 --omega-group A16 --omega-alpha 0.01 --omega-variant central --omega-source group --output results/Tr8/simulaciones/vscode_base
+```
+
+Ejecuta Tr8, que incorpora vacunación masculina y pérdida de protección en ambos sexos.
+
+Para consultar los valores disponibles de omega:
+
+```powershell
+& $pythonHPV -B .\examples\tr8_deterministic.py --list-omega
+```
+
+### Tr4 con candidatos seleccionados F1 y G
+
+**F1**
+
+```powershell
+& $pythonHPV -B -m hpv.models.tr4.selected_simulation --calibration F1
+```
+
+**G**
+
+```powershell
+& $pythonHPV -B -m hpv.models.tr4.selected_simulation --calibration G
+```
+
+Estos comandos ejecutan los candidatos seleccionados sin realizar una nueva calibración.
+
+Para reproducir y comparar una solución con sus resultados archivados, añadir `--operation reproduce`.
+
+## 4. Opciones de simulación
+
+### Modos demográficos
+
+En Tr4, Tr6 y Tr8 se encuentran disponibles:
+
+| Opción | Descripción |
+|---|---|
+| `original` | Población variable |
+| `constant_population` | Población constante simplificada |
+| `constant_population_differentiated` | Población constante con egreso diferenciado de CC |
+
+Se seleccionan mediante `--demography-mode`. El valor predeterminado es `original`.
+
+### Escenarios de vacunación de Tr8
+
+| Caso | Cobertura femenina | Cobertura masculina |
+|---|---:|---:|
+| 0 | 0 % | 0 % |
+| 1 | 48 % | 0 % |
+| 2 | 70 % | 0 % |
+| 3 | 90 % | 0 % |
+| 4 | 48 % | 20 % |
+| 5 | 70 % | 40 % |
+| 6 | 90 % | 90 % |
+
+Los casos corresponden a escenarios aplicados desde 2024; se conserva la vacunación histórica de 2016–2023.
+
+La selección se realiza modificando `--case` en el comando de Tr8.
+
+### Métodos numéricos
+
+- **Tr0:** Euler–Maruyama.
+- **Tr4, Tr6 y Tr8:** LSODA; las ejecuciones generales calculan las mallas de 0.1, 0.05 y 0.025 años.
+- **F1/G:** LSODA con tolerancias estrictas `rtol=1e-11`, `atol=1e-14` y `max_step=0.2`.
+
+Los ejecutores generales Tr4/Tr6/Tr8 no permiten cambiar el integrador mediante un argumento de terminal.
+
+## 5. Resultados
+
+Las simulaciones guardan sus resultados en `results/`, organizados por modelo.
+
+Los destinos de salida indicados deben estar vacíos o no existir previamente. Para conservar simulaciones anteriores, utilizar una carpeta nueva en cada ejecución.
+
+## 6. Organización
+
+- `src/hpv/`: ecuaciones, parámetros y métodos científicos.
+- `examples/`: ejecución y visualización de modelos.
+- `tests/`: pruebas automatizadas.
+- `results/`: simulaciones, datos calculados y figuras.
+- `docs/`: documentación científica y metodológica.
+- `Archivo_docs/`: documentación histórica.

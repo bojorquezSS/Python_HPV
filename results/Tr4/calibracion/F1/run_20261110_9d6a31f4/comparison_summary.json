@@ -1,0 +1,234 @@
+{
+  "objectives": {
+    "reference_E1": {
+      "J_bal": 0.09488761374340161,
+      "J_raw": 0.09002858048561424,
+      "J_uniform": 0.18939533287489851
+    },
+    "F1": {
+      "J_bal": 0.042540690720440824,
+      "J_raw": 0.04038682720584361,
+      "J_uniform": 0.06529060383878858
+    },
+    "reference_E2": {
+      "J_bal": 0.46667902466074135,
+      "J_raw": 0.441469427838628,
+      "J_uniform": 0.5166038420885353
+    },
+    "F2": {
+      "J_bal": 0.15308835184301736,
+      "J_raw": 0.14518611178876387,
+      "J_uniform": 0.17069380213098478
+    }
+  },
+  "direction_agreement": {
+    "reference_E1": [
+      20,
+      27
+    ],
+    "F1": [
+      22,
+      27
+    ],
+    "reference_E2": [
+      14,
+      27
+    ],
+    "F2": [
+      19,
+      27
+    ]
+  },
+  "scientific_rows": [
+    [
+      "reference_E1",
+      1.8784548892489387e-26,
+      0.47318257049652507,
+      0.38558229750213374,
+      0.9059642950012644,
+      0.8520039586996766,
+      0.003847890274463723,
+      100.20615714045329,
+      0.00042148989058262337,
+      0.006063831807119302,
+      0.5390970214449354,
+      1.3149030665079477
+    ],
+    [
+      "F1",
+      7.45737202745302e-24,
+      0.4015905527088696,
+      0.29401184124170887,
+      0.9047150411743471,
+      0.8511727869474214,
+      0.003914531617457028,
+      75.10779576553935,
+      0.00045850153195761874,
+      0.006124705842531313,
+      0.41522807161860464,
+      0.9726350023034648
+    ],
+    [
+      "reference_E2",
+      0.021000000000000005,
+      0.3149458585851855,
+      0.16274795119739904,
+      0.7556303067580196,
+      0.72937940238371,
+      0.06925317379951218,
+      2.3500432148937187,
+      0.0005758554196060243,
+      0.005979122978713619,
+      0.2112969555493158,
+      0.7305858393648857
+    ],
+    [
+      "F2",
+      0.021000000000006378,
+      0.3092596604685387,
+      0.1491443440790923,
+      0.8130017814008355,
+      0.7790357464663373,
+      0.03232142901299117,
+      4.614410582500722,
+      0.0005075364064888908,
+      0.005675134642687862,
+      0.17174739929655722,
+      0.7399724951838353
+    ]
+  ],
+  "search_budgets": {
+    "F1": {
+      "actual_simulations": 2424,
+      "elapsed_seconds": 142.19891869998537,
+      "failed_simulations": 0,
+      "cache_hits": 247,
+      "completed_rhs_calls": 1597237,
+      "completed_annual_intervals": 19392,
+      "declared": {
+        "starts": 6,
+        "block_nfev": [
+          10,
+          15,
+          80
+        ],
+        "simulations_per_start": 1500,
+        "max_simulations": 9000,
+        "max_seconds": 1800.0,
+        "diagnostic_max_simulations": 180,
+        "diagnostic_max_seconds": 90.0
+      }
+    },
+    "F2": {
+      "actual_simulations": 3809,
+      "elapsed_seconds": 227.64994909998495,
+      "failed_simulations": 0,
+      "cache_hits": 305,
+      "completed_rhs_calls": 2444966,
+      "completed_annual_intervals": 30472,
+      "declared": {
+        "starts": 6,
+        "block_nfev": [
+          10,
+          15,
+          80
+        ],
+        "simulations_per_start": 1500,
+        "max_simulations": 9000,
+        "max_seconds": 1800.0,
+        "diagnostic_max_simulations": 180,
+        "diagnostic_max_seconds": 90.0
+      }
+    }
+  },
+  "diagnostic_budgets": {
+    "F1": {
+      "actual_simulations": 27,
+      "elapsed_seconds": 7.619622000027448,
+      "preflight": {
+        "tests_passed": true,
+        "tests": 11,
+        "actual_simulations": 6,
+        "elapsed_seconds": 4.570902299950831,
+        "E_reproduction": {
+          "reference_E1": {
+            "max_difference_cases": 0.0,
+            "archived_J_bal": 0.09488761374340161,
+            "reproduced_J_bal": 0.09488761374340161,
+            "absolute_J_difference": 0.0,
+            "passed": true
+          },
+          "reference_E2": {
+            "max_difference_cases": 0.0,
+            "archived_J_bal": 0.46667902466074135,
+            "reproduced_J_bal": 0.46667902466074135,
+            "absolute_J_difference": 0.0,
+            "passed": true
+          }
+        },
+        "analytic_mock_calls": 30,
+        "scope": "Six real fixed trajectories including both E archives; analytic mock Jacobians add no ODE integrations; charged to F1"
+      },
+      "post_search_simulations": 21,
+      "max_simulations": 180,
+      "max_seconds": 90.0,
+      "scope": "Focused fixed trajectories, strict candidates and one local 14-parameter Jacobian; counters persisted in finally"
+    },
+    "F2": {
+      "actual_simulations": 21,
+      "elapsed_seconds": 3.146692999987863,
+      "preflight": {
+        "actual_simulations": 0,
+        "elapsed_seconds": 0.0,
+        "tests_passed": true,
+        "scope": "Shared preflight charged to F1; not repeated"
+      },
+      "post_search_simulations": 21,
+      "max_simulations": 180,
+      "max_seconds": 90.0,
+      "scope": "Focused fixed trajectories, strict candidates and one local 14-parameter Jacobian; counters persisted in finally"
+    }
+  },
+  "F2_authorized_conditional_scenario": true,
+  "R521_operational_equivalence_verified": false,
+  "free_parameters": 14,
+  "F1_If0": 7.45737202745302e-24,
+  "F2_If0": 0.021000000000006378,
+  "F2_interval": [
+    0.021,
+    0.028
+  ],
+  "E_embedding_preflight": {
+    "reference_E1": {
+      "max_difference_cases": 0.0,
+      "archived_J_bal": 0.09488761374340161,
+      "reproduced_J_bal": 0.09488761374340161,
+      "absolute_J_difference": 0.0,
+      "passed": true
+    },
+    "reference_E2": {
+      "max_difference_cases": 0.0,
+      "archived_J_bal": 0.46667902466074135,
+      "reproduced_J_bal": 0.46667902466074135,
+      "absolute_J_difference": 0.0,
+      "passed": true
+    }
+  },
+  "paired_J_difference": {
+    "F1": -0.05234692302296079,
+    "F2": -0.313590672817724
+  },
+  "simultaneous_indicator_improvement": {
+    "F1": true,
+    "F2": false
+  },
+  "endpoint_error_cases": 0.0,
+  "direction_resolution_cases": 9.740168752614409e-05,
+  "no_independent_validation": true,
+  "references_refitted": false,
+  "preservation": {
+    "all_unchanged": true,
+    "historical_files": 2812,
+    "references_refitted": false
+  }
+}

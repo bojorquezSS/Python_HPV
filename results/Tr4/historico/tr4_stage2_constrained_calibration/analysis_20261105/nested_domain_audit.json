@@ -1,0 +1,15 @@
+{
+  "material_J_tolerance": 0.0001,
+  "findings": [
+    {
+      "target_domain": "C_lower_0p001_cap_100",
+      "reported_J": 10.501750157740293,
+      "known_feasible_candidate": "C_lower_0p021_cap_100",
+      "known_feasible_J": 10.190560813420335,
+      "candidate_converged": false,
+      "candidate_If0": 0.9696203997488062,
+      "improvement_without_new_fitting": 0.31118934431995804
+    }
+  ],
+  "interpretation": "Known feasible upper bounds, not reoptimized minima. Local or budget-limited branches can violate the ordering expected for global optima over nested domains."
+}

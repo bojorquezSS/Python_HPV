@@ -1,0 +1,10 @@
+{
+  "src/hpv/models/tr4/four_progression_blocks_experiment_F.py": "48001f7edc610f5e7b5547e80323c567ac13ad6a8a1cef92be48e9e5f86dbf9b",
+  "docs/tr4_four_progression_blocks_experiment_F_protocol.md": "df06dbced0220fece45abd6285b7857e4241b1fd8b731d57d91430db0a990e80",
+  "src/hpv/models/tr4/four_progression_blocks_experiment_F_report.py": "80e789cf9b004a7df4a65dc0c9411434ec4b646b2a5a4440f99604a8b86b4bd8",
+  "tests/test_tr4_four_progression_blocks_experiment_F.py": "8b62b6f8fc5a1feaee732367b460a1f2798da31cb5c4e91fb592824fc705f560",
+  "src/hpv/models/tr4/four_transmission_blocks_experiment_E.py": "e93b5b53c65454818231728399bde7a71881aeb3c9bf7e0d6c70c04d6ccfa5d8",
+  "src/hpv/models/tr4/time_varying_progression_calibration.py": "b2c5f52579d808580bafc0824c014f20fbf2d3d7a47868b4113b34c35cb31814",
+  "src/hpv/models/tr4/equations.py": "e6eeb48ab0482372a7bff2b1c6173980c9dba51ae7f9e08e23b343d4577ca0bc",
+  "src/hpv/parameters/initial_conditions.py": "bb3e4b87d1ce5533dc2a45963ba6ba32d4358fd12e46eea9cebf518b16ad20da"
+}

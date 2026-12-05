@@ -1,0 +1,47 @@
+{
+  "strength": 0.01,
+  "start_label": "previous_lambda_0.001",
+  "initial_theta": [
+    0.3958648532185749,
+    0.050011598428085925,
+    7.050225987167894e-05,
+    0.0005842745276842918,
+    0.0008465564095999586,
+    0.0005365855149600372
+  ],
+  "theta": [
+    0.3562299148951606,
+    0.0500115499204402,
+    7.460604636419067e-05,
+    0.0005842843314442149,
+    0.0008465564991301282,
+    0.0006394388998846814
+  ],
+  "prediction": [
+    0.0018882857335311828,
+    0.00017765841752116345
+  ],
+  "residual": [
+    -0.1099163603290098,
+    0.07910495230256938
+  ],
+  "data_objective": 0.018339199746768495,
+  "regularization_objective": 0.6012312306978291,
+  "total_objective": 0.6195704304445976,
+  "success": true,
+  "message": "`ftol` termination condition is satisfied.",
+  "nfev": 19,
+  "simulations_evaluations": 98,
+  "optimality": 1.3473459935554877e-06,
+  "initial_prediction": [
+    4.6589108862467645e-07,
+    0.005596975866506001
+  ],
+  "initial_relative_residual": [
+    -0.9997803923270246,
+    32.99627475993426
+  ],
+  "initial_data_objective": 1089.7537088659562,
+  "initial_regularization_objective": 0.0,
+  "initial_total_objective": 1089.7537088659562
+}

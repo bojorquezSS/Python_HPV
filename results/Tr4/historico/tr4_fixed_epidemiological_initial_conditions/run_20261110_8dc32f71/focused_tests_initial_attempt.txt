@@ -1,0 +1,27 @@
+setUpClass (__main__.FixedCITests) ... ERROR
+
+======================================================================
+ERROR: setUpClass (__main__.FixedCITests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "G:\Mi unidad\4 - Simulación\Python_HPV\tests\test_tr4_fixed_epidemiological_initial_conditions.py", line 28, in setUpClass
+    cls.inputs=f.prepare_inputs()
+               ~~~~~~~~~~~~~~~~^^
+  File "G:\Mi unidad\4 - Simulación\Python_HPV\src\hpv\models\tr4\fixed_epidemiological_initial_conditions_calibration.py", line 56, in prepare_inputs
+    base=zero.prepare_inputs()
+  File "G:\Mi unidad\4 - Simulación\Python_HPV\src\hpv\models\tr4\zero_initial_vaccination_calibration.py", line 43, in prepare_inputs
+    original = w.prepare_inputs()
+  File "G:\Mi unidad\4 - Simulación\Python_HPV\src\hpv\models\tr4\temporal_weighted_calibration.py", line 46, in prepare_inputs
+    old = m0.prepare_inputs(raw)
+  File "G:\Mi unidad\4 - Simulación\Python_HPV\src\hpv\models\tr4\joint_temporal_calibration.py", line 100, in prepare_inputs
+    dataset = original_dataset() if raw is None else raw
+              ~~~~~~~~~~~~~~~~^^
+  File "G:\Mi unidad\4 - Simulación\Python_HPV\src\hpv\data\inputs.py", line 93, in original_dataset
+    initial_defaults.pop("demographic_inputs")
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'demographic_inputs'
+
+----------------------------------------------------------------------
+Ran 0 tests in 0.099s
+
+FAILED (errors=1)

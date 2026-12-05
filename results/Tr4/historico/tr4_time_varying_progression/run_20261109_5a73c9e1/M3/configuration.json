@@ -1,0 +1,170 @@
+{
+  "model": "M3",
+  "arm": "B_temporal",
+  "design": "descriptive fit 2016-2023; no held-out years",
+  "names": [
+    "If0",
+    "L0",
+    "H0",
+    "beta_f1",
+    "beta_m1",
+    "a2",
+    "PL",
+    "PH",
+    "PrC",
+    "b2"
+  ],
+  "conditioning": {
+    "vf0": 0.027775595742206824,
+    "cf0": 0.00031800000000000003,
+    "im0": 0.05,
+    "gamma_f": 0.72,
+    "gamma_m": 1.36,
+    "r_I": 0.32,
+    "r_L": 0.22,
+    "eV": 0.93
+  },
+  "budget": {
+    "starts": 6,
+    "max_simulations": 6600,
+    "max_seconds": 1320.0,
+    "simulations_per_start": 1100,
+    "block_nfev": [
+      10,
+      15,
+      80
+    ],
+    "diagnostic_max_simulations": 120,
+    "strict_seconds": 60.0
+  },
+  "objective": "J_bal; sum_j sum_y(w_y*((pred-obs)/s_j)^2)/sum_y(w_y)",
+  "J_raw_role": "descriptive only; never selection",
+  "scientific_weights": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.3,
+    0.3,
+    1.5,
+    1.5
+  ],
+  "selection_rule": "Numerically admissible and strictly verified candidates; joint solver convergence preferred, then lowest J_bal in that category; otherwise lowest J_bal provisional. Seed order breaks ties. J_raw is descriptive only. No clinical acceptance is implied.",
+  "seeds": [
+    {
+      "label": "M0_embedded",
+      "theta": [
+        5.130246883979845e-20,
+        0.004659615226553327,
+        2.7005722191754424e-05,
+        0.011103728135099022,
+        102.50521287858247,
+        1.0,
+        1.1997656579614298,
+        0.04441391833203755,
+        0.8025795826861821,
+        1.0
+      ]
+    },
+    {
+      "label": "historical_M1_provisional",
+      "theta": [
+        2.884805057694914e-39,
+        0.005319550060161608,
+        1.27098752165761e-09,
+        0.010490981892963783,
+        95.88762847132737,
+        1.1141038319093917,
+        1.0841163034681214,
+        0.041404374572482916,
+        0.8284245402620798,
+        1.0
+      ]
+    },
+    {
+      "label": "bibliographic_CI_numeric_rates",
+      "theta": [
+        0.024,
+        0.0062832,
+        0.0007176,
+        0.1,
+        1.0,
+        1.0,
+        0.1,
+        0.1,
+        0.05,
+        1.0
+      ]
+    },
+    {
+      "label": "independent_1",
+      "theta": [
+        0.013077872541998275,
+        0.0009232614502086243,
+        0.0004035698708328865,
+        0.18883486579455078,
+        5.668443229540628,
+        1.2265941982562525,
+        0.3153171294522032,
+        0.06199903866934461,
+        0.1241804952376538,
+        1.0
+      ]
+    },
+    {
+      "label": "independent_2",
+      "theta": [
+        0.00376797243984138,
+        0.001130270237890496,
+        7.858646777581869e-05,
+        0.07752877689054974,
+        0.6551860691977416,
+        1.2447364055144174,
+        0.0605180734907816,
+        0.37699275264957854,
+        0.010714707366400454,
+        1.0
+      ]
+    },
+    {
+      "label": "independent_3",
+      "theta": [
+        0.021826659858130378,
+        0.005707907393704451,
+        0.00010279068307102322,
+        0.14033582372297868,
+        0.15087419900306825,
+        1.9883834644305203,
+        0.2468925480760373,
+        0.1075737972361601,
+        0.20934931505852683,
+        1.0
+      ]
+    }
+  ],
+  "method": "least_squares/trf, linear loss; LSODA",
+  "rtol": 1e-09,
+  "atol": 1e-12,
+  "coordinate_scales": [
+    0.01,
+    0.005,
+    0.001,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "rate_encoding_scales": [
+    0.1,
+    1.0,
+    1.0,
+    0.1,
+    0.1,
+    0.05,
+    1.0
+  ],
+  "created_utc": "2026-11-10T00:46:25.042432+00:00"
+}

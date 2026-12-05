@@ -1,0 +1,193 @@
+[
+  {
+    "label": "tight_refinement",
+    "theta_initial": [
+      0.001,
+      0.0007207782883551078,
+      0.00011749648085100986,
+      0.04920425580644209,
+      96.00837523538212,
+      0.6312841934337379
+    ],
+    "theta": [
+      0.001,
+      0.0007207753219351696,
+      0.00011749752025636051,
+      0.0492021582464048,
+      96.0131419643971,
+      0.6312928048325448
+    ],
+    "J": 4.374601083934069,
+    "success": true,
+    "status": 2,
+    "message": "`ftol` termination condition is satisfied.",
+    "nfev": 2,
+    "njev": 2,
+    "active_free_coordinate_mask": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "optimality": 0.0016642427648782055,
+    "budget_exhausted": false,
+    "actual_simulations": 12,
+    "elapsed_seconds": 0.7576653999858536,
+    "final_is_budget_checkpoint": false,
+    "scenario": "A_fixed_03",
+    "delta_J_from_main": -1.3532126530435562e-09,
+    "relative_parameter_change": [
+      0.0,
+      -4.115578932069574e-06,
+      8.846267931769935e-06,
+      -4.262964662118252e-05,
+      4.964909575115867e-05,
+      1.3641080984593857e-05
+    ]
+  },
+  {
+    "label": "tight_refinement",
+    "theta_initial": [
+      0.021000000000000005,
+      0.0007257607799669942,
+      3.5434266615747444e-05,
+      0.0076465903353466385,
+      999.9999999999156,
+      0.06518875104761211
+    ],
+    "theta": [
+      0.021000000000000053,
+      0.0007257602294026865,
+      3.5434510668079404e-05,
+      0.007646590487079595,
+      999.9999999999991,
+      0.06518875365139114
+    ],
+    "J": 8.403347950021917,
+    "success": true,
+    "status": 4,
+    "message": "Both `ftol` and `xtol` termination conditions are satisfied.",
+    "nfev": 2,
+    "njev": 2,
+    "active_free_coordinate_mask": [
+      -1,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "optimality": 0.00010022959145034858,
+    "budget_exhausted": false,
+    "actual_simulations": 14,
+    "elapsed_seconds": 1.0209826999926008,
+    "final_is_budget_checkpoint": false,
+    "scenario": "A_lower_02",
+    "delta_J_from_main": -3.5988279023513314e-10,
+    "relative_parameter_change": [
+      2.3129646346357423e-15,
+      -7.586030037485501e-07,
+      6.88746671706476e-06,
+      1.9843217731531502e-08,
+      8.344613888767321e-14,
+      3.9942152348048515e-08
+    ]
+  },
+  {
+    "label": "tight_refinement",
+    "theta_initial": [
+      0.9704033042885115,
+      0.0007416521746485879,
+      3.953810572280703e-05,
+      0.0790673377247056,
+      0.6014420963108963,
+      0.0014669052853879246
+    ],
+    "theta": [
+      0.9710782623726373,
+      0.0007463137970321253,
+      3.9457109112619776e-05,
+      0.07903198001076395,
+      0.6014420963108963,
+      0.0014658029059347719
+    ],
+    "J": 10.965032192546623,
+    "success": false,
+    "status": 0,
+    "message": "The maximum number of function evaluations is exceeded.",
+    "nfev": 20,
+    "njev": 18,
+    "active_free_coordinate_mask": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "optimality": 1.0851929869661485,
+    "budget_exhausted": true,
+    "actual_simulations": 128,
+    "elapsed_seconds": 8.089794300001813,
+    "final_is_budget_checkpoint": false,
+    "scenario": "B_cap_10",
+    "delta_J_from_main": -0.000578350976242703,
+    "relative_parameter_change": [
+      0.0006955438848393417,
+      0.006285456367371847,
+      -0.002048570833312233,
+      -0.00044718482952782793,
+      0.0,
+      -0.0007515000894291698
+    ]
+  },
+  {
+    "label": "tight_refinement",
+    "theta_initial": [
+      0.970329091223905,
+      0.0007455040558824134,
+      4.002796627358455e-05,
+      0.07907165506042434,
+      0.6014420963108963,
+      0.0014670156990256704
+    ],
+    "theta": [
+      0.9710129262310381,
+      0.000745900521298918,
+      3.9420308961632556e-05,
+      0.07903529151900524,
+      0.6014420963108963,
+      0.0014659084341501667
+    ],
+    "J": 10.965084624914752,
+    "success": false,
+    "status": 0,
+    "message": "The maximum number of function evaluations is exceeded.",
+    "nfev": 20,
+    "njev": 16,
+    "active_free_coordinate_mask": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "optimality": 1.7214827260843157,
+    "budget_exhausted": true,
+    "actual_simulations": 116,
+    "elapsed_seconds": 7.409273299999768,
+    "final_is_budget_checkpoint": false,
+    "scenario": "C_lower_0p021_cap_10",
+    "delta_J_from_main": -0.0005277926476381367,
+    "relative_parameter_change": [
+      0.0007047454449402851,
+      0.000531808530559997,
+      -0.015180819025373053,
+      -0.00045988086870464,
+      0.0,
+      -0.0007547737057202919
+    ]
+  }
+]

@@ -1,0 +1,123 @@
+%% Grafica ambas poblaciónes M y F, una sola tasa de cobertura vacunal.
+% SBS 07/04/2026 - 17/04/2026
+
+function f_fig_Ambas_Pob(M,nM,e,titles,gTitle)
+% =============================
+% Desmpaquetar Modelo (M)
+% ============================= 
+%   SVIRC - Mujeres   &    SVIR  - Hombres
+     Nf = M.Nf;             Nm = M.Nm;     % Poblaciones totales.
+     Sf = M.Sf;             Sm = M.Sm;     % Susceptibles.
+     Vf = M.Vf;             Vm = M.Vm;     % Vacunados.
+     If = M.If;             Im = M.Im;     % Infectados.
+     Rf = M.Rf;             Rm = M.Rm;     % Recuperados.
+     Cf = M.Cf;                            % CC.
+
+% =============================
+% Desmpaquetar Necesarios (nM)
+% ============================= 
+t = nM.t; % tiempo.
+n = nM.n; % numero de iteraciones. 
+
+% =========================
+% FIGURA
+% =========================
+fprintf('\n ===> Grafica ambas poblaciones \n');
+
+figureHandle = figure;
+set(figureHandle, 'Units', 'inches', 'Position', [1, 1, 12, 5]);
+set(figureHandle, 'Color', 'w');
+set(figureHandle, 'InvertHardcopy', 'off');
+
+% =========================
+% SUBPLOT 1: FEMENINO
+% =========================
+ax1 = subplot(1,2,1);
+hold on
+grid on
+
+plot(t(1:n),Nf(1:n),'k','LineWidth',e.GroLin)
+plot(t(1:n),Sf(1:n),'Color',e.Color_S,'LineWidth',e.GroLin)
+plot(t(1:n),Vf(1:n),'Color',e.Color_V,'LineWidth',e.GroLin)
+plot(t(1:n),If(1:n),'Color',e.Color_I,'LineWidth',e.GroLin)
+plot(t(1:n),Rf(1:n),'Color',e.Color_R,'LineWidth',e.GroLin)
+plot(t(1:n),Cf(1:n),'Color',e.Color_C,'LineWidth',e.GroLin)
+
+ax = gca;
+ax.YRuler.Exponent = 0;
+ax.FontSize = e.ejesXY;
+ax.Box = 'on';
+ax.LineWidth = 2;
+
+xlabel('Year','fontsize', e.tituxy)
+ylabel('Population','fontsize', e.tituxy)
+title(titles{1},'fontsize', e.tisubf)
+
+% =========================
+% LEYENDA GLOBAL
+% =========================
+legend({'N','S','V','I','R','C'}, 'FontSize', e.Leyend);
+
+% =========================
+% SUBPLOT 2: MASCULINO
+% =========================
+ax2 = subplot(1,2,2);
+hold on
+grid on
+
+plot(t(1:n),Nm(1:n),'k','LineWidth',e.GroLin)
+plot(t(1:n),Sm(1:n),'Color',e.Color_S,'LineWidth',e.GroLin)
+plot(t(1:n),Vm(1:n),'Color',e.Color_V,'LineWidth',e.GroLin)
+plot(t(1:n),Im(1:n),'Color',e.Color_I,'LineWidth',e.GroLin)
+plot(t(1:n),Rm(1:n),'Color',e.Color_R,'LineWidth',e.GroLin)
+
+ax = gca;
+ax.YRuler.Exponent = 0;
+ax.FontSize = e.ejesXY;
+ax.Box = 'on';
+ax.LineWidth = 2;
+
+xlabel('Year','fontsize', e.tituxy)
+yticklabels([]); % opcional
+title(titles{2},'fontsize', e.tisubf)
+
+% =========================
+% IGUALAR EJES (MANUAL)
+% =========================
+xmin = min(t(1:n));
+xmax = max(t(1:n));
+
+ymax = max([Nf(1:n); Nm(1:n)]); % máximo global
+ymin = 0;
+
+axis(ax1, [xmin xmax ymin ymax])
+axis(ax2, [xmin xmax ymin ymax])
+
+% =========================
+% TICKS IGUALES 
+% =========================
+% xticks(ax1, 0:5:25)
+% xticks(ax2, 0:5:25)
+% 
+% xticklabels(ax1, string(2022:5:2047))
+% xticklabels(ax2, string(2022:5:2047))
+% 
+% % (opcional también en Y)
+% yticks(ax1, 0:50000:ymax)
+% yticks(ax2, 0:50000:ymax)
+
+% =========================
+% SINCRONIZAR
+% =========================
+linkaxes([ax1 ax2],'xy')
+
+% =========================
+% TÍTULO GENERAL
+% =========================
+if ~isempty(gTitle)
+    sgtitle(gTitle,'fontsize', e.tisubf)
+end 
+
+end
+
+ %% FIN %%

@@ -1,0 +1,97 @@
+%% Modelo Tr4-HPV - BOSS - 05/02/2026 - 20/05/2026 %%
+
+% Tr4 - HPV
+% Modelo de transmisión de HPV con progresión a CC con estadiso intermedión (Betesda).
+
+function dX = mod_Tr4HPV(t, y, pf, pm, pV)
+    %% Extraer variables (Compartimentos)
+     % f
+    Sf = y(1);  Vf = y(2);  If = y(3); 
+    L  = y(4);   H = y(5);  Cf = y(6);
+     % m
+    Sm = y(7);  Im = y(8); 
+
+    %% Extraer parámetros fijos
+     % f = mujeres
+    gammaf = pf.gammaf; % Recuperación HPV. 
+    rI = pf.rL;         % LSIL → I 
+    rL = pf.rH;         % HSIL → LSIL      
+    
+     % m = hombres
+    gammam = pm.gammam; % Recuperación HPV  - fijo
+
+    % Vacunación 
+    eV = pV.eV;  % Eficacia vacuna - fijo
+
+    %% Interpolaciónes de parametros que varian en el tiempo
+   
+    %f
+    i_Af = @(t) 1*interp1(pV.t_dem, pf.Af, 2016+t, 'linear', 'extrap'); % Ingreso (15 años).
+	i_d  = @(t) 1*interp1(pV.t_dem, pf.d,  2016+t, 'linear', 'extrap'); % Egreso de la población f con CC. 
+	i_df = @(t) 1*interp1(pV.t_dem, pf.df, 2016+t, 'linear', 'extrap'); % Egreso de la población f.  [Egreso (49 años) y Mortalidad general femenina] 
+
+    i_betaf = @(t) 1*interp1(pV.t_dem, pf.betaf, 2016+t, 'linear', 'extrap'); % Tasa de infección HPV.
+    i_PL    = @(t) 1*interp1(pV.t_dem, pf.PL,    2016+t, 'linear', 'extrap'); % LSIL.
+    i_PH    = @(t) 1*interp1(pV.t_dem, pf.PH,    2016+t, 'linear', 'extrap'); % HSIL.
+    i_PrC   = @(t) 1*interp1(pV.t_dem, pf.PrC,   2016+t, 'linear', 'extrap'); % Incidencia anual CC.
+	
+    %m
+    i_Am = @(t) 1*interp1(pV.t_dem, pm.Am, 2016+t, 'linear', 'extrap'); % Ingreso (15 años).
+    i_dm = @(t) 1*interp1(pV.t_dem, pm.dm, 2016+t, 'linear', 'extrap'); % Egreso de la población (49 años).
+
+    i_betam = @(t) 1*interp1(pV.t_dem, pm.betam, 2016+t, 'linear', 'extrap'); % Tasa de infección HPV.
+
+    % Vacunación dependiente del tiempo
+    i_kf = @(t) 1*interp1(pV.t_dem, pV.kV(1,:), 2016+t, 'previous', 'extrap'); % f
+    % i_km = @(t) interp1(t_par, pV.kV(2,:), t, 'previous', 'extrap'); % m
+
+    %% Extracción de valores que varian en el tiempo
+    % f
+    Af    = i_Af(t);
+    Jd    = i_d(t);
+    Jdf   = i_df(t);
+    PrC   = i_PrC(t);
+    betaf = i_betaf(t);
+    PL    = i_PL(t);
+    PH    = i_PH(t);
+    % m
+     Am   = i_Am(t);
+    Jdm   = i_dm(t);
+    betam = i_betam(t);
+    % vacunados
+    kf = i_kf(t);
+    % km = i_km(t);
+
+
+    %% Calculos previos
+     % Poblaciones totales
+    Nf = Sf + Vf + If + L + H + Cf;
+    Nm = Sm + Im;
+    
+    % Evitar division por cero: usar N = max(N, eps)
+    Nf_safe = max(Nf, eps);
+    Nm_safe = max(Nm, eps);
+
+    % Egesos de los compartimentos
+    d = abs(Jd)/Nf_safe;
+    df = abs(Jdf)/Nf_safe;
+    dm = abs(Jdm)/Nm_safe;
+    
+    % Fuerza de la infección
+    lambdaf = betaf*(Im/Nm_safe);
+    lambdam = betam*((If+L+H)/Nf_safe);
+        
+    %% EDOs de Tr4-HPV
+     % SubMod - F
+    dSf = Af + gammaf*If - (lambdaf + kf + df)*Sf;
+    dVf = kf*Sf - (lambdaf*(1-eV) + df)*Vf;
+    dIf = lambdaf * (Sf + (1-eV)*Vf) + rI*L - (PL + gammaf + df)*If;
+    dL  = PL*If + rL*H - (rI + PH + df)*L;
+    dH  = PH*L  - (rL + PrC + df)*H;
+    dCf = PrC*H - d*Cf;
+     % SubMod - M
+    dSm = Am +gammam*Im - (lambdam + dm)*Sm;
+    dIm = lambdam*Sm - (gammam + dm)*Im;
+
+    dX = [dSf; dVf; dIf; dL; dH; dCf; dSm; dIm];
+end

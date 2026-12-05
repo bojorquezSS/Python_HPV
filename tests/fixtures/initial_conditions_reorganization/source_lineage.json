@@ -1,0 +1,344 @@
+{
+  "method": "Append-only lineage supplement; original manifests retained verbatim.",
+  "historical_manifests": {
+    "tests/fixtures/demography/manifest.json": "cd5d09935df133d26675a1b9773e6bffb09a1bf5ef983deae6ac9f55cd02e4fb",
+    "tests/fixtures/waning/manifest.json": "fd61f59fb34689f668a72eb9c500d8276bef4661fa2ab939e9cd00f570158936",
+    "tests/fixtures/projections/manifest.json": "a026b2a714927f743802d9e238a882395d51c741a99d8ed615b0eefe2a6de487",
+    "tests/fixtures/incidence_rename/manifest.json": "7fcfc7ccdc85c2a727908116167b4255446fed5b9cc9a09a8f3d40abcc442b35",
+    "tests/fixtures/tr0/manifest.json": "c735e357d86e6d0355c84ce15cc1fa646ec77a8f704120f59d08bc19082c770f",
+    "tests/fixtures/utils/manifest.json": "5415ab295e862d0645d450e5584bb7ebc0819183561ec78d25bf37a66e078d0e",
+    "tests/fixtures/tr0_diagnostics/manifest.json": "45c3c0097b24dfaf3e3f0a36de98df18cf8e392758cfe40f044f5527b39036b5",
+    "tests/fixtures/tr0_plotting/manifest.json": "b04595b8a184b78bccaaba7441dcf304dd9a5988b00caad12781caf59578abc7",
+    "tests/fixtures/tr0_main/manifest.json": "726fe027029ad762a46c829cd3c602a8746bdfe81486ba70e6844ef27f25117b",
+    "tests/fixtures/tr4/manifest.json": "16c82d320d08017512ee580a59d9cf9422f1717eea0e5f6aba836554a4a145e9",
+    "tests/fixtures/tr6/manifest.json": "736acc9de8a4afaf51aa020ff59a73c708ff4c19b4b7736c9c9d54ba2b307f50",
+    "tests/fixtures/tr8/manifest.json": "59a4fe30ea7cb1ec92b48db75238a0ed56f0c581bf5934b2785bad31af4ee658"
+  },
+  "python": {
+    "src/hpv/__init__.py": {
+      "historical_sha256": [
+        "ae4857c034a684afdb30622cb42f0410df6e2ecb333b13cc95ff4b085290586e"
+      ],
+      "before_sha256": "ae4857c034a684afdb30622cb42f0410df6e2ecb333b13cc95ff4b085290586e",
+      "after_sha256": "ae4857c034a684afdb30622cb42f0410df6e2ecb333b13cc95ff4b085290586e",
+      "note": "Preexisting source edits are recorded separately from this relocation; byte identity is not scientific validation."
+    },
+    "src/hpv/parameters/demography.py": {
+      "historical_sha256": [
+        "595ac46528c3fbdd6c230d77cc0d1187eb3e62fd305919b5b51f4ab28d7a727a",
+        "93e0d27fbdf0801e74a1c256a54d62a8129868da4b8cb22b1f70c4e6040b6947",
+        "cdcaa0cb4866bea4d9fcddd11680eb027ccfb632d4ad3b86ce4ea1b5e404b6ae"
+      ],
+      "before_sha256": "25e7daddc8840dbefad9a6fcfce26d86000c0dd741c8685e3175a227e92bf3d1",
+      "after_sha256": "837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d",
+      "note": "Preexisting source edits are recorded separately from this relocation; byte identity is not scientific validation."
+    },
+    "src/hpv/parameters/__init__.py": {
+      "historical_sha256": [
+        "76fdfafc3864124655e6a7a774b524a0cfd18ea34bc7918c2fc3e0d8d5775585"
+      ],
+      "before_sha256": "76fdfafc3864124655e6a7a774b524a0cfd18ea34bc7918c2fc3e0d8d5775585",
+      "after_sha256": "76fdfafc3864124655e6a7a774b524a0cfd18ea34bc7918c2fc3e0d8d5775585",
+      "note": "Preexisting source edits are recorded separately from this relocation; byte identity is not scientific validation."
+    },
+    "src/hpv/parameters/transmission.py": {
+      "historical_sha256": [
+        "691cc57f2791ab2dafd9aba96d305aace224bffaa7483422c09e781bba546809",
+        "a5bb8b0c1861ec83932bf52a2ac9624805e73366fde1dcb9e1abf593ee67468f",
+        "ada12618f2d46cbd1cf5c99b247eba1c12d23939800a4e32e537a6af8fdcc21e",
+        "b0fc2ca762b413daef3e7a8862478be6f8e41cb419e0e9704040b5557a4ea6e9",
+        "b982e2f78b0108c0794289182e669050c88ab1dab4610bf169c00f2a1540f241",
+        "ba236dabdb7b5d2499b54c8382b0c4bb80c74982990837b3659038bf578f4fa4"
+      ],
+      "before_sha256": "b982e2f78b0108c0794289182e669050c88ab1dab4610bf169c00f2a1540f241",
+      "after_sha256": "5dd8b9f9cc6149c25364bad4756a63dc520be6cb42a7d7aa23af7ade9794ecb5",
+      "note": "Preexisting source edits are recorded separately from this relocation; byte identity is not scientific validation."
+    },
+    "src/hpv/parameters/progression.py": {
+      "historical_sha256": [
+        "45c79d80443b0804be3f9e4a3b9fac8d1807d67294aa080caf8bfc11823fb4d9",
+        "90a3fde93cf0583cb935e1ec663c10afce71ed795ba6b5431b4500ae7357d8d9",
+        "9a40639c584b3ed66a3ac8aa5449b630c15a9dade3070b00bbee040e64037f81"
+      ],
+      "before_sha256": "10c6c960660690fa1d2cfc2d549c9129508cccb9d475e0133e4ae746b775abe9",
+      "after_sha256": "c1654e46bf01cc9e14da4a69d0e310267207f21dec8f7838cd06cba8a90b5edc",
+      "note": "Preexisting source edits are recorded separately from this relocation; byte identity is not scientific validation."
+    },
+    "src/hpv/parameters/waning.py": {
+      "historical_sha256": [
+        "135f02baff9a7c1d210c4d4218b51d944964970c1804a6488244f47a28bbeba6",
+        "8b7426ff8d7c7f8ca277dfbfca466e51bbfe024b651479635d41b01a475f82b3"
+      ],
+      "before_sha256": "135f02baff9a7c1d210c4d4218b51d944964970c1804a6488244f47a28bbeba6",
+      "after_sha256": "135f02baff9a7c1d210c4d4218b51d944964970c1804a6488244f47a28bbeba6",
+      "note": "Preexisting source edits are recorded separately from this relocation; byte identity is not scientific validation."
+    },
+    "src/hpv/parameters/projections.py": {
+      "historical_sha256": [
+        "2895b30068fe23ff13d30f9326630d7b778961f92d40b63efde442f916f73baf",
+        "4343ed9f7b1a4dcf3255468bea28f8705955296ff6a493160e7f584908a75b72",
+        "4634b655b97d02759c8f8d7aca7f1d8fa91da5c81c696035d4122a8754ed93ed",
+        "9cfc95ebe7b37891001b71dfa46eee4b9a488074b99e02c204c2a37570eb7ad9",
+        "b791df269166df0bf91e7e5e3fe74d6aebf70b09647b3e29b89b76575a844c48",
+        "c4ae8b5869a8b93cb749299415660d8cc5832f31dc300b5e1f267078f60bbaf5",
+        "da6c74ec0e17a5a56d4d77ba6a3463d4b3b5125416eae50977f5fc8a8c330211",
+        "fb5ac1c01e13cb21289574e9f872bdb51efd35ccc60ccead87603411b21f03d4"
+      ],
+      "before_sha256": "b791df269166df0bf91e7e5e3fe74d6aebf70b09647b3e29b89b76575a844c48",
+      "after_sha256": "b791df269166df0bf91e7e5e3fe74d6aebf70b09647b3e29b89b76575a844c48",
+      "note": "Preexisting source edits are recorded separately from this relocation; byte identity is not scientific validation."
+    },
+    "src/hpv/data/schema.py": {
+      "historical_sha256": [
+        "a56b53596a84102c375d1e653ce738801c8811a1ec64102ab17bf1918c654317"
+      ],
+      "before_sha256": "633cafb3660ae7e1869418d74da77a2d64ddb4ec2a9dfa6c342c1def13e672cd",
+      "after_sha256": "633cafb3660ae7e1869418d74da77a2d64ddb4ec2a9dfa6c342c1def13e672cd",
+      "note": "Preexisting source edits are recorded separately from this relocation; byte identity is not scientific validation."
+    },
+    "src/hpv/data/inputs.py": {
+      "historical_sha256": [
+        "8b685eb9c4640398149e6eecdc1c0c409110e499c2ddd7a556236bc2ba195faf"
+      ],
+      "before_sha256": "4317b2ce1db0ed68ffe523f3cfb62356a563a67d70b7fc12d4d32b09b279f988",
+      "after_sha256": "eaca031ab49bb9ca33ead432b5834ea728bd28ce87e56aec831d92a44879b261",
+      "note": "Preexisting source edits are recorded separately from this relocation; byte identity is not scientific validation."
+    },
+    "src/hpv/data/provenance.py": {
+      "historical_sha256": [
+        "1066862f5676272db4d6a97fd7bccade9669bd3de51a97c34cc9e6a0769c0f99"
+      ],
+      "before_sha256": "a2b1d9ad72c16a3e6919f2e55cf73bee79d1cf43f7a89c3b350a77b3e21f5f5b",
+      "after_sha256": "ed7c5ff0116cd728ef45fb45f072c047e6bc608691870a23dd819e2b38a60853",
+      "note": "Preexisting source edits are recorded separately from this relocation; byte identity is not scientific validation."
+    },
+    "src/hpv/data/model_parameters.py": {
+      "historical_sha256": [
+        "86bce88d72f43193322a7a2256e032b34ec10d00ce66df2b9ee6964034cc67d7"
+      ],
+      "before_sha256": "e5f25badac8f13f79f6d7b40abb7fe350b86cb5a7712179180d8618e39e6c871",
+      "after_sha256": "e5f25badac8f13f79f6d7b40abb7fe350b86cb5a7712179180d8618e39e6c871",
+      "note": "Preexisting source edits are recorded separately from this relocation; byte identity is not scientific validation."
+    },
+    "src/hpv/data/calculated.py": {
+      "historical_sha256": [
+        "6d3850ca421ac686cceb3917a190efa8cdd1569b8c6b3760c61ba9d62bae2797"
+      ],
+      "before_sha256": "1ea45d610f6c2d460cecb31007ed1c2dd80d63a8894a60e42139dd9812a25e75",
+      "after_sha256": "410ad2d2278cb62daec1172add364d95d603b246c690008163f0129349e6f3a4",
+      "note": "Preexisting source edits are recorded separately from this relocation; byte identity is not scientific validation."
+    },
+    "src/hpv/data/recalculate.py": {
+      "historical_sha256": [
+        "04b5cd729597600a59aef9196a6e8a7941fdb0c8d77828a699f1a9c10fc79314"
+      ],
+      "before_sha256": "37c343c4807d3c6407c4eea822707603212daae3fc874298d8a7c2d0f07e5b6d",
+      "after_sha256": "748a155e56b316c4eae97f0aedf79f72df55adc6cc4241bdcc38c37e0d86d34d",
+      "note": "Preexisting source edits are recorded separately from this relocation; byte identity is not scientific validation."
+    },
+    "src/hpv/data/__init__.py": {
+      "historical_sha256": [
+        "e95ddd0b1c6a353b87e86b98df3ffa1a0d0040936ef965caf1743f1a191d9029"
+      ],
+      "before_sha256": "4966dbc10726bae9d3c1fe0ed8de468b34f85ac14db1237f1a7b3e4604e23ccb",
+      "after_sha256": "4966dbc10726bae9d3c1fe0ed8de468b34f85ac14db1237f1a7b3e4604e23ccb",
+      "note": "Preexisting source edits are recorded separately from this relocation; byte identity is not scientific validation."
+    },
+    "src/hpv/models/__init__.py": {
+      "historical_sha256": [
+        "7439474654ff38263491354bbed092c9824c2b90801ac54c5481ecd82aee5b96"
+      ],
+      "before_sha256": "7439474654ff38263491354bbed092c9824c2b90801ac54c5481ecd82aee5b96",
+      "after_sha256": "7439474654ff38263491354bbed092c9824c2b90801ac54c5481ecd82aee5b96",
+      "note": "Preexisting source edits are recorded separately from this relocation; byte identity is not scientific validation."
+    },
+    "src/hpv/utils/vaccination.py": {
+      "historical_sha256": [
+        "5a7b0f382799f62364ae43c115188e2acfafb80c79d38cf10eb418cf7258e27e"
+      ],
+      "before_sha256": "5a7b0f382799f62364ae43c115188e2acfafb80c79d38cf10eb418cf7258e27e",
+      "after_sha256": "5a7b0f382799f62364ae43c115188e2acfafb80c79d38cf10eb418cf7258e27e",
+      "note": "Preexisting source edits are recorded separately from this relocation; byte identity is not scientific validation."
+    },
+    "src/hpv/utils/numerics.py": {
+      "historical_sha256": [
+        "2535668afc4615052df172f33004e8a209075274a42f1faecce6bd5da1f43a13"
+      ],
+      "before_sha256": "2535668afc4615052df172f33004e8a209075274a42f1faecce6bd5da1f43a13",
+      "after_sha256": "2535668afc4615052df172f33004e8a209075274a42f1faecce6bd5da1f43a13",
+      "note": "Preexisting source edits are recorded separately from this relocation; byte identity is not scientific validation."
+    },
+    "src/hpv/utils/colors.py": {
+      "historical_sha256": [
+        "62a466e73920894f743e9501c586263f987cbb00a1ab0bdc8c5cc3345f9f0623"
+      ],
+      "before_sha256": "62a466e73920894f743e9501c586263f987cbb00a1ab0bdc8c5cc3345f9f0623",
+      "after_sha256": "62a466e73920894f743e9501c586263f987cbb00a1ab0bdc8c5cc3345f9f0623",
+      "note": "Preexisting source edits are recorded separately from this relocation; byte identity is not scientific validation."
+    },
+    "src/hpv/utils/plotting.py": {
+      "historical_sha256": [
+        "7c4331d0d95baf468bbb8563678cc2a91d6dfca1bb2fa6fb927a7a839a1d4757"
+      ],
+      "before_sha256": "7c4331d0d95baf468bbb8563678cc2a91d6dfca1bb2fa6fb927a7a839a1d4757",
+      "after_sha256": "7c4331d0d95baf468bbb8563678cc2a91d6dfca1bb2fa6fb927a7a839a1d4757",
+      "note": "Preexisting source edits are recorded separately from this relocation; byte identity is not scientific validation."
+    },
+    "src/hpv/utils/__init__.py": {
+      "historical_sha256": [
+        "b89983f82199b06170a9f1cab8607d89f1d3c2ced2d03562f9035409a881fff1"
+      ],
+      "before_sha256": "b89983f82199b06170a9f1cab8607d89f1d3c2ced2d03562f9035409a881fff1",
+      "after_sha256": "b89983f82199b06170a9f1cab8607d89f1d3c2ced2d03562f9035409a881fff1",
+      "note": "Preexisting source edits are recorded separately from this relocation; byte identity is not scientific validation."
+    },
+    "src/hpv/utils/metrics.py": {
+      "historical_sha256": [
+        "4a665ab9d86511a369462a7f4f2df7c60014dd48395b8bf533dbce3b226fdec7"
+      ],
+      "before_sha256": "4a665ab9d86511a369462a7f4f2df7c60014dd48395b8bf533dbce3b226fdec7",
+      "after_sha256": "4a665ab9d86511a369462a7f4f2df7c60014dd48395b8bf533dbce3b226fdec7",
+      "note": "Preexisting source edits are recorded separately from this relocation; byte identity is not scientific validation."
+    },
+    "src/hpv/models/tr0/__init__.py": {
+      "historical_sha256": [
+        "27a5fd460bb8e56e83c4be521e5e4ceb010ddcecfde60066f41948a5e633e7a5"
+      ],
+      "before_sha256": "27a5fd460bb8e56e83c4be521e5e4ceb010ddcecfde60066f41948a5e633e7a5",
+      "after_sha256": "27a5fd460bb8e56e83c4be521e5e4ceb010ddcecfde60066f41948a5e633e7a5",
+      "note": "Preexisting source edits are recorded separately from this relocation; byte identity is not scientific validation."
+    },
+    "src/hpv/models/tr0/initial_conditions.py": {
+      "historical_sha256": [
+        "40cf992e68ce723edc97f1e15f21da92fee1a5fe5d7669a0d11b4be8d8fd9990"
+      ],
+      "before_sha256": "40cf992e68ce723edc97f1e15f21da92fee1a5fe5d7669a0d11b4be8d8fd9990",
+      "after_sha256": "40cf992e68ce723edc97f1e15f21da92fee1a5fe5d7669a0d11b4be8d8fd9990",
+      "note": "Preexisting source edits are recorded separately from this relocation; byte identity is not scientific validation."
+    },
+    "src/hpv/models/tr0/vaccination.py": {
+      "historical_sha256": [
+        "440e1106bda854ba51cf598a3e67cdd8f268451d4b7c7421152efc9b981a057f",
+        "d5d68bf2beccf177dd04d2ef17fdd57b875ac87c7db433194e0cc9757e96baf0"
+      ],
+      "before_sha256": "440e1106bda854ba51cf598a3e67cdd8f268451d4b7c7421152efc9b981a057f",
+      "after_sha256": "440e1106bda854ba51cf598a3e67cdd8f268451d4b7c7421152efc9b981a057f",
+      "note": "Preexisting source edits are recorded separately from this relocation; byte identity is not scientific validation."
+    },
+    "src/hpv/models/tr0/parameters.py": {
+      "historical_sha256": [
+        "61178b40dcbd26d1bf32dc74b1ed96acde80edcde2168a72f1cbd3d7b81f11e6"
+      ],
+      "before_sha256": "61178b40dcbd26d1bf32dc74b1ed96acde80edcde2168a72f1cbd3d7b81f11e6",
+      "after_sha256": "61178b40dcbd26d1bf32dc74b1ed96acde80edcde2168a72f1cbd3d7b81f11e6",
+      "note": "Preexisting source edits are recorded separately from this relocation; byte identity is not scientific validation."
+    },
+    "src/hpv/models/tr0/equations.py": {
+      "historical_sha256": [
+        "a9572af21d6daf3d331148dc6b9764f9b7f7579f6fd88eb6d3543748fbb183fc"
+      ],
+      "before_sha256": "a9572af21d6daf3d331148dc6b9764f9b7f7579f6fd88eb6d3543748fbb183fc",
+      "after_sha256": "a9572af21d6daf3d331148dc6b9764f9b7f7579f6fd88eb6d3543748fbb183fc",
+      "note": "Preexisting source edits are recorded separately from this relocation; byte identity is not scientific validation."
+    },
+    "src/hpv/models/tr0/simulation.py": {
+      "historical_sha256": [
+        "5f23e5b5e5f8cb957e5c15632abb3dfebbe6b4088eee89e4316ad0ad725c5e6e"
+      ],
+      "before_sha256": "5f23e5b5e5f8cb957e5c15632abb3dfebbe6b4088eee89e4316ad0ad725c5e6e",
+      "after_sha256": "5f23e5b5e5f8cb957e5c15632abb3dfebbe6b4088eee89e4316ad0ad725c5e6e",
+      "note": "Preexisting source edits are recorded separately from this relocation; byte identity is not scientific validation."
+    },
+    "src/hpv/models/tr0/diagnostics.py": {
+      "historical_sha256": [
+        "75a7cb6c1763bba936319ba0732441c6f70d6b74633e2b76b54b2606bb605b5d"
+      ],
+      "before_sha256": "75a7cb6c1763bba936319ba0732441c6f70d6b74633e2b76b54b2606bb605b5d",
+      "after_sha256": "75a7cb6c1763bba936319ba0732441c6f70d6b74633e2b76b54b2606bb605b5d",
+      "note": "Preexisting source edits are recorded separately from this relocation; byte identity is not scientific validation."
+    },
+    "src/hpv/models/tr0/plotting.py": {
+      "historical_sha256": [
+        "0275a485ae8fcac61bb3ceafb238845211d56081158d6006f99853028d440eb1"
+      ],
+      "before_sha256": "0275a485ae8fcac61bb3ceafb238845211d56081158d6006f99853028d440eb1",
+      "after_sha256": "0275a485ae8fcac61bb3ceafb238845211d56081158d6006f99853028d440eb1",
+      "note": "Preexisting source edits are recorded separately from this relocation; byte identity is not scientific validation."
+    },
+    "src/hpv/models/tr0/main.py": {
+      "historical_sha256": [
+        "a03aa0644cceffc7bda4cf4ab83b571c3efcd0e2645543b5d70be31bc9ba2966"
+      ],
+      "before_sha256": "a03aa0644cceffc7bda4cf4ab83b571c3efcd0e2645543b5d70be31bc9ba2966",
+      "after_sha256": "a03aa0644cceffc7bda4cf4ab83b571c3efcd0e2645543b5d70be31bc9ba2966",
+      "note": "Preexisting source edits are recorded separately from this relocation; byte identity is not scientific validation."
+    },
+    "src/hpv/models/tr4/__init__.py": {
+      "historical_sha256": [
+        "5e62e7b8271adc19f105485488d15ebdca1e82107cd8cc0f51ddac2ab16cf8d8"
+      ],
+      "before_sha256": "5e62e7b8271adc19f105485488d15ebdca1e82107cd8cc0f51ddac2ab16cf8d8",
+      "after_sha256": "5e62e7b8271adc19f105485488d15ebdca1e82107cd8cc0f51ddac2ab16cf8d8",
+      "note": "Preexisting source edits are recorded separately from this relocation; byte identity is not scientific validation."
+    },
+    "src/hpv/models/tr4/parameters.py": {
+      "historical_sha256": [
+        "2513cd0714e27d06d57c72101bb3ab2094609bdf139337a3411d4035bd81f24a"
+      ],
+      "before_sha256": "2513cd0714e27d06d57c72101bb3ab2094609bdf139337a3411d4035bd81f24a",
+      "after_sha256": "2513cd0714e27d06d57c72101bb3ab2094609bdf139337a3411d4035bd81f24a",
+      "note": "Preexisting source edits are recorded separately from this relocation; byte identity is not scientific validation."
+    },
+    "src/hpv/models/tr4/initial_conditions.py": {
+      "historical_sha256": [
+        "8ed2721a0dc54447b5035e88aee6b99c6300f08ae307b6c344856e046c861a5f"
+      ],
+      "before_sha256": "8ed2721a0dc54447b5035e88aee6b99c6300f08ae307b6c344856e046c861a5f",
+      "after_sha256": "8ed2721a0dc54447b5035e88aee6b99c6300f08ae307b6c344856e046c861a5f",
+      "note": "Preexisting source edits are recorded separately from this relocation; byte identity is not scientific validation."
+    },
+    "src/hpv/models/tr4/equations.py": {
+      "historical_sha256": [
+        "62f286f7aaee83d902e88ca0331b5f2aba5562e3260e764396bfe7524a534586"
+      ],
+      "before_sha256": "62f286f7aaee83d902e88ca0331b5f2aba5562e3260e764396bfe7524a534586",
+      "after_sha256": "62f286f7aaee83d902e88ca0331b5f2aba5562e3260e764396bfe7524a534586",
+      "note": "Preexisting source edits are recorded separately from this relocation; byte identity is not scientific validation."
+    },
+    "src/hpv/models/tr6/parameters.py": {
+      "historical_sha256": [
+        "f6bb35286f7452483c5b99d0e743063fa90a2bfcbd780b06501d25558e39ee80"
+      ],
+      "before_sha256": "f6bb35286f7452483c5b99d0e743063fa90a2bfcbd780b06501d25558e39ee80",
+      "after_sha256": "f6bb35286f7452483c5b99d0e743063fa90a2bfcbd780b06501d25558e39ee80",
+      "note": "Preexisting source edits are recorded separately from this relocation; byte identity is not scientific validation."
+    },
+    "src/hpv/models/tr6/initial_conditions.py": {
+      "historical_sha256": [
+        "97777c9d10e58c8ad9fdacf42617c4c6df81e2e295af3490c386f7a7592064c7"
+      ],
+      "before_sha256": "97777c9d10e58c8ad9fdacf42617c4c6df81e2e295af3490c386f7a7592064c7",
+      "after_sha256": "97777c9d10e58c8ad9fdacf42617c4c6df81e2e295af3490c386f7a7592064c7",
+      "note": "Preexisting source edits are recorded separately from this relocation; byte identity is not scientific validation."
+    },
+    "src/hpv/models/tr6/equations.py": {
+      "historical_sha256": [
+        "9719cfd09282313b40c539a7e6c53446c0bab2f97b99183744f9a66cdbb54710"
+      ],
+      "before_sha256": "9719cfd09282313b40c539a7e6c53446c0bab2f97b99183744f9a66cdbb54710",
+      "after_sha256": "9719cfd09282313b40c539a7e6c53446c0bab2f97b99183744f9a66cdbb54710",
+      "note": "Preexisting source edits are recorded separately from this relocation; byte identity is not scientific validation."
+    },
+    "src/hpv/models/tr6/__init__.py": {
+      "historical_sha256": [
+        "84fe49c863f77bd42058f83a9f70b859f18214cd562620c280b284bf8fadcd41"
+      ],
+      "before_sha256": "84fe49c863f77bd42058f83a9f70b859f18214cd562620c280b284bf8fadcd41",
+      "after_sha256": "84fe49c863f77bd42058f83a9f70b859f18214cd562620c280b284bf8fadcd41",
+      "note": "Preexisting source edits are recorded separately from this relocation; byte identity is not scientific validation."
+    }
+  },
+  "new_python": {
+    "src/hpv/parameters/initial_conditions.py": "b6234fa7cf99bd5e5c266dbcc5502cb17623278ea6353b2d0531adb40a2566a7"
+  }
+}

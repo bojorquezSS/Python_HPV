@@ -1,0 +1,19 @@
+{
+  "reference_manifest": "../demography/manifest.json",
+  "method": "Reuse existing MATLAB source and output snapshots; no MATLAB execution.",
+  "unchanged_modules": {
+    "demography.py": "595ac46528c3fbdd6c230d77cc0d1187eb3e62fd305919b5b51f4ab28d7a727a",
+    "__init__.py": "76fdfafc3864124655e6a7a774b524a0cfd18ea34bc7918c2fc3e0d8d5775585",
+    "transmission.py": "b0fc2ca762b413daef3e7a8862478be6f8e41cb419e0e9704040b5557a4ea6e9",
+    "progression.py": "45c79d80443b0804be3f9e4a3b9fac8d1807d67294aa080caf8bfc11823fb4d9",
+    "waning.py": "8b7426ff8d7c7f8ca277dfbfca466e51bbfe024b651479635d41b01a475f82b3"
+  },
+  "authorized_module_changes": {
+    "transmission.py": {
+      "previous_sha256": "b0fc2ca762b413daef3e7a8862478be6f8e41cb419e0e9704040b5557a4ea6e9",
+      "current_sha256": "ba236dabdb7b5d2499b54c8382b0c4bb80c74982990837b3659038bf578f4fa4",
+      "reason": "User-authorized incidence field rename; unchanged formulas.",
+      "audit_manifest": "../incidence_rename/manifest.json"
+    }
+  }
+}

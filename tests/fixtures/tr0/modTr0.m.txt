@@ -1,0 +1,129 @@
+%% Modelo Tr0 - Kim & Kim [R267]
+% SBS: 16/04/2026
+% Para simplificar la simulación
+% Modelo
+
+function [M,nM] = modTr0(s,X0,param)
+    % =============================
+    % Desempaquetar parametros
+	% ============================= 
+    % Referenciados 
+    eV = param.eV;    % Eficacia de la vacuna.
+
+    % Mujeres
+     betaF = param.beta_f;  % Tasa de infectadas por año [R312].
+    gammaF = param.gamma_f; % Recuperación femenina
+  
+      bF = param.bF; % Tasa de natalidad por año [R310].
+      dF = param.dF; % Tasa de mortalidad por año [R311].
+
+    prC = param.prC; % Tasa de incidencia de CC por año [R313].
+     dc = param.dc;  % Tasa de mortalidad de CC por año [R313].
+   
+     kf = param.kF;  % Tasa de vacunación femenina.
+   
+    % Hombres
+     betaM = param.beta_m;  % Tasa de infectados por año [R312].
+    gammaM = param.gamma_m; % Recuperación femenina
+
+    bM = param.bM; % Tasa de natalidad por año [R310].
+    dM = param.dM; % Tasa de mortalidad por año [R311].
+   
+    km = param.kM; % Tasa de vacunación masculina.
+
+  
+   % Asumidos 
+   N0F = X0.N0F;        % Número inicial de mujeres.
+   N0M = X0.N0M;        % Número inicial de Hombres.
+   
+   sigma = param.sigma; % Tasa de factor estocástico por año- Rango:[0 1]. 
+
+    % =============================
+    % Desempaquetar s
+    % ============================= 
+
+    delta = s.delta; % Tiempo de simulacion.
+    sim   = s.sim;   % Número de simulaciones.
+    Ts    = s.Ts;    % Paso de integración. 
+
+    % =============================
+    % Desempaquetar M
+    % ============================= 
+
+    % Inicialización de matrices
+    t   = zeros(Ts+1,sim); % tiempo de simulacion.
+    NfH = zeros(Ts+1,sim); % Número de mujeres sin infección por HPV --->> C no infeccioso <<---
+    Nf  = zeros(Ts+1,sim); % Número total de mujeres --->> Faltaba Cf <<---
+    Nm  = zeros(Ts+1,sim); % Número total de hombres
+    W   = zeros(Ts,sim);   % Ruido 
+
+    %           SVIRC - Mujeres             &              SVIR  - Hombres
+    Sf = zeros(Ts+1,sim); Sf(1,:) = X0.S0F;   Sm = zeros(Ts+1,sim); Sm(1,:) = X0.S0M;   % Susceptibles
+    Vf = zeros(Ts+1,sim); Vf(1,:) = X0.V0F;   Vm = zeros(Ts+1,sim); Vm(1,:) = X0.V0M;   % Vacunados
+    If = zeros(Ts+1,sim); If(1,:) = X0.I0F;   Im = zeros(Ts+1,sim); Im(1,:) = X0.I0M;   % Infectados
+    Rf = zeros(Ts+1,sim); Rf(1,:) = X0.R0F;   Rm = zeros(Ts+1,sim); Rm(1,:) = X0.R0M;   % Recuperados
+    Cf = zeros(Ts+1,sim); Cf(1,:) = X0.C0F;                                             % CC
+
+    % =============================
+    % Modelo
+    % ============================= 
+
+    for n = 1:Ts 
+        t(n) = (n-1)*delta; 
+        
+        % Calculos previos
+        NfH(n) = Cf(n); 
+        Nf(n)  = Sf(n) + Vf(n) + If(n) + Rf(n) + NfH(n);                   
+        Nm(n)  = Sm(n) + Vm(n) + Im(n) + Rm(n); 
+        W(n)   = randn()*sqrt(delta) ;                
+                
+        % MODELO - Tr0
+          % Mujeres 
+        Sf(n+1) = Sf(n) + delta*( bF*N0F - (kf + betaF*(Im(n)/Nm(n))+dF)*Sf(n) );
+        Vf(n+1) = Vf(n) + delta*( kf*Sf(n) - (betaF*(Im(n)/Nm(n))*(1-eV)+dF)*Vf(n) );
+        If(n+1) = If(n) + delta*( betaF*(Im(n)/Nm(n))*(Sf(n)+(1-eV)*Vf(n)) - (prC+gammaF+dF)*If(n) );
+        Rf(n+1) = Rf(n) + delta*( gammaF*If(n) - dF*Rf(n) );
+        Cf(n+1) = Cf(n) + delta*( prC*If(n) - dc*Cf(n)) + sigma*NfH(n)*W(n) ;
+        
+          % Hombres
+        Sm(n+1) = Sm(n) + delta*( bM*N0M - (km + betaM*(If(n)/Nf(n))+dM)*Sm(n));
+        Vm(n+1) = Vm(n) + delta*( km*Sm(n) - (betaM*(If(n)/Nf(n))*(1-eV)+dM)*Vm(n) );
+        Im(n+1) = Im(n) + delta*( betaM*(If(n)/Nf(n))*(Sm(n)+(1-eV)*Vm(n)) - (gammaM+dM)*Im(n));
+        Rm(n+1) = Rm(n) + delta*( gammaM*Im(n) - dM*Rm(n));
+       
+    end % Fin del ciclo temporal
+    
+    % =============================
+    % Valores en el tiempo final
+    % =============================
+    t(Ts+1) = Ts*delta;
+
+    NfH(Ts+1) = Sf(Ts+1) + Vf(Ts+1) + Rf(Ts+1) + Cf(Ts+1);
+
+    Nf(Ts+1) = If(Ts+1) + NfH(Ts+1);
+
+    Nm(Ts+1) = Sm(Ts+1) + Vm(Ts+1) + Im(Ts+1) + Rm(Ts+1);
+
+    % =============================
+    % Empaquetar Modelo (M)
+    % ============================= 
+    % SVIRC - Mujeres   &    SVIR  - Hombres
+     M.Nf = Nf;             M.Nm = Nm;     % Poblaciones totales.
+     M.Sf = Sf;             M.Sm = Sm;     % Susceptibles.
+     M.Vf = Vf;             M.Vm = Vm;     % Vacunados.
+     M.If = If;             M.Im = Im;     % Infectados.
+     M.Rf = Rf;             M.Rm = Rm;     % Recuperados.
+     M.Cf = Cf;                            % CC.
+
+    % =============================
+    % Empaquetar Necesarios (nM)
+    % ============================= 
+    nM.t = t; % tiempo.
+    nM.n = n; % numero de iteraciones.
+
+end
+
+
+ %% FIN %%
+ 
+ 

@@ -1,0 +1,17 @@
+model,indicator,concordant,adjacent_pairs,indeterminate
+F1,HPV_f,6,7,0
+F1,LSIL,5,7,0
+F1,HSIL,6,7,0
+F1,CC,5,6,0
+F2,HPV_f,6,7,0
+F2,LSIL,5,7,0
+F2,HSIL,5,7,0
+F2,CC,3,6,0
+E2,HPV_f,6,7,0
+E2,LSIL,3,7,0
+E2,HSIL,3,7,0
+E2,CC,2,6,0
+G,HPV_f,5,7,0
+G,LSIL,4,7,0
+G,HSIL,5,7,0
+G,CC,3,6,0

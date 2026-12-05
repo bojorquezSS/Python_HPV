@@ -1,0 +1,61 @@
+{
+  "authorization": "Rename beta_f/beta_m to incidence_f/incidence_m only; preserve values and formulas.",
+  "matlab_names": {
+    "incidence_f": "beta_f",
+    "incidence_m": "beta_m"
+  },
+  "modules": {
+    "transmission.py": {
+      "before_sha256": "b0fc2ca762b413daef3e7a8862478be6f8e41cb419e0e9704040b5557a4ea6e9",
+      "after_sha256": "ba236dabdb7b5d2499b54c8382b0c4bb80c74982990837b3659038bf578f4fa4",
+      "canonical_function_signatures": {
+        "original_observations": "a5bb8b0c1861ec83932bf52a2ac9624805e73366fde1dcb9e1abf593ee67468f",
+        "calculate_transmission": "ada12618f2d46cbd1cf5c99b247eba1c12d23939800a4e32e537a6af8fdcc21e",
+        "extract_a2_2022": "691cc57f2791ab2dafd9aba96d305aace224bffaa7483422c09e781bba546809"
+      }
+    },
+    "projections.py": {
+      "before_sha256": "2895b30068fe23ff13d30f9326630d7b778961f92d40b63efde442f916f73baf",
+      "after_sha256": "c4ae8b5869a8b93cb749299415660d8cc5832f31dc300b5e1f267078f60bbaf5",
+      "canonical_function_signatures": {
+        "_check_history": "4634b655b97d02759c8f8d7aca7f1d8fa91da5c81c696035d4122a8754ed93ed",
+        "historical_parameters": "4343ed9f7b1a4dcf3255468bea28f8705955296ff6a493160e7f584908a75b72",
+        "original_logistic_parameters": "da6c74ec0e17a5a56d4d77ba6a3463d4b3b5125416eae50977f5fc8a8c330211",
+        "logistic_projection": "fb5ac1c01e13cb21289574e9f872bdb51efd35ccc60ccead87603411b21f03d4",
+        "calculate_projections": "9cfc95ebe7b37891001b71dfa46eee4b9a488074b99e02c204c2a37570eb7ad9"
+      },
+      "canonical_configuration": {
+        "SERIES_NAMES": [
+          "incidence_f",
+          "incidence_m",
+          "PL",
+          "PH",
+          "PrC"
+        ],
+        "_ORIGINAL_SETTINGS": {
+          "incidence_f": [
+            1.5,
+            0.35
+          ],
+          "incidence_m": [
+            1.5,
+            0.35
+          ],
+          "PL": [
+            1.2,
+            0.2
+          ],
+          "PH": [
+            1.2,
+            0.2
+          ],
+          "PrC": [
+            1.2,
+            0.15
+          ]
+        },
+        "ORIGINAL_MIDPOINT_YEAR": 2028
+      }
+    }
+  }
+}

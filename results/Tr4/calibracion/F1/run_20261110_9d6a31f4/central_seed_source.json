@@ -1,0 +1,32 @@
+{
+  "path": "src/hpv/parameters/initial_conditions.py",
+  "sha256": "bb3e4b87d1ce5533dc2a45963ba6ba32d4358fd12e46eea9cebf518b16ad20da",
+  "original_defaults": {
+    "CI_If": 0.024,
+    "CI_Im": 0.05,
+    "hpv16_L": 0.119,
+    "prevalence_L": 0.0528,
+    "hpv16_H": 0.312,
+    "prevalence_H": 0.0023,
+    "hpv16_C": 0.53,
+    "prevalence_C_100k": 60
+  },
+  "explicit_experiment_override": {
+    "coverage": 0.0
+  },
+  "pf": {
+    "CI_If": 0.024,
+    "CI_L": 0.0062832,
+    "CI_H": 0.0007176,
+    "CI_C": 0.00031800000000000003,
+    "CI_Vf": 0.0,
+    "CI_Sf": 0.9686811999999999
+  },
+  "pm": {
+    "CI_Im": 0.05,
+    "CI_Vm": 0.0,
+    "CI_Sm": 0.95
+  },
+  "annual_vaccination_unchanged": true,
+  "initial_conditions_estimated": false
+}

@@ -1,0 +1,96 @@
+{
+  "source_directory": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Matlab\\2 - A2_267-Mex\\B2 - Parametrizaci\u00f3n revisada",
+  "files": {
+    "BD_Rev_A2.mat": {
+      "source": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Matlab\\2 - A2_267-Mex\\B2 - Parametrizaci\u00f3n revisada\\BD_Rev_A2.mat",
+      "sha256": "230ae6fe52c345232cd7805959bef28cd588e4d3137509e96f9fdf5c65a1c66a"
+    },
+    "main_A2.m.txt": {
+      "source": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Matlab\\2 - A2_267-Mex\\B2 - Parametrizaci\u00f3n revisada\\main_A2.m",
+      "sha256": "97a6999409e05e7e7890c525a739cd9dc84a34b014a2888704fb783ef3361db4"
+    },
+    "modTr0.m.txt": {
+      "source": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Matlab\\2 - A2_267-Mex\\B2 - Parametrizaci\u00f3n revisada\\modTr0.m",
+      "sha256": "d95a2530c71e8dd0ecbbca0944608b26c44ed4f8dc7f3a0f5873f78fb5b6ddeb"
+    },
+    "BD_Caso2022Mx.mat": {
+      "source": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Matlab\\2 - A2_267-Mex\\B2 - Parametrizaci\u00f3n revisada\\BD_Caso2022Mx.mat",
+      "sha256": "bdc12263503db3730970b365ca21c5e9e5b13c481540b699bbe71cb5bf7f7f61"
+    },
+    "F_Cobertura_a_Tasa.m.txt": {
+      "source": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Matlab\\2 - A2_267-Mex\\B2 - Parametrizaci\u00f3n revisada\\F_Cobertura_a_Tasa.m",
+      "sha256": "9b7e2d5e7d79335c6eb534730a4de2a803089c2cea2538df016c709f1eead29a"
+    },
+    "BD_Mx2022_Rev.m.txt": {
+      "source": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Matlab\\2 - A2_267-Mex\\B2 - Parametrizaci\u00f3n revisada\\BD_Mx2022_Rev.m",
+      "sha256": "e577b7c8b3a4fde4698434c7441bc05e3e95a015e65b04003b4f57713f54188f"
+    },
+    "F_Set_EsqVac.m.txt": {
+      "source": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Matlab\\2 - A2_267-Mex\\B2 - Parametrizaci\u00f3n revisada\\F_Set_EsqVac.m",
+      "sha256": "a5a357bff82497126a35e7599d45811de19c33638915797ac858300ee233af56"
+    },
+    "F_Paso5_Graficar.m.txt": {
+      "source": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Matlab\\2 - A2_267-Mex\\B2 - Parametrizaci\u00f3n revisada\\F_Paso5_Graficar.m",
+      "sha256": "cb2a17d058ce5fd3d9d0a68d9d29afbfa0545d8928926cbbee90f4a323e3b01b"
+    },
+    "F_hex2rgb.m.txt": {
+      "source": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Matlab\\2 - A2_267-Mex\\B2 - Parametrizaci\u00f3n revisada\\F_hex2rgb.m",
+      "sha256": "e13d62cee90697b60916ec5159ed3af5d78cbd9e7feae453ebab97b15062ab31"
+    },
+    "f_fig_Ambas_Pob.m.txt": {
+      "source": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Matlab\\2 - A2_267-Mex\\B2 - Parametrizaci\u00f3n revisada\\f_fig_Ambas_Pob.m",
+      "sha256": "2615fc3e4f795935b2cdffccc9cc0f97c7395c2d7ec88c978b55adf35dac55f2"
+    },
+    "f_fig_Esenarios.m.txt": {
+      "source": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Matlab\\2 - A2_267-Mex\\B2 - Parametrizaci\u00f3n revisada\\f_fig_Esenarios.m",
+      "sha256": "051e48cb8d60d39c33c3ff6c9b0bef8f15ba05edf270cfe8d953a93d144ee5bc"
+    },
+    "f_fig_impacto_muertes.m.txt": {
+      "source": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Matlab\\2 - A2_267-Mex\\B2 - Parametrizaci\u00f3n revisada\\f_fig_impacto_muertes.m",
+      "sha256": "1e5a5520ca054f525ca395a9c23c029b9a34958538d4662322e972d27df5a938"
+    },
+    "F_Paso6_calcular_R0.m.txt": {
+      "source": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Matlab\\2 - A2_267-Mex\\B2 - Parametrizaci\u00f3n revisada\\F_Paso6_calcular_R0.m",
+      "sha256": "982788f69915e3585f6d65c27db74721749f77d10aebae24a1b20479f09d2a44"
+    },
+    "F_Paso6_metricas.m.txt": {
+      "source": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Matlab\\2 - A2_267-Mex\\B2 - Parametrizaci\u00f3n revisada\\F_Paso6_metricas.m",
+      "sha256": "67fafc988f68a809824911f42bf568388dde5c3ef0408232460c5bc2f6fefe15"
+    },
+    "F_Paso6_muertes_acumuladas.m.txt": {
+      "source": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Matlab\\2 - A2_267-Mex\\B2 - Parametrizaci\u00f3n revisada\\F_Paso6_muertes_acumuladas.m",
+      "sha256": "ea450770a8d5a94749ae80332d546bcf725eff9891d67e77f4b36ec1e6d055df"
+    },
+    "f_fig_PobFemenina.m.txt": {
+      "source": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Matlab\\2 - A2_267-Mex\\B2 - Parametrizaci\u00f3n revisada\\f_fig_PobFemenina.m",
+      "sha256": "f53f71e5ac61570ad9158957ddca078190c34c848f956431ed9b7384b6dcb105"
+    },
+    "Analisis_Estocastico_Tr0.m.txt": {
+      "source": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Matlab\\2 - A2_267-Mex\\B2 - Parametrizaci\u00f3n revisada\\Analisis_Estocastico_Tr0.m",
+      "sha256": "b22a0323a14296528e9b5834c453e83d3db5dd85bb20129e56823aee1777c46d"
+    },
+    "BD_param.mat": {
+      "source": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Matlab\\2 - A2_267-Mex\\B2 - Parametrizaci\u00f3n revisada\\BD_param.mat",
+      "sha256": "d709dd6b3f7ae3a1ef1c2b5fa182121fc5f4f0a8ad5dafdc0c74ccf812b78349"
+    },
+    "Validacion_Incidencia_Tr0.m.txt": {
+      "source": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Matlab\\2 - A2_267-Mex\\B2 - Parametrizaci\u00f3n revisada\\Validacion_Incidencia_Tr0.m",
+      "sha256": "89f815c4c67e7fe8c5287650f956d749791dce04a97dde03ee3b4af12c3f303e"
+    }
+  },
+  "unchanged_python": {
+    "src/hpv/parameters/demography.py": "cdcaa0cb4866bea4d9fcddd11680eb027ccfb632d4ad3b86ce4ea1b5e404b6ae",
+    "src/hpv/parameters/__init__.py": "76fdfafc3864124655e6a7a774b524a0cfd18ea34bc7918c2fc3e0d8d5775585",
+    "src/hpv/parameters/transmission.py": "b982e2f78b0108c0794289182e669050c88ab1dab4610bf169c00f2a1540f241",
+    "src/hpv/parameters/progression.py": "90a3fde93cf0583cb935e1ec663c10afce71ed795ba6b5431b4500ae7357d8d9",
+    "src/hpv/parameters/waning.py": "135f02baff9a7c1d210c4d4218b51d944964970c1804a6488244f47a28bbeba6",
+    "src/hpv/parameters/projections.py": "b791df269166df0bf91e7e5e3fe74d6aebf70b09647b3e29b89b76575a844c48",
+    "src/hpv/data/schema.py": "a56b53596a84102c375d1e653ce738801c8811a1ec64102ab17bf1918c654317",
+    "src/hpv/data/inputs.py": "8b685eb9c4640398149e6eecdc1c0c409110e499c2ddd7a556236bc2ba195faf",
+    "src/hpv/data/provenance.py": "1066862f5676272db4d6a97fd7bccade9669bd3de51a97c34cc9e6a0769c0f99",
+    "src/hpv/data/model_parameters.py": "86bce88d72f43193322a7a2256e032b34ec10d00ce66df2b9ee6964034cc67d7",
+    "src/hpv/data/calculated.py": "6d3850ca421ac686cceb3917a190efa8cdd1569b8c6b3760c61ba9d62bae2797",
+    "src/hpv/data/recalculate.py": "04b5cd729597600a59aef9196a6e8a7941fdb0c8d77828a699f1a9c10fc79314",
+    "src/hpv/data/__init__.py": "e95ddd0b1c6a353b87e86b98df3ffa1a0d0040936ef965caf1743f1a191d9029"
+  }
+}

@@ -1,0 +1,1556 @@
+{
+  "group": "pruebas",
+  "stage": "pre",
+  "files": [
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_stage2_initial_conditions/diagnostic_20261105/column_cosines.csv",
+      "new_path": "results/Tr4/pruebas/tr4_stage2_initial_conditions/diagnostic_20261105/column_cosines.csv",
+      "bytes": 21371,
+      "sha256": "01ed2490c601498948f6205158ce6900bfe98dcb4d1e39d9c0f958eab8f58e0a",
+      "verified_sha256": "01ed2490c601498948f6205158ce6900bfe98dcb4d1e39d9c0f958eab8f58e0a"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_stage2_initial_conditions/diagnostic_20261105/configuration.json",
+      "new_path": "results/Tr4/pruebas/tr4_stage2_initial_conditions/diagnostic_20261105/configuration.json",
+      "bytes": 4242,
+      "sha256": "08baf8592939317482dcb67540fdff556e1e871f98fdadd5e6ddb73acb935fb6",
+      "verified_sha256": "08baf8592939317482dcb67540fdff556e1e871f98fdadd5e6ddb73acb935fb6"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_stage2_initial_conditions/diagnostic_20261105/diagnostics.json",
+      "new_path": "results/Tr4/pruebas/tr4_stage2_initial_conditions/diagnostic_20261105/diagnostics.json",
+      "bytes": 117568,
+      "sha256": "abff656d426099d259f3b16934228f69446e2e79f5a7db131647343f00d089cf",
+      "verified_sha256": "abff656d426099d259f3b16934228f69446e2e79f5a7db131647343f00d089cf"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_stage2_initial_conditions/diagnostic_20261105/numerical_checks.json",
+      "new_path": "results/Tr4/pruebas/tr4_stage2_initial_conditions/diagnostic_20261105/numerical_checks.json",
+      "bytes": 9243,
+      "sha256": "08ef9603682c92526bce2f7698a83af2f962aa93191e430f74b90ed7955511bc",
+      "verified_sha256": "08ef9603682c92526bce2f7698a83af2f962aa93191e430f74b90ed7955511bc"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_stage2_initial_conditions/diagnostic_20261105/observations.csv",
+      "new_path": "results/Tr4/pruebas/tr4_stage2_initial_conditions/diagnostic_20261105/observations.csv",
+      "bytes": 3581,
+      "sha256": "9d5703513259a325fc81610a93ba8b605a436d15babf482a4a3eb53eee726bc6",
+      "verified_sha256": "9d5703513259a325fc81610a93ba8b605a436d15babf482a4a3eb53eee726bc6"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_stage2_initial_conditions/diagnostic_20261105/predictions.csv",
+      "new_path": "results/Tr4/pruebas/tr4_stage2_initial_conditions/diagnostic_20261105/predictions.csv",
+      "bytes": 125244,
+      "sha256": "f5f151071726a2223816f6c773964556e6eb55387ff3accf7defbb269e598693",
+      "verified_sha256": "f5f151071726a2223816f6c773964556e6eb55387ff3accf7defbb269e598693"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_stage2_initial_conditions/diagnostic_20261105/reduced_svd.csv",
+      "new_path": "results/Tr4/pruebas/tr4_stage2_initial_conditions/diagnostic_20261105/reduced_svd.csv",
+      "bytes": 10788,
+      "sha256": "f72b00b2098e9e43229095aba1c19ed6df27f4df4364079d0c06bc2561f0b4d8",
+      "verified_sha256": "f72b00b2098e9e43229095aba1c19ed6df27f4df4364079d0c06bc2561f0b4d8"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_stage2_initial_conditions/diagnostic_20261105/response_by_indicator.csv",
+      "new_path": "results/Tr4/pruebas/tr4_stage2_initial_conditions/diagnostic_20261105/response_by_indicator.csv",
+      "bytes": 48508,
+      "sha256": "6267f970ec80cfcaab17848989b463a871ea20061e976f417689a4c8b5853bea",
+      "verified_sha256": "6267f970ec80cfcaab17848989b463a871ea20061e976f417689a4c8b5853bea"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_stage2_initial_conditions/diagnostic_20261105/scenario_contrasts.csv",
+      "new_path": "results/Tr4/pruebas/tr4_stage2_initial_conditions/diagnostic_20261105/scenario_contrasts.csv",
+      "bytes": 83101,
+      "sha256": "6fc7b25ac46423a311b08dc827f7f67c7a7b2630bb4c1c3cfbfa4cf333bf9b71",
+      "verified_sha256": "6fc7b25ac46423a311b08dc827f7f67c7a7b2630bb4c1c3cfbfa4cf333bf9b71"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_stage2_initial_conditions/diagnostic_20261105/sensitivities.csv",
+      "new_path": "results/Tr4/pruebas/tr4_stage2_initial_conditions/diagnostic_20261105/sensitivities.csv",
+      "bytes": 679583,
+      "sha256": "3a06f66a37492f15becfe9ee3fd9a1d36763181b73a3b01d13da33f57f77ef0f",
+      "verified_sha256": "3a06f66a37492f15becfe9ee3fd9a1d36763181b73a3b01d13da33f57f77ef0f"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_stage2_initial_conditions/diagnostic_20261105/sensitivity_summary.csv",
+      "new_path": "results/Tr4/pruebas/tr4_stage2_initial_conditions/diagnostic_20261105/sensitivity_summary.csv",
+      "bytes": 18119,
+      "sha256": "8855508140b413b2d966663cd716136c5fefa1fc7a52c960d66dd967c15f9ff1",
+      "verified_sha256": "8855508140b413b2d966663cd716136c5fefa1fc7a52c960d66dd967c15f9ff1"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_stage2_initial_conditions/diagnostic_20261105/step_stability.csv",
+      "new_path": "results/Tr4/pruebas/tr4_stage2_initial_conditions/diagnostic_20261105/step_stability.csv",
+      "bytes": 1579,
+      "sha256": "7919db1c3343f6c7e96a4f4b0b49579b8a8a4416a4fcaad51a1ae307770f0ea5",
+      "verified_sha256": "7919db1c3343f6c7e96a4f4b0b49579b8a8a4416a4fcaad51a1ae307770f0ea5"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_stage2_initial_conditions/diagnostic_20261105/svd.csv",
+      "new_path": "results/Tr4/pruebas/tr4_stage2_initial_conditions/diagnostic_20261105/svd.csv",
+      "bytes": 10354,
+      "sha256": "a666d93c2ecd0cb1fcfa8cf8ed3983e0285f9048e6df1272ad7b204d437f263b",
+      "verified_sha256": "a666d93c2ecd0cb1fcfa8cf8ed3983e0285f9048e6df1272ad7b204d437f263b"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_stage2_discrepancy/diagnostic_20261105/annual_hpv_decomposition.csv",
+      "new_path": "results/Tr4/pruebas/tr4_stage2_discrepancy/diagnostic_20261105/annual_hpv_decomposition.csv",
+      "bytes": 59827,
+      "sha256": "3dc92bb5bc5974f4c080808e57ac513d5694c091924ca4bd4148d053a29280fc",
+      "verified_sha256": "3dc92bb5bc5974f4c080808e57ac513d5694c091924ca4bd4148d053a29280fc"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_stage2_discrepancy/diagnostic_20261105/annual_integrated_moments.csv",
+      "new_path": "results/Tr4/pruebas/tr4_stage2_discrepancy/diagnostic_20261105/annual_integrated_moments.csv",
+      "bytes": 231959,
+      "sha256": "613c67a6d1ba52eba78a4fc1c5f18edeba002be4908f1fa48b0f0b902f46b5fe",
+      "verified_sha256": "613c67a6d1ba52eba78a4fc1c5f18edeba002be4908f1fa48b0f0b902f46b5fe"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_stage2_discrepancy/diagnostic_20261105/annual_predictions.csv",
+      "new_path": "results/Tr4/pruebas/tr4_stage2_discrepancy/diagnostic_20261105/annual_predictions.csv",
+      "bytes": 155836,
+      "sha256": "534ecdc93aff44e16a1e5c07708efeac094414fdbe7c2be05207f782f2f85d00",
+      "verified_sha256": "534ecdc93aff44e16a1e5c07708efeac094414fdbe7c2be05207f782f2f85d00"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_stage2_discrepancy/diagnostic_20261105/annual_states.csv",
+      "new_path": "results/Tr4/pruebas/tr4_stage2_discrepancy/diagnostic_20261105/annual_states.csv",
+      "bytes": 130143,
+      "sha256": "974f698ea86120bb59d39816a624448a373e611749b8eda0ffe4b620d67edade",
+      "verified_sha256": "974f698ea86120bb59d39816a624448a373e611749b8eda0ffe4b620d67edade"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_stage2_discrepancy/diagnostic_20261105/central_trajectory.csv",
+      "new_path": "results/Tr4/pruebas/tr4_stage2_discrepancy/diagnostic_20261105/central_trajectory.csv",
+      "bytes": 652305,
+      "sha256": "1504954dc39e36082a294bb042f5f129d48d2928e0396bf8845b33c3052d142a",
+      "verified_sha256": "1504954dc39e36082a294bb042f5f129d48d2928e0396bf8845b33c3052d142a"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_stage2_discrepancy/diagnostic_20261105/configuration.json",
+      "new_path": "results/Tr4/pruebas/tr4_stage2_discrepancy/diagnostic_20261105/configuration.json",
+      "bytes": 23284,
+      "sha256": "82e0e282794e4d8ec12ac75f5e0bb0a6aed555d5b54bb43b8d613e7c26c0c8a0",
+      "verified_sha256": "82e0e282794e4d8ec12ac75f5e0bb0a6aed555d5b54bb43b8d613e7c26c0c8a0"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_stage2_discrepancy/diagnostic_20261105/counterfactual_summary.csv",
+      "new_path": "results/Tr4/pruebas/tr4_stage2_discrepancy/diagnostic_20261105/counterfactual_summary.csv",
+      "bytes": 5653,
+      "sha256": "7be850f057e3985ccedc4fb02507d6a47094b1d4b704e562a2c1fb0afab3d03b",
+      "verified_sha256": "7be850f057e3985ccedc4fb02507d6a47094b1d4b704e562a2c1fb0afab3d03b"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_stage2_discrepancy/diagnostic_20261105/discrepancy_mechanisms.png",
+      "new_path": "results/Tr4/pruebas/tr4_stage2_discrepancy/diagnostic_20261105/discrepancy_mechanisms.png",
+      "bytes": 256829,
+      "sha256": "f71022a683c15ca1173b086404a3332cd080797993283c563a663b647bc31755",
+      "verified_sha256": "f71022a683c15ca1173b086404a3332cd080797993283c563a663b647bc31755"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_stage2_discrepancy/diagnostic_20261105/epidemiological_compatibility.csv",
+      "new_path": "results/Tr4/pruebas/tr4_stage2_discrepancy/diagnostic_20261105/epidemiological_compatibility.csv",
+      "bytes": 2327,
+      "sha256": "f0b393ce79166c20431e33ed6c7d0a32d7162196229e58c0aaa7f0ac9fb21a59",
+      "verified_sha256": "f0b393ce79166c20431e33ed6c7d0a32d7162196229e58c0aaa7f0ac9fb21a59"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_stage2_discrepancy/diagnostic_20261105/experiment_contrasts.csv",
+      "new_path": "results/Tr4/pruebas/tr4_stage2_discrepancy/diagnostic_20261105/experiment_contrasts.csv",
+      "bytes": 98486,
+      "sha256": "5d8b52bdcc513cbf7d101690a21ba280888daee21de8da82e3d20ac89a333e3a",
+      "verified_sha256": "5d8b52bdcc513cbf7d101690a21ba280888daee21de8da82e3d20ac89a333e3a"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_stage2_discrepancy/diagnostic_20261105/hpv_factor_decomposition.json",
+      "new_path": "results/Tr4/pruebas/tr4_stage2_discrepancy/diagnostic_20261105/hpv_factor_decomposition.json",
+      "bytes": 369,
+      "sha256": "a5a3e4133f32ce638ce796a3ca1335ee9f079ce90cc11be1c717e57dda10c303",
+      "verified_sha256": "a5a3e4133f32ce638ce796a3ca1335ee9f079ce90cc11be1c717e57dda10c303"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_stage2_discrepancy/diagnostic_20261105/lsil2016_accounting.csv",
+      "new_path": "results/Tr4/pruebas/tr4_stage2_discrepancy/diagnostic_20261105/lsil2016_accounting.csv",
+      "bytes": 303,
+      "sha256": "dec0da45df98b858c4d9981a39d50b765e845eb398de0a139d71282c51a0e6b1",
+      "verified_sha256": "dec0da45df98b858c4d9981a39d50b765e845eb398de0a139d71282c51a0e6b1"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_stage2_discrepancy/diagnostic_20261105/lsil2016_origins.csv",
+      "new_path": "results/Tr4/pruebas/tr4_stage2_discrepancy/diagnostic_20261105/lsil2016_origins.csv",
+      "bytes": 361,
+      "sha256": "14ae85bffec2200216ef203e4f21d93e61e8893acab46131ea1415b32b1eae8f",
+      "verified_sha256": "14ae85bffec2200216ef203e4f21d93e61e8893acab46131ea1415b32b1eae8f"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_stage2_discrepancy/diagnostic_20261105/lsil_2016_decomposition.json",
+      "new_path": "results/Tr4/pruebas/tr4_stage2_discrepancy/diagnostic_20261105/lsil_2016_decomposition.json",
+      "bytes": 1563,
+      "sha256": "e4d33065f95df02438e533bd14f74ee85b1c940683c905c7ccffbf1e01db0ccd",
+      "verified_sha256": "e4d33065f95df02438e533bd14f74ee85b1c940683c905c7ccffbf1e01db0ccd"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_stage2_discrepancy/diagnostic_20261105/numerical_checks.json",
+      "new_path": "results/Tr4/pruebas/tr4_stage2_discrepancy/diagnostic_20261105/numerical_checks.json",
+      "bytes": 109225,
+      "sha256": "fec8a0d66a9d9ff2be29fd7999a08a7a4ed322081546be7c7b0b73c8e1704a1b",
+      "verified_sha256": "fec8a0d66a9d9ff2be29fd7999a08a7a4ed322081546be7c7b0b73c8e1704a1b"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_stage2_discrepancy/diagnostic_20261105/preservation_manifest.json",
+      "new_path": "results/Tr4/pruebas/tr4_stage2_discrepancy/diagnostic_20261105/preservation_manifest.json",
+      "bytes": 47406,
+      "sha256": "d6b92948d02f2a868045e07bbbcbd351c8401e4ebd04491e6183df4820a79a70",
+      "verified_sha256": "d6b92948d02f2a868045e07bbbcbd351c8401e4ebd04491e6183df4820a79a70"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_stage2_discrepancy/diagnostic_20261105/reproduction.csv",
+      "new_path": "results/Tr4/pruebas/tr4_stage2_discrepancy/diagnostic_20261105/reproduction.csv",
+      "bytes": 3640,
+      "sha256": "260fe37388abba10a96e30ece841b8f8d090eae25ed79f9d5b6d254e39a58226",
+      "verified_sha256": "260fe37388abba10a96e30ece841b8f8d090eae25ed79f9d5b6d254e39a58226"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_stage2_discrepancy/diagnostic_20261105/validation_result.json",
+      "new_path": "results/Tr4/pruebas/tr4_stage2_discrepancy/diagnostic_20261105/validation_result.json",
+      "bytes": 358,
+      "sha256": "504753f3cd94aa4df0e1aa6ce3cc840041ecb1ada56bb49226f859bbd4c2f88b",
+      "verified_sha256": "504753f3cd94aa4df0e1aa6ce3cc840041ecb1ada56bb49226f859bbd4c2f88b"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_stage2_discrepancy/diagnostic_20261105/validation_tr4.txt",
+      "new_path": "results/Tr4/pruebas/tr4_stage2_discrepancy/diagnostic_20261105/validation_tr4.txt",
+      "bytes": 1026,
+      "sha256": "1b166a3d1c17bbca28eea3c3459aeb1c7f37f654fef150f9a462e0b284d431ab",
+      "verified_sha256": "1b166a3d1c17bbca28eea3c3459aeb1c7f37f654fef150f9a462e0b284d431ab"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_stage2_discrepancy/diagnostic_20261105/validation_tr4_clean.txt",
+      "new_path": "results/Tr4/pruebas/tr4_stage2_discrepancy/diagnostic_20261105/validation_tr4_clean.txt",
+      "bytes": 147,
+      "sha256": "8a191e6e7f0ca2781d3c95f87546d5664e93eb0cf97dad21a552d05eeb96e8d7",
+      "verified_sha256": "8a191e6e7f0ca2781d3c95f87546d5664e93eb0cf97dad21a552d05eeb96e8d7"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_constant_progression_audit/audit_20261105/consistency_checks.json",
+      "new_path": "results/Tr4/pruebas/tr4_constant_progression_audit/audit_20261105/consistency_checks.json",
+      "bytes": 789,
+      "sha256": "cddee7088fbaa127eb8116a05470b860f38360c0dd77590c0242cf7c24039560",
+      "verified_sha256": "cddee7088fbaa127eb8116a05470b860f38360c0dd77590c0242cf7c24039560"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_constant_progression_audit/audit_20261105/preservation_manifest.json",
+      "new_path": "results/Tr4/pruebas/tr4_constant_progression_audit/audit_20261105/preservation_manifest.json",
+      "bytes": 75926,
+      "sha256": "8a86a13b59114814b081a589c6dbd1dd70bfd58d1876bc61cafc44466dc1aca7",
+      "verified_sha256": "8a86a13b59114814b081a589c6dbd1dd70bfd58d1876bc61cafc44466dc1aca7"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_constant_progression_audit/audit_20261105/rate_transfer_checks.csv",
+      "new_path": "results/Tr4/pruebas/tr4_constant_progression_audit/audit_20261105/rate_transfer_checks.csv",
+      "bytes": 8258,
+      "sha256": "238305da3e4204abece0af0faaa1feebc5cd27527d48574f0c75bd6064fd3c3f",
+      "verified_sha256": "238305da3e4204abece0af0faaa1feebc5cd27527d48574f0c75bd6064fd3c3f"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_vaccination_scientific_audit/audit_20261106/annual_boundaries.csv",
+      "new_path": "results/Tr4/pruebas/tr4_vaccination_scientific_audit/audit_20261106/annual_boundaries.csv",
+      "bytes": 1672,
+      "sha256": "481feb052d727d07cc083a48c5d5c9cd7f230f63e6dc34c99f3b6a8dd3fa4a93",
+      "verified_sha256": "481feb052d727d07cc083a48c5d5c9cd7f230f63e6dc34c99f3b6a8dd3fa4a93"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_vaccination_scientific_audit/audit_20261106/archived_column_dependencies.csv",
+      "new_path": "results/Tr4/pruebas/tr4_vaccination_scientific_audit/audit_20261106/archived_column_dependencies.csv",
+      "bytes": 416,
+      "sha256": "2e658b118ef1d429f930acc14c982ac04293e4ae5f27735908a05c714da9d844",
+      "verified_sha256": "2e658b118ef1d429f930acc14c982ac04293e4ae5f27735908a05c714da9d844"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_vaccination_scientific_audit/audit_20261106/archived_Vf0_sensitivity.csv",
+      "new_path": "results/Tr4/pruebas/tr4_vaccination_scientific_audit/audit_20261106/archived_Vf0_sensitivity.csv",
+      "bytes": 359,
+      "sha256": "d6c101a5d77030053b2b846a0cf78dc0b583a3ff97a0e7e03363477c4e33a78a",
+      "verified_sha256": "d6c101a5d77030053b2b846a0cf78dc0b583a3ff97a0e7e03363477c4e33a78a"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_vaccination_scientific_audit/audit_20261106/audit_checks.json",
+      "new_path": "results/Tr4/pruebas/tr4_vaccination_scientific_audit/audit_20261106/audit_checks.json",
+      "bytes": 819,
+      "sha256": "abd4973bd0ce6a8ac10d9f4157e08eedeb7f0d7374ddce9f0e79fbaf27229c52",
+      "verified_sha256": "abd4973bd0ce6a8ac10d9f4157e08eedeb7f0d7374ddce9f0e79fbaf27229c52"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_vaccination_scientific_audit/audit_20261106/candidate_vaccination_summary.csv",
+      "new_path": "results/Tr4/pruebas/tr4_vaccination_scientific_audit/audit_20261106/candidate_vaccination_summary.csv",
+      "bytes": 2628,
+      "sha256": "8a399edbb73cf24184a003a62ae400d14b7ba23826051f1763b186409f3b6d19",
+      "verified_sha256": "8a399edbb73cf24184a003a62ae400d14b7ba23826051f1763b186409f3b6d19"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_vaccination_scientific_audit/audit_20261106/close_J_vaccination_pairs.csv",
+      "new_path": "results/Tr4/pruebas/tr4_vaccination_scientific_audit/audit_20261106/close_J_vaccination_pairs.csv",
+      "bytes": 3143,
+      "sha256": "4aca463212d0a049d9d378007eac46e358fad366ea3612d32e2dcb1a038e8d7d",
+      "verified_sha256": "4aca463212d0a049d9d378007eac46e358fad366ea3612d32e2dcb1a038e8d7d"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_vaccination_scientific_audit/audit_20261106/delivery_validation.json",
+      "new_path": "results/Tr4/pruebas/tr4_vaccination_scientific_audit/audit_20261106/delivery_validation.json",
+      "bytes": 163,
+      "sha256": "196c2d11c92d269a4dc783480df506da1b40a28d46bb8d1b0fc9790433cc9770",
+      "verified_sha256": "196c2d11c92d269a4dc783480df506da1b40a28d46bb8d1b0fc9790433cc9770"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_vaccination_scientific_audit/audit_20261106/historical_conversion.csv",
+      "new_path": "results/Tr4/pruebas/tr4_vaccination_scientific_audit/audit_20261106/historical_conversion.csv",
+      "bytes": 614,
+      "sha256": "89b027bd1953af27a084b76d85e3c9d8b385667c24de76af1ec9f74f1f5a9169",
+      "verified_sha256": "89b027bd1953af27a084b76d85e3c9d8b385667c24de76af1ec9f74f1f5a9169"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_vaccination_scientific_audit/audit_20261106/near_unit_coverage.csv",
+      "new_path": "results/Tr4/pruebas/tr4_vaccination_scientific_audit/audit_20261106/near_unit_coverage.csv",
+      "bytes": 101,
+      "sha256": "15e3ed98b63d74012a645d2860402b88c50e6faebb5b88851ce05003f0c3ffce",
+      "verified_sha256": "15e3ed98b63d74012a645d2860402b88c50e6faebb5b88851ce05003f0c3ffce"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_vaccination_scientific_audit/audit_20261106/preservation_manifest.json",
+      "new_path": "results/Tr4/pruebas/tr4_vaccination_scientific_audit/audit_20261106/preservation_manifest.json",
+      "bytes": 248473,
+      "sha256": "7a0cb6711c4fcb758ed04dc6b28de793d7c8a6f4e4a7afcd295d052e03ef45c6",
+      "verified_sha256": "7a0cb6711c4fcb758ed04dc6b28de793d7c8a6f4e4a7afcd295d052e03ef45c6"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_vaccination_scientific_audit/audit_20261106/saved_vaccination_trajectories.csv",
+      "new_path": "results/Tr4/pruebas/tr4_vaccination_scientific_audit/audit_20261106/saved_vaccination_trajectories.csv",
+      "bytes": 8970,
+      "sha256": "6060b1b6e3bde3673d72391bf509afffceb54e08b273cb5590ff04fd8a092929",
+      "verified_sha256": "6060b1b6e3bde3673d72391bf509afffceb54e08b273cb5590ff04fd8a092929"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_vaccination_scientific_audit/audit_20261106/vaccination_tests.txt",
+      "new_path": "results/Tr4/pruebas/tr4_vaccination_scientific_audit/audit_20261106/vaccination_tests.txt",
+      "bytes": 119,
+      "sha256": "61f375595a960a50ba8a5b7f5ea10ae2af1927d885f1b74f232efe73ea289121",
+      "verified_sha256": "61f375595a960a50ba8a5b7f5ea10ae2af1927d885f1b74f232efe73ea289121"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_vaccination_quinquennial_study/study_20261109/age_group_inventory.csv",
+      "new_path": "results/Tr4/pruebas/tr4_vaccination_quinquennial_study/study_20261109/age_group_inventory.csv",
+      "bytes": 342,
+      "sha256": "97cf2071663341cae810f8f6f6dab47d022daec75762dbff70c3b2a3435b91b0",
+      "verified_sha256": "97cf2071663341cae810f8f6f6dab47d022daec75762dbff70c3b2a3435b91b0"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_vaccination_quinquennial_study/study_20261109/analytic_coverage_contrast.csv",
+      "new_path": "results/Tr4/pruebas/tr4_vaccination_quinquennial_study/study_20261109/analytic_coverage_contrast.csv",
+      "bytes": 861,
+      "sha256": "1434a7881f882f00ecf471aa6433e5006b7c347a2b792a2e1c9c390c48c171ef",
+      "verified_sha256": "1434a7881f882f00ecf471aa6433e5006b7c347a2b792a2e1c9c390c48c171ef"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_vaccination_quinquennial_study/study_20261109/annual_quinquennial_comparison.csv",
+      "new_path": "results/Tr4/pruebas/tr4_vaccination_quinquennial_study/study_20261109/annual_quinquennial_comparison.csv",
+      "bytes": 912,
+      "sha256": "f33b356eef471ea45bab5562200e281ae853bd564903e593804ea2334decbf9c",
+      "verified_sha256": "f33b356eef471ea45bab5562200e281ae853bd564903e593804ea2334decbf9c"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_vaccination_quinquennial_study/study_20261109/available_age_group_checks.csv",
+      "new_path": "results/Tr4/pruebas/tr4_vaccination_quinquennial_study/study_20261109/available_age_group_checks.csv",
+      "bytes": 766,
+      "sha256": "46ed0edadbb409363fde2074c7449a0709d86d3bcad67f251afc2c4ed20d8d81",
+      "verified_sha256": "46ed0edadbb409363fde2074c7449a0709d86d3bcad67f251afc2c4ed20d8d81"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_vaccination_quinquennial_study/study_20261109/delivery_validation.json",
+      "new_path": "results/Tr4/pruebas/tr4_vaccination_quinquennial_study/study_20261109/delivery_validation.json",
+      "bytes": 739,
+      "sha256": "2cadc98a03f3fc9371adeb0a96db1dd067db3ba4aa953cc855847fc206b515d9",
+      "verified_sha256": "2cadc98a03f3fc9371adeb0a96db1dd067db3ba4aa953cc855847fc206b515d9"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_vaccination_quinquennial_study/study_20261109/denominator_comparison.csv",
+      "new_path": "results/Tr4/pruebas/tr4_vaccination_quinquennial_study/study_20261109/denominator_comparison.csv",
+      "bytes": 501,
+      "sha256": "f81ca4770f5fc782e5f7141873840c0b13e0e247d1de8bb883c5f1057840e42b",
+      "verified_sha256": "f81ca4770f5fc782e5f7141873840c0b13e0e247d1de8bb883c5f1057840e42b"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_vaccination_quinquennial_study/study_20261109/preservation_manifest.json",
+      "new_path": "results/Tr4/pruebas/tr4_vaccination_quinquennial_study/study_20261109/preservation_manifest.json",
+      "bytes": 250631,
+      "sha256": "e66d173546419c6360fca44dc49b4d8db058bac997cb0798ce7b4d4be4382c14",
+      "verified_sha256": "e66d173546419c6360fca44dc49b4d8db058bac997cb0798ce7b4d4be4382c14"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_vaccination_quinquennial_study/study_20261109/study_checks.json",
+      "new_path": "results/Tr4/pruebas/tr4_vaccination_quinquennial_study/study_20261109/study_checks.json",
+      "bytes": 1104,
+      "sha256": "934372dd6b35c1f604a38d01572c97625f8f5efe3a00a037595a91242a6637be",
+      "verified_sha256": "934372dd6b35c1f604a38d01572c97625f8f5efe3a00a037595a91242a6637be"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_vaccination_population_selector/validation_20261109/annual_incidence.png",
+      "new_path": "results/Tr4/pruebas/tr4_vaccination_population_selector/validation_20261109/annual_incidence.png",
+      "bytes": 236432,
+      "sha256": "e19ff7bbbbf6af3e8e1bfeada9e27661f4aa2a3418fefc0fd2b887d8c1abf1f9",
+      "verified_sha256": "e19ff7bbbbf6af3e8e1bfeada9e27661f4aa2a3418fefc0fd2b887d8c1abf1f9"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_vaccination_population_selector/validation_20261109/annual_incidence_comparison.csv",
+      "new_path": "results/Tr4/pruebas/tr4_vaccination_population_selector/validation_20261109/annual_incidence_comparison.csv",
+      "bytes": 4250,
+      "sha256": "c659d48adf4a73435adba49b7eea11f58b4b9416877afb09f64b1ab46aeee1c5",
+      "verified_sha256": "c659d48adf4a73435adba49b7eea11f58b4b9416877afb09f64b1ab46aeee1c5"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_vaccination_population_selector/validation_20261109/baseline_parameters.py.txt",
+      "new_path": "results/Tr4/pruebas/tr4_vaccination_population_selector/validation_20261109/baseline_parameters.py.txt",
+      "bytes": 16308,
+      "sha256": "3051508be145b5e5488a1f05ca782dfdff09f825b9bf7f63b3a846c33e6dd3b9",
+      "verified_sha256": "3051508be145b5e5488a1f05ca782dfdff09f825b9bf7f63b3a846c33e6dd3b9"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_vaccination_population_selector/validation_20261109/comparison_summary.json",
+      "new_path": "results/Tr4/pruebas/tr4_vaccination_population_selector/validation_20261109/comparison_summary.json",
+      "bytes": 4546,
+      "sha256": "09f9b47071e4097e5df9ae1700e62b2a84ea334eb607e6ca835359e6639ea6d0",
+      "verified_sha256": "09f9b47071e4097e5df9ae1700e62b2a84ea334eb607e6ca835359e6639ea6d0"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_vaccination_population_selector/validation_20261109/delivery_validation.json",
+      "new_path": "results/Tr4/pruebas/tr4_vaccination_population_selector/validation_20261109/delivery_validation.json",
+      "bytes": 717,
+      "sha256": "1daedac30a19297667f477bedb535579184b290b864a22181efdecca97756c88",
+      "verified_sha256": "1daedac30a19297667f477bedb535579184b290b864a22181efdecca97756c88"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_vaccination_population_selector/validation_20261109/focused_tests.txt",
+      "new_path": "results/Tr4/pruebas/tr4_vaccination_population_selector/validation_20261109/focused_tests.txt",
+      "bytes": 7072,
+      "sha256": "fb73f3fcb7aca968129c78b57d852fb131a5fa4432c937a0b3f060607d78e11c",
+      "verified_sha256": "fb73f3fcb7aca968129c78b57d852fb131a5fa4432c937a0b3f060607d78e11c"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_vaccination_population_selector/validation_20261109/historical_population_policy.json",
+      "new_path": "results/Tr4/pruebas/tr4_vaccination_population_selector/validation_20261109/historical_population_policy.json",
+      "bytes": 750,
+      "sha256": "d9103b53d2226e2f0aca9dffc58d2053e7ae16850c83b3e05f6fc8a0c82feba4",
+      "verified_sha256": "d9103b53d2226e2f0aca9dffc58d2053e7ae16850c83b3e05f6fc8a0c82feba4"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_vaccination_population_selector/validation_20261109/preservation_before.json",
+      "new_path": "results/Tr4/pruebas/tr4_vaccination_population_selector/validation_20261109/preservation_before.json",
+      "bytes": 252059,
+      "sha256": "8c2c38d06a7d99142423f141fe63653fe4e4d14c134811f7f4faa468d181c33a",
+      "verified_sha256": "8c2c38d06a7d99142423f141fe63653fe4e4d14c134811f7f4faa468d181c33a"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_vaccination_population_selector/validation_20261109/preservation_check.json",
+      "new_path": "results/Tr4/pruebas/tr4_vaccination_population_selector/validation_20261109/preservation_check.json",
+      "bytes": 413,
+      "sha256": "5ddf40c555979a4ba57aba2adf3bd1699d7ae4abe33cfd544d3ba949692ae147",
+      "verified_sha256": "5ddf40c555979a4ba57aba2adf3bd1699d7ae4abe33cfd544d3ba949692ae147"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_vaccination_population_selector/validation_20261109/state_trajectories.png",
+      "new_path": "results/Tr4/pruebas/tr4_vaccination_population_selector/validation_20261109/state_trajectories.png",
+      "bytes": 245306,
+      "sha256": "4216e241e8e15d54f43a069cd60068efcb98fb528a83a5fd0220596c9ee47a64",
+      "verified_sha256": "4216e241e8e15d54f43a069cd60068efcb98fb528a83a5fd0220596c9ee47a64"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_vaccination_population_selector/validation_20261109/test_summary.json",
+      "new_path": "results/Tr4/pruebas/tr4_vaccination_population_selector/validation_20261109/test_summary.json",
+      "bytes": 114,
+      "sha256": "40383dcaf0490f0e5ea0d392bc5c4080fa25033ba390e7ec46809c6527917126",
+      "verified_sha256": "40383dcaf0490f0e5ea0d392bc5c4080fa25033ba390e7ec46809c6527917126"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_vaccination_population_selector/validation_20261109/trajectories.csv",
+      "new_path": "results/Tr4/pruebas/tr4_vaccination_population_selector/validation_20261109/trajectories.csv",
+      "bytes": 316321,
+      "sha256": "238cbe0d340ba89773661b01f93e05db640ab66e6114b2d75b3864c79340dedd",
+      "verified_sha256": "238cbe0d340ba89773661b01f93e05db640ab66e6114b2d75b3864c79340dedd"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_vaccination_population_selector/validation_20261109/vaccination_rates_2016_2040.csv",
+      "new_path": "results/Tr4/pruebas/tr4_vaccination_population_selector/validation_20261109/vaccination_rates_2016_2040.csv",
+      "bytes": 1283,
+      "sha256": "575bd90b71131a7d93975ee68f3b54c17aa29cb5b53f5977f992443558484cb1",
+      "verified_sha256": "575bd90b71131a7d93975ee68f3b54c17aa29cb5b53f5977f992443558484cb1"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_epidemiological_plausibility/audit_20261109_2507d8a3/annual_flows.csv",
+      "new_path": "results/Tr4/pruebas/tr4_epidemiological_plausibility/audit_20261109_2507d8a3/annual_flows.csv",
+      "bytes": 13369,
+      "sha256": "9ace13238f17a449b6cfab6c78b67d49bfef5bc4b4a73381a33d21455f0d0ae8",
+      "verified_sha256": "9ace13238f17a449b6cfab6c78b67d49bfef5bc4b4a73381a33d21455f0d0ae8"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_epidemiological_plausibility/audit_20261109_2507d8a3/compartments.csv",
+      "new_path": "results/Tr4/pruebas/tr4_epidemiological_plausibility/audit_20261109_2507d8a3/compartments.csv",
+      "bytes": 1905,
+      "sha256": "3deb2dd288a4217de5774295728c9d0562d423a31f85f3408760f6b1acbb7fc7",
+      "verified_sha256": "3deb2dd288a4217de5774295728c9d0562d423a31f85f3408760f6b1acbb7fc7"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_epidemiological_plausibility/audit_20261109_2507d8a3/first_exit_probabilities.csv",
+      "new_path": "results/Tr4/pruebas/tr4_epidemiological_plausibility/audit_20261109_2507d8a3/first_exit_probabilities.csv",
+      "bytes": 8696,
+      "sha256": "26f6d8f1a7f75e770b33fd4848e6a1968683771885f81c0a02a095dccef98dfb",
+      "verified_sha256": "26f6d8f1a7f75e770b33fd4848e6a1968683771885f81c0a02a095dccef98dfb"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_epidemiological_plausibility/audit_20261109_2507d8a3/forces.csv",
+      "new_path": "results/Tr4/pruebas/tr4_epidemiological_plausibility/audit_20261109_2507d8a3/forces.csv",
+      "bytes": 6183,
+      "sha256": "3541969a0c2d5dac20bed5eb298f47114b950760bab3e52278c0de8280080d16",
+      "verified_sha256": "3541969a0c2d5dac20bed5eb298f47114b950760bab3e52278c0de8280080d16"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_epidemiological_plausibility/audit_20261109_2507d8a3/initial_conditions.csv",
+      "new_path": "results/Tr4/pruebas/tr4_epidemiological_plausibility/audit_20261109_2507d8a3/initial_conditions.csv",
+      "bytes": 1164,
+      "sha256": "564948fa1895cffcd7bd732e512d73a8f24a63ae5c79909c7d3c5ee9c6e26256",
+      "verified_sha256": "564948fa1895cffcd7bd732e512d73a8f24a63ae5c79909c7d3c5ee9c6e26256"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_epidemiological_plausibility/audit_20261109_2507d8a3/initial_diagnostics.csv",
+      "new_path": "results/Tr4/pruebas/tr4_epidemiological_plausibility/audit_20261109_2507d8a3/initial_diagnostics.csv",
+      "bytes": 640,
+      "sha256": "d9f288e372170a089dceaf4bac3b32ed25bbb1995a74d98adce960f8452cccfd",
+      "verified_sha256": "d9f288e372170a089dceaf4bac3b32ed25bbb1995a74d98adce960f8452cccfd"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_epidemiological_plausibility/audit_20261109_2507d8a3/numerical_checks.json",
+      "new_path": "results/Tr4/pruebas/tr4_epidemiological_plausibility/audit_20261109_2507d8a3/numerical_checks.json",
+      "bytes": 2479,
+      "sha256": "9453652baa79cb7d5461116e5eeb1038516f3b89605ae7de37e78ecfbe78692f",
+      "verified_sha256": "9453652baa79cb7d5461116e5eeb1038516f3b89605ae7de37e78ecfbe78692f"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_epidemiological_plausibility/audit_20261109_2507d8a3/parameters.csv",
+      "new_path": "results/Tr4/pruebas/tr4_epidemiological_plausibility/audit_20261109_2507d8a3/parameters.csv",
+      "bytes": 1339,
+      "sha256": "507f2eece323c42793e605f8af2a816655ae9a65137a7a2cf68bd3f5193d6b50",
+      "verified_sha256": "507f2eece323c42793e605f8af2a816655ae9a65137a7a2cf68bd3f5193d6b50"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_epidemiological_plausibility/audit_20261109_2507d8a3/provenance.json",
+      "new_path": "results/Tr4/pruebas/tr4_epidemiological_plausibility/audit_20261109_2507d8a3/provenance.json",
+      "bytes": 757,
+      "sha256": "648b6b5416b62989b8ba765c39f710a6038a6561f9ed1112738bd6bef15335a2",
+      "verified_sha256": "648b6b5416b62989b8ba765c39f710a6038a6561f9ed1112738bd6bef15335a2"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_epidemiological_plausibility/audit_20261109_2507d8a3/source_sha256.json",
+      "new_path": "results/Tr4/pruebas/tr4_epidemiological_plausibility/audit_20261109_2507d8a3/source_sha256.json",
+      "bytes": 40144,
+      "sha256": "45560ff6e1595f493d403b7e5356fa0b0419b9ad7912a683322a1850f72f1b38",
+      "verified_sha256": "45560ff6e1595f493d403b7e5356fa0b0419b9ad7912a683322a1850f72f1b38"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_epidemiological_plausibility/audit_20261109_2507d8a3/summary.json",
+      "new_path": "results/Tr4/pruebas/tr4_epidemiological_plausibility/audit_20261109_2507d8a3/summary.json",
+      "bytes": 63796,
+      "sha256": "61eab0c6dad3f70fc3c7c6cf4b7d8363318e00988f161668c208a57e25d13999",
+      "verified_sha256": "61eab0c6dad3f70fc3c7c6cf4b7d8363318e00988f161668c208a57e25d13999"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_epidemiological_plausibility/audit_20261109_2507d8a3/vaccination_aggregation.csv",
+      "new_path": "results/Tr4/pruebas/tr4_epidemiological_plausibility/audit_20261109_2507d8a3/vaccination_aggregation.csv",
+      "bytes": 818,
+      "sha256": "88cf96c5336bd1d48fd0343de4c19c7e48d0cd5a99fd15d4aad17268694d3c16",
+      "verified_sha256": "88cf96c5336bd1d48fd0343de4c19c7e48d0cd5a99fd15d4aad17268694d3c16"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_epidemiological_plausibility/audit_20261109_34f12ab0/annual_flows.csv",
+      "new_path": "results/Tr4/pruebas/tr4_epidemiological_plausibility/audit_20261109_34f12ab0/annual_flows.csv",
+      "bytes": 13369,
+      "sha256": "9ace13238f17a449b6cfab6c78b67d49bfef5bc4b4a73381a33d21455f0d0ae8",
+      "verified_sha256": "9ace13238f17a449b6cfab6c78b67d49bfef5bc4b4a73381a33d21455f0d0ae8"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_epidemiological_plausibility/audit_20261109_34f12ab0/compartments.csv",
+      "new_path": "results/Tr4/pruebas/tr4_epidemiological_plausibility/audit_20261109_34f12ab0/compartments.csv",
+      "bytes": 1905,
+      "sha256": "3deb2dd288a4217de5774295728c9d0562d423a31f85f3408760f6b1acbb7fc7",
+      "verified_sha256": "3deb2dd288a4217de5774295728c9d0562d423a31f85f3408760f6b1acbb7fc7"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_epidemiological_plausibility/audit_20261109_34f12ab0/first_exit_probabilities.csv",
+      "new_path": "results/Tr4/pruebas/tr4_epidemiological_plausibility/audit_20261109_34f12ab0/first_exit_probabilities.csv",
+      "bytes": 8696,
+      "sha256": "26f6d8f1a7f75e770b33fd4848e6a1968683771885f81c0a02a095dccef98dfb",
+      "verified_sha256": "26f6d8f1a7f75e770b33fd4848e6a1968683771885f81c0a02a095dccef98dfb"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_epidemiological_plausibility/audit_20261109_34f12ab0/forces.csv",
+      "new_path": "results/Tr4/pruebas/tr4_epidemiological_plausibility/audit_20261109_34f12ab0/forces.csv",
+      "bytes": 6183,
+      "sha256": "3541969a0c2d5dac20bed5eb298f47114b950760bab3e52278c0de8280080d16",
+      "verified_sha256": "3541969a0c2d5dac20bed5eb298f47114b950760bab3e52278c0de8280080d16"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_epidemiological_plausibility/audit_20261109_34f12ab0/initial_conditions.csv",
+      "new_path": "results/Tr4/pruebas/tr4_epidemiological_plausibility/audit_20261109_34f12ab0/initial_conditions.csv",
+      "bytes": 1164,
+      "sha256": "564948fa1895cffcd7bd732e512d73a8f24a63ae5c79909c7d3c5ee9c6e26256",
+      "verified_sha256": "564948fa1895cffcd7bd732e512d73a8f24a63ae5c79909c7d3c5ee9c6e26256"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_epidemiological_plausibility/audit_20261109_34f12ab0/initial_diagnostics.csv",
+      "new_path": "results/Tr4/pruebas/tr4_epidemiological_plausibility/audit_20261109_34f12ab0/initial_diagnostics.csv",
+      "bytes": 640,
+      "sha256": "d9f288e372170a089dceaf4bac3b32ed25bbb1995a74d98adce960f8452cccfd",
+      "verified_sha256": "d9f288e372170a089dceaf4bac3b32ed25bbb1995a74d98adce960f8452cccfd"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_epidemiological_plausibility/audit_20261109_34f12ab0/numerical_checks.json",
+      "new_path": "results/Tr4/pruebas/tr4_epidemiological_plausibility/audit_20261109_34f12ab0/numerical_checks.json",
+      "bytes": 2479,
+      "sha256": "9453652baa79cb7d5461116e5eeb1038516f3b89605ae7de37e78ecfbe78692f",
+      "verified_sha256": "9453652baa79cb7d5461116e5eeb1038516f3b89605ae7de37e78ecfbe78692f"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_epidemiological_plausibility/audit_20261109_34f12ab0/parameters.csv",
+      "new_path": "results/Tr4/pruebas/tr4_epidemiological_plausibility/audit_20261109_34f12ab0/parameters.csv",
+      "bytes": 1339,
+      "sha256": "507f2eece323c42793e605f8af2a816655ae9a65137a7a2cf68bd3f5193d6b50",
+      "verified_sha256": "507f2eece323c42793e605f8af2a816655ae9a65137a7a2cf68bd3f5193d6b50"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_epidemiological_plausibility/audit_20261109_34f12ab0/provenance.json",
+      "new_path": "results/Tr4/pruebas/tr4_epidemiological_plausibility/audit_20261109_34f12ab0/provenance.json",
+      "bytes": 757,
+      "sha256": "6494c16ce0651ebb532725e5899dfb69b104b9cce144bab4e4b5d6f083f6ff0a",
+      "verified_sha256": "6494c16ce0651ebb532725e5899dfb69b104b9cce144bab4e4b5d6f083f6ff0a"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_epidemiological_plausibility/audit_20261109_34f12ab0/source_sha256.json",
+      "new_path": "results/Tr4/pruebas/tr4_epidemiological_plausibility/audit_20261109_34f12ab0/source_sha256.json",
+      "bytes": 40144,
+      "sha256": "45560ff6e1595f493d403b7e5356fa0b0419b9ad7912a683322a1850f72f1b38",
+      "verified_sha256": "45560ff6e1595f493d403b7e5356fa0b0419b9ad7912a683322a1850f72f1b38"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_epidemiological_plausibility/audit_20261109_34f12ab0/summary.json",
+      "new_path": "results/Tr4/pruebas/tr4_epidemiological_plausibility/audit_20261109_34f12ab0/summary.json",
+      "bytes": 63796,
+      "sha256": "61eab0c6dad3f70fc3c7c6cf4b7d8363318e00988f161668c208a57e25d13999",
+      "verified_sha256": "61eab0c6dad3f70fc3c7c6cf4b7d8363318e00988f161668c208a57e25d13999"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_epidemiological_plausibility/audit_20261109_34f12ab0/vaccination_aggregation.csv",
+      "new_path": "results/Tr4/pruebas/tr4_epidemiological_plausibility/audit_20261109_34f12ab0/vaccination_aggregation.csv",
+      "bytes": 818,
+      "sha256": "88cf96c5336bd1d48fd0343de4c19c7e48d0cd5a99fd15d4aad17268694d3c16",
+      "verified_sha256": "88cf96c5336bd1d48fd0343de4c19c7e48d0cd5a99fd15d4aad17268694d3c16"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_initial_conditions_progression_compatibility/audit_20261110_bb813266/annual_source_decomposition.csv",
+      "new_path": "results/Tr4/pruebas/tr4_initial_conditions_progression_compatibility/audit_20261110_bb813266/annual_source_decomposition.csv",
+      "bytes": 4807,
+      "sha256": "b732ce3fa33da31580ef7ed8cd4ea6651da78265e21416c418bccbe36ead631e",
+      "verified_sha256": "b732ce3fa33da31580ef7ed8cd4ea6651da78265e21416c418bccbe36ead631e"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_initial_conditions_progression_compatibility/audit_20261110_bb813266/checks.json",
+      "new_path": "results/Tr4/pruebas/tr4_initial_conditions_progression_compatibility/audit_20261110_bb813266/checks.json",
+      "bytes": 519,
+      "sha256": "c23e311b2f893eca2ca5702de477eaf12dc3865752791229a8a928d069e2269b",
+      "verified_sha256": "c23e311b2f893eca2ca5702de477eaf12dc3865752791229a8a928d069e2269b"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_initial_conditions_progression_compatibility/audit_20261110_bb813266/competing_risks.csv",
+      "new_path": "results/Tr4/pruebas/tr4_initial_conditions_progression_compatibility/audit_20261110_bb813266/competing_risks.csv",
+      "bytes": 4245,
+      "sha256": "3272542232bc21d18ab5abb1af66afdca618030f30e86ea8508c1e85c91faf77",
+      "verified_sha256": "3272542232bc21d18ab5abb1af66afdca618030f30e86ea8508c1e85c91faf77"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_initial_conditions_progression_compatibility/audit_20261110_bb813266/conditional_bounds.json",
+      "new_path": "results/Tr4/pruebas/tr4_initial_conditions_progression_compatibility/audit_20261110_bb813266/conditional_bounds.json",
+      "bytes": 1071,
+      "sha256": "9693e2bdaddfbf7480f3df5eb597cc846a8869585b48d0b14a989aa3be30e509",
+      "verified_sha256": "9693e2bdaddfbf7480f3df5eb597cc846a8869585b48d0b14a989aa3be30e509"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_initial_conditions_progression_compatibility/audit_20261110_bb813266/final_artifact_checks.json",
+      "new_path": "results/Tr4/pruebas/tr4_initial_conditions_progression_compatibility/audit_20261110_bb813266/final_artifact_checks.json",
+      "bytes": 547,
+      "sha256": "5dacdf49542fb9e899d9a773b57a67acef64c634c897308cb2777c0837ce20ef",
+      "verified_sha256": "5dacdf49542fb9e899d9a773b57a67acef64c634c897308cb2777c0837ce20ef"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_initial_conditions_progression_compatibility/audit_20261110_bb813266/initial_conditions.csv",
+      "new_path": "results/Tr4/pruebas/tr4_initial_conditions_progression_compatibility/audit_20261110_bb813266/initial_conditions.csv",
+      "bytes": 433,
+      "sha256": "35b8e024128ad2b25e7921ac7b5e68d9d5dd1c45ecda242d38e91931d95109ff",
+      "verified_sha256": "35b8e024128ad2b25e7921ac7b5e68d9d5dd1c45ecda242d38e91931d95109ff"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_initial_conditions_progression_compatibility/audit_20261110_bb813266/initial_flows_2016.csv",
+      "new_path": "results/Tr4/pruebas/tr4_initial_conditions_progression_compatibility/audit_20261110_bb813266/initial_flows_2016.csv",
+      "bytes": 960,
+      "sha256": "2db487480c0274f42b543746382ce50b1177ed264bcee134b7ee06b3b3253d5c",
+      "verified_sha256": "2db487480c0274f42b543746382ce50b1177ed264bcee134b7ee06b3b3253d5c"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_initial_conditions_progression_compatibility/audit_20261110_bb813266/objective_bounds_and_archived_local_diagnostics.json",
+      "new_path": "results/Tr4/pruebas/tr4_initial_conditions_progression_compatibility/audit_20261110_bb813266/objective_bounds_and_archived_local_diagnostics.json",
+      "bytes": 5181,
+      "sha256": "647aeae5500fdf87e532be513443f2604b088659de1f655c8cbd89f99279f808",
+      "verified_sha256": "647aeae5500fdf87e532be513443f2604b088659de1f655c8cbd89f99279f808"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_initial_conditions_progression_compatibility/audit_20261110_bb813266/provenance.json",
+      "new_path": "results/Tr4/pruebas/tr4_initial_conditions_progression_compatibility/audit_20261110_bb813266/provenance.json",
+      "bytes": 944,
+      "sha256": "e33f3d5f71c2c182f12d603b1c07d1e82abf69cea7e7452a877743ac9d0f5b1b",
+      "verified_sha256": "e33f3d5f71c2c182f12d603b1c07d1e82abf69cea7e7452a877743ac9d0f5b1b"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "results/tr4_initial_conditions_progression_compatibility/audit_20261110_bb813266/source_sha256.json",
+      "new_path": "results/Tr4/pruebas/tr4_initial_conditions_progression_compatibility/audit_20261110_bb813266/source_sha256.json",
+      "bytes": 339698,
+      "sha256": "7cffedd0c3b9a536ca5509e8cb776ad777cc9dfd0c62d4118789f06936c43f48",
+      "verified_sha256": "7cffedd0c3b9a536ca5509e8cb776ad777cc9dfd0c62d4118789f06936c43f48"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "docs/tr4_figures/female_compartments.png",
+      "new_path": "results/Tr4/pruebas/validacion_modelo/female_compartments.png",
+      "bytes": 101408,
+      "sha256": "e58385c827c5a64927f6c257dd85f82e75f3ac1514282d60d257a2e5de9ea1c8",
+      "verified_sha256": "e58385c827c5a64927f6c257dd85f82e75f3ac1514282d60d257a2e5de9ea1c8"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "docs/tr4_figures/female_compartments.svg",
+      "new_path": "results/Tr4/pruebas/validacion_modelo/female_compartments.svg",
+      "bytes": 39937,
+      "sha256": "e1ed0a8ef7e8609a58ce9191db8d663d4f7f0df4eb55d125a3554b38c5189636",
+      "verified_sha256": "e1ed0a8ef7e8609a58ce9191db8d663d4f7f0df4eb55d125a3554b38c5189636"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "docs/tr4_figures/male_compartments.png",
+      "new_path": "results/Tr4/pruebas/validacion_modelo/male_compartments.png",
+      "bytes": 59375,
+      "sha256": "db9506c91e6077c6f37800adf38c0808a00441292c1f2115d5888165cebef0ee",
+      "verified_sha256": "db9506c91e6077c6f37800adf38c0808a00441292c1f2115d5888165cebef0ee"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "docs/tr4_figures/male_compartments.svg",
+      "new_path": "results/Tr4/pruebas/validacion_modelo/male_compartments.svg",
+      "bytes": 34105,
+      "sha256": "9a5651acbfc7cffdf9d4b7dd45824ab5a469dd84f29204f567b3bd3df65e39b3",
+      "verified_sha256": "9a5651acbfc7cffdf9d4b7dd45824ab5a469dd84f29204f567b3bd3df65e39b3"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "docs/tr4_figures/parameters.csv",
+      "new_path": "results/Tr4/pruebas/validacion_modelo/parameters.csv",
+      "bytes": 48605,
+      "sha256": "ab403264fa23eb252bea86da11fd4d9095efe73d2a2513a26b52a85c5187eb8c",
+      "verified_sha256": "ab403264fa23eb252bea86da11fd4d9095efe73d2a2513a26b52a85c5187eb8c"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "docs/tr4_figures/population_totals.png",
+      "new_path": "results/Tr4/pruebas/validacion_modelo/population_totals.png",
+      "bytes": 104800,
+      "sha256": "30e58669cdaff5cf77f4ba6e57971f493b1c11098bd51375a3439a90e7d9c088",
+      "verified_sha256": "30e58669cdaff5cf77f4ba6e57971f493b1c11098bd51375a3439a90e7d9c088"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "docs/tr4_figures/population_totals.svg",
+      "new_path": "results/Tr4/pruebas/validacion_modelo/population_totals.svg",
+      "bytes": 37107,
+      "sha256": "7235a759b37f93992ad97b539e5514f5fb7ed1b4d296f4aa49cef61a3c94600f",
+      "verified_sha256": "7235a759b37f93992ad97b539e5514f5fb7ed1b4d296f4aa49cef61a3c94600f"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "docs/tr4_figures/states_dt_0.05.csv",
+      "new_path": "results/Tr4/pruebas/validacion_modelo/states_dt_0.05.csv",
+      "bytes": 120761,
+      "sha256": "919c326fae56d84ba02b043d37409c0e36d03cecfcf03e64a7a1291cc98ca8bf",
+      "verified_sha256": "919c326fae56d84ba02b043d37409c0e36d03cecfcf03e64a7a1291cc98ca8bf"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "docs/tr4_figures/states_dt_0.1.csv",
+      "new_path": "results/Tr4/pruebas/validacion_modelo/states_dt_0.1.csv",
+      "bytes": 60521,
+      "sha256": "83200e4bf918d914301eb81578eae7feb38b7c12c91b2fe3463d1355f1606455",
+      "verified_sha256": "83200e4bf918d914301eb81578eae7feb38b7c12c91b2fe3463d1355f1606455"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "docs/tr4_figures/transmission_beta.png",
+      "new_path": "results/Tr4/pruebas/validacion_modelo/transmission_beta.png",
+      "bytes": 93606,
+      "sha256": "b31fd60888308082ee95e58e3d47c56d42295ea2b7eb4133f4d43d6ab65c5bfb",
+      "verified_sha256": "b31fd60888308082ee95e58e3d47c56d42295ea2b7eb4133f4d43d6ab65c5bfb"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "docs/tr4_figures/transmission_beta.svg",
+      "new_path": "results/Tr4/pruebas/validacion_modelo/transmission_beta.svg",
+      "bytes": 33267,
+      "sha256": "744ab31a2256cd0e2d5d55282dbaaae7e86d1b3ceaebace8e5c73d8a134d25df",
+      "verified_sha256": "744ab31a2256cd0e2d5d55282dbaaae7e86d1b3ceaebace8e5c73d8a134d25df"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "docs/tr4_figures/vaccination_kf.png",
+      "new_path": "results/Tr4/pruebas/validacion_modelo/vaccination_kf.png",
+      "bytes": 41224,
+      "sha256": "0cd6f6ca38dbcd09ab30fc7e0bb5e749c0a4e89e65743c778bcadf446a2c677e",
+      "verified_sha256": "0cd6f6ca38dbcd09ab30fc7e0bb5e749c0a4e89e65743c778bcadf446a2c677e"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "docs/tr4_figures/vaccination_kf.svg",
+      "new_path": "results/Tr4/pruebas/validacion_modelo/vaccination_kf.svg",
+      "bytes": 28978,
+      "sha256": "f891334720ffb1b62528bad4c3884649e6cfd346b7f930ed007829588c473096",
+      "verified_sha256": "f891334720ffb1b62528bad4c3884649e6cfd346b7f930ed007829588c473096"
+    },
+    {
+      "group": "pruebas",
+      "old_path": "docs/tr4_figures/validation.json",
+      "new_path": "results/Tr4/pruebas/validacion_modelo/validation.json",
+      "bytes": 3537,
+      "sha256": "c24f7f785fde2c0178c603653ab8de44f33a1b48454c598339b887439d54b17f",
+      "verified_sha256": "c24f7f785fde2c0178c603653ab8de44f33a1b48454c598339b887439d54b17f"
+    }
+  ],
+  "references": [
+    {
+      "recorded_file": "docs/baseline_tr6_tr8_2026-11-03/protected_inventory.json",
+      "current_file": "docs/baseline_tr6_tr8_2026-11-03/protected_inventory.json",
+      "sha256": "135907cb6d9a508b931574cf0661dee086b7c8d76e8c8d811be7815ffc71847d"
+    },
+    {
+      "recorded_file": "docs/constant_population_2026-11-03/integrity_final.json",
+      "current_file": "docs/constant_population_2026-11-03/integrity_final.json",
+      "sha256": "21e32a20eebe551823b4f9d56c6370585580797a350275efe85ac04eb01ef050"
+    },
+    {
+      "recorded_file": "docs/constant_population_2026-11-03/protected_before.json",
+      "current_file": "docs/constant_population_2026-11-03/protected_before.json",
+      "sha256": "88478fa828eb2ca0b2177cf30c11831ea18bf76f2348a5604ce9dc4a814b6b83"
+    },
+    {
+      "recorded_file": "docs/constant_population_2026-11-03/simulations/comparison.json",
+      "current_file": "docs/constant_population_2026-11-03/simulations/comparison.json",
+      "sha256": "20d90498700c8b4ded05203945fe7b047ec78efb159c7dd0c17027b6a359ea85"
+    },
+    {
+      "recorded_file": "docs/constant_population_differentiated_2026-11-03/before_sha256.json",
+      "current_file": "docs/constant_population_differentiated_2026-11-03/before_sha256.json",
+      "sha256": "8c1d389094b6cba3fe33ab196b377486bc33fd4584e6bc2d2b469a40d82d6a40"
+    },
+    {
+      "recorded_file": "docs/constant_population_differentiated_2026-11-03/simulations/comparison.json",
+      "current_file": "docs/constant_population_differentiated_2026-11-03/simulations/comparison.json",
+      "sha256": "f708c626655400d869c04ab58e6d2c5a341ccb09eca7203ad21fb65dd06bfb7a"
+    },
+    {
+      "recorded_file": "docs/population_audit_2026-11-02/integrity.json",
+      "current_file": "docs/population_audit_2026-11-02/integrity.json",
+      "sha256": "acd57d41e1e3b150b734961cf9cbed2f2413e5523e087a7413e603706de6afe9"
+    },
+    {
+      "recorded_file": "docs/population_audit_2026-11-02/metrics.json",
+      "current_file": "docs/population_audit_2026-11-02/metrics.json",
+      "sha256": "9c24c040060a2330b77038510c12513da7ae4c7aa85c8cd54e7dce889ad0f4a0"
+    },
+    {
+      "recorded_file": "docs/population_audit_2026-11-02/run_audit.py",
+      "current_file": "docs/population_audit_2026-11-02/run_audit.py",
+      "sha256": "61aef06c36ec1ab08e8db7c58bcbfeb66ce3c18cdcf09654d7bf5900222358fb"
+    },
+    {
+      "recorded_file": "docs/results_reorganization_tr0_tr6_tr8_20261111/before_files.json",
+      "current_file": "docs/results_reorganization_tr0_tr6_tr8_20261111/before_files.json",
+      "sha256": "f91fcd01d92f59889bcc4f313ddb3cd57382fc27a8ec3627b42e3c92f264b9c0"
+    },
+    {
+      "recorded_file": "docs/results_reorganization_tr0_tr6_tr8_20261111/before_move_0.json",
+      "current_file": "docs/results_reorganization_tr0_tr6_tr8_20261111/before_move_0.json",
+      "sha256": "4885a9693431e7f6f6870ed329e83ee99e9f6da8f8ebc42678c2c7cdf482005e"
+    },
+    {
+      "recorded_file": "docs/results_reorganization_tr0_tr6_tr8_20261111/before_move_1.json",
+      "current_file": "docs/results_reorganization_tr0_tr6_tr8_20261111/before_move_1.json",
+      "sha256": "d67eb6aafcc18f4ad41d73226c216c0abb62be322e69d50aafaa5508094f8093"
+    },
+    {
+      "recorded_file": "docs/results_reorganization_tr0_tr6_tr8_20261111/before_move_2.json",
+      "current_file": "docs/results_reorganization_tr0_tr6_tr8_20261111/before_move_2.json",
+      "sha256": "e96082b2c85386c597fcff184d9bd41d42fd1aea9dbec02bae88c8d6f3b03120"
+    },
+    {
+      "recorded_file": "docs/results_reorganization_tr0_tr6_tr8_20261111/before_move_3.json",
+      "current_file": "docs/results_reorganization_tr0_tr6_tr8_20261111/before_move_3.json",
+      "sha256": "65b94c01a53c717aa81ec62d94b5ba64fc52a8fee41263cf662b8933de3cecaf"
+    },
+    {
+      "recorded_file": "docs/results_reorganization_tr0_tr6_tr8_20261111/before_move_4.json",
+      "current_file": "docs/results_reorganization_tr0_tr6_tr8_20261111/before_move_4.json",
+      "sha256": "4aee8c7bbd5194e4a943ed71839925b6e9641ed05419fc262531bace4c648d1f"
+    },
+    {
+      "recorded_file": "docs/results_reorganization_tr0_tr6_tr8_20261111/preexisting_tr4_regression_failures.json",
+      "current_file": "docs/results_reorganization_tr0_tr6_tr8_20261111/preexisting_tr4_regression_failures.json",
+      "sha256": "4ac3678bef46e5ab04218e7304575d3a212eca712de42d114fe4fd896979b05a"
+    },
+    {
+      "recorded_file": "docs/results_reorganization_tr0_tr6_tr8_20261111/references_before.json",
+      "current_file": "docs/results_reorganization_tr0_tr6_tr8_20261111/references_before.json",
+      "sha256": "cb8faf9de3534d72f2c7bd9ba8155d54a66083b634d396d653caf7cd1288e035"
+    },
+    {
+      "recorded_file": "docs/tr4_constant_progression_calibration.md",
+      "current_file": "docs/tr4_constant_progression_calibration.md",
+      "sha256": "9ce778a649ca222cce798fe12295ea2aa2999e7df474a4613b070ab50d05ae98"
+    },
+    {
+      "recorded_file": "docs/tr4_constant_progression_calibration_audit.md",
+      "current_file": "docs/tr4_constant_progression_calibration_audit.md",
+      "sha256": "6cf9d5aaa4143e92a2c97af0509b315f753b72055585b6e36875bf408bb49ccb"
+    },
+    {
+      "recorded_file": "docs/tr4_epidemiological_plausibility.md",
+      "current_file": "docs/tr4_epidemiological_plausibility.md",
+      "sha256": "74c4d2d06a1c938ede7af13d89591ab5d97d4b0b9b54e59d1b33c397082bb4fb"
+    },
+    {
+      "recorded_file": "docs/tr4_expert_calibration_strategy.md",
+      "current_file": "docs/tr4_expert_calibration_strategy.md",
+      "sha256": "160faec13d1330371905c9e7ffcbfc7790ae6f3e55ff6b1aaa07c6be3afb3904"
+    },
+    {
+      "recorded_file": "docs/tr4_figures/validation.json",
+      "current_file": "docs/tr4_figures/validation.json",
+      "sha256": "c24f7f785fde2c0178c603653ab8de44f33a1b48454c598339b887439d54b17f"
+    },
+    {
+      "recorded_file": "docs/tr4_formulation.md",
+      "current_file": "docs/tr4_formulation.md",
+      "sha256": "8a5142cc5f62d5877ec3ff2127abbcfc151f504256adc81477068da7a0c8a990"
+    },
+    {
+      "recorded_file": "docs/tr4_historical_reconstruction_feasibility.md",
+      "current_file": "docs/tr4_historical_reconstruction_feasibility.md",
+      "sha256": "3abb1e07757175307f23e680488a97a078595dab388abdd116799ea948b92b9e"
+    },
+    {
+      "recorded_file": "docs/tr4_initial_conditions_progression_compatibility.md",
+      "current_file": "docs/tr4_initial_conditions_progression_compatibility.md",
+      "sha256": "de98df7046e09d988a58cf1b1b3cc2beeceaf4ea74379d841cb150b957666192"
+    },
+    {
+      "recorded_file": "docs/tr4_joint_epidemiological_CI_experiment_G_protocol.md",
+      "current_file": "docs/tr4_joint_epidemiological_CI_experiment_G_protocol.md",
+      "sha256": "15703f70324c0fa0b2cdbbad24e9780fdb30bc01d3142d661b846d91ec01be48"
+    },
+    {
+      "recorded_file": "docs/tr4_joint_epidemiological_CI_experiment_G_results.md",
+      "current_file": "docs/tr4_joint_epidemiological_CI_experiment_G_results.md",
+      "sha256": "dce04a2433a9fb49d3566a096a6af68b818d892a06e16a91922fdd0260eac8db"
+    },
+    {
+      "recorded_file": "docs/tr4_stage2_constrained_calibration.md",
+      "current_file": "docs/tr4_stage2_constrained_calibration.md",
+      "sha256": "0d43980f5203baa6918f70969b41726ea776e39cf9a484d1f310a9a3e8aaa4b2"
+    },
+    {
+      "recorded_file": "docs/tr4_stage2_discrepancy_diagnosis.md",
+      "current_file": "docs/tr4_stage2_discrepancy_diagnosis.md",
+      "sha256": "981ce43fa8c7ec6e6e3d4c3f3d90dfd24653e189bb83d63668b6a969934c1c44"
+    },
+    {
+      "recorded_file": "docs/tr4_stage2_initial_conditions_identifiability.md",
+      "current_file": "docs/tr4_stage2_initial_conditions_identifiability.md",
+      "sha256": "d6d6cb021905f91ba98be2f2f2e6a4974597b79af1890da8b334a3958877a90d"
+    },
+    {
+      "recorded_file": "docs/tr4_stage2_joint_least_squares.md",
+      "current_file": "docs/tr4_stage2_joint_least_squares.md",
+      "sha256": "364300cac3d779e6d86adc8e0dd3e35c6fb1bcec987b083af05dec1e52c03f04"
+    },
+    {
+      "recorded_file": "docs/tr4_stage2_pl_calibration.md",
+      "current_file": "docs/tr4_stage2_pl_calibration.md",
+      "sha256": "5ab03f455eaf6fe997d565ccf837b2653f14a30ceb4a665e9acef24fa300f5ca"
+    },
+    {
+      "recorded_file": "docs/tr4_vaccination_population_selector.md",
+      "current_file": "docs/tr4_vaccination_population_selector.md",
+      "sha256": "644e5b52e6f82be8d57b57f1278dc58c5c336702d2f1c0ec684c07e5c73ebf51"
+    },
+    {
+      "recorded_file": "docs/tr4_vaccination_quinquennial_study.md",
+      "current_file": "docs/tr4_vaccination_quinquennial_study.md",
+      "sha256": "b54ec9bc1ac1a2380e6e8ca679074b7df44793c87c5f59c0bddd63e9fe826094"
+    },
+    {
+      "recorded_file": "docs/tr4_vaccination_scientific_audit.md",
+      "current_file": "docs/tr4_vaccination_scientific_audit.md",
+      "sha256": "398a3b41c490905936241fe86bf547c46e44edf9a058c0a918be6334d3a230f4"
+    },
+    {
+      "recorded_file": "docs/tr4_zero_initial_vaccination_results.md",
+      "current_file": "docs/tr4_zero_initial_vaccination_results.md",
+      "sha256": "047742286f810a093dcef903ada0a6bf2f562e785224bd4020568cbb323fc9f0"
+    },
+    {
+      "recorded_file": "docs/tr4_zero_initial_vaccination_review.md",
+      "current_file": "docs/tr4_zero_initial_vaccination_review.md",
+      "sha256": "6bdd292923249f5d92273d4ee9e93c33f19b2f7b182a89d400c670e034c93ef0"
+    },
+    {
+      "recorded_file": "examples/audit_tr4_epidemiological_plausibility.py",
+      "current_file": "examples/audit_tr4_epidemiological_plausibility.py",
+      "sha256": "74bc59ce751ae6cb04e216f9582f586a40c97406bb1c18d1ca48a598f8164d27"
+    },
+    {
+      "recorded_file": "examples/tr4_constant_progression_report.py",
+      "current_file": "examples/tr4_constant_progression_report.py",
+      "sha256": "28102a929c89d623e8f4809098698b724406a48afea23c6c371070dba9fe2e0e"
+    },
+    {
+      "recorded_file": "examples/tr4_deterministic.py",
+      "current_file": "examples/tr4_deterministic.py",
+      "sha256": "1c99bf50dcc83792bf2b1cf9162665fb211e18d16adb1ea67baae89407048af1"
+    },
+    {
+      "recorded_file": "examples/tr4_initial_conditions_progression_compatibility_audit.py",
+      "current_file": "examples/tr4_initial_conditions_progression_compatibility_audit.py",
+      "sha256": "0f3d0d5d90c18c49ccf9cc51ed557cba1c1f7d9710fbe5076d5ced7f90346162"
+    },
+    {
+      "recorded_file": "examples/tr4_stage2_constrained_report.py",
+      "current_file": "examples/tr4_stage2_constrained_report.py",
+      "sha256": "4ce6646c339da838764b9fd9ec23f2263e078c06f08f95a35070815439834c64"
+    },
+    {
+      "recorded_file": "examples/tr4_stage2_discrepancy_report.py",
+      "current_file": "examples/tr4_stage2_discrepancy_report.py",
+      "sha256": "3133b3dd58c7c514f7796762be9c3794e1c24d3bce1120fd7dfd828788d30cc1"
+    },
+    {
+      "recorded_file": "examples/tr4_stage2_joint_report.py",
+      "current_file": "examples/tr4_stage2_joint_report.py",
+      "sha256": "d9529f53ca1e0b643c4d7b26ff58e66dcf08e81f43d5d54ef3a375da78f7d4b2"
+    },
+    {
+      "recorded_file": "examples/tr4_stage2_pl_report.py",
+      "current_file": "examples/tr4_stage2_pl_report.py",
+      "sha256": "7319a95721d50da5405a769e4a440a9f291b80451844133f7fb57d87a949de2b"
+    },
+    {
+      "recorded_file": "examples/tr4_stage2_report.py",
+      "current_file": "examples/tr4_stage2_report.py",
+      "sha256": "4525c36ae0e901b68dc90426348fc23799b3c8b3f132f8d441985467e8f5ecf1"
+    },
+    {
+      "recorded_file": "examples/tr4_vaccination_population_validation.py",
+      "current_file": "examples/tr4_vaccination_population_validation.py",
+      "sha256": "6dcd1b5516fa8805d8ba8bb01dc503d909f8a6748d6563c4dc2d5db74f031cc1"
+    },
+    {
+      "recorded_file": "examples/tr4_vaccination_quinquennial_study.py",
+      "current_file": "examples/tr4_vaccination_quinquennial_study.py",
+      "sha256": "37744b0f46b62f2d3a93f7293fc82303ed0836dd7b55d32f0c340b598a1433b7"
+    },
+    {
+      "recorded_file": "examples/tr4_vaccination_scientific_audit.py",
+      "current_file": "examples/tr4_vaccination_scientific_audit.py",
+      "sha256": "31bbf3e5154a1ddc059f25fd2ff54f9e18a8096ab9b332ce9107a26c4eb7ef93"
+    },
+    {
+      "recorded_file": "results/tr4_E2_F2_trajectory_comparison/preservation_before.json",
+      "current_file": "results/tr4_E2_F2_trajectory_comparison/preservation_before.json",
+      "sha256": "12d6fa82c07ef0b84d7c5333ad79e3ce3732937fd9c9d21dba98f4fa701708f2"
+    },
+    {
+      "recorded_file": "results/tr4_constant_progression_audit/audit_20261105/preservation_manifest.json",
+      "current_file": "results/tr4_constant_progression_audit/audit_20261105/preservation_manifest.json",
+      "sha256": "8a86a13b59114814b081a589c6dbd1dd70bfd58d1876bc61cafc44466dc1aca7"
+    },
+    {
+      "recorded_file": "results/tr4_constant_progression_calibration/run_20261105/configuration.json",
+      "current_file": "results/tr4_constant_progression_calibration/run_20261105/configuration.json",
+      "sha256": "456daaecb135a48c819ec2780a8d15d0c251a5cb6becc88a4600f099330ef29e"
+    },
+    {
+      "recorded_file": "results/tr4_constant_progression_calibration/run_20261105/preservation_manifest.json",
+      "current_file": "results/tr4_constant_progression_calibration/run_20261105/preservation_manifest.json",
+      "sha256": "5f88c01a2b0afa8f62018fe8f18188a09360099e0318b418ac825bede93e9d5c"
+    },
+    {
+      "recorded_file": "results/tr4_epidemiological_seed_time_varying_progression/run_20261110_b73e60a2/preservation_before.json",
+      "current_file": "results/tr4_epidemiological_seed_time_varying_progression/run_20261110_b73e60a2/preservation_before.json",
+      "sha256": "810fc5dffa48d44f5b1d12c47b67de7cf5993e11b88ebc7fdaa3c1527f73b6be"
+    },
+    {
+      "recorded_file": "results/tr4_fixed_epidemiological_initial_conditions/run_20261110_8dc32f71/preservation_before.json",
+      "current_file": "results/tr4_fixed_epidemiological_initial_conditions/run_20261110_8dc32f71/preservation_before.json",
+      "sha256": "fbb9360bdc70c35dcea03810ed71a5431117070c91e9029cf55af8641846cf59"
+    },
+    {
+      "recorded_file": "results/tr4_four_progression_blocks_experiment_F/run_20261110_9d6a31f4/preservation_before.json",
+      "current_file": "results/tr4_four_progression_blocks_experiment_F/run_20261110_9d6a31f4/preservation_before.json",
+      "sha256": "5a625f0b5e0a19f875c84ad91829d767f50192e7f133d31eefa8353f251f3ee5"
+    },
+    {
+      "recorded_file": "results/tr4_four_transmission_blocks_experiment_E/run_20261110_4f29c8d6/preservation_before.json",
+      "current_file": "results/tr4_four_transmission_blocks_experiment_E/run_20261110_4f29c8d6/preservation_before.json",
+      "sha256": "c9ddbb89452c5e23f3e20b3022f8981f016e4e920e426643f509ba71b3f3179f"
+    },
+    {
+      "recorded_file": "results/tr4_initial_conditions_progression_compatibility/audit_20261110_bb813266/final_artifact_checks.json",
+      "current_file": "results/tr4_initial_conditions_progression_compatibility/audit_20261110_bb813266/final_artifact_checks.json",
+      "sha256": "5dacdf49542fb9e899d9a773b57a67acef64c634c897308cb2777c0837ce20ef"
+    },
+    {
+      "recorded_file": "results/tr4_initial_conditions_progression_compatibility/audit_20261110_bb813266/objective_bounds_and_archived_local_diagnostics.json",
+      "current_file": "results/tr4_initial_conditions_progression_compatibility/audit_20261110_bb813266/objective_bounds_and_archived_local_diagnostics.json",
+      "sha256": "647aeae5500fdf87e532be513443f2604b088659de1f655c8cbd89f99279f808"
+    },
+    {
+      "recorded_file": "results/tr4_initial_conditions_progression_compatibility/audit_20261110_bb813266/source_sha256.json",
+      "current_file": "results/tr4_initial_conditions_progression_compatibility/audit_20261110_bb813266/source_sha256.json",
+      "sha256": "7cffedd0c3b9a536ca5509e8cb776ad777cc9dfd0c62d4118789f06936c43f48"
+    },
+    {
+      "recorded_file": "results/tr4_joint_calibration/run_20261109_1c0e0fe1/annual_accumulation_visualization/historical_hashes_before.json",
+      "current_file": "results/tr4_joint_calibration/run_20261109_1c0e0fe1/annual_accumulation_visualization/historical_hashes_before.json",
+      "sha256": "999140e7963bc652780fe4a91c654e991c253d55b62db33c40eda0d1050876e5"
+    },
+    {
+      "recorded_file": "results/tr4_joint_calibration/run_20261109_1c0e0fe1/preservation_before.json",
+      "current_file": "results/tr4_joint_calibration/run_20261109_1c0e0fe1/preservation_before.json",
+      "sha256": "169254b3e64e6db7b38b5b54d650c1b86e3383177737722119f694042cd2899c"
+    },
+    {
+      "recorded_file": "results/tr4_joint_calibration/run_20261109_1c0e0fe1/reproduction_sources/src/hpv/models/tr4/constant_progression_calibration.py",
+      "current_file": "results/tr4_joint_calibration/run_20261109_1c0e0fe1/reproduction_sources/src/hpv/models/tr4/constant_progression_calibration.py",
+      "sha256": "f0f5967c8ef250f73bd0c4595e360ba7e8745462699e75ce841f5066b439e609"
+    },
+    {
+      "recorded_file": "results/tr4_joint_calibration/run_20261109_1c0e0fe1/reproduction_sources/src/hpv/models/tr4/stage2_discrepancy_diagnostics.py",
+      "current_file": "results/tr4_joint_calibration/run_20261109_1c0e0fe1/reproduction_sources/src/hpv/models/tr4/stage2_discrepancy_diagnostics.py",
+      "sha256": "43a9a7919874c3d148ece8740695973f2cb9413d250982beeb654b9fe48bce6b"
+    },
+    {
+      "recorded_file": "results/tr4_joint_calibration/run_20261109_1c0e0fe1/reproduction_sources/src/hpv/models/tr4/stage2_pl_calibration.py",
+      "current_file": "results/tr4_joint_calibration/run_20261109_1c0e0fe1/reproduction_sources/src/hpv/models/tr4/stage2_pl_calibration.py",
+      "sha256": "43d76a2a806a7cb324e4f88e4d093a562c06137729d4d4db1b54426b8d3d72c1"
+    },
+    {
+      "recorded_file": "results/tr4_joint_epidemiological_CI_experiment_G/run_20261110_G01/preservation_before.json",
+      "current_file": "results/tr4_joint_epidemiological_CI_experiment_G/run_20261110_G01/preservation_before.json",
+      "sha256": "b41e792b0cf4551d621034203a463ae53af544314a0c77f209dd43cb2b9f6589"
+    },
+    {
+      "recorded_file": "results/tr4_joint_epidemiological_CI_experiment_G/run_20261110_G01/protocol_frozen.md",
+      "current_file": "results/tr4_joint_epidemiological_CI_experiment_G/run_20261110_G01/protocol_frozen.md",
+      "sha256": "15703f70324c0fa0b2cdbbad24e9780fdb30bc01d3142d661b846d91ec01be48"
+    },
+    {
+      "recorded_file": "results/tr4_joint_epidemiological_CI_experiment_G/run_20261110_G01/report_before_scientific_assessment.md",
+      "current_file": "results/tr4_joint_epidemiological_CI_experiment_G/run_20261110_G01/report_before_scientific_assessment.md",
+      "sha256": "c6d142bac3921613cd11d6b6539d71d4f025bfee74268cc343adbec20396ba7f"
+    },
+    {
+      "recorded_file": "results/tr4_stage2_constrained_calibration/analysis_20261105/configuration.json",
+      "current_file": "results/tr4_stage2_constrained_calibration/analysis_20261105/configuration.json",
+      "sha256": "4f19a3d9cedef646396bc6fd7ecb933065f70a8dc54d26e6a18db981bb930933"
+    },
+    {
+      "recorded_file": "results/tr4_stage2_constrained_calibration/analysis_20261105/preservation_manifest.json",
+      "current_file": "results/tr4_stage2_constrained_calibration/analysis_20261105/preservation_manifest.json",
+      "sha256": "0a8cb82522cbea49b8dd442725b42574f3e98cd6defb2bbaf39828f68c710d5f"
+    },
+    {
+      "recorded_file": "results/tr4_stage2_discrepancy/diagnostic_20261105/configuration.json",
+      "current_file": "results/tr4_stage2_discrepancy/diagnostic_20261105/configuration.json",
+      "sha256": "82e0e282794e4d8ec12ac75f5e0bb0a6aed555d5b54bb43b8d613e7c26c0c8a0"
+    },
+    {
+      "recorded_file": "results/tr4_stage2_discrepancy/diagnostic_20261105/preservation_manifest.json",
+      "current_file": "results/tr4_stage2_discrepancy/diagnostic_20261105/preservation_manifest.json",
+      "sha256": "d6b92948d02f2a868045e07bbbcbd351c8401e4ebd04491e6183df4820a79a70"
+    },
+    {
+      "recorded_file": "results/tr4_stage2_discrepancy/diagnostic_20261105/validation_result.json",
+      "current_file": "results/tr4_stage2_discrepancy/diagnostic_20261105/validation_result.json",
+      "sha256": "504753f3cd94aa4df0e1aa6ce3cc840041ecb1ada56bb49226f859bbd4c2f88b"
+    },
+    {
+      "recorded_file": "results/tr4_stage2_joint_least_squares/calibration_20261105/configuration.json",
+      "current_file": "results/tr4_stage2_joint_least_squares/calibration_20261105/configuration.json",
+      "sha256": "647caebac2d21a18de06b391ba9bd8c0404fa04d3363eb6f338a1de6038ff96c"
+    },
+    {
+      "recorded_file": "results/tr4_stage2_joint_least_squares/calibration_20261105/preservation_manifest.json",
+      "current_file": "results/tr4_stage2_joint_least_squares/calibration_20261105/preservation_manifest.json",
+      "sha256": "df8a3d54de277a54a7d4174f0b04b0818fcdd04ffc4594ad9a2bd9b68d56d938"
+    },
+    {
+      "recorded_file": "results/tr4_stage2_pl_calibration/calibration_20261105/configuration.json",
+      "current_file": "results/tr4_stage2_pl_calibration/calibration_20261105/configuration.json",
+      "sha256": "d47b241f71731fa5bbea0094ca3d4e28ab4345dcc4d5b8b1087b966bcb585812"
+    },
+    {
+      "recorded_file": "results/tr4_stage2_pl_calibration/calibration_20261105/preservation_manifest.json",
+      "current_file": "results/tr4_stage2_pl_calibration/calibration_20261105/preservation_manifest.json",
+      "sha256": "e03507ea53781ac3b919390c5a062721638e26e52307ff26f3c51b9c505c1b7e"
+    },
+    {
+      "recorded_file": "results/tr4_temporal_weighted_calibration/run_20261109_76b69df2/preservation_before.json",
+      "current_file": "results/tr4_temporal_weighted_calibration/run_20261109_76b69df2/preservation_before.json",
+      "sha256": "57f377f8dac5a7321fa8155f580861d23bdf0b8d2cc17dd202ed1e5db36504a3"
+    },
+    {
+      "recorded_file": "results/tr4_time_varying_beta/run_20261109_96a35f13/preservation_before.json",
+      "current_file": "results/tr4_time_varying_beta/run_20261109_96a35f13/preservation_before.json",
+      "sha256": "7ea9127387bdbd431e16e4291ecfd92346a9c8a8322e9e157ef580c0ef319e2e"
+    },
+    {
+      "recorded_file": "results/tr4_time_varying_progression/run_20261109_5a73c9e1/preservation_before.json",
+      "current_file": "results/tr4_time_varying_progression/run_20261109_5a73c9e1/preservation_before.json",
+      "sha256": "3891e25ba89f4e18bf977c2ebc87683eabddbb52e48d9e177b338836411c48e7"
+    },
+    {
+      "recorded_file": "results/tr4_vaccination_population_selector/validation_20261109/historical_population_policy.json",
+      "current_file": "results/tr4_vaccination_population_selector/validation_20261109/historical_population_policy.json",
+      "sha256": "d9103b53d2226e2f0aca9dffc58d2053e7ae16850c83b3e05f6fc8a0c82feba4"
+    },
+    {
+      "recorded_file": "results/tr4_vaccination_population_selector/validation_20261109/preservation_before.json",
+      "current_file": "results/tr4_vaccination_population_selector/validation_20261109/preservation_before.json",
+      "sha256": "8c2c38d06a7d99142423f141fe63653fe4e4d14c134811f7f4faa468d181c33a"
+    },
+    {
+      "recorded_file": "results/tr4_vaccination_quinquennial_study/study_20261109/delivery_validation.json",
+      "current_file": "results/tr4_vaccination_quinquennial_study/study_20261109/delivery_validation.json",
+      "sha256": "2cadc98a03f3fc9371adeb0a96db1dd067db3ba4aa953cc855847fc206b515d9"
+    },
+    {
+      "recorded_file": "results/tr4_vaccination_quinquennial_study/study_20261109/preservation_manifest.json",
+      "current_file": "results/tr4_vaccination_quinquennial_study/study_20261109/preservation_manifest.json",
+      "sha256": "e66d173546419c6360fca44dc49b4d8db058bac997cb0798ce7b4d4be4382c14"
+    },
+    {
+      "recorded_file": "results/tr4_vaccination_scientific_audit/audit_20261106/delivery_validation.json",
+      "current_file": "results/tr4_vaccination_scientific_audit/audit_20261106/delivery_validation.json",
+      "sha256": "196c2d11c92d269a4dc783480df506da1b40a28d46bb8d1b0fc9790433cc9770"
+    },
+    {
+      "recorded_file": "results/tr4_vaccination_scientific_audit/audit_20261106/preservation_manifest.json",
+      "current_file": "results/tr4_vaccination_scientific_audit/audit_20261106/preservation_manifest.json",
+      "sha256": "7a0cb6711c4fcb758ed04dc6b28de793d7c8a6f4e4a7afcd295d052e03ef45c6"
+    },
+    {
+      "recorded_file": "results/tr4_zero_initial_vaccination/run_20261110_72e9b4a6/preservation_before.json",
+      "current_file": "results/tr4_zero_initial_vaccination/run_20261110_72e9b4a6/preservation_before.json",
+      "sha256": "006769fe58b0f2c0c847ac66ebb6a6daca12e618f320bdda71ad6e8ee2505b66"
+    },
+    {
+      "recorded_file": "results/tr4_zero_initial_vaccination/run_20261110_72e9b4a6/protocol_frozen.md",
+      "current_file": "results/tr4_zero_initial_vaccination/run_20261110_72e9b4a6/protocol_frozen.md",
+      "sha256": "d7452676e641d77b19a651b20c753f002f24f58f05e0558e799d51485a7ab834"
+    },
+    {
+      "recorded_file": "src/hpv/models/tr4/constant_progression_calibration.py",
+      "current_file": "src/hpv/models/tr4/constant_progression_calibration.py",
+      "sha256": "0082c08fca1ad5c6a11f73770f7b3706366908c6d61e7b98a8ac2e9de5c0a4bc"
+    },
+    {
+      "recorded_file": "src/hpv/models/tr4/joint_epidemiological_CI_experiment_G_report.py",
+      "current_file": "src/hpv/models/tr4/joint_epidemiological_CI_experiment_G_report.py",
+      "sha256": "e5c6fa6318f7e213237e31a7a5080b97b99850049c7550d4a9896834341a5084"
+    },
+    {
+      "recorded_file": "src/hpv/models/tr4/stage2_discrepancy_diagnostics.py",
+      "current_file": "src/hpv/models/tr4/stage2_discrepancy_diagnostics.py",
+      "sha256": "68d46da63ff4cde721f2fcd78c62607a7ecfcf1f3409f9c3adf2b60b2b21b18c"
+    },
+    {
+      "recorded_file": "src/hpv/models/tr4/stage2_pl_calibration.py",
+      "current_file": "src/hpv/models/tr4/stage2_pl_calibration.py",
+      "sha256": "2782b87f0b1db1ad2173e24ce142a61b9a0e9ac6cbf99e97e77e3e9d7ee5ac58"
+    },
+    {
+      "recorded_file": "src/hpv/models/tr4/zero_initial_vaccination_report.py",
+      "current_file": "src/hpv/models/tr4/zero_initial_vaccination_report.py",
+      "sha256": "9dd7c1276b69b265afe425680851c76c0f7991878aaa6e4e8737a2b253f8561b"
+    },
+    {
+      "recorded_file": "tests/test_result_relocation.py",
+      "current_file": "tests/test_result_relocation.py",
+      "sha256": "b97fb563da30e6dece7480ec5ff8f5a91b5ec60c240877eefd6c65d8632178a2"
+    },
+    {
+      "recorded_file": "tests/test_tr4_constant_progression.py",
+      "current_file": "tests/test_tr4_constant_progression.py",
+      "sha256": "0470845ad08c98b3a8f05cdfea77e8ec14f2a219c181551ec2499f8a07c96f7c"
+    },
+    {
+      "recorded_file": "tests/test_tr4_stage2_constrained.py",
+      "current_file": "tests/test_tr4_stage2_constrained.py",
+      "sha256": "3a6084a043d5e34d804ce5207e07be5f233aa32859006718e34724dc08d45ab5"
+    },
+    {
+      "recorded_file": "tests/test_tr4_stage2_discrepancy.py",
+      "current_file": "tests/test_tr4_stage2_discrepancy.py",
+      "sha256": "4446d0e456dddc03ccc63b301c7219afd19e08003e49d54767885a81b003145b"
+    },
+    {
+      "recorded_file": "tests/test_tr4_stage2_joint.py",
+      "current_file": "tests/test_tr4_stage2_joint.py",
+      "sha256": "771e943965d3c5b38b68e6886a35f5092fb052a965c4998faab4aef6bf086d2e"
+    },
+    {
+      "recorded_file": "tests/test_tr4_stage2_pl_calibration.py",
+      "current_file": "tests/test_tr4_stage2_pl_calibration.py",
+      "sha256": "aecbe404a006b4d87cf9c6511e64286ba920d8c0885c93080b0a01d07a45c906"
+    }
+  ],
+  "candidates": [
+    {
+      "calibration": "F1",
+      "reference": "results/tr4_four_progression_blocks_experiment_F/run_20261110_9d6a31f4/F1",
+      "verification": {
+        "passed": true,
+        "comparable_observations": 31,
+        "annual_predictions": 32,
+        "trajectory_shape": [
+          801,
+          8
+        ],
+        "limits": {
+          "states": 1e-11,
+          "counts": 1e-08,
+          "accumulations": 1e-08,
+          "objective": 1e-11,
+          "time": 1e-12
+        },
+        "max_state_difference": 0.0,
+        "max_time_difference": 0.0,
+        "max_calendar_difference": 0.0,
+        "max_annual_prediction_difference": 0.0,
+        "max_comparable_prediction_difference": 0.0,
+        "max_observed_data_difference": 0.0,
+        "max_boundary_state_difference": 0.0,
+        "max_accumulation_difference": 0.0,
+        "max_accumulation_calendar_difference": 0.0,
+        "max_objective_difference": 0.0,
+        "objectives": {
+          "J_bal": 0.042540690720440824,
+          "J_raw": 0.04038682720584361,
+          "J_uniform": 0.06529060383878858
+        }
+      },
+      "temporal_dependencies": [
+        {
+          "recorded": "results/tr4_temporal_weighted_calibration/run_20261109_76b69df2/common_configuration.json",
+          "resolved": "results/tr4_temporal_weighted_calibration/run_20261109_76b69df2/common_configuration.json",
+          "sha256": "d3fee2c520f76955511e78074c7c2afc285daa9f9c41e2c74c1f6fb16b9375dc"
+        },
+        {
+          "recorded": "results/tr4_temporal_weighted_calibration/run_20261109_76b69df2/observations_all_fit.csv",
+          "resolved": "results/tr4_temporal_weighted_calibration/run_20261109_76b69df2/observations_all_fit.csv",
+          "sha256": "7b5bbd5d2a9b88779f3915dc8cb748c1fbdabab3e90377c5a1a6dacee8dcf90e"
+        },
+        {
+          "recorded": "results/tr4_temporal_weighted_calibration/run_20261109_76b69df2/scales.csv",
+          "resolved": "results/tr4_temporal_weighted_calibration/run_20261109_76b69df2/scales.csv",
+          "sha256": "cf4dd323fe97c734e2967ec4740df47c227b9b63d43e340afd29642b577ecc59"
+        },
+        {
+          "recorded": "results/tr4_temporal_weighted_calibration/run_20261109_76b69df2/external_input_nodes.csv",
+          "resolved": "results/tr4_temporal_weighted_calibration/run_20261109_76b69df2/external_input_nodes.csv",
+          "sha256": "e4536cd83178a61a82b3d35b08532a948cadd638483c67558ea719604212190a"
+        }
+      ]
+    },
+    {
+      "calibration": "G",
+      "reference": "results/tr4_joint_epidemiological_CI_experiment_G/run_20261110_G01/G",
+      "verification": {
+        "passed": true,
+        "comparable_observations": 31,
+        "annual_predictions": 32,
+        "trajectory_shape": [
+          801,
+          8
+        ],
+        "limits": {
+          "states": 1e-11,
+          "counts": 1e-08,
+          "accumulations": 1e-08,
+          "objective": 1e-11,
+          "time": 1e-12
+        },
+        "max_state_difference": 0.0,
+        "max_time_difference": 0.0,
+        "max_calendar_difference": 0.0,
+        "max_annual_prediction_difference": 0.0,
+        "max_comparable_prediction_difference": 0.0,
+        "max_observed_data_difference": 0.0,
+        "max_boundary_state_difference": 0.0,
+        "max_accumulation_difference": 0.0,
+        "max_accumulation_calendar_difference": 0.0,
+        "max_objective_difference": 0.0,
+        "objectives": {
+          "J_bal": 0.5258325528419844,
+          "J_raw": 0.49925127793266694,
+          "J_uniform": 0.5267356689679984
+        }
+      },
+      "temporal_dependencies": [
+        {
+          "recorded": "results/tr4_temporal_weighted_calibration/run_20261109_76b69df2/common_configuration.json",
+          "resolved": "results/tr4_temporal_weighted_calibration/run_20261109_76b69df2/common_configuration.json",
+          "sha256": "d3fee2c520f76955511e78074c7c2afc285daa9f9c41e2c74c1f6fb16b9375dc"
+        },
+        {
+          "recorded": "results/tr4_temporal_weighted_calibration/run_20261109_76b69df2/observations_all_fit.csv",
+          "resolved": "results/tr4_temporal_weighted_calibration/run_20261109_76b69df2/observations_all_fit.csv",
+          "sha256": "7b5bbd5d2a9b88779f3915dc8cb748c1fbdabab3e90377c5a1a6dacee8dcf90e"
+        },
+        {
+          "recorded": "results/tr4_temporal_weighted_calibration/run_20261109_76b69df2/scales.csv",
+          "resolved": "results/tr4_temporal_weighted_calibration/run_20261109_76b69df2/scales.csv",
+          "sha256": "cf4dd323fe97c734e2967ec4740df47c227b9b63d43e340afd29642b577ecc59"
+        },
+        {
+          "recorded": "results/tr4_temporal_weighted_calibration/run_20261109_76b69df2/external_input_nodes.csv",
+          "resolved": "results/tr4_temporal_weighted_calibration/run_20261109_76b69df2/external_input_nodes.csv",
+          "sha256": "e4536cd83178a61a82b3d35b08532a948cadd638483c67558ea719604212190a"
+        }
+      ]
+    }
+  ],
+  "passed": true
+}

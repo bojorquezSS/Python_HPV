@@ -1,0 +1,43 @@
+{
+  "horizon": 10,
+  "step": 0.05,
+  "initial": [
+    0.998,
+    0.002,
+    0.0,
+    0.0,
+    0.0,
+    0.998,
+    0.002
+  ],
+  "beta_initial": [
+    1.0,
+    1.0
+  ],
+  "beta_lower": [
+    1e-06,
+    1e-06
+  ],
+  "beta_upper": [
+    10.0,
+    10.0
+  ],
+  "weights": [
+    1.0,
+    0.25,
+    1.0,
+    1.0,
+    0.5
+  ],
+  "historical_policy": "constant_2016",
+  "observation_vaccination": "zero_demonstration_pending_approval",
+  "observation_policy": "constant_2016",
+  "adjustable": [
+    "beta_f",
+    "beta_m"
+  ],
+  "max_nfev": 150,
+  "ftol": 1e-09,
+  "xtol": 1e-09,
+  "gtol": 1e-09
+}

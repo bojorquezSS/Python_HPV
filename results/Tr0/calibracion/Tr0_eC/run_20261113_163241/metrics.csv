@@ -1,0 +1,2 @@
+J_bal,J_raw,J_uniform,success,termination,nfev,optimality
+0.042326040910964875,0.04001166740904532,0.062272144759076505,False,The maximum number of function evaluations is exceeded.,200,0.00012241986032561492

@@ -1,0 +1,10 @@
+{
+  "protected_files_unchanged": 434,
+  "spanish_comments_before_definitions": 37,
+  "jacobians_shape": [
+    31,
+    11
+  ],
+  "candidate_constant_rate_checks": 11,
+  "objectives_equal_indicator_sums": true
+}

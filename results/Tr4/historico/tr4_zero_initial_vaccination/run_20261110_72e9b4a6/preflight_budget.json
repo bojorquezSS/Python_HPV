@@ -1,0 +1,8 @@
+{
+  "tests_passed": true,
+  "tests": 7,
+  "actual_simulations": 3,
+  "elapsed_seconds": 0.2705284000840038,
+  "reference_reproduction_error_cases": 0.0,
+  "scope": "Three fixed full trajectories incl archived M1-B, no fitting; mock cache checks use no integration"
+}

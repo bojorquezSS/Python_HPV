@@ -1,0 +1,14 @@
+{
+  "Decaimiento_D_Anticuerpos.m": {
+    "source": "G:\\Mi unidad\\4 - Simulación\\Matlab\\4 - Perdida de inmunidad\\Decaimiento_D_Anticuerpos.m",
+    "sha256": "ff043e19e4e4e03c3c551f842386bb100c14b120e765d5cde83cd5a06a9d4091"
+  },
+  "BD_param.m": {
+    "source": "G:\\Mi unidad\\4 - Simulación\\Matlab\\4 - Perdida de inmunidad\\BD_param.m",
+    "sha256": "809c4ebd60d96682d1375049f561a39bfba1ed53d4afc3c49a621a0ad3873cc6"
+  },
+  "CaidaDeAnticuerpos.m": {
+    "source": "G:\\Mi unidad\\4 - Simulación\\Matlab\\4 - Perdida de inmunidad\\CaidaDeAnticuerpos.m",
+    "sha256": "c51249da78f660026b6cbf4beb918c7e3661487f4c6e86c70bc834c09cd701c8"
+  }
+}

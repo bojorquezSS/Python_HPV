@@ -1,0 +1,30 @@
+{
+  "coarse_step": 0.01,
+  "refined_step": 0.005,
+  "coupled_brownian": true,
+  "prediction": [
+    0.0018443657702157262,
+    0.0001776115607505468
+  ],
+  "refined_prediction": [
+    0.0018625412152041168,
+    0.0001776448058202828
+  ],
+  "relative_refinement_change": [
+    0.00856738254207617,
+    0.00020193199901440414
+  ],
+  "refined_population": {
+    "Nf_min": 0.9999997219363382,
+    "Nf_max": 1.0000003182724768,
+    "max_abs_Nf_minus_1": 3.1827247681803783e-07,
+    "Nf_ensemble_mean_final": 1.000000035768104,
+    "max_abs_Nm_minus_1": 2.886579864025407e-15,
+    "max_female_stochastic_balance_roundoff": 4.266611724691452e-16,
+    "min_state": 0.0,
+    "all_finite": true,
+    "trajectory_count": 16,
+    "interpretation": "Nf closeness is reported descriptively; no scientific acceptance threshold imposed. dNf=sigma*Cf*dW; dNm=0. No clipping or renormalization."
+  },
+  "scientific_acceptance_threshold": null
+}

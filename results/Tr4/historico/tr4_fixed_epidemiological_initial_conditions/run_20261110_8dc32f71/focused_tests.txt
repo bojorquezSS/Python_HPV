@@ -1,0 +1,12 @@
+test_accumulators_and_precision (__main__.FixedCITests.test_accumulators_and_precision) ... ok
+test_central_source_and_expected_state (__main__.FixedCITests.test_central_source_and_expected_state) ... ok
+test_continuity_population_and_vaccination (__main__.FixedCITests.test_continuity_population_and_vaccination) ... ok
+test_initial_state_is_unchanged_in_evaluator_and_cache (__main__.FixedCITests.test_initial_state_is_unchanged_in_evaluator_and_cache) ... ok
+test_reproducible_six_rate_starts_and_budget (__main__.FixedCITests.test_reproducible_six_rate_starts_and_budget) ... ok
+test_same_observations_weights_scales_and_31_residuals (__main__.FixedCITests.test_same_observations_weights_scales_and_31_residuals) ... ok
+test_six_parameters_and_fixed_state_under_rate_changes (__main__.FixedCITests.test_six_parameters_and_fixed_state_under_rate_changes) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.279s
+
+OK

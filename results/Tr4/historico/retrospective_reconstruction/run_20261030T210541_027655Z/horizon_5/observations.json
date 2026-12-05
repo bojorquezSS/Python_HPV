@@ -1,0 +1,24 @@
+{
+  "targets": [
+    27319.0,
+    36880.65,
+    10798.0,
+    4317.0,
+    1374.0
+  ],
+  "scales": [
+    22604760.0,
+    20821319.0,
+    22604760.0,
+    22604760.0,
+    22604760.0
+  ],
+  "male_factor": 1.35,
+  "classification": [
+    "observado",
+    "derivado",
+    "observado",
+    "observado",
+    "reconstruido"
+  ]
+}

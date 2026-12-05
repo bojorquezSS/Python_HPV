@@ -1,0 +1,42 @@
+%% SBS 04/02/2026
+
+% Define la estructura del modelo
+%
+% Uso:
+%     comp = F_set_Compartimentos0Mod('Tr1-HPV')
+% mod     → Modelo a tratar Tr#
+
+%%
+function comp = Set_Compartimentos0Mod(mod)
+    switch mod
+        case 'Tr1-HPV' 
+            comp = {'S0F', 'V0F', 'I0F', 'R0F',...
+                    'L10', 'L20', 'L30', 'C0',...
+                    'S0M', 'I0M', 'R0M'};
+        case 'Tr2-HPV'
+            comp = {'S0F', 'V0F', 'I0F', 'R0F',...
+                    'L0', 'H0', 'C0',...
+                    'S0M', 'I0M', 'R0M'};
+        case {'Tr3-HPV', 'Tr5-HPV'}
+            comp = {'S0F', 'V0F', 'I0F', ...
+                    'L10', 'L20', 'L30', 'C0',...
+                    'S0M', 'I0M'};
+        case {'Tr4-HPV', 'Tr6-HPV'}  
+            comp = {'S0F', 'V0F', 'I0F', ...
+                    'L0', 'H0', 'C0',...
+                    'S0M', 'I0M'};
+        case 'Tr7-HPV'
+            comp = {'S0F', 'V0F', 'I0F', ...
+                    'L10', 'L20', 'L30', 'C0',...
+                    'S0M', 'V0M', 'I0M'};
+        case 'Tr8-HPV'  
+            comp = {'S0F', 'V0F', 'I0F', ...
+                    'L0', 'H0', 'C0',...
+                    'S0M', 'V0M', 'I0M'};
+        otherwise 
+            print('Error: Modelo no defino');
+    end
+
+end
+
+%% END

@@ -1,0 +1,72 @@
+%% SBS 06/02/2026
+
+% Selector de esquema de vacunación
+%
+% Uso:
+%     [kf] = F_set_EsqVac(casoEsqVac, pV)
+% casoCober → Caso seleccionado a simular
+%     T     → Periodo de referencia para convertir cobertura a tasa
+%     pV    → Datos vacuna/vacunación
+
+%%
+function [kV, cV] = F_Set_EsqVac(casoCober, T)
+       
+    % =========== % =========== % =========== % =========== % =========== %
+    % =========== % ======= Escenarios de vacunación ====== % =========== %
+    % =========== % =========== % =========== % =========== % =========== %
+    
+    switch casoCober % Coberturas usadas [proporción]
+    
+        case 0   % Control
+            cV = [0 ;  % Tasa de vacunación femenina  - Rango:[0 1].
+                  0];  % Tasa de vacunación masculina - Rango:[0 1].
+            fprintf('\n ===> Caso 0. Escenario control: \n');
+    
+        case 1   % Escenario 2022 
+            cV = [0.48 ;  % Tasa de vacunación femenina  - Rango:[0 1].
+                  0];  % Tasa de vacunación masculina - Rango:[0 1].
+            fprintf('\n ===> Caso 1. Escenario 2022: \n');
+        
+        case 2   % Escenario: Cobertura intermedia - OMS.
+            cV = [0.70 ; % Tasa de vacunación femenina  - Rango:[0 1].
+                  0   ]; % Tasa de vacunación masculina - Rango:[0 1].
+            fprintf('\n ===> Caso 2. Cobertura solo a mujeres: \n');
+    
+        case 3   % Escenario: Políticas ideales - OMS.
+            cV = [0.9 ;  % Tasa de vacunación femenina  - Rango:[0 1].
+                  0  ];  % Tasa de vacunación masculina - Rango:[0 1].
+            fprintf('\n ===> Caso 3. Cobertura solo a mujeres: \n');
+
+   
+        case 4   % Escenario: Realista.
+            cV = [0.48 ;  % Tasa de vacunación femenina  - Rango:[0 1].
+                  0.2 ];  % Tasa de vacunación masculina - Rango:[0 1].
+            fprintf('\n ===> Caso 4: Cobertura a ambos sexos. \n');
+
+        case 5   % Escenario: Estrategia moderada.
+            cV = [0.7  ;  % Tasa de vacunación femenina  - Rango:[0 1].
+                  0.4 ];  % Tasa de vacunación masculina - Rango:[0 1].
+            fprintf('\n ===> Caso 4.2: Cobertura a ambos sexos. \n');
+
+        case 6   % Escenario: Cobertura óptima.
+            cV = [0.9 ;  % Tasa de vacunación femenina  - Rango:[0 1].
+                  0.9];  % Tasa de vacunación masculina - Rango:[0 1].
+            fprintf('\n ===> Caso 4.3: Cobertura a ambos sexos. \n');
+
+        otherwise
+            error('Caso no válido');
+    end
+    
+    % =========== % =========== % =========== % =========== % =========== %   
+    kV = F_Cobertura_a_Tasa(cV, T); % Coberturas a tasas [año^-1]
+       
+    % =========== % =========== % =========== % =========== % =========== %   
+    fprintf(' ===> Cobertura alcanzada en %.0f año: \n', T);
+    fprintf('      cf = %.0f%% y cm = %.0f%%.\n',  cV(1)*100, cV(2)*100);
+    
+    fprintf(' ===> Tasas de vacunación:  \n');
+    fprintf('      Kf = %.4f y Km = %.4f.\n',  kV(1), kV(2));
+       
+end
+
+%% END

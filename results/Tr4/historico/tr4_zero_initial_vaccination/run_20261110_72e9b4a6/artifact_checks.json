@@ -1,0 +1,39 @@
+{
+  "passed": true,
+  "focused_tests": 7,
+  "selected_Vf0_exact_zero": true,
+  "all_31_observations_unchanged": true,
+  "same_six_physical_starts": true,
+  "strict_candidates_passed": 6,
+  "population_and_continuity_verified": true,
+  "annual_resets_and_endpoints_verified": true,
+  "grid_quadrature_error_cases": 3.2492767786607146e-05,
+  "pointwise_RHS_population_balance_error": 1.7648100862632798e-16,
+  "budget_limits_respected": true,
+  "historical_preservation": {
+    "historical_files": 2138,
+    "all_unchanged": true,
+    "reference_files": 26,
+    "reference_refitted": false
+  },
+  "reference_refitted": false,
+  "M3_fitted": false,
+  "M4_fitted": false,
+  "historical_reconstruction_executed": false,
+  "extra_ODE_integrations_for_this_audit": 0,
+  "report_sha256": "047742286f810a093dcef903ada0a6bf2f562e785224bd4020568cbb323fc9f0",
+  "audit_script_sha256": "aa716cb852aaf3157e0dd6d190b9313be7f50b4499ada0ac3ee1c693ae472bce",
+  "figures": {
+    "annual_incidence_M1B_vs_Vf0_zero.png": "0017a0758457fd542bbaecb185fe0a793e5b1493e81be5dca2e63cd457b595f2",
+    "interannual_changes_M1B_vs_Vf0_zero.png": "437233e12a70966cdc171ec597b18fe4ef3fd3119fb53846445adfbf69b7096d",
+    "HPV_f_annual_accumulation_M1B_vs_Vf0_zero.png": "f5479494df689d73f630864484e61c5146dfb7bda648a096434fa26b5a0f9bf0",
+    "LSIL_annual_accumulation_M1B_vs_Vf0_zero.png": "55242076ba2dd55bb8ae9c79c2566ff3a62a85fd878cfdb67255a8ddc48fb371",
+    "HSIL_annual_accumulation_M1B_vs_Vf0_zero.png": "7508367f50d40b1f5cd4c6058f177fe9d17c4ca98c6147ad89ff0d61ec5596be",
+    "CC_annual_accumulation_M1B_vs_Vf0_zero.png": "cb2cbb9d3133e591221710db680b9e0921032898c16de45e096fe8010419f228",
+    "eight_compartments_M1B_vs_Vf0_zero.png": "8060079a1e132d9c8e265959b702871d99058ad8d67cbaf3bd348cea7264a86d",
+    "forces_of_infection_M1B_vs_Vf0_zero.png": "6920e6a11311983499cb22920fce76849b316a350915098620e9e49aa2098279",
+    "progression_probabilities_M1B_vs_Vf0_zero.png": "a5569c25a4cb0d1489e4fbd403a31105aed6f03c2813a069e7106abdb62b9e22",
+    "vaccination_effective_susceptibility_M1B_vs_Vf0_zero.png": "c27a91764d36187c648eeea1c9f629b4a13f839b6e45ed297f3d9abe84034bbe",
+    "transmission_progression_rates_M1B_vs_Vf0_zero.png": "af3782c1aa20e4f0b6c981c5de56dfa2c875c561d8c1d36478973135c266c12a"
+  }
+}

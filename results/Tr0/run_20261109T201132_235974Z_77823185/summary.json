@@ -1,0 +1,10 @@
+{
+  "deterministic": {
+    "R0_original": 0.0035490984094627906,
+    "death_indicator_original": 0.00162623246876279,
+    "Cf_final": 0.0005470024109535933,
+    "samples": 501,
+    "sigma": 0,
+    "beta_mode": "matlab_reproduction"
+  }
+}

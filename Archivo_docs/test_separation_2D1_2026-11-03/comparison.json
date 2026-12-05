@@ -1,0 +1,2097 @@
+{
+  "records": [
+    {
+      "number": 1,
+      "original_id": "test_demography.DemographyEquivalenceTests.test_reference_matches_current_matlab_files_when_available (file='main_BD_ParamRev2016_2040.m.txt')",
+      "persists": true,
+      "same_assertion_message": true,
+      "old_assertion_message": "'721f50f0456587ba375d22cfa0a47f1a7d697b9a525d2cb1be80cb25631a8c21' != '9fbf82174343751089e2e53b5fab78d06ff39f02e4dc3f7f24f4e3dbc8e86209'\n- 721f50f0456587ba375d22cfa0a47f1a7d697b9a525d2cb1be80cb25631a8c21\n+ 9fbf82174343751089e2e53b5fab78d06ff39f02e4dc3f7f24f4e3dbc8e86209",
+      "current_assertion_message": "'721f50f0456587ba375d22cfa0a47f1a7d697b9a525d2cb1be80cb25631a8c21' != '9fbf82174343751089e2e53b5fab78d06ff39f02e4dc3f7f24f4e3dbc8e86209'\n- 721f50f0456587ba375d22cfa0a47f1a7d697b9a525d2cb1be80cb25631a8c21\n+ 9fbf82174343751089e2e53b5fab78d06ff39f02e4dc3f7f24f4e3dbc8e86209",
+      "historical_traceback": "Detect stale fixtures on this workspace without requiring MATLAB.\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"G:\\Mi unidad\\4 - Simulación\\Python_HPV\\tests\\test_demography.py\", line 48, in test_reference_matches_current_matlab_files_when_available\n    assert_current_matlab_reference(self,Path(record.get(\"workspace_source\", record[\"source\"])),record[\"sha256\"])\n    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"G:\\Mi unidad\\4 - Simulación\\Python_HPV\\tests\\source_lineage.py\", line 33, in assert_current_matlab_reference\n    case.assertEqual(digest,historical)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^\nAssertionError: '721f50f0456587ba375d22cfa0a47f1a7d697b9a525d2cb1be80cb25631a8c21' != '9fbf82174343751089e2e53b5fab78d06ff39f02e4dc3f7f24f4e3dbc8e86209'\n- 721f50f0456587ba375d22cfa0a47f1a7d697b9a525d2cb1be80cb25631a8c21\n+ 9fbf82174343751089e2e53b5fab78d06ff39f02e4dc3f7f24f4e3dbc8e86209\n\n",
+      "current_traceback": "Traceback (most recent call last):\n  File \"G:\\Mi unidad\\4 - Simulación\\Python_HPV\\tests\\test_demography.py\", line 48, in test_reference_matches_current_matlab_files_when_available\n    assert_current_matlab_reference(self,Path(record.get(\"workspace_source\", record[\"source\"])),record[\"sha256\"])\n    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"G:\\Mi unidad\\4 - Simulación\\Python_HPV\\tests\\source_lineage.py\", line 33, in assert_current_matlab_reference\n    case.assertEqual(digest,historical)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^\nAssertionError: '721f50f0456587ba375d22cfa0a47f1a7d697b9a525d2cb1be80cb25631a8c21' != '9fbf82174343751089e2e53b5fab78d06ff39f02e4dc3f7f24f4e3dbc8e86209'\n- 721f50f0456587ba375d22cfa0a47f1a7d697b9a525d2cb1be80cb25631a8c21\n+ 9fbf82174343751089e2e53b5fab78d06ff39f02e4dc3f7f24f4e3dbc8e86209\n\n",
+      "status": "persistent_same_cause",
+      "resolved": false
+    },
+    {
+      "number": 2,
+      "original_id": "test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_all_associated_comments_preserved_verbatim",
+      "persists": true,
+      "same_assertion_message": true,
+      "old_assertion_message": "Counter({'# OJO REVIZAR UBICACIÓN DE ESTA CI.': 1, '# Programa masculino no introducido hasta 2025.': 1, '# escala100milH: 100,000 habitantes.': 1, '# 2016 R344 y 341; 2017-2023 - R442.': 1, '# ¿Normalizar? No (comentario original; se conserva la operación).': 1, '# Mantener ambas operaciones, sin simplificar el recorrido numérico.': 1, '# N0_z y vacunación proceden de demography; infección de transmission.': 1}) is not false",
+      "current_assertion_message": "Counter({'# OJO REVIZAR UBICACIÓN DE ESTA CI.': 1, '# Programa masculino no introducido hasta 2025.': 1, '# escala100milH: 100,000 habitantes.': 1, '# 2016 R344 y 341; 2017-2023 - R442.': 1, '# ¿Normalizar? No (comentario original; se conserva la operación).': 1, '# Mantener ambas operaciones, sin simplificar el recorrido numérico.': 1, '# N0_z y vacunación proceden de demography; infección de transmission.': 1}) is not false",
+      "historical_traceback": "----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"G:\\Mi unidad\\4 - Simulación\\Python_HPV\\tests\\test_initial_conditions_reorganization.py\", line 157, in test_all_associated_comments_preserved_verbatim\n    self.assertFalse(old-new)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^\nAssertionError: Counter({'# OJO REVIZAR UBICACIÓN DE ESTA CI.': 1, '# Programa masculino no introducido hasta 2025.': 1, '# escala100milH: 100,000 habitantes.': 1, '# 2016 R344 y 341; 2017-2023 - R442.': 1, '# ¿Normalizar? No (comentario original; se conserva la operación).': 1, '# Mantener ambas operaciones, sin simplificar el recorrido numérico.': 1, '# N0_z y vacunación proceden de demography; infección de transmission.': 1}) is not false\n",
+      "current_traceback": "Traceback (most recent call last):\n  File \"G:\\Mi unidad\\4 - Simulación\\Python_HPV\\tests\\test_initial_conditions_reorganization.py\", line 157, in test_all_associated_comments_preserved_verbatim\n    self.assertFalse(old-new)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^\nAssertionError: Counter({'# OJO REVIZAR UBICACIÓN DE ESTA CI.': 1, '# Programa masculino no introducido hasta 2025.': 1, '# escala100milH: 100,000 habitantes.': 1, '# 2016 R344 y 341; 2017-2023 - R442.': 1, '# ¿Normalizar? No (comentario original; se conserva la operación).': 1, '# Mantener ambas operaciones, sin simplificar el recorrido numérico.': 1, '# N0_z y vacunación proceden de demography; infección de transmission.': 1}) is not false\n",
+      "status": "persistent_same_cause",
+      "resolved": false
+    },
+    {
+      "number": 3,
+      "original_id": "test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_all_model_files_unchanged",
+      "persists": true,
+      "same_assertion_message": true,
+      "old_assertion_message": "'e82c69de50c5a1de637edbebf20faa21aedc781a1010aaa77085e4ff46f206bf' != '27a5fd460bb8e56e83c4be521e5e4ceb010ddcecfde60066f41948a5e633e7a5'\n- e82c69de50c5a1de637edbebf20faa21aedc781a1010aaa77085e4ff46f206bf\n+ 27a5fd460bb8e56e83c4be521e5e4ceb010ddcecfde60066f41948a5e633e7a5\n : src/hpv/models/tr0/__init__.py",
+      "current_assertion_message": "'e82c69de50c5a1de637edbebf20faa21aedc781a1010aaa77085e4ff46f206bf' != '27a5fd460bb8e56e83c4be521e5e4ceb010ddcecfde60066f41948a5e633e7a5'\n- e82c69de50c5a1de637edbebf20faa21aedc781a1010aaa77085e4ff46f206bf\n+ 27a5fd460bb8e56e83c4be521e5e4ceb010ddcecfde60066f41948a5e633e7a5\n : src/hpv/models/tr0/__init__.py",
+      "historical_traceback": "----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"G:\\Mi unidad\\4 - Simulación\\Python_HPV\\tests\\test_initial_conditions_reorganization.py\", line 163, in test_all_model_files_unchanged\n    self.assertEqual(hashlib.sha256((ROOT/name).read_bytes()).hexdigest(),digest,name)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 'e82c69de50c5a1de637edbebf20faa21aedc781a1010aaa77085e4ff46f206bf' != '27a5fd460bb8e56e83c4be521e5e4ceb010ddcecfde60066f41948a5e633e7a5'\n- e82c69de50c5a1de637edbebf20faa21aedc781a1010aaa77085e4ff46f206bf\n+ 27a5fd460bb8e56e83c4be521e5e4ceb010ddcecfde60066f41948a5e633e7a5\n : src/hpv/models/tr0/__init__.py\n",
+      "current_traceback": "Traceback (most recent call last):\n  File \"G:\\Mi unidad\\4 - Simulación\\Python_HPV\\tests\\test_initial_conditions_reorganization.py\", line 163, in test_all_model_files_unchanged\n    self.assertEqual(hashlib.sha256((ROOT/name).read_bytes()).hexdigest(),digest,name)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 'e82c69de50c5a1de637edbebf20faa21aedc781a1010aaa77085e4ff46f206bf' != '27a5fd460bb8e56e83c4be521e5e4ceb010ddcecfde60066f41948a5e633e7a5'\n- e82c69de50c5a1de637edbebf20faa21aedc781a1010aaa77085e4ff46f206bf\n+ 27a5fd460bb8e56e83c4be521e5e4ceb010ddcecfde60066f41948a5e633e7a5\n : src/hpv/models/tr0/__init__.py\n",
+      "status": "persistent_same_cause",
+      "resolved": false
+    },
+    {
+      "number": 4,
+      "original_id": "test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_historical_manifests_preserved_and_new_source_hashes",
+      "persists": true,
+      "same_assertion_message": true,
+      "old_assertion_message": "'e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e' != '837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d'\n- e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e\n+ 837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d\n : src/hpv/parameters/demography.py",
+      "current_assertion_message": "'e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e' != '837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d'\n- e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e\n+ 837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d\n : src/hpv/parameters/demography.py",
+      "historical_traceback": "----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"G:\\Mi unidad\\4 - Simulación\\Python_HPV\\tests\\test_initial_conditions_reorganization.py\", line 177, in test_historical_manifests_preserved_and_new_source_hashes\n    self.assertEqual(hashlib.sha256((ROOT/path).read_bytes()).hexdigest(),record[\"after_sha256\"],path)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 'e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e' != '837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d'\n- e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e\n+ 837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d\n : src/hpv/parameters/demography.py\n",
+      "current_traceback": "Traceback (most recent call last):\n  File \"G:\\Mi unidad\\4 - Simulación\\Python_HPV\\tests\\test_initial_conditions_reorganization.py\", line 177, in test_historical_manifests_preserved_and_new_source_hashes\n    self.assertEqual(hashlib.sha256((ROOT/path).read_bytes()).hexdigest(),record[\"after_sha256\"],path)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 'e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e' != '837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d'\n- e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e\n+ 837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d\n : src/hpv/parameters/demography.py\n",
+      "status": "persistent_same_cause",
+      "resolved": false
+    },
+    {
+      "number": 5,
+      "original_id": "test_projections.ProjectionEquivalenceTests.test_earlier_module_hashes_and_matlab_references_remain_unchanged (module='demography.py')",
+      "persists": true,
+      "same_assertion_message": true,
+      "old_assertion_message": "'e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e' != '837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d'\n- e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e\n+ 837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d\n : Source changed after recorded relocation: src/hpv/parameters/demography.py",
+      "current_assertion_message": "'e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e' != '837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d'\n- e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e\n+ 837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d\n : Source changed after recorded relocation: src/hpv/parameters/demography.py",
+      "historical_traceback": "----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"G:\\Mi unidad\\4 - Simulación\\Python_HPV\\tests\\test_projections.py\", line 93, in test_earlier_module_hashes_and_matlab_references_remain_unchanged\n    assert_source_hash(self,path,digest)\n    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^\n  File \"G:\\Mi unidad\\4 - Simulación\\Python_HPV\\tests\\source_lineage.py\", line 25, in assert_source_hash\n    case.assertEqual(digest,record[\"after_sha256\"],\"Source changed after recorded relocation: \"+name)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 'e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e' != '837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d'\n- e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e\n+ 837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d\n : Source changed after recorded relocation: src/hpv/parameters/demography.py\n",
+      "current_traceback": "Traceback (most recent call last):\n  File \"G:\\Mi unidad\\4 - Simulación\\Python_HPV\\tests\\test_projections.py\", line 93, in test_earlier_module_hashes_and_matlab_references_remain_unchanged\n    assert_source_hash(self,path,digest)\n    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^\n  File \"G:\\Mi unidad\\4 - Simulación\\Python_HPV\\tests\\source_lineage.py\", line 25, in assert_source_hash\n    case.assertEqual(digest,record[\"after_sha256\"],\"Source changed after recorded relocation: \"+name)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 'e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e' != '837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d'\n- e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e\n+ 837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d\n : Source changed after recorded relocation: src/hpv/parameters/demography.py\n",
+      "status": "persistent_same_cause",
+      "resolved": false
+    },
+    {
+      "number": 6,
+      "original_id": "test_projections.ProjectionEquivalenceTests.test_earlier_module_hashes_and_matlab_references_remain_unchanged (module='__init__.py')",
+      "persists": true,
+      "same_assertion_message": true,
+      "old_assertion_message": "'ecbd281febfb5733d012d4de6d908cf6ae39ed47b8fb4cb3173f33f6db7207d4' != '76fdfafc3864124655e6a7a774b524a0cfd18ea34bc7918c2fc3e0d8d5775585'\n- ecbd281febfb5733d012d4de6d908cf6ae39ed47b8fb4cb3173f33f6db7207d4\n+ 76fdfafc3864124655e6a7a774b524a0cfd18ea34bc7918c2fc3e0d8d5775585\n : Source changed after recorded relocation: src/hpv/parameters/__init__.py",
+      "current_assertion_message": "'ecbd281febfb5733d012d4de6d908cf6ae39ed47b8fb4cb3173f33f6db7207d4' != '76fdfafc3864124655e6a7a774b524a0cfd18ea34bc7918c2fc3e0d8d5775585'\n- ecbd281febfb5733d012d4de6d908cf6ae39ed47b8fb4cb3173f33f6db7207d4\n+ 76fdfafc3864124655e6a7a774b524a0cfd18ea34bc7918c2fc3e0d8d5775585\n : Source changed after recorded relocation: src/hpv/parameters/__init__.py",
+      "historical_traceback": "----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"G:\\Mi unidad\\4 - Simulación\\Python_HPV\\tests\\test_projections.py\", line 93, in test_earlier_module_hashes_and_matlab_references_remain_unchanged\n    assert_source_hash(self,path,digest)\n    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^\n  File \"G:\\Mi unidad\\4 - Simulación\\Python_HPV\\tests\\source_lineage.py\", line 25, in assert_source_hash\n    case.assertEqual(digest,record[\"after_sha256\"],\"Source changed after recorded relocation: \"+name)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 'ecbd281febfb5733d012d4de6d908cf6ae39ed47b8fb4cb3173f33f6db7207d4' != '76fdfafc3864124655e6a7a774b524a0cfd18ea34bc7918c2fc3e0d8d5775585'\n- ecbd281febfb5733d012d4de6d908cf6ae39ed47b8fb4cb3173f33f6db7207d4\n+ 76fdfafc3864124655e6a7a774b524a0cfd18ea34bc7918c2fc3e0d8d5775585\n : Source changed after recorded relocation: src/hpv/parameters/__init__.py\n",
+      "current_traceback": "Traceback (most recent call last):\n  File \"G:\\Mi unidad\\4 - Simulación\\Python_HPV\\tests\\test_projections.py\", line 93, in test_earlier_module_hashes_and_matlab_references_remain_unchanged\n    assert_source_hash(self,path,digest)\n    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^\n  File \"G:\\Mi unidad\\4 - Simulación\\Python_HPV\\tests\\source_lineage.py\", line 25, in assert_source_hash\n    case.assertEqual(digest,record[\"after_sha256\"],\"Source changed after recorded relocation: \"+name)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 'ecbd281febfb5733d012d4de6d908cf6ae39ed47b8fb4cb3173f33f6db7207d4' != '76fdfafc3864124655e6a7a774b524a0cfd18ea34bc7918c2fc3e0d8d5775585'\n- ecbd281febfb5733d012d4de6d908cf6ae39ed47b8fb4cb3173f33f6db7207d4\n+ 76fdfafc3864124655e6a7a774b524a0cfd18ea34bc7918c2fc3e0d8d5775585\n : Source changed after recorded relocation: src/hpv/parameters/__init__.py\n",
+      "status": "persistent_same_cause",
+      "resolved": false
+    },
+    {
+      "number": 7,
+      "original_id": "test_projections.ProjectionEquivalenceTests.test_earlier_module_hashes_and_matlab_references_remain_unchanged (module='transmission.py')",
+      "persists": true,
+      "same_assertion_message": true,
+      "old_assertion_message": "'4feb6945aae4b448d2f809cf183493411dab531410ea90dba040c01741a8809c' != '5dd8b9f9cc6149c25364bad4756a63dc520be6cb42a7d7aa23af7ade9794ecb5'\n- 4feb6945aae4b448d2f809cf183493411dab531410ea90dba040c01741a8809c\n+ 5dd8b9f9cc6149c25364bad4756a63dc520be6cb42a7d7aa23af7ade9794ecb5\n : Source changed after recorded relocation: src/hpv/parameters/transmission.py",
+      "current_assertion_message": "'4feb6945aae4b448d2f809cf183493411dab531410ea90dba040c01741a8809c' != '5dd8b9f9cc6149c25364bad4756a63dc520be6cb42a7d7aa23af7ade9794ecb5'\n- 4feb6945aae4b448d2f809cf183493411dab531410ea90dba040c01741a8809c\n+ 5dd8b9f9cc6149c25364bad4756a63dc520be6cb42a7d7aa23af7ade9794ecb5\n : Source changed after recorded relocation: src/hpv/parameters/transmission.py",
+      "historical_traceback": "----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"G:\\Mi unidad\\4 - Simulación\\Python_HPV\\tests\\test_projections.py\", line 93, in test_earlier_module_hashes_and_matlab_references_remain_unchanged\n    assert_source_hash(self,path,digest)\n    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^\n  File \"G:\\Mi unidad\\4 - Simulación\\Python_HPV\\tests\\source_lineage.py\", line 25, in assert_source_hash\n    case.assertEqual(digest,record[\"after_sha256\"],\"Source changed after recorded relocation: \"+name)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: '4feb6945aae4b448d2f809cf183493411dab531410ea90dba040c01741a8809c' != '5dd8b9f9cc6149c25364bad4756a63dc520be6cb42a7d7aa23af7ade9794ecb5'\n- 4feb6945aae4b448d2f809cf183493411dab531410ea90dba040c01741a8809c\n+ 5dd8b9f9cc6149c25364bad4756a63dc520be6cb42a7d7aa23af7ade9794ecb5\n : Source changed after recorded relocation: src/hpv/parameters/transmission.py\n",
+      "current_traceback": "Traceback (most recent call last):\n  File \"G:\\Mi unidad\\4 - Simulación\\Python_HPV\\tests\\test_projections.py\", line 93, in test_earlier_module_hashes_and_matlab_references_remain_unchanged\n    assert_source_hash(self,path,digest)\n    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^\n  File \"G:\\Mi unidad\\4 - Simulación\\Python_HPV\\tests\\source_lineage.py\", line 25, in assert_source_hash\n    case.assertEqual(digest,record[\"after_sha256\"],\"Source changed after recorded relocation: \"+name)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: '4feb6945aae4b448d2f809cf183493411dab531410ea90dba040c01741a8809c' != '5dd8b9f9cc6149c25364bad4756a63dc520be6cb42a7d7aa23af7ade9794ecb5'\n- 4feb6945aae4b448d2f809cf183493411dab531410ea90dba040c01741a8809c\n+ 5dd8b9f9cc6149c25364bad4756a63dc520be6cb42a7d7aa23af7ade9794ecb5\n : Source changed after recorded relocation: src/hpv/parameters/transmission.py\n",
+      "status": "persistent_same_cause",
+      "resolved": false
+    },
+    {
+      "number": 8,
+      "original_id": "test_projections.ProjectionEquivalenceTests.test_earlier_module_hashes_and_matlab_references_remain_unchanged (module='progression.py')",
+      "persists": true,
+      "same_assertion_message": true,
+      "old_assertion_message": "'1aa333ee93372dc69b453c9ba027f25c8fe765f9813ba1c7358c400db1070081' != 'c1654e46bf01cc9e14da4a69d0e310267207f21dec8f7838cd06cba8a90b5edc'\n- 1aa333ee93372dc69b453c9ba027f25c8fe765f9813ba1c7358c400db1070081\n+ c1654e46bf01cc9e14da4a69d0e310267207f21dec8f7838cd06cba8a90b5edc\n : Source changed after recorded relocation: src/hpv/parameters/progression.py",
+      "current_assertion_message": "'1aa333ee93372dc69b453c9ba027f25c8fe765f9813ba1c7358c400db1070081' != 'c1654e46bf01cc9e14da4a69d0e310267207f21dec8f7838cd06cba8a90b5edc'\n- 1aa333ee93372dc69b453c9ba027f25c8fe765f9813ba1c7358c400db1070081\n+ c1654e46bf01cc9e14da4a69d0e310267207f21dec8f7838cd06cba8a90b5edc\n : Source changed after recorded relocation: src/hpv/parameters/progression.py",
+      "historical_traceback": "----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"G:\\Mi unidad\\4 - Simulación\\Python_HPV\\tests\\test_projections.py\", line 93, in test_earlier_module_hashes_and_matlab_references_remain_unchanged\n    assert_source_hash(self,path,digest)\n    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^\n  File \"G:\\Mi unidad\\4 - Simulación\\Python_HPV\\tests\\source_lineage.py\", line 25, in assert_source_hash\n    case.assertEqual(digest,record[\"after_sha256\"],\"Source changed after recorded relocation: \"+name)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: '1aa333ee93372dc69b453c9ba027f25c8fe765f9813ba1c7358c400db1070081' != 'c1654e46bf01cc9e14da4a69d0e310267207f21dec8f7838cd06cba8a90b5edc'\n- 1aa333ee93372dc69b453c9ba027f25c8fe765f9813ba1c7358c400db1070081\n+ c1654e46bf01cc9e14da4a69d0e310267207f21dec8f7838cd06cba8a90b5edc\n : Source changed after recorded relocation: src/hpv/parameters/progression.py\n",
+      "current_traceback": "Traceback (most recent call last):\n  File \"G:\\Mi unidad\\4 - Simulación\\Python_HPV\\tests\\test_projections.py\", line 93, in test_earlier_module_hashes_and_matlab_references_remain_unchanged\n    assert_source_hash(self,path,digest)\n    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^\n  File \"G:\\Mi unidad\\4 - Simulación\\Python_HPV\\tests\\source_lineage.py\", line 25, in assert_source_hash\n    case.assertEqual(digest,record[\"after_sha256\"],\"Source changed after recorded relocation: \"+name)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: '1aa333ee93372dc69b453c9ba027f25c8fe765f9813ba1c7358c400db1070081' != 'c1654e46bf01cc9e14da4a69d0e310267207f21dec8f7838cd06cba8a90b5edc'\n- 1aa333ee93372dc69b453c9ba027f25c8fe765f9813ba1c7358c400db1070081\n+ c1654e46bf01cc9e14da4a69d0e310267207f21dec8f7838cd06cba8a90b5edc\n : Source changed after recorded relocation: src/hpv/parameters/progression.py\n",
+      "status": "persistent_same_cause",
+      "resolved": false
+    },
+    {
+      "number": 9,
+      "original_id": "test_projections.ProjectionEquivalenceTests.test_earlier_module_hashes_and_matlab_references_remain_unchanged (module='waning.py')",
+      "persists": true,
+      "same_assertion_message": true,
+      "old_assertion_message": "'c80227f8564644a75ac8c399ba34b2f618aa3586bf913f451899f09a57cc27c3' != '135f02baff9a7c1d210c4d4218b51d944964970c1804a6488244f47a28bbeba6'\n- c80227f8564644a75ac8c399ba34b2f618aa3586bf913f451899f09a57cc27c3\n+ 135f02baff9a7c1d210c4d4218b51d944964970c1804a6488244f47a28bbeba6\n : Source changed after recorded relocation: src/hpv/parameters/waning.py",
+      "current_assertion_message": "'c80227f8564644a75ac8c399ba34b2f618aa3586bf913f451899f09a57cc27c3' != '135f02baff9a7c1d210c4d4218b51d944964970c1804a6488244f47a28bbeba6'\n- c80227f8564644a75ac8c399ba34b2f618aa3586bf913f451899f09a57cc27c3\n+ 135f02baff9a7c1d210c4d4218b51d944964970c1804a6488244f47a28bbeba6\n : Source changed after recorded relocation: src/hpv/parameters/waning.py",
+      "historical_traceback": "----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"G:\\Mi unidad\\4 - Simulación\\Python_HPV\\tests\\test_projections.py\", line 93, in test_earlier_module_hashes_and_matlab_references_remain_unchanged\n    assert_source_hash(self,path,digest)\n    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^\n  File \"G:\\Mi unidad\\4 - Simulación\\Python_HPV\\tests\\source_lineage.py\", line 25, in assert_source_hash\n    case.assertEqual(digest,record[\"after_sha256\"],\"Source changed after recorded relocation: \"+name)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 'c80227f8564644a75ac8c399ba34b2f618aa3586bf913f451899f09a57cc27c3' != '135f02baff9a7c1d210c4d4218b51d944964970c1804a6488244f47a28bbeba6'\n- c80227f8564644a75ac8c399ba34b2f618aa3586bf913f451899f09a57cc27c3\n+ 135f02baff9a7c1d210c4d4218b51d944964970c1804a6488244f47a28bbeba6\n : Source changed after recorded relocation: src/hpv/parameters/waning.py\n",
+      "current_traceback": "Traceback (most recent call last):\n  File \"G:\\Mi unidad\\4 - Simulación\\Python_HPV\\tests\\test_projections.py\", line 93, in test_earlier_module_hashes_and_matlab_references_remain_unchanged\n    assert_source_hash(self,path,digest)\n    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^\n  File \"G:\\Mi unidad\\4 - Simulación\\Python_HPV\\tests\\source_lineage.py\", line 25, in assert_source_hash\n    case.assertEqual(digest,record[\"after_sha256\"],\"Source changed after recorded relocation: \"+name)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 'c80227f8564644a75ac8c399ba34b2f618aa3586bf913f451899f09a57cc27c3' != '135f02baff9a7c1d210c4d4218b51d944964970c1804a6488244f47a28bbeba6'\n- c80227f8564644a75ac8c399ba34b2f618aa3586bf913f451899f09a57cc27c3\n+ 135f02baff9a7c1d210c4d4218b51d944964970c1804a6488244f47a28bbeba6\n : Source changed after recorded relocation: src/hpv/parameters/waning.py\n",
+      "status": "persistent_same_cause",
+      "resolved": false
+    },
+    {
+      "number": 10,
+      "original_id": "test_projections.ProjectionEquivalenceTests.test_earlier_module_hashes_and_matlab_references_remain_unchanged",
+      "persists": true,
+      "same_assertion_message": true,
+      "old_assertion_message": "'721f50f0456587ba375d22cfa0a47f1a7d697b9a525d2cb1be80cb25631a8c21' != '9fbf82174343751089e2e53b5fab78d06ff39f02e4dc3f7f24f4e3dbc8e86209'\n- 721f50f0456587ba375d22cfa0a47f1a7d697b9a525d2cb1be80cb25631a8c21\n+ 9fbf82174343751089e2e53b5fab78d06ff39f02e4dc3f7f24f4e3dbc8e86209",
+      "current_assertion_message": "'721f50f0456587ba375d22cfa0a47f1a7d697b9a525d2cb1be80cb25631a8c21' != '9fbf82174343751089e2e53b5fab78d06ff39f02e4dc3f7f24f4e3dbc8e86209'\n- 721f50f0456587ba375d22cfa0a47f1a7d697b9a525d2cb1be80cb25631a8c21\n+ 9fbf82174343751089e2e53b5fab78d06ff39f02e4dc3f7f24f4e3dbc8e86209",
+      "historical_traceback": "----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"G:\\Mi unidad\\4 - Simulación\\Python_HPV\\tests\\test_projections.py\", line 99, in test_earlier_module_hashes_and_matlab_references_remain_unchanged\n    assert_current_matlab_reference(self,Path(record.get(\"workspace_source\", record[\"source\"])),record[\"sha256\"])\n    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"G:\\Mi unidad\\4 - Simulación\\Python_HPV\\tests\\source_lineage.py\", line 33, in assert_current_matlab_reference\n    case.assertEqual(digest,historical)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^\nAssertionError: '721f50f0456587ba375d22cfa0a47f1a7d697b9a525d2cb1be80cb25631a8c21' != '9fbf82174343751089e2e53b5fab78d06ff39f02e4dc3f7f24f4e3dbc8e86209'\n- 721f50f0456587ba375d22cfa0a47f1a7d697b9a525d2cb1be80cb25631a8c21\n+ 9fbf82174343751089e2e53b5fab78d06ff39f02e4dc3f7f24f4e3dbc8e86209\n\n",
+      "current_traceback": "Traceback (most recent call last):\n  File \"G:\\Mi unidad\\4 - Simulación\\Python_HPV\\tests\\test_projections.py\", line 99, in test_earlier_module_hashes_and_matlab_references_remain_unchanged\n    assert_current_matlab_reference(self,Path(record.get(\"workspace_source\", record[\"source\"])),record[\"sha256\"])\n    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"G:\\Mi unidad\\4 - Simulación\\Python_HPV\\tests\\source_lineage.py\", line 33, in assert_current_matlab_reference\n    case.assertEqual(digest,historical)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^\nAssertionError: '721f50f0456587ba375d22cfa0a47f1a7d697b9a525d2cb1be80cb25631a8c21' != '9fbf82174343751089e2e53b5fab78d06ff39f02e4dc3f7f24f4e3dbc8e86209'\n- 721f50f0456587ba375d22cfa0a47f1a7d697b9a525d2cb1be80cb25631a8c21\n+ 9fbf82174343751089e2e53b5fab78d06ff39f02e4dc3f7f24f4e3dbc8e86209\n\n",
+      "status": "persistent_same_cause",
+      "resolved": false
+    },
+    {
+      "number": 11,
+      "original_id": "test_tr0.Tr0Tests.test_reference_and_existing_module_integrity",
+      "persists": true,
+      "same_assertion_message": true,
+      "old_assertion_message": "'e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e' != '837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d'\n- e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e\n+ 837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d\n : Source changed after recorded relocation: src/hpv/parameters/demography.py",
+      "current_assertion_message": "'e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e' != '837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d'\n- e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e\n+ 837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d\n : Source changed after recorded relocation: src/hpv/parameters/demography.py",
+      "historical_traceback": "----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"G:\\Mi unidad\\4 - Simulación\\Python_HPV\\tests\\test_tr0.py\", line 83, in test_reference_and_existing_module_integrity\n    assert_source_hash(self,root/name,digest)\n    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^\n  File \"G:\\Mi unidad\\4 - Simulación\\Python_HPV\\tests\\source_lineage.py\", line 25, in assert_source_hash\n    case.assertEqual(digest,record[\"after_sha256\"],\"Source changed after recorded relocation: \"+name)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 'e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e' != '837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d'\n- e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e\n+ 837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d\n : Source changed after recorded relocation: src/hpv/parameters/demography.py\n",
+      "current_traceback": "Traceback (most recent call last):\n  File \"G:\\Mi unidad\\4 - Simulación\\Python_HPV\\tests\\test_tr0.py\", line 83, in test_reference_and_existing_module_integrity\n    assert_source_hash(self,root/name,digest)\n    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^\n  File \"G:\\Mi unidad\\4 - Simulación\\Python_HPV\\tests\\source_lineage.py\", line 25, in assert_source_hash\n    case.assertEqual(digest,record[\"after_sha256\"],\"Source changed after recorded relocation: \"+name)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 'e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e' != '837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d'\n- e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e\n+ 837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d\n : Source changed after recorded relocation: src/hpv/parameters/demography.py\n",
+      "status": "persistent_same_cause",
+      "resolved": false
+    },
+    {
+      "number": 12,
+      "original_id": "test_tr0_diagnostics.Tr0DiagnosticsTests.test_original_sources_and_existing_modules_unchanged",
+      "persists": true,
+      "same_assertion_message": true,
+      "old_assertion_message": "'e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e' != '837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d'\n- e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e\n+ 837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d\n : Source changed after recorded relocation: src/hpv/parameters/demography.py",
+      "current_assertion_message": "'e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e' != '837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d'\n- e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e\n+ 837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d\n : Source changed after recorded relocation: src/hpv/parameters/demography.py",
+      "historical_traceback": "----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"G:\\Mi unidad\\4 - Simulación\\Python_HPV\\tests\\test_tr0_diagnostics.py\", line 138, in test_original_sources_and_existing_modules_unchanged\n    assert_source_hash(self,ROOT/name,digest)\n    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^\n  File \"G:\\Mi unidad\\4 - Simulación\\Python_HPV\\tests\\source_lineage.py\", line 25, in assert_source_hash\n    case.assertEqual(digest,record[\"after_sha256\"],\"Source changed after recorded relocation: \"+name)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 'e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e' != '837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d'\n- e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e\n+ 837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d\n : Source changed after recorded relocation: src/hpv/parameters/demography.py\n",
+      "current_traceback": "Traceback (most recent call last):\n  File \"G:\\Mi unidad\\4 - Simulación\\Python_HPV\\tests\\test_tr0_diagnostics.py\", line 138, in test_original_sources_and_existing_modules_unchanged\n    assert_source_hash(self,ROOT/name,digest)\n    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^\n  File \"G:\\Mi unidad\\4 - Simulación\\Python_HPV\\tests\\source_lineage.py\", line 25, in assert_source_hash\n    case.assertEqual(digest,record[\"after_sha256\"],\"Source changed after recorded relocation: \"+name)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 'e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e' != '837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d'\n- e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e\n+ 837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d\n : Source changed after recorded relocation: src/hpv/parameters/demography.py\n",
+      "status": "persistent_same_cause",
+      "resolved": false
+    },
+    {
+      "number": 13,
+      "original_id": "test_tr0_main.Tr0MainTests.test_all_previous_sources_and_packaging_unchanged",
+      "persists": true,
+      "same_assertion_message": true,
+      "old_assertion_message": "'e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e' != '837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d'\n- e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e\n+ 837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d\n : Source changed after recorded relocation: src/hpv/parameters/demography.py",
+      "current_assertion_message": "'e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e' != '837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d'\n- e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e\n+ 837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d\n : Source changed after recorded relocation: src/hpv/parameters/demography.py",
+      "historical_traceback": "----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"G:\\Mi unidad\\4 - Simulación\\Python_HPV\\tests\\test_tr0_main.py\", line 38, in test_all_previous_sources_and_packaging_unchanged\n    assert_source_hash(self,ROOT/name,digest)\n    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^\n  File \"G:\\Mi unidad\\4 - Simulación\\Python_HPV\\tests\\source_lineage.py\", line 25, in assert_source_hash\n    case.assertEqual(digest,record[\"after_sha256\"],\"Source changed after recorded relocation: \"+name)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 'e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e' != '837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d'\n- e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e\n+ 837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d\n : Source changed after recorded relocation: src/hpv/parameters/demography.py\n",
+      "current_traceback": "Traceback (most recent call last):\n  File \"G:\\Mi unidad\\4 - Simulación\\Python_HPV\\tests\\test_tr0_main.py\", line 38, in test_all_previous_sources_and_packaging_unchanged\n    assert_source_hash(self,ROOT/name,digest)\n    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^\n  File \"G:\\Mi unidad\\4 - Simulación\\Python_HPV\\tests\\source_lineage.py\", line 25, in assert_source_hash\n    case.assertEqual(digest,record[\"after_sha256\"],\"Source changed after recorded relocation: \"+name)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 'e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e' != '837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d'\n- e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e\n+ 837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d\n : Source changed after recorded relocation: src/hpv/parameters/demography.py\n",
+      "status": "persistent_same_cause",
+      "resolved": false
+    },
+    {
+      "number": 14,
+      "original_id": "test_tr0_plotting.Tr0PlottingTests.test_all_previous_python_and_matlab_sources_unchanged",
+      "persists": true,
+      "same_assertion_message": true,
+      "old_assertion_message": "'e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e' != '837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d'\n- e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e\n+ 837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d\n : Source changed after recorded relocation: src/hpv/parameters/demography.py",
+      "current_assertion_message": "'e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e' != '837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d'\n- e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e\n+ 837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d\n : Source changed after recorded relocation: src/hpv/parameters/demography.py",
+      "historical_traceback": "----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"G:\\Mi unidad\\4 - Simulación\\Python_HPV\\tests\\test_tr0_plotting.py\", line 55, in test_all_previous_python_and_matlab_sources_unchanged\n    assert_source_hash(self,ROOT/name,digest)\n    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^\n  File \"G:\\Mi unidad\\4 - Simulación\\Python_HPV\\tests\\source_lineage.py\", line 25, in assert_source_hash\n    case.assertEqual(digest,record[\"after_sha256\"],\"Source changed after recorded relocation: \"+name)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 'e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e' != '837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d'\n- e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e\n+ 837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d\n : Source changed after recorded relocation: src/hpv/parameters/demography.py\n",
+      "current_traceback": "Traceback (most recent call last):\n  File \"G:\\Mi unidad\\4 - Simulación\\Python_HPV\\tests\\test_tr0_plotting.py\", line 55, in test_all_previous_python_and_matlab_sources_unchanged\n    assert_source_hash(self,ROOT/name,digest)\n    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^\n  File \"G:\\Mi unidad\\4 - Simulación\\Python_HPV\\tests\\source_lineage.py\", line 25, in assert_source_hash\n    case.assertEqual(digest,record[\"after_sha256\"],\"Source changed after recorded relocation: \"+name)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 'e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e' != '837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d'\n- e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e\n+ 837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d\n : Source changed after recorded relocation: src/hpv/parameters/demography.py\n",
+      "status": "persistent_same_cause",
+      "resolved": false
+    },
+    {
+      "number": 15,
+      "original_id": "test_tr6.Tr6Tests.test_source_snapshot",
+      "persists": true,
+      "same_assertion_message": true,
+      "old_assertion_message": "'e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e' != '837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d'\n- e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e\n+ 837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d\n : Source changed after recorded relocation: src/hpv/parameters/demography.py",
+      "current_assertion_message": "'e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e' != '837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d'\n- e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e\n+ 837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d\n : Source changed after recorded relocation: src/hpv/parameters/demography.py",
+      "historical_traceback": "----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"G:\\Mi unidad\\4 - Simulación\\Python_HPV\\tests\\test_tr6.py\", line 67, in test_source_snapshot\n    assert_source_hash(self,root/name,digest)\n    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^\n  File \"G:\\Mi unidad\\4 - Simulación\\Python_HPV\\tests\\source_lineage.py\", line 25, in assert_source_hash\n    case.assertEqual(digest,record[\"after_sha256\"],\"Source changed after recorded relocation: \"+name)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 'e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e' != '837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d'\n- e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e\n+ 837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d\n : Source changed after recorded relocation: src/hpv/parameters/demography.py\n",
+      "current_traceback": "Traceback (most recent call last):\n  File \"G:\\Mi unidad\\4 - Simulación\\Python_HPV\\tests\\test_tr6.py\", line 67, in test_source_snapshot\n    assert_source_hash(self,root/name,digest)\n    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^\n  File \"G:\\Mi unidad\\4 - Simulación\\Python_HPV\\tests\\source_lineage.py\", line 25, in assert_source_hash\n    case.assertEqual(digest,record[\"after_sha256\"],\"Source changed after recorded relocation: \"+name)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 'e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e' != '837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d'\n- e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e\n+ 837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d\n : Source changed after recorded relocation: src/hpv/parameters/demography.py\n",
+      "status": "persistent_same_cause",
+      "resolved": false
+    },
+    {
+      "number": 16,
+      "original_id": "test_tr8.Tr8Tests.test_source_snapshot",
+      "persists": true,
+      "same_assertion_message": true,
+      "old_assertion_message": "'e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e' != '837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d'\n- e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e\n+ 837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d\n : Source changed after recorded relocation: src/hpv/parameters/demography.py",
+      "current_assertion_message": "'e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e' != '837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d'\n- e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e\n+ 837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d\n : Source changed after recorded relocation: src/hpv/parameters/demography.py",
+      "historical_traceback": "----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"G:\\Mi unidad\\4 - Simulación\\Python_HPV\\tests\\test_tr8.py\", line 66, in test_source_snapshot\n    assert_source_hash(self,root/name,digest)\n    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^\n  File \"G:\\Mi unidad\\4 - Simulación\\Python_HPV\\tests\\source_lineage.py\", line 25, in assert_source_hash\n    case.assertEqual(digest,record[\"after_sha256\"],\"Source changed after recorded relocation: \"+name)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 'e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e' != '837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d'\n- e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e\n+ 837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d\n : Source changed after recorded relocation: src/hpv/parameters/demography.py\n",
+      "current_traceback": "Traceback (most recent call last):\n  File \"G:\\Mi unidad\\4 - Simulación\\Python_HPV\\tests\\test_tr8.py\", line 66, in test_source_snapshot\n    assert_source_hash(self,root/name,digest)\n    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^\n  File \"G:\\Mi unidad\\4 - Simulación\\Python_HPV\\tests\\source_lineage.py\", line 25, in assert_source_hash\n    case.assertEqual(digest,record[\"after_sha256\"],\"Source changed after recorded relocation: \"+name)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 'e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e' != '837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d'\n- e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e\n+ 837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d\n : Source changed after recorded relocation: src/hpv/parameters/demography.py\n",
+      "status": "persistent_same_cause",
+      "resolved": false
+    },
+    {
+      "number": 17,
+      "original_id": "test_utils.UtilitiesTests.test_coverage_exact_function_and_import_compatibility",
+      "persists": true,
+      "same_assertion_message": true,
+      "old_assertion_message": "\"Func[176 chars]ody=[Expr(value=Constant(value='-log(1-c)/T [y[2021 chars]))])\" != \"Func[176 chars]ody=[Assign(targets=[Name(id='values', ctx=Sto[1937 chars]))])\"\nDiff is 5237 characters long. Set self.maxDiff to None to see it.",
+      "current_assertion_message": "\"Func[176 chars]ody=[Expr(value=Constant(value='-log(1-c)/T [y[2021 chars]))])\" != \"Func[176 chars]ody=[Assign(targets=[Name(id='values', ctx=Sto[1937 chars]))])\"\nDiff is 5237 characters long. Set self.maxDiff to None to see it.",
+      "historical_traceback": "----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"G:\\Mi unidad\\4 - Simulación\\Python_HPV\\tests\\test_utils.py\", line 51, in test_coverage_exact_function_and_import_compatibility\n    self.assertEqual(ast.dump(original,include_attributes=False),ast.dump(current,include_attributes=False))\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: \"Func[176 chars]ody=[Expr(value=Constant(value='-log(1-c)/T [y[2021 chars]))])\" != \"Func[176 chars]ody=[Assign(targets=[Name(id='values', ctx=Sto[1937 chars]))])\"\nDiff is 5237 characters long. Set self.maxDiff to None to see it.\n",
+      "current_traceback": "Traceback (most recent call last):\n  File \"G:\\Mi unidad\\4 - Simulación\\Python_HPV\\tests\\test_utils.py\", line 51, in test_coverage_exact_function_and_import_compatibility\n    self.assertEqual(ast.dump(original,include_attributes=False),ast.dump(current,include_attributes=False))\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: \"Func[176 chars]ody=[Expr(value=Constant(value='-log(1-c)/T [y[2021 chars]))])\" != \"Func[176 chars]ody=[Assign(targets=[Name(id='values', ctx=Sto[1937 chars]))])\"\nDiff is 5237 characters long. Set self.maxDiff to None to see it.\n",
+      "status": "persistent_same_cause",
+      "resolved": false
+    },
+    {
+      "number": 18,
+      "original_id": "test_utils.UtilitiesTests.test_hash_lineage_sources_and_all_utility_files",
+      "persists": true,
+      "same_assertion_message": true,
+      "old_assertion_message": "'654e2aab5ba19a09ce5b8f936ecad9568c5e4ab6802778f41fcb97dcc314977e' != '440e1106bda854ba51cf598a3e67cdd8f268451d4b7c7421152efc9b981a057f'\n- 654e2aab5ba19a09ce5b8f936ecad9568c5e4ab6802778f41fcb97dcc314977e\n+ 440e1106bda854ba51cf598a3e67cdd8f268451d4b7c7421152efc9b981a057f\n : Source changed after recorded relocation: src/hpv/models/tr0/vaccination.py",
+      "current_assertion_message": "'654e2aab5ba19a09ce5b8f936ecad9568c5e4ab6802778f41fcb97dcc314977e' != '440e1106bda854ba51cf598a3e67cdd8f268451d4b7c7421152efc9b981a057f'\n- 654e2aab5ba19a09ce5b8f936ecad9568c5e4ab6802778f41fcb97dcc314977e\n+ 440e1106bda854ba51cf598a3e67cdd8f268451d4b7c7421152efc9b981a057f\n : Source changed after recorded relocation: src/hpv/models/tr0/vaccination.py",
+      "historical_traceback": "----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"G:\\Mi unidad\\4 - Simulación\\Python_HPV\\tests\\test_utils.py\", line 36, in test_hash_lineage_sources_and_all_utility_files\n    assert_source_hash(self,ROOT/name,record[\"after_sha256\"])\n    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"G:\\Mi unidad\\4 - Simulación\\Python_HPV\\tests\\source_lineage.py\", line 25, in assert_source_hash\n    case.assertEqual(digest,record[\"after_sha256\"],\"Source changed after recorded relocation: \"+name)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: '654e2aab5ba19a09ce5b8f936ecad9568c5e4ab6802778f41fcb97dcc314977e' != '440e1106bda854ba51cf598a3e67cdd8f268451d4b7c7421152efc9b981a057f'\n- 654e2aab5ba19a09ce5b8f936ecad9568c5e4ab6802778f41fcb97dcc314977e\n+ 440e1106bda854ba51cf598a3e67cdd8f268451d4b7c7421152efc9b981a057f\n : Source changed after recorded relocation: src/hpv/models/tr0/vaccination.py\n",
+      "current_traceback": "Traceback (most recent call last):\n  File \"G:\\Mi unidad\\4 - Simulación\\Python_HPV\\tests\\test_utils.py\", line 36, in test_hash_lineage_sources_and_all_utility_files\n    assert_source_hash(self,ROOT/name,record[\"after_sha256\"])\n    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"G:\\Mi unidad\\4 - Simulación\\Python_HPV\\tests\\source_lineage.py\", line 25, in assert_source_hash\n    case.assertEqual(digest,record[\"after_sha256\"],\"Source changed after recorded relocation: \"+name)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: '654e2aab5ba19a09ce5b8f936ecad9568c5e4ab6802778f41fcb97dcc314977e' != '440e1106bda854ba51cf598a3e67cdd8f268451d4b7c7421152efc9b981a057f'\n- 654e2aab5ba19a09ce5b8f936ecad9568c5e4ab6802778f41fcb97dcc314977e\n+ 440e1106bda854ba51cf598a3e67cdd8f268451d4b7c7421152efc9b981a057f\n : Source changed after recorded relocation: src/hpv/models/tr0/vaccination.py\n",
+      "status": "persistent_same_cause",
+      "resolved": false
+    },
+    {
+      "number": 19,
+      "original_id": "test_utils.UtilitiesTests.test_rounding_original_function_and_alias",
+      "persists": true,
+      "same_assertion_message": true,
+      "old_assertion_message": "\"Func[162 chars]ody=[Expr(value=Constant(value='Redondeo al má[1212 chars]))])\" != \"Func[162 chars]ody=[Assign(targets=[Name(id='scale', ctx=Stor[1124 chars]))])\"\nDiff is 3037 characters long. Set self.maxDiff to None to see it.",
+      "current_assertion_message": "\"Func[162 chars]ody=[Expr(value=Constant(value='Redondeo al má[1212 chars]))])\" != \"Func[162 chars]ody=[Assign(targets=[Name(id='scale', ctx=Stor[1124 chars]))])\"\nDiff is 3037 characters long. Set self.maxDiff to None to see it.",
+      "historical_traceback": "----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"G:\\Mi unidad\\4 - Simulación\\Python_HPV\\tests\\test_utils.py\", line 73, in test_rounding_original_function_and_alias\n    self.assertEqual(ast.dump(original,include_attributes=False),ast.dump(current,include_attributes=False))\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: \"Func[162 chars]ody=[Expr(value=Constant(value='Redondeo al má[1212 chars]))])\" != \"Func[162 chars]ody=[Assign(targets=[Name(id='scale', ctx=Stor[1124 chars]))])\"\nDiff is 3037 characters long. Set self.maxDiff to None to see it.\n",
+      "current_traceback": "Traceback (most recent call last):\n  File \"G:\\Mi unidad\\4 - Simulación\\Python_HPV\\tests\\test_utils.py\", line 73, in test_rounding_original_function_and_alias\n    self.assertEqual(ast.dump(original,include_attributes=False),ast.dump(current,include_attributes=False))\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: \"Func[162 chars]ody=[Expr(value=Constant(value='Redondeo al má[1212 chars]))])\" != \"Func[162 chars]ody=[Assign(targets=[Name(id='scale', ctx=Stor[1124 chars]))])\"\nDiff is 3037 characters long. Set self.maxDiff to None to see it.\n",
+      "status": "persistent_same_cause",
+      "resolved": false
+    },
+    {
+      "number": 20,
+      "original_id": "test_waning.WaningEquivalenceTests.test_current_matlab_sources_match_snapshots_when_available (file='CaidaDeAnticuerpos.m')",
+      "persists": true,
+      "same_assertion_message": true,
+      "old_assertion_message": "'f64d7bc9ff6bd5f9edec12288d29d10980b235e7af25417304a6245eb308a683' != 'c51249da78f660026b6cbf4beb918c7e3661487f4c6e86c70bc834c09cd701c8'\n- f64d7bc9ff6bd5f9edec12288d29d10980b235e7af25417304a6245eb308a683\n+ c51249da78f660026b6cbf4beb918c7e3661487f4c6e86c70bc834c09cd701c8",
+      "current_assertion_message": "'f64d7bc9ff6bd5f9edec12288d29d10980b235e7af25417304a6245eb308a683' != 'c51249da78f660026b6cbf4beb918c7e3661487f4c6e86c70bc834c09cd701c8'\n- f64d7bc9ff6bd5f9edec12288d29d10980b235e7af25417304a6245eb308a683\n+ c51249da78f660026b6cbf4beb918c7e3661487f4c6e86c70bc834c09cd701c8",
+      "historical_traceback": "----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"G:\\Mi unidad\\4 - Simulación\\Python_HPV\\tests\\test_waning.py\", line 108, in test_current_matlab_sources_match_snapshots_when_available\n    self.assertEqual(hashlib.sha256(Path(record.get(\"workspace_source\", record[\"source\"])).read_bytes()).hexdigest(),\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n                     record[\"sha256\"])\n                     ^^^^^^^^^^^^^^^^^\nAssertionError: 'f64d7bc9ff6bd5f9edec12288d29d10980b235e7af25417304a6245eb308a683' != 'c51249da78f660026b6cbf4beb918c7e3661487f4c6e86c70bc834c09cd701c8'\n- f64d7bc9ff6bd5f9edec12288d29d10980b235e7af25417304a6245eb308a683\n+ c51249da78f660026b6cbf4beb918c7e3661487f4c6e86c70bc834c09cd701c8\n\n",
+      "current_traceback": "Traceback (most recent call last):\n  File \"G:\\Mi unidad\\4 - Simulación\\Python_HPV\\tests\\test_waning.py\", line 108, in test_current_matlab_sources_match_snapshots_when_available\n    self.assertEqual(hashlib.sha256(Path(record.get(\"workspace_source\", record[\"source\"])).read_bytes()).hexdigest(),\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n                     record[\"sha256\"])\n                     ^^^^^^^^^^^^^^^^^\nAssertionError: 'f64d7bc9ff6bd5f9edec12288d29d10980b235e7af25417304a6245eb308a683' != 'c51249da78f660026b6cbf4beb918c7e3661487f4c6e86c70bc834c09cd701c8'\n- f64d7bc9ff6bd5f9edec12288d29d10980b235e7af25417304a6245eb308a683\n+ c51249da78f660026b6cbf4beb918c7e3661487f4c6e86c70bc834c09cd701c8\n\n",
+      "status": "persistent_same_cause",
+      "resolved": false
+    },
+    {
+      "number": 21,
+      "original_id": "test_waning.WaningEquivalenceTests.test_snapshot_integrity_and_earlier_modules_unchanged (module='demography.py')",
+      "persists": true,
+      "same_assertion_message": true,
+      "old_assertion_message": "'e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e' != '837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d'\n- e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e\n+ 837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d\n : Source changed after recorded relocation: src/hpv/parameters/demography.py",
+      "current_assertion_message": "'e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e' != '837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d'\n- e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e\n+ 837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d\n : Source changed after recorded relocation: src/hpv/parameters/demography.py",
+      "historical_traceback": "----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"G:\\Mi unidad\\4 - Simulación\\Python_HPV\\tests\\test_waning.py\", line 100, in test_snapshot_integrity_and_earlier_modules_unchanged\n    assert_source_hash(self,path,digest)\n    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^\n  File \"G:\\Mi unidad\\4 - Simulación\\Python_HPV\\tests\\source_lineage.py\", line 25, in assert_source_hash\n    case.assertEqual(digest,record[\"after_sha256\"],\"Source changed after recorded relocation: \"+name)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 'e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e' != '837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d'\n- e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e\n+ 837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d\n : Source changed after recorded relocation: src/hpv/parameters/demography.py\n",
+      "current_traceback": "Traceback (most recent call last):\n  File \"G:\\Mi unidad\\4 - Simulación\\Python_HPV\\tests\\test_waning.py\", line 100, in test_snapshot_integrity_and_earlier_modules_unchanged\n    assert_source_hash(self,path,digest)\n    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^\n  File \"G:\\Mi unidad\\4 - Simulación\\Python_HPV\\tests\\source_lineage.py\", line 25, in assert_source_hash\n    case.assertEqual(digest,record[\"after_sha256\"],\"Source changed after recorded relocation: \"+name)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 'e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e' != '837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d'\n- e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e\n+ 837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d\n : Source changed after recorded relocation: src/hpv/parameters/demography.py\n",
+      "status": "persistent_same_cause",
+      "resolved": false
+    },
+    {
+      "number": 22,
+      "original_id": "test_waning.WaningEquivalenceTests.test_snapshot_integrity_and_earlier_modules_unchanged (module='__init__.py')",
+      "persists": true,
+      "same_assertion_message": true,
+      "old_assertion_message": "'ecbd281febfb5733d012d4de6d908cf6ae39ed47b8fb4cb3173f33f6db7207d4' != '76fdfafc3864124655e6a7a774b524a0cfd18ea34bc7918c2fc3e0d8d5775585'\n- ecbd281febfb5733d012d4de6d908cf6ae39ed47b8fb4cb3173f33f6db7207d4\n+ 76fdfafc3864124655e6a7a774b524a0cfd18ea34bc7918c2fc3e0d8d5775585\n : Source changed after recorded relocation: src/hpv/parameters/__init__.py",
+      "current_assertion_message": "'ecbd281febfb5733d012d4de6d908cf6ae39ed47b8fb4cb3173f33f6db7207d4' != '76fdfafc3864124655e6a7a774b524a0cfd18ea34bc7918c2fc3e0d8d5775585'\n- ecbd281febfb5733d012d4de6d908cf6ae39ed47b8fb4cb3173f33f6db7207d4\n+ 76fdfafc3864124655e6a7a774b524a0cfd18ea34bc7918c2fc3e0d8d5775585\n : Source changed after recorded relocation: src/hpv/parameters/__init__.py",
+      "historical_traceback": "----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"G:\\Mi unidad\\4 - Simulación\\Python_HPV\\tests\\test_waning.py\", line 100, in test_snapshot_integrity_and_earlier_modules_unchanged\n    assert_source_hash(self,path,digest)\n    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^\n  File \"G:\\Mi unidad\\4 - Simulación\\Python_HPV\\tests\\source_lineage.py\", line 25, in assert_source_hash\n    case.assertEqual(digest,record[\"after_sha256\"],\"Source changed after recorded relocation: \"+name)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 'ecbd281febfb5733d012d4de6d908cf6ae39ed47b8fb4cb3173f33f6db7207d4' != '76fdfafc3864124655e6a7a774b524a0cfd18ea34bc7918c2fc3e0d8d5775585'\n- ecbd281febfb5733d012d4de6d908cf6ae39ed47b8fb4cb3173f33f6db7207d4\n+ 76fdfafc3864124655e6a7a774b524a0cfd18ea34bc7918c2fc3e0d8d5775585\n : Source changed after recorded relocation: src/hpv/parameters/__init__.py\n",
+      "current_traceback": "Traceback (most recent call last):\n  File \"G:\\Mi unidad\\4 - Simulación\\Python_HPV\\tests\\test_waning.py\", line 100, in test_snapshot_integrity_and_earlier_modules_unchanged\n    assert_source_hash(self,path,digest)\n    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^\n  File \"G:\\Mi unidad\\4 - Simulación\\Python_HPV\\tests\\source_lineage.py\", line 25, in assert_source_hash\n    case.assertEqual(digest,record[\"after_sha256\"],\"Source changed after recorded relocation: \"+name)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 'ecbd281febfb5733d012d4de6d908cf6ae39ed47b8fb4cb3173f33f6db7207d4' != '76fdfafc3864124655e6a7a774b524a0cfd18ea34bc7918c2fc3e0d8d5775585'\n- ecbd281febfb5733d012d4de6d908cf6ae39ed47b8fb4cb3173f33f6db7207d4\n+ 76fdfafc3864124655e6a7a774b524a0cfd18ea34bc7918c2fc3e0d8d5775585\n : Source changed after recorded relocation: src/hpv/parameters/__init__.py\n",
+      "status": "persistent_same_cause",
+      "resolved": false
+    },
+    {
+      "number": 23,
+      "original_id": "test_waning.WaningEquivalenceTests.test_snapshot_integrity_and_earlier_modules_unchanged (module='transmission.py')",
+      "persists": true,
+      "same_assertion_message": true,
+      "old_assertion_message": "'4feb6945aae4b448d2f809cf183493411dab531410ea90dba040c01741a8809c' != '5dd8b9f9cc6149c25364bad4756a63dc520be6cb42a7d7aa23af7ade9794ecb5'\n- 4feb6945aae4b448d2f809cf183493411dab531410ea90dba040c01741a8809c\n+ 5dd8b9f9cc6149c25364bad4756a63dc520be6cb42a7d7aa23af7ade9794ecb5\n : Source changed after recorded relocation: src/hpv/parameters/transmission.py",
+      "current_assertion_message": "'4feb6945aae4b448d2f809cf183493411dab531410ea90dba040c01741a8809c' != '5dd8b9f9cc6149c25364bad4756a63dc520be6cb42a7d7aa23af7ade9794ecb5'\n- 4feb6945aae4b448d2f809cf183493411dab531410ea90dba040c01741a8809c\n+ 5dd8b9f9cc6149c25364bad4756a63dc520be6cb42a7d7aa23af7ade9794ecb5\n : Source changed after recorded relocation: src/hpv/parameters/transmission.py",
+      "historical_traceback": "----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"G:\\Mi unidad\\4 - Simulación\\Python_HPV\\tests\\test_waning.py\", line 100, in test_snapshot_integrity_and_earlier_modules_unchanged\n    assert_source_hash(self,path,digest)\n    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^\n  File \"G:\\Mi unidad\\4 - Simulación\\Python_HPV\\tests\\source_lineage.py\", line 25, in assert_source_hash\n    case.assertEqual(digest,record[\"after_sha256\"],\"Source changed after recorded relocation: \"+name)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: '4feb6945aae4b448d2f809cf183493411dab531410ea90dba040c01741a8809c' != '5dd8b9f9cc6149c25364bad4756a63dc520be6cb42a7d7aa23af7ade9794ecb5'\n- 4feb6945aae4b448d2f809cf183493411dab531410ea90dba040c01741a8809c\n+ 5dd8b9f9cc6149c25364bad4756a63dc520be6cb42a7d7aa23af7ade9794ecb5\n : Source changed after recorded relocation: src/hpv/parameters/transmission.py\n",
+      "current_traceback": "Traceback (most recent call last):\n  File \"G:\\Mi unidad\\4 - Simulación\\Python_HPV\\tests\\test_waning.py\", line 100, in test_snapshot_integrity_and_earlier_modules_unchanged\n    assert_source_hash(self,path,digest)\n    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^\n  File \"G:\\Mi unidad\\4 - Simulación\\Python_HPV\\tests\\source_lineage.py\", line 25, in assert_source_hash\n    case.assertEqual(digest,record[\"after_sha256\"],\"Source changed after recorded relocation: \"+name)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: '4feb6945aae4b448d2f809cf183493411dab531410ea90dba040c01741a8809c' != '5dd8b9f9cc6149c25364bad4756a63dc520be6cb42a7d7aa23af7ade9794ecb5'\n- 4feb6945aae4b448d2f809cf183493411dab531410ea90dba040c01741a8809c\n+ 5dd8b9f9cc6149c25364bad4756a63dc520be6cb42a7d7aa23af7ade9794ecb5\n : Source changed after recorded relocation: src/hpv/parameters/transmission.py\n",
+      "status": "persistent_same_cause",
+      "resolved": false
+    },
+    {
+      "number": 24,
+      "original_id": "test_waning.WaningEquivalenceTests.test_snapshot_integrity_and_earlier_modules_unchanged (module='progression.py')",
+      "persists": true,
+      "same_assertion_message": true,
+      "old_assertion_message": "'1aa333ee93372dc69b453c9ba027f25c8fe765f9813ba1c7358c400db1070081' != 'c1654e46bf01cc9e14da4a69d0e310267207f21dec8f7838cd06cba8a90b5edc'\n- 1aa333ee93372dc69b453c9ba027f25c8fe765f9813ba1c7358c400db1070081\n+ c1654e46bf01cc9e14da4a69d0e310267207f21dec8f7838cd06cba8a90b5edc\n : Source changed after recorded relocation: src/hpv/parameters/progression.py",
+      "current_assertion_message": "'1aa333ee93372dc69b453c9ba027f25c8fe765f9813ba1c7358c400db1070081' != 'c1654e46bf01cc9e14da4a69d0e310267207f21dec8f7838cd06cba8a90b5edc'\n- 1aa333ee93372dc69b453c9ba027f25c8fe765f9813ba1c7358c400db1070081\n+ c1654e46bf01cc9e14da4a69d0e310267207f21dec8f7838cd06cba8a90b5edc\n : Source changed after recorded relocation: src/hpv/parameters/progression.py",
+      "historical_traceback": "----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"G:\\Mi unidad\\4 - Simulación\\Python_HPV\\tests\\test_waning.py\", line 100, in test_snapshot_integrity_and_earlier_modules_unchanged\n    assert_source_hash(self,path,digest)\n    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^\n  File \"G:\\Mi unidad\\4 - Simulación\\Python_HPV\\tests\\source_lineage.py\", line 25, in assert_source_hash\n    case.assertEqual(digest,record[\"after_sha256\"],\"Source changed after recorded relocation: \"+name)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: '1aa333ee93372dc69b453c9ba027f25c8fe765f9813ba1c7358c400db1070081' != 'c1654e46bf01cc9e14da4a69d0e310267207f21dec8f7838cd06cba8a90b5edc'\n- 1aa333ee93372dc69b453c9ba027f25c8fe765f9813ba1c7358c400db1070081\n+ c1654e46bf01cc9e14da4a69d0e310267207f21dec8f7838cd06cba8a90b5edc\n : Source changed after recorded relocation: src/hpv/parameters/progression.py\n",
+      "current_traceback": "Traceback (most recent call last):\n  File \"G:\\Mi unidad\\4 - Simulación\\Python_HPV\\tests\\test_waning.py\", line 100, in test_snapshot_integrity_and_earlier_modules_unchanged\n    assert_source_hash(self,path,digest)\n    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^\n  File \"G:\\Mi unidad\\4 - Simulación\\Python_HPV\\tests\\source_lineage.py\", line 25, in assert_source_hash\n    case.assertEqual(digest,record[\"after_sha256\"],\"Source changed after recorded relocation: \"+name)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: '1aa333ee93372dc69b453c9ba027f25c8fe765f9813ba1c7358c400db1070081' != 'c1654e46bf01cc9e14da4a69d0e310267207f21dec8f7838cd06cba8a90b5edc'\n- 1aa333ee93372dc69b453c9ba027f25c8fe765f9813ba1c7358c400db1070081\n+ c1654e46bf01cc9e14da4a69d0e310267207f21dec8f7838cd06cba8a90b5edc\n : Source changed after recorded relocation: src/hpv/parameters/progression.py\n",
+      "status": "persistent_same_cause",
+      "resolved": false
+    },
+    {
+      "number": 25,
+      "original_id": "test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged",
+      "persists": true,
+      "same_assertion_message": true,
+      "old_assertion_message": "'1aa333ee93372dc69b453c9ba027f25c8fe765f9813ba1c7358c400db1070081' != '0c2398cb73addf77ba9ac6536051f70f573e6448d690cae30e4f50ac97fce82e'\n- 1aa333ee93372dc69b453c9ba027f25c8fe765f9813ba1c7358c400db1070081\n+ 0c2398cb73addf77ba9ac6536051f70f573e6448d690cae30e4f50ac97fce82e\n : src/hpv/parameters/progression.py",
+      "current_assertion_message": "'1aa333ee93372dc69b453c9ba027f25c8fe765f9813ba1c7358c400db1070081' != '0c2398cb73addf77ba9ac6536051f70f573e6448d690cae30e4f50ac97fce82e'\n- 1aa333ee93372dc69b453c9ba027f25c8fe765f9813ba1c7358c400db1070081\n+ 0c2398cb73addf77ba9ac6536051f70f573e6448d690cae30e4f50ac97fce82e\n : src/hpv/parameters/progression.py",
+      "historical_traceback": "----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"G:\\Mi unidad\\4 - Simulación\\Python_HPV\\tests\\test_waning_recalculation.py\", line 123, in test_other_production_modules_are_unchanged\n    self.assertEqual(hashlib.sha256((ROOT/name).read_bytes()).hexdigest(),digest,name)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: '1aa333ee93372dc69b453c9ba027f25c8fe765f9813ba1c7358c400db1070081' != '0c2398cb73addf77ba9ac6536051f70f573e6448d690cae30e4f50ac97fce82e'\n- 1aa333ee93372dc69b453c9ba027f25c8fe765f9813ba1c7358c400db1070081\n+ 0c2398cb73addf77ba9ac6536051f70f573e6448d690cae30e4f50ac97fce82e\n : src/hpv/parameters/progression.py\n",
+      "current_traceback": "Traceback (most recent call last):\n  File \"G:\\Mi unidad\\4 - Simulación\\Python_HPV\\tests\\test_waning_recalculation.py\", line 123, in test_other_production_modules_are_unchanged\n    self.assertEqual(hashlib.sha256((ROOT/name).read_bytes()).hexdigest(),digest,name)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: '1aa333ee93372dc69b453c9ba027f25c8fe765f9813ba1c7358c400db1070081' != '0c2398cb73addf77ba9ac6536051f70f573e6448d690cae30e4f50ac97fce82e'\n- 1aa333ee93372dc69b453c9ba027f25c8fe765f9813ba1c7358c400db1070081\n+ 0c2398cb73addf77ba9ac6536051f70f573e6448d690cae30e4f50ac97fce82e\n : src/hpv/parameters/progression.py\n",
+      "status": "persistent_same_cause",
+      "resolved": false
+    },
+    {
+      "number": 26,
+      "original_id": "test_waning_scientific_corrections.WaningScientificCorrectionsTests.test_epidemiological_equations_and_initial_conditions_unchanged",
+      "persists": true,
+      "same_assertion_message": true,
+      "old_assertion_message": "'c3e15f38b173b9c8fe59082eb72c54e849520af737d0b068eefe71ccaf98f2ab' != '40cf992e68ce723edc97f1e15f21da92fee1a5fe5d7669a0d11b4be8d8fd9990'\n- c3e15f38b173b9c8fe59082eb72c54e849520af737d0b068eefe71ccaf98f2ab\n+ 40cf992e68ce723edc97f1e15f21da92fee1a5fe5d7669a0d11b4be8d8fd9990\n : src/hpv/models/tr0/initial_conditions.py",
+      "current_assertion_message": "'c3e15f38b173b9c8fe59082eb72c54e849520af737d0b068eefe71ccaf98f2ab' != '40cf992e68ce723edc97f1e15f21da92fee1a5fe5d7669a0d11b4be8d8fd9990'\n- c3e15f38b173b9c8fe59082eb72c54e849520af737d0b068eefe71ccaf98f2ab\n+ 40cf992e68ce723edc97f1e15f21da92fee1a5fe5d7669a0d11b4be8d8fd9990\n : src/hpv/models/tr0/initial_conditions.py",
+      "historical_traceback": "----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"G:\\Mi unidad\\4 - Simulación\\Python_HPV\\tests\\test_waning_scientific_corrections.py\", line 139, in test_epidemiological_equations_and_initial_conditions_unchanged\n    self.assertEqual(hashlib.sha256((ROOT/name).read_bytes()).hexdigest(),digest,name)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 'c3e15f38b173b9c8fe59082eb72c54e849520af737d0b068eefe71ccaf98f2ab' != '40cf992e68ce723edc97f1e15f21da92fee1a5fe5d7669a0d11b4be8d8fd9990'\n- c3e15f38b173b9c8fe59082eb72c54e849520af737d0b068eefe71ccaf98f2ab\n+ 40cf992e68ce723edc97f1e15f21da92fee1a5fe5d7669a0d11b4be8d8fd9990\n : src/hpv/models/tr0/initial_conditions.py\n",
+      "current_traceback": "Traceback (most recent call last):\n  File \"G:\\Mi unidad\\4 - Simulación\\Python_HPV\\tests\\test_waning_scientific_corrections.py\", line 139, in test_epidemiological_equations_and_initial_conditions_unchanged\n    self.assertEqual(hashlib.sha256((ROOT/name).read_bytes()).hexdigest(),digest,name)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 'c3e15f38b173b9c8fe59082eb72c54e849520af737d0b068eefe71ccaf98f2ab' != '40cf992e68ce723edc97f1e15f21da92fee1a5fe5d7669a0d11b4be8d8fd9990'\n- c3e15f38b173b9c8fe59082eb72c54e849520af737d0b068eefe71ccaf98f2ab\n+ 40cf992e68ce723edc97f1e15f21da92fee1a5fe5d7669a0d11b4be8d8fd9990\n : src/hpv/models/tr0/initial_conditions.py\n",
+      "status": "persistent_same_cause",
+      "resolved": false
+    }
+  ],
+  "methods": [
+    {
+      "id": "test_demography.DemographyEquivalenceTests.test_reference_matches_current_matlab_files_when_available",
+      "file": "tests/test_demography.py",
+      "line": 39,
+      "file_sha256": "aa7edd760f2e6f94280b22c01220af0f2c1212071c2f8eda9b24ba2f518f1341",
+      "original_source": "def test_reference_matches_current_matlab_files_when_available(self):\n        \"\"\"Detect stale fixtures on this workspace without requiring MATLAB.\"\"\"\n        manifest = json.loads((FIXTURE / \"manifest.json\").read_text(encoding=\"utf-8\"))\n        originals = [Path(record.get(\"workspace_source\", record[\"source\"])) for record in manifest[\"files\"].values()]\n        if not all(path.is_file() for path in originals):\n            self.skipTest(\"Original workspace absent; fixture integrity is tested separately.\")\n        for name, record in manifest[\"files\"].items():\n            with self.subTest(file=name):\n                digest = hashlib.sha256(Path(record.get(\"workspace_source\", record[\"source\"])).read_bytes()).hexdigest()\n                assert_current_matlab_reference(self,Path(record.get(\"workspace_source\", record[\"source\"])),record[\"sha256\"])",
+      "original_assertions": [
+        {
+          "line": 48,
+          "expression": "assert_current_matlab_reference(self,Path(record.get(\"workspace_source\", record[\"source\"])),record[\"sha256\"])"
+        }
+      ],
+      "original_record_numbers": [
+        1
+      ],
+      "complementary_tests": [
+        {
+          "id": "test_historical_snapshot_integrity.HistoricalSnapshotIntegrityTests.test_archived_references_and_manifest_coverage",
+          "status": "passed"
+        }
+      ],
+      "gap": "No se demuestra continuidad de los tramos E ni autorización de todo el delta. La integridad de la copia no prueba identidad con MATLAB de trabajo; 2B no clasifica este par MATLAB.",
+      "decision": "Revisión documental/científica explícita por tramo antes de modificar la prueba; conservar expectativas.",
+      "equivalence_claim": false
+    },
+    {
+      "id": "test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_all_associated_comments_preserved_verbatim",
+      "file": "tests/test_initial_conditions_reorganization.py",
+      "line": 149,
+      "file_sha256": "4ac77e9ce3b2f65db201c84d9f433f4034bb1c738041ff6e29afeb9acd0c5ab1",
+      "original_source": "def test_all_associated_comments_preserved_verbatim(self):\n        def comments(text):\n            return Counter(t.string for t in tokenize.generate_tokens(io.StringIO(text).readline) if t.type==tokenize.COMMENT)\n        old,new=Counter(),Counter()\n        for name in (\"demography\",\"transmission\",\"progression\"):\n            old += comments((FIXTURE/f\"before/parameters_{name}.py.txt\").read_text(encoding=\"utf-8\"))\n            new += comments((ROOT/f\"src/hpv/parameters/{name}.py\").read_text(encoding=\"utf-8\"))\n        new += comments((ROOT/\"src/hpv/parameters/initial_conditions.py\").read_text(encoding=\"utf-8\"))\n        self.assertFalse(old-new)",
+      "original_assertions": [
+        {
+          "line": 157,
+          "expression": "self.assertFalse(old-new)"
+        }
+      ],
+      "original_record_numbers": [
+        2
+      ],
+      "complementary_tests": [],
+      "gap": "No existe sustituto de la preservación literal de siete comentarios.",
+      "decision": "Revisión documental/científica explícita por tramo antes de modificar la prueba; conservar expectativas.",
+      "equivalence_claim": false
+    },
+    {
+      "id": "test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_all_model_files_unchanged",
+      "file": "tests/test_initial_conditions_reorganization.py",
+      "line": 159,
+      "file_sha256": "4ac77e9ce3b2f65db201c84d9f433f4034bb1c738041ff6e29afeb9acd0c5ab1",
+      "original_source": "def test_all_model_files_unchanged(self):\n        manifest=json.loads((FIXTURE/\"manifest.json\").read_text(encoding=\"utf-8\"))\n        for name,digest in manifest[\"before_python_sha256\"].items():\n            if name.startswith(\"src/hpv/models/\"):\n                self.assertEqual(hashlib.sha256((ROOT/name).read_bytes()).hexdigest(),digest,name)",
+      "original_assertions": [
+        {
+          "line": 163,
+          "expression": "self.assertEqual(hashlib.sha256((ROOT/name).read_bytes()).hexdigest(),digest,name)"
+        }
+      ],
+      "original_record_numbers": [
+        3
+      ],
+      "complementary_tests": [
+        {
+          "id": "test_historical_snapshot_integrity.HistoricalSnapshotIntegrityTests.test_archived_references_and_manifest_coverage",
+          "status": "passed"
+        },
+        {
+          "id": "test_source_revision_traceability.KnownRevisionTraceabilityTests.test_known_33_and_extra_are_assessed_without_approval",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case0__constant_population__h0p025",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case0__constant_population__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case0__constant_population__h0p1",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case0__constant_population_differentiated__h0p025",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case0__constant_population_differentiated__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case0__constant_population_differentiated__h0p1",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case0__original__h0p025",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case0__original__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case0__original__h0p1",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case1__constant_population__h0p025",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case1__constant_population__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case1__constant_population__h0p1",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case1__constant_population_differentiated__h0p025",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case1__constant_population_differentiated__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case1__constant_population_differentiated__h0p1",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case1__original__h0p025",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case1__original__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case1__original__h0p1",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case1_diagnostic__constant_population__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case1_diagnostic__constant_population_differentiated__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case0__constant_population__h0p025",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case0__constant_population__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case0__constant_population__h0p1",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case0__constant_population_differentiated__h0p025",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case0__constant_population_differentiated__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case0__constant_population_differentiated__h0p1",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case0__original__h0p025",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case0__original__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case0__original__h0p1",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case1__constant_population__h0p025",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case1__constant_population__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case1__constant_population__h0p1",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case1__constant_population_differentiated__h0p025",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case1__constant_population_differentiated__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case1__constant_population_differentiated__h0p1",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case1__original__h0p025",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case1__original__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case1__original__h0p1",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case4__constant_population__h0p025",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case4__constant_population__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case4__constant_population__h0p1",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case4__constant_population_differentiated__h0p025",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case4__constant_population_differentiated__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case4__constant_population_differentiated__h0p1",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case4__original__h0p025",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case4__original__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case4__original__h0p1",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case4_diagnostic__constant_population__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case4_diagnostic__constant_population_differentiated__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_scientific_contracts.ScientificContractsTests.test_all_49_population_balances",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_scientific_contracts.ScientificContractsTests.test_balances_recruitment_and_cancer_outflow",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_scientific_contracts.ScientificContractsTests.test_initial_policies_with_positive_vm",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_scientific_contracts.ScientificContractsTests.test_nonunit_totals_and_rk4_current_states",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_scientific_contracts.ScientificContractsTests.test_original_default_at_all_public_interfaces",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_scientific_contracts.ScientificContractsTests.test_vm_in_male_denominator",
+          "status": "passed"
+        }
+      ],
+      "gap": "No se demuestra continuidad de los tramos E ni autorización de todo el delta. La CI central y Tr0 E no se recuperan por validar CI de Tr6/Tr8; Tr4 no está cubierto por 2C.",
+      "decision": "Revisión documental/científica explícita por tramo antes de modificar la prueba; conservar expectativas.",
+      "equivalence_claim": false
+    },
+    {
+      "id": "test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_historical_manifests_preserved_and_new_source_hashes",
+      "file": "tests/test_initial_conditions_reorganization.py",
+      "line": 172,
+      "file_sha256": "4ac77e9ce3b2f65db201c84d9f433f4034bb1c738041ff6e29afeb9acd0c5ab1",
+      "original_source": "def test_historical_manifests_preserved_and_new_source_hashes(self):\n        ledger=json.loads((FIXTURE/\"source_lineage.json\").read_text(encoding=\"utf-8\"))\n        for path,digest in ledger[\"historical_manifests\"].items():\n            self.assertEqual(hashlib.sha256((ROOT/path).read_bytes()).hexdigest(),digest,path)\n        for path,record in ledger[\"python\"].items():\n            self.assertEqual(hashlib.sha256((ROOT/path).read_bytes()).hexdigest(),record[\"after_sha256\"],path)\n\n        for path,digest in ledger[\"new_python\"].items():\n            self.assertEqual(hashlib.sha256((ROOT/path).read_bytes()).hexdigest(),digest,path)",
+      "original_assertions": [
+        {
+          "line": 175,
+          "expression": "self.assertEqual(hashlib.sha256((ROOT/path).read_bytes()).hexdigest(),digest,path)"
+        },
+        {
+          "line": 177,
+          "expression": "self.assertEqual(hashlib.sha256((ROOT/path).read_bytes()).hexdigest(),record[\"after_sha256\"],path)"
+        },
+        {
+          "line": 180,
+          "expression": "self.assertEqual(hashlib.sha256((ROOT/path).read_bytes()).hexdigest(),digest,path)"
+        }
+      ],
+      "original_record_numbers": [
+        4
+      ],
+      "complementary_tests": [
+        {
+          "id": "test_historical_snapshot_integrity.HistoricalSnapshotIntegrityTests.test_archived_references_and_manifest_coverage",
+          "status": "passed"
+        },
+        {
+          "id": "test_source_revision_traceability.KnownRevisionTraceabilityTests.test_known_33_and_extra_are_assessed_without_approval",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case0__constant_population__h0p025",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case0__constant_population__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case0__constant_population__h0p1",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case0__constant_population_differentiated__h0p025",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case0__constant_population_differentiated__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case0__constant_population_differentiated__h0p1",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case0__original__h0p025",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case0__original__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case0__original__h0p1",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case1__constant_population__h0p025",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case1__constant_population__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case1__constant_population__h0p1",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case1__constant_population_differentiated__h0p025",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case1__constant_population_differentiated__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case1__constant_population_differentiated__h0p1",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case1__original__h0p025",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case1__original__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case1__original__h0p1",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case1_diagnostic__constant_population__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case1_diagnostic__constant_population_differentiated__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case0__constant_population__h0p025",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case0__constant_population__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case0__constant_population__h0p1",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case0__constant_population_differentiated__h0p025",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case0__constant_population_differentiated__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case0__constant_population_differentiated__h0p1",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case0__original__h0p025",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case0__original__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case0__original__h0p1",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case1__constant_population__h0p025",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case1__constant_population__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case1__constant_population__h0p1",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case1__constant_population_differentiated__h0p025",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case1__constant_population_differentiated__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case1__constant_population_differentiated__h0p1",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case1__original__h0p025",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case1__original__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case1__original__h0p1",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case4__constant_population__h0p025",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case4__constant_population__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case4__constant_population__h0p1",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case4__constant_population_differentiated__h0p025",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case4__constant_population_differentiated__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case4__constant_population_differentiated__h0p1",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case4__original__h0p025",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case4__original__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case4__original__h0p1",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case4_diagnostic__constant_population__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case4_diagnostic__constant_population_differentiated__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_scientific_contracts.ScientificContractsTests.test_all_49_population_balances",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_scientific_contracts.ScientificContractsTests.test_balances_recruitment_and_cancer_outflow",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_scientific_contracts.ScientificContractsTests.test_initial_policies_with_positive_vm",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_scientific_contracts.ScientificContractsTests.test_nonunit_totals_and_rk4_current_states",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_scientific_contracts.ScientificContractsTests.test_original_default_at_all_public_interfaces",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_scientific_contracts.ScientificContractsTests.test_vm_in_male_denominator",
+          "status": "passed"
+        }
+      ],
+      "gap": "No se demuestra continuidad de los tramos E ni autorización de todo el delta. La CI central y Tr0 E no se recuperan por validar CI de Tr6/Tr8; Tr4 no está cubierto por 2C.",
+      "decision": "Revisión documental/científica explícita por tramo antes de modificar la prueba; conservar expectativas.",
+      "equivalence_claim": false
+    },
+    {
+      "id": "test_projections.ProjectionEquivalenceTests.test_earlier_module_hashes_and_matlab_references_remain_unchanged",
+      "file": "tests/test_projections.py",
+      "line": 72,
+      "file_sha256": "9217d3a27403e9c41140c5e98a172ee0401b8ff7cd504f29be5efdde24474389",
+      "original_source": "def test_earlier_module_hashes_and_matlab_references_remain_unchanged(self):\n        manifest = json.loads((PROJECTIONS_FIXTURE/\"manifest.json\").read_text(encoding=\"utf-8\"))\n        for name,digest in manifest[\"unchanged_modules\"].items():\n            path = Path(__file__).resolve().parents[1]/\"src/hpv/parameters\"/name\n            with self.subTest(module=name):\n                change = manifest.get(\"authorized_module_changes\", {}).get(name)\n                if change:\n                    self.assertEqual(change[\"previous_sha256\"], digest)\n                    audit = json.loads((Path(__file__).parent / \"fixtures/incidence_rename/manifest.json\").read_text(encoding=\"utf-8\"))\n                    self.assertEqual(change[\"current_sha256\"], audit[\"modules\"][name][\"after_sha256\"])\n                    digest = change[\"current_sha256\"]\n                ledger = json.loads((Path(__file__).parent / \"fixtures/centralized/module_changes.json\").read_text(encoding=\"utf-8\"))\n                if name in ledger:\n                    self.assertEqual(digest, ledger[name][\"before\"])\n                    digest = ledger[name][\"after\"]\n                utilities = json.loads((Path(__file__).parent / \"fixtures/utils/manifest.json\").read_text(encoding=\"utf-8\"))\n                relative = \"src/hpv/parameters/\" + name\n                if relative in utilities[\"python\"]:\n                    change = utilities[\"python\"][relative]\n                    self.assertEqual(digest, change[\"before_sha256\"])\n                    digest = change[\"after_sha256\"]\n                assert_source_hash(self,path,digest)\n        source_manifest = json.loads((FIXTURE/\"manifest.json\").read_text(encoding=\"utf-8\"))\n        for name,record in source_manifest[\"files\"].items():\n            self.assertEqual(hashlib.sha256((FIXTURE/name).read_bytes()).hexdigest(),record[\"sha256\"])\n        if all(Path(r.get(\"workspace_source\", r[\"source\"])).is_file() for r in source_manifest[\"files\"].values()):\n            for record in source_manifest[\"files\"].values():\n                assert_current_matlab_reference(self,Path(record.get(\"workspace_source\", record[\"source\"])),record[\"sha256\"])",
+      "original_assertions": [
+        {
+          "line": 96,
+          "expression": "self.assertEqual(hashlib.sha256((FIXTURE/name).read_bytes()).hexdigest(),record[\"sha256\"])"
+        },
+        {
+          "line": 93,
+          "expression": "assert_source_hash(self,path,digest)"
+        },
+        {
+          "line": 99,
+          "expression": "assert_current_matlab_reference(self,Path(record.get(\"workspace_source\", record[\"source\"])),record[\"sha256\"])"
+        },
+        {
+          "line": 79,
+          "expression": "self.assertEqual(change[\"previous_sha256\"], digest)"
+        },
+        {
+          "line": 81,
+          "expression": "self.assertEqual(change[\"current_sha256\"], audit[\"modules\"][name][\"after_sha256\"])"
+        },
+        {
+          "line": 85,
+          "expression": "self.assertEqual(digest, ledger[name][\"before\"])"
+        },
+        {
+          "line": 91,
+          "expression": "self.assertEqual(digest, change[\"before_sha256\"])"
+        }
+      ],
+      "original_record_numbers": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "complementary_tests": [
+        {
+          "id": "test_historical_snapshot_integrity.HistoricalSnapshotIntegrityTests.test_archived_references_and_manifest_coverage",
+          "status": "passed"
+        },
+        {
+          "id": "test_source_revision_traceability.KnownRevisionTraceabilityTests.test_known_33_and_extra_are_assessed_without_approval",
+          "status": "passed"
+        }
+      ],
+      "gap": "No se demuestra continuidad de los tramos E ni autorización de todo el delta. No se ejecuta MATLAB actual; las etapas de anticuerpos y progression conservan referencias diferentes.",
+      "decision": "Revisión documental/científica explícita por tramo antes de modificar la prueba; conservar expectativas.",
+      "equivalence_claim": false
+    },
+    {
+      "id": "test_tr0.Tr0Tests.test_reference_and_existing_module_integrity",
+      "file": "tests/test_tr0.py",
+      "line": 69,
+      "file_sha256": "64c1586ac9e3ddef73aa762a3a626752b1cd7ee597fbfb39babc941e9bbd2417",
+      "original_source": "def test_reference_and_existing_module_integrity(self):\n        manifest=json.loads((FIXTURE/\"manifest.json\").read_text())\n        for name,record in manifest[\"files\"].items():\n            self.assertEqual(hashlib.sha256((FIXTURE/name).read_bytes()).hexdigest(),record[\"sha256\"])\n            path=Path(record[\"source\"])\n            self.assertTrue(path.is_file(),str(path))\n            self.assertEqual(hashlib.sha256(path.read_bytes()).hexdigest(),record[\"sha256\"])\n        root=Path(__file__).resolve().parents[1]\n        for name,digest in manifest[\"unchanged_python\"].items():\n            utilities=json.loads((Path(__file__).parent/\"fixtures/utils/manifest.json\").read_text(encoding=\"utf-8\"))\n            if name in utilities[\"python\"]:\n                change=utilities[\"python\"][name]\n                self.assertEqual(digest,change[\"before_sha256\"])\n                digest=change[\"after_sha256\"]\n            assert_source_hash(self,root/name,digest)",
+      "original_assertions": [
+        {
+          "line": 72,
+          "expression": "self.assertEqual(hashlib.sha256((FIXTURE/name).read_bytes()).hexdigest(),record[\"sha256\"])"
+        },
+        {
+          "line": 74,
+          "expression": "self.assertTrue(path.is_file(),str(path))"
+        },
+        {
+          "line": 75,
+          "expression": "self.assertEqual(hashlib.sha256(path.read_bytes()).hexdigest(),record[\"sha256\"])"
+        },
+        {
+          "line": 83,
+          "expression": "assert_source_hash(self,root/name,digest)"
+        },
+        {
+          "line": 81,
+          "expression": "self.assertEqual(digest,change[\"before_sha256\"])"
+        }
+      ],
+      "original_record_numbers": [
+        11
+      ],
+      "complementary_tests": [
+        {
+          "id": "test_historical_snapshot_integrity.HistoricalSnapshotIntegrityTests.test_archived_references_and_manifest_coverage",
+          "status": "passed"
+        },
+        {
+          "id": "test_source_revision_traceability.KnownRevisionTraceabilityTests.test_known_33_and_extra_are_assessed_without_approval",
+          "status": "passed"
+        }
+      ],
+      "gap": "No se demuestra continuidad de los tramos E ni autorización de todo el delta. La batería 2C no cubre los modelos, R0, empaquetado ni figuras de Tr0.",
+      "decision": "Revisión documental/científica explícita por tramo antes de modificar la prueba; conservar expectativas.",
+      "equivalence_claim": false
+    },
+    {
+      "id": "test_tr0_diagnostics.Tr0DiagnosticsTests.test_original_sources_and_existing_modules_unchanged",
+      "file": "tests/test_tr0_diagnostics.py",
+      "line": 135,
+      "file_sha256": "dbd789dbb73e81b97aa7cc1e481fa90be07c8b090d6585ac770864d5c0cbf080",
+      "original_source": "def test_original_sources_and_existing_modules_unchanged(self):\n        m=json.loads((ROOT/\"tests/fixtures/tr0_diagnostics/manifest.json\").read_text())\n        for name,digest in m[\"unchanged_python\"].items():\n            assert_source_hash(self,ROOT/name,digest)\n        for name,digest in m[\"new_python\"].items():\n            assert_source_hash(self,ROOT/name,digest)\n        original=json.loads((ROOT/m[\"matlab_manifest\"]).read_text())\n        for name,record in original[\"files\"].items():\n            self.assertEqual(hashlib.sha256((FIXTURE/name).read_bytes()).hexdigest(),record[\"sha256\"])\n            self.assertEqual(hashlib.sha256(Path(record[\"source\"]).read_bytes()).hexdigest(),record[\"sha256\"])",
+      "original_assertions": [
+        {
+          "line": 138,
+          "expression": "assert_source_hash(self,ROOT/name,digest)"
+        },
+        {
+          "line": 140,
+          "expression": "assert_source_hash(self,ROOT/name,digest)"
+        },
+        {
+          "line": 143,
+          "expression": "self.assertEqual(hashlib.sha256((FIXTURE/name).read_bytes()).hexdigest(),record[\"sha256\"])"
+        },
+        {
+          "line": 144,
+          "expression": "self.assertEqual(hashlib.sha256(Path(record[\"source\"]).read_bytes()).hexdigest(),record[\"sha256\"])"
+        }
+      ],
+      "original_record_numbers": [
+        12
+      ],
+      "complementary_tests": [
+        {
+          "id": "test_historical_snapshot_integrity.HistoricalSnapshotIntegrityTests.test_archived_references_and_manifest_coverage",
+          "status": "passed"
+        },
+        {
+          "id": "test_source_revision_traceability.KnownRevisionTraceabilityTests.test_known_33_and_extra_are_assessed_without_approval",
+          "status": "passed"
+        }
+      ],
+      "gap": "No se demuestra continuidad de los tramos E ni autorización de todo el delta. La batería 2C no cubre los modelos, R0, empaquetado ni figuras de Tr0.",
+      "decision": "Revisión documental/científica explícita por tramo antes de modificar la prueba; conservar expectativas.",
+      "equivalence_claim": false
+    },
+    {
+      "id": "test_tr0_main.Tr0MainTests.test_all_previous_sources_and_packaging_unchanged",
+      "file": "tests/test_tr0_main.py",
+      "line": 34,
+      "file_sha256": "4a4c37538748abebc5ad3080e42b34ed5194550845fa016e24c40dbd1664b397",
+      "original_source": "def test_all_previous_sources_and_packaging_unchanged(self):\n        fixture=ROOT/\"tests/fixtures/tr0_main/manifest.json\"\n        manifest=json.loads(fixture.read_text())\n        for name,digest in manifest[\"unchanged_python\"].items():\n            assert_source_hash(self,ROOT/name,digest)\n        self.assertEqual(hashlib.sha256((ROOT/\"pyproject.toml\").read_bytes()).hexdigest(),\n                         manifest[\"pyproject_sha256\"])\n        original=json.loads((ROOT/manifest[\"matlab_manifest\"]).read_text())\n        for record in original[\"files\"].values():\n            self.assertEqual(hashlib.sha256(Path(record[\"source\"]).read_bytes()).hexdigest(),record[\"sha256\"])\n        for name,digest in manifest[\"new_python\"].items():\n            assert_source_hash(self,ROOT/name,digest)",
+      "original_assertions": [
+        {
+          "line": 39,
+          "expression": "self.assertEqual(hashlib.sha256((ROOT/\"pyproject.toml\").read_bytes()).hexdigest(),\n                         manifest[\"pyproject_sha256\"])"
+        },
+        {
+          "line": 38,
+          "expression": "assert_source_hash(self,ROOT/name,digest)"
+        },
+        {
+          "line": 43,
+          "expression": "self.assertEqual(hashlib.sha256(Path(record[\"source\"]).read_bytes()).hexdigest(),record[\"sha256\"])"
+        },
+        {
+          "line": 45,
+          "expression": "assert_source_hash(self,ROOT/name,digest)"
+        }
+      ],
+      "original_record_numbers": [
+        13
+      ],
+      "complementary_tests": [
+        {
+          "id": "test_historical_snapshot_integrity.HistoricalSnapshotIntegrityTests.test_archived_references_and_manifest_coverage",
+          "status": "passed"
+        },
+        {
+          "id": "test_source_revision_traceability.KnownRevisionTraceabilityTests.test_known_33_and_extra_are_assessed_without_approval",
+          "status": "passed"
+        }
+      ],
+      "gap": "No se demuestra continuidad de los tramos E ni autorización de todo el delta. La batería 2C no cubre los modelos, R0, empaquetado ni figuras de Tr0.",
+      "decision": "Revisión documental/científica explícita por tramo antes de modificar la prueba; conservar expectativas.",
+      "equivalence_claim": false
+    },
+    {
+      "id": "test_tr0_plotting.Tr0PlottingTests.test_all_previous_python_and_matlab_sources_unchanged",
+      "file": "tests/test_tr0_plotting.py",
+      "line": 52,
+      "file_sha256": "1a83a44c5fc7868f02bd322b1b1ee3d223a84d1ec9fc70dd4a15ea994aa60f99",
+      "original_source": "def test_all_previous_python_and_matlab_sources_unchanged(self):\n        manifest=json.loads((ROOT/\"tests/fixtures/tr0_plotting/manifest.json\").read_text())\n        for name,digest in manifest[\"unchanged_python\"].items():\n            assert_source_hash(self,ROOT/name,digest)\n        for name,digest in manifest[\"new_python\"].items():\n            assert_source_hash(self,ROOT/name,digest)\n        original=json.loads((ROOT/manifest[\"matlab_manifest\"]).read_text())\n        for name,record in original[\"files\"].items():\n            self.assertEqual(hashlib.sha256((FIXTURE/name).read_bytes()).hexdigest(),record[\"sha256\"])\n            self.assertEqual(hashlib.sha256(Path(record[\"source\"]).read_bytes()).hexdigest(),record[\"sha256\"])",
+      "original_assertions": [
+        {
+          "line": 55,
+          "expression": "assert_source_hash(self,ROOT/name,digest)"
+        },
+        {
+          "line": 57,
+          "expression": "assert_source_hash(self,ROOT/name,digest)"
+        },
+        {
+          "line": 60,
+          "expression": "self.assertEqual(hashlib.sha256((FIXTURE/name).read_bytes()).hexdigest(),record[\"sha256\"])"
+        },
+        {
+          "line": 61,
+          "expression": "self.assertEqual(hashlib.sha256(Path(record[\"source\"]).read_bytes()).hexdigest(),record[\"sha256\"])"
+        }
+      ],
+      "original_record_numbers": [
+        14
+      ],
+      "complementary_tests": [
+        {
+          "id": "test_historical_snapshot_integrity.HistoricalSnapshotIntegrityTests.test_archived_references_and_manifest_coverage",
+          "status": "passed"
+        },
+        {
+          "id": "test_source_revision_traceability.KnownRevisionTraceabilityTests.test_known_33_and_extra_are_assessed_without_approval",
+          "status": "passed"
+        }
+      ],
+      "gap": "No se demuestra continuidad de los tramos E ni autorización de todo el delta. La batería 2C no cubre los modelos, R0, empaquetado ni figuras de Tr0.",
+      "decision": "Revisión documental/científica explícita por tramo antes de modificar la prueba; conservar expectativas.",
+      "equivalence_claim": false
+    },
+    {
+      "id": "test_tr6.Tr6Tests.test_source_snapshot",
+      "file": "tests/test_tr6.py",
+      "line": 59,
+      "file_sha256": "c65e3313730992db48f365452d372e45208a4b3ce8a2d0fcd581ba3c2124eac5",
+      "original_source": "def test_source_snapshot(self):\n        folder=Path(__file__).parent/\"fixtures/tr6\"\n        m=json.loads((folder/\"manifest.json\").read_text())\n        for name,record in m[\"matlab\"].items():\n            for path in (Path(record[\"path\"]),folder/(name+\".txt\")):\n                self.assertEqual(hashlib.sha256(path.read_bytes()).hexdigest(),record[\"sha256\"])\n        root=Path(__file__).resolve().parents[1]\n        for name,digest in m[\"unchanged_python\"].items():\n            assert_source_hash(self,root/name,digest)",
+      "original_assertions": [
+        {
+          "line": 67,
+          "expression": "assert_source_hash(self,root/name,digest)"
+        },
+        {
+          "line": 64,
+          "expression": "self.assertEqual(hashlib.sha256(path.read_bytes()).hexdigest(),record[\"sha256\"])"
+        }
+      ],
+      "original_record_numbers": [
+        15
+      ],
+      "complementary_tests": [
+        {
+          "id": "test_baseline_package_integrity.BaselinePackageIntegrityTests.test_all_archived_artifacts_and_49_references",
+          "status": "passed"
+        },
+        {
+          "id": "test_historical_snapshot_integrity.HistoricalSnapshotIntegrityTests.test_archived_references_and_manifest_coverage",
+          "status": "passed"
+        },
+        {
+          "id": "test_source_revision_traceability.KnownRevisionTraceabilityTests.test_known_33_and_extra_are_assessed_without_approval",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case0__constant_population__h0p025",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case0__constant_population__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case0__constant_population__h0p1",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case0__constant_population_differentiated__h0p025",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case0__constant_population_differentiated__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case0__constant_population_differentiated__h0p1",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case0__original__h0p025",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case0__original__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case0__original__h0p1",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case1__constant_population__h0p025",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case1__constant_population__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case1__constant_population__h0p1",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case1__constant_population_differentiated__h0p025",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case1__constant_population_differentiated__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case1__constant_population_differentiated__h0p1",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case1__original__h0p025",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case1__original__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case1__original__h0p1",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case1_diagnostic__constant_population__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case1_diagnostic__constant_population_differentiated__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case0__constant_population__h0p025",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case0__constant_population__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case0__constant_population__h0p1",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case0__constant_population_differentiated__h0p025",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case0__constant_population_differentiated__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case0__constant_population_differentiated__h0p1",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case0__original__h0p025",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case0__original__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case0__original__h0p1",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case1__constant_population__h0p025",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case1__constant_population__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case1__constant_population__h0p1",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case1__constant_population_differentiated__h0p025",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case1__constant_population_differentiated__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case1__constant_population_differentiated__h0p1",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case1__original__h0p025",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case1__original__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case1__original__h0p1",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case4__constant_population__h0p025",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case4__constant_population__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case4__constant_population__h0p1",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case4__constant_population_differentiated__h0p025",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case4__constant_population_differentiated__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case4__constant_population_differentiated__h0p1",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case4__original__h0p025",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case4__original__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case4__original__h0p1",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case4_diagnostic__constant_population__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case4_diagnostic__constant_population_differentiated__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_scientific_contracts.ScientificContractsTests.test_all_49_population_balances",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_scientific_contracts.ScientificContractsTests.test_balances_recruitment_and_cancer_outflow",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_scientific_contracts.ScientificContractsTests.test_initial_policies_with_positive_vm",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_scientific_contracts.ScientificContractsTests.test_nonunit_totals_and_rk4_current_states",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_scientific_contracts.ScientificContractsTests.test_original_default_at_all_public_interfaces",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_scientific_contracts.ScientificContractsTests.test_vm_in_male_denominator",
+          "status": "passed"
+        }
+      ],
+      "gap": "No se demuestra continuidad de los tramos E ni autorización de todo el delta. F/S actual cubre Tr6/Tr8 en 49 escenarios, no identidad de todas las fuentes o versiones MATLAB.",
+      "decision": "Revisión documental/científica explícita por tramo antes de modificar la prueba; conservar expectativas.",
+      "equivalence_claim": false
+    },
+    {
+      "id": "test_tr8.Tr8Tests.test_source_snapshot",
+      "file": "tests/test_tr8.py",
+      "line": 58,
+      "file_sha256": "953839db73d3ff2214ae89eb659c1cd52366c5cd162b25e7c3644d64ae7cf23a",
+      "original_source": "def test_source_snapshot(self):\n        folder=Path(__file__).parent/\"fixtures/tr8\"\n        m=json.loads((folder/\"manifest.json\").read_text())\n        for name,record in m[\"matlab\"].items():\n            for path in (Path(record[\"path\"]),folder/(name+\".txt\")):\n                self.assertEqual(hashlib.sha256(path.read_bytes()).hexdigest(),record[\"sha256\"])\n        root=Path(__file__).resolve().parents[1]\n        for name,digest in m[\"unchanged_python\"].items():\n            assert_source_hash(self,root/name,digest)",
+      "original_assertions": [
+        {
+          "line": 66,
+          "expression": "assert_source_hash(self,root/name,digest)"
+        },
+        {
+          "line": 63,
+          "expression": "self.assertEqual(hashlib.sha256(path.read_bytes()).hexdigest(),record[\"sha256\"])"
+        }
+      ],
+      "original_record_numbers": [
+        16
+      ],
+      "complementary_tests": [
+        {
+          "id": "test_baseline_package_integrity.BaselinePackageIntegrityTests.test_all_archived_artifacts_and_49_references",
+          "status": "passed"
+        },
+        {
+          "id": "test_historical_snapshot_integrity.HistoricalSnapshotIntegrityTests.test_archived_references_and_manifest_coverage",
+          "status": "passed"
+        },
+        {
+          "id": "test_source_revision_traceability.KnownRevisionTraceabilityTests.test_known_33_and_extra_are_assessed_without_approval",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case0__constant_population__h0p025",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case0__constant_population__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case0__constant_population__h0p1",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case0__constant_population_differentiated__h0p025",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case0__constant_population_differentiated__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case0__constant_population_differentiated__h0p1",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case0__original__h0p025",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case0__original__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case0__original__h0p1",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case1__constant_population__h0p025",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case1__constant_population__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case1__constant_population__h0p1",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case1__constant_population_differentiated__h0p025",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case1__constant_population_differentiated__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case1__constant_population_differentiated__h0p1",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case1__original__h0p025",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case1__original__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case1__original__h0p1",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case1_diagnostic__constant_population__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case1_diagnostic__constant_population_differentiated__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case0__constant_population__h0p025",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case0__constant_population__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case0__constant_population__h0p1",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case0__constant_population_differentiated__h0p025",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case0__constant_population_differentiated__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case0__constant_population_differentiated__h0p1",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case0__original__h0p025",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case0__original__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case0__original__h0p1",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case1__constant_population__h0p025",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case1__constant_population__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case1__constant_population__h0p1",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case1__constant_population_differentiated__h0p025",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case1__constant_population_differentiated__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case1__constant_population_differentiated__h0p1",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case1__original__h0p025",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case1__original__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case1__original__h0p1",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case4__constant_population__h0p025",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case4__constant_population__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case4__constant_population__h0p1",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case4__constant_population_differentiated__h0p025",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case4__constant_population_differentiated__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case4__constant_population_differentiated__h0p1",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case4__original__h0p025",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case4__original__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case4__original__h0p1",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case4_diagnostic__constant_population__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case4_diagnostic__constant_population_differentiated__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_scientific_contracts.ScientificContractsTests.test_all_49_population_balances",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_scientific_contracts.ScientificContractsTests.test_balances_recruitment_and_cancer_outflow",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_scientific_contracts.ScientificContractsTests.test_initial_policies_with_positive_vm",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_scientific_contracts.ScientificContractsTests.test_nonunit_totals_and_rk4_current_states",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_scientific_contracts.ScientificContractsTests.test_original_default_at_all_public_interfaces",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_scientific_contracts.ScientificContractsTests.test_vm_in_male_denominator",
+          "status": "passed"
+        }
+      ],
+      "gap": "No se demuestra continuidad de los tramos E ni autorización de todo el delta. F/S actual cubre Tr6/Tr8 en 49 escenarios, no identidad de todas las fuentes o versiones MATLAB.",
+      "decision": "Revisión documental/científica explícita por tramo antes de modificar la prueba; conservar expectativas.",
+      "equivalence_claim": false
+    },
+    {
+      "id": "test_utils.UtilitiesTests.test_coverage_exact_function_and_import_compatibility",
+      "file": "tests/test_utils.py",
+      "line": 45,
+      "file_sha256": "8358f23a7cdc2f547537ed1bb9d7d314e0c6efa46c45819f888705b14900c707",
+      "original_source": "def test_coverage_exact_function_and_import_compatibility(self):\n        from hpv.models.tr0.vaccination import coverage_to_rate as old\n        self.assertIs(old,coverage_to_rate)\n        before=FIXTURE/\"python_before/src/hpv/models/tr0/vaccination.py\"\n        _,original=source_function(before,\"coverage_to_rate\")\n        _,current=source_function(ROOT/\"src/hpv/utils/vaccination.py\",\"coverage_to_rate\")\n        self.assertEqual(ast.dump(original,include_attributes=False),ast.dump(current,include_attributes=False))\n        namespace={\"np\":np}\n        exec(compile(ast.Module(body=[original],type_ignores=[]),str(before),\"exec\"),namespace)\n        old_function=namespace[\"coverage_to_rate\"]\n        for values in (.48,[0,.48,.7,.9],[[0,.2],[.4,.9]]):\n            for duration in (.5,1,2):\n                assert_array_equal(coverage_to_rate(values,duration),old_function(values,duration))\n                self.assertEqual(type(coverage_to_rate(values,duration)),type(old_function(values,duration)))\n        self.assertEqual(inspect.signature(coverage_to_rate),inspect.signature(old_function))",
+      "original_assertions": [
+        {
+          "line": 47,
+          "expression": "self.assertIs(old,coverage_to_rate)"
+        },
+        {
+          "line": 51,
+          "expression": "self.assertEqual(ast.dump(original,include_attributes=False),ast.dump(current,include_attributes=False))"
+        },
+        {
+          "line": 59,
+          "expression": "self.assertEqual(inspect.signature(coverage_to_rate),inspect.signature(old_function))"
+        },
+        {
+          "line": 57,
+          "expression": "assert_array_equal(coverage_to_rate(values,duration),old_function(values,duration))"
+        },
+        {
+          "line": 58,
+          "expression": "self.assertEqual(type(coverage_to_rate(values,duration)),type(old_function(values,duration)))"
+        }
+      ],
+      "original_record_numbers": [
+        17
+      ],
+      "complementary_tests": [
+        {
+          "id": "test_historical_snapshot_integrity.HistoricalSnapshotIntegrityTests.test_archived_references_and_manifest_coverage",
+          "status": "passed"
+        },
+        {
+          "id": "test_source_revision_traceability.KnownRevisionTraceabilityTests.test_known_33_and_extra_are_assessed_without_approval",
+          "status": "passed"
+        }
+      ],
+      "gap": "No se demuestra continuidad de los tramos E ni autorización de todo el delta. No hay sustituto nuevo de AST funcional, firma, tipos, errores y alias de utilidades.",
+      "decision": "Revisión documental/científica explícita por tramo antes de modificar la prueba; conservar expectativas.",
+      "equivalence_claim": false
+    },
+    {
+      "id": "test_utils.UtilitiesTests.test_hash_lineage_sources_and_all_utility_files",
+      "file": "tests/test_utils.py",
+      "line": 33,
+      "file_sha256": "8358f23a7cdc2f547537ed1bb9d7d314e0c6efa46c45819f888705b14900c707",
+      "original_source": "def test_hash_lineage_sources_and_all_utility_files(self):\n        manifest=json.loads((FIXTURE/\"manifest.json\").read_text())\n        for name,record in manifest[\"python\"].items():\n            assert_source_hash(self,ROOT/name,record[\"after_sha256\"])\n            if record[\"before_sha256\"] is not None:\n                self.assertEqual(hashlib.sha256((ROOT/record[\"before_snapshot\"]).read_bytes()).hexdigest(),record[\"before_sha256\"])\n        for record in manifest[\"matlab\"].values():\n            # El snapshot permanece inalterado incluso si la fuente de trabajo cambió antes.\n            self.assertEqual(hashlib.sha256((ROOT/record[\"snapshot\"]).read_bytes()).hexdigest(),record[\"sha256\"])\n            with self.subTest(source=record[\"source\"]):\n                assert_current_matlab_reference(self,Path(record[\"source\"]),record[\"sha256\"])",
+      "original_assertions": [
+        {
+          "line": 36,
+          "expression": "assert_source_hash(self,ROOT/name,record[\"after_sha256\"])"
+        },
+        {
+          "line": 41,
+          "expression": "self.assertEqual(hashlib.sha256((ROOT/record[\"snapshot\"]).read_bytes()).hexdigest(),record[\"sha256\"])"
+        },
+        {
+          "line": 38,
+          "expression": "self.assertEqual(hashlib.sha256((ROOT/record[\"before_snapshot\"]).read_bytes()).hexdigest(),record[\"before_sha256\"])"
+        },
+        {
+          "line": 43,
+          "expression": "assert_current_matlab_reference(self,Path(record[\"source\"]),record[\"sha256\"])"
+        }
+      ],
+      "original_record_numbers": [
+        18
+      ],
+      "complementary_tests": [
+        {
+          "id": "test_historical_snapshot_integrity.HistoricalSnapshotIntegrityTests.test_archived_references_and_manifest_coverage",
+          "status": "passed"
+        },
+        {
+          "id": "test_source_revision_traceability.KnownRevisionTraceabilityTests.test_known_33_and_extra_are_assessed_without_approval",
+          "status": "passed"
+        }
+      ],
+      "gap": "No se demuestra continuidad de los tramos E ni autorización de todo el delta. No hay sustituto nuevo de AST funcional, firma, tipos, errores y alias de utilidades.",
+      "decision": "Revisión documental/científica explícita por tramo antes de modificar la prueba; conservar expectativas.",
+      "equivalence_claim": false
+    },
+    {
+      "id": "test_utils.UtilitiesTests.test_rounding_original_function_and_alias",
+      "file": "tests/test_utils.py",
+      "line": 66,
+      "file_sha256": "8358f23a7cdc2f547537ed1bb9d7d314e0c6efa46c45819f888705b14900c707",
+      "original_source": "def test_rounding_original_function_and_alias(self):\n        from hpv.parameters.progression import _matlab_round\n        self.assertIs(_matlab_round,matlab_round)\n        before=FIXTURE/\"python_before/src/hpv/parameters/progression.py\"\n        _,original=source_function(before,\"_matlab_round\")\n        _,current=source_function(ROOT/\"src/hpv/utils/numerics.py\",\"matlab_round\")\n        original.name=\"matlab_round\"\n        self.assertEqual(ast.dump(original,include_attributes=False),ast.dump(current,include_attributes=False))",
+      "original_assertions": [
+        {
+          "line": 68,
+          "expression": "self.assertIs(_matlab_round,matlab_round)"
+        },
+        {
+          "line": 73,
+          "expression": "self.assertEqual(ast.dump(original,include_attributes=False),ast.dump(current,include_attributes=False))"
+        }
+      ],
+      "original_record_numbers": [
+        19
+      ],
+      "complementary_tests": [
+        {
+          "id": "test_historical_snapshot_integrity.HistoricalSnapshotIntegrityTests.test_archived_references_and_manifest_coverage",
+          "status": "passed"
+        },
+        {
+          "id": "test_source_revision_traceability.KnownRevisionTraceabilityTests.test_known_33_and_extra_are_assessed_without_approval",
+          "status": "passed"
+        }
+      ],
+      "gap": "No se demuestra continuidad de los tramos E ni autorización de todo el delta. No hay sustituto nuevo de AST funcional, firma, tipos, errores y alias de utilidades.",
+      "decision": "Revisión documental/científica explícita por tramo antes de modificar la prueba; conservar expectativas.",
+      "equivalence_claim": false
+    },
+    {
+      "id": "test_waning.WaningEquivalenceTests.test_current_matlab_sources_match_snapshots_when_available",
+      "file": "tests/test_waning.py",
+      "line": 102,
+      "file_sha256": "9e931df6e691287b5960d5245ddee6443fe39cdec7fe54f7145c986d13dd16e5",
+      "original_source": "def test_current_matlab_sources_match_snapshots_when_available(self):\n        manifest = json.loads((FIXTURE.parent/\"waning_scientific_20261028/manifest.json\").read_text(encoding=\"utf-8\"))\n        if not all(Path(r.get(\"workspace_source\", r[\"source\"])).is_file() for r in manifest[\"files\"].values()):\n            self.skipTest(\"Original workspace absent; snapshots tested separately.\")\n        for name,record in manifest[\"files\"].items():\n            with self.subTest(file=name):\n                self.assertEqual(hashlib.sha256(Path(record.get(\"workspace_source\", record[\"source\"])).read_bytes()).hexdigest(),\n                                 record[\"sha256\"])",
+      "original_assertions": [
+        {
+          "line": 108,
+          "expression": "self.assertEqual(hashlib.sha256(Path(record.get(\"workspace_source\", record[\"source\"])).read_bytes()).hexdigest(),\n                                 record[\"sha256\"])"
+        }
+      ],
+      "original_record_numbers": [
+        20
+      ],
+      "complementary_tests": [
+        {
+          "id": "test_historical_snapshot_integrity.HistoricalSnapshotIntegrityTests.test_archived_references_and_manifest_coverage",
+          "status": "passed"
+        }
+      ],
+      "gap": "No se demuestra continuidad de los tramos E ni autorización de todo el delta. No se ejecuta MATLAB actual; las etapas de anticuerpos y progression conservan referencias diferentes. Las categorías de 2B no se asignan a este par MATLAB.",
+      "decision": "Revisión documental/científica explícita por tramo antes de modificar la prueba; conservar expectativas.",
+      "equivalence_claim": false
+    },
+    {
+      "id": "test_waning.WaningEquivalenceTests.test_snapshot_integrity_and_earlier_modules_unchanged",
+      "file": "tests/test_waning.py",
+      "line": 74,
+      "file_sha256": "9e931df6e691287b5960d5245ddee6443fe39cdec7fe54f7145c986d13dd16e5",
+      "original_source": "def test_snapshot_integrity_and_earlier_modules_unchanged(self):\n        manifest = json.loads((FIXTURE/\"manifest.json\").read_text(encoding=\"utf-8\"))\n        for name,record in manifest[\"files\"].items():\n            with self.subTest(file=name):\n                raw = (FIXTURE/name).read_bytes()\n                self.assertEqual(len(raw),record[\"bytes\"])\n                self.assertEqual(hashlib.sha256(raw).hexdigest(),record[\"sha256\"])\n        for name,digest in manifest[\"unchanged_modules\"].items():\n            path = Path(__file__).resolve().parents[1]/\"src/hpv/parameters\"/name\n            with self.subTest(module=name):\n                change = manifest.get(\"authorized_module_changes\", {}).get(name)\n                if change:\n                    self.assertEqual(change[\"previous_sha256\"], digest)\n                    audit = json.loads((Path(__file__).parent / \"fixtures/incidence_rename/manifest.json\").read_text(encoding=\"utf-8\"))\n                    self.assertEqual(change[\"current_sha256\"], audit[\"modules\"][name][\"after_sha256\"])\n                    digest = change[\"current_sha256\"]\n                ledger = json.loads((Path(__file__).parent / \"fixtures/centralized/module_changes.json\").read_text(encoding=\"utf-8\"))\n                if name in ledger:\n                    self.assertEqual(digest, ledger[name][\"before\"])\n                    digest = ledger[name][\"after\"]\n                utilities = json.loads((Path(__file__).parent / \"fixtures/utils/manifest.json\").read_text(encoding=\"utf-8\"))\n                relative = \"src/hpv/parameters/\" + name\n                if relative in utilities[\"python\"]:\n                    change = utilities[\"python\"][relative]\n                    self.assertEqual(digest, change[\"before_sha256\"])\n                    digest = change[\"after_sha256\"]\n                assert_source_hash(self,path,digest)",
+      "original_assertions": [
+        {
+          "line": 79,
+          "expression": "self.assertEqual(len(raw),record[\"bytes\"])"
+        },
+        {
+          "line": 80,
+          "expression": "self.assertEqual(hashlib.sha256(raw).hexdigest(),record[\"sha256\"])"
+        },
+        {
+          "line": 100,
+          "expression": "assert_source_hash(self,path,digest)"
+        },
+        {
+          "line": 86,
+          "expression": "self.assertEqual(change[\"previous_sha256\"], digest)"
+        },
+        {
+          "line": 88,
+          "expression": "self.assertEqual(change[\"current_sha256\"], audit[\"modules\"][name][\"after_sha256\"])"
+        },
+        {
+          "line": 92,
+          "expression": "self.assertEqual(digest, ledger[name][\"before\"])"
+        },
+        {
+          "line": 98,
+          "expression": "self.assertEqual(digest, change[\"before_sha256\"])"
+        }
+      ],
+      "original_record_numbers": [
+        21,
+        22,
+        23,
+        24
+      ],
+      "complementary_tests": [
+        {
+          "id": "test_historical_snapshot_integrity.HistoricalSnapshotIntegrityTests.test_archived_references_and_manifest_coverage",
+          "status": "passed"
+        },
+        {
+          "id": "test_source_revision_traceability.KnownRevisionTraceabilityTests.test_known_33_and_extra_are_assessed_without_approval",
+          "status": "passed"
+        }
+      ],
+      "gap": "No se demuestra continuidad de los tramos E ni autorización de todo el delta. No se ejecuta MATLAB actual; las etapas de anticuerpos y progression conservan referencias diferentes.",
+      "decision": "Revisión documental/científica explícita por tramo antes de modificar la prueba; conservar expectativas.",
+      "equivalence_claim": false
+    },
+    {
+      "id": "test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged",
+      "file": "tests/test_waning_recalculation.py",
+      "line": 118,
+      "file_sha256": "f940ef54ed59cbd801cb544f8afbe6f59e8070f30e987d13289e9003acc3118b",
+      "original_source": "def test_other_production_modules_are_unchanged(self):\n        old=json.loads((FIXTURE/\"audit_before.json\").read_text(encoding=\"utf-8\"))\n        allowed={\"src/hpv/parameters/waning.py\",\"src/hpv/data/inputs.py\",\"src/hpv/data/recalculate.py\",\"src/hpv/data/provenance.py\",\"src/hpv/visualization/antibodies.py\",\"src/hpv/models/tr6/parameters.py\",\"src/hpv/models/tr8/parameters.py\"}\n        for name,digest in old[\"before_python_sha256\"].items():\n            if name not in allowed:\n                self.assertEqual(hashlib.sha256((ROOT/name).read_bytes()).hexdigest(),digest,name)",
+      "original_assertions": [
+        {
+          "line": 123,
+          "expression": "self.assertEqual(hashlib.sha256((ROOT/name).read_bytes()).hexdigest(),digest,name)"
+        }
+      ],
+      "original_record_numbers": [
+        25
+      ],
+      "complementary_tests": [
+        {
+          "id": "test_historical_snapshot_integrity.HistoricalSnapshotIntegrityTests.test_archived_references_and_manifest_coverage",
+          "status": "passed"
+        },
+        {
+          "id": "test_source_revision_traceability.KnownRevisionTraceabilityTests.test_known_33_and_extra_are_assessed_without_approval",
+          "status": "passed"
+        }
+      ],
+      "gap": "No se demuestra continuidad de los tramos E ni autorización de todo el delta. No se ejecuta MATLAB actual; las etapas de anticuerpos y progression conservan referencias diferentes.",
+      "decision": "Revisión documental/científica explícita por tramo antes de modificar la prueba; conservar expectativas.",
+      "equivalence_claim": false
+    },
+    {
+      "id": "test_waning_scientific_corrections.WaningScientificCorrectionsTests.test_epidemiological_equations_and_initial_conditions_unchanged",
+      "file": "tests/test_waning_scientific_corrections.py",
+      "line": 135,
+      "file_sha256": "e5aaf12ef1b80ea44a7977c3a3424a42acdb66a553f56dc9471d2b276a4a3912",
+      "original_source": "def test_epidemiological_equations_and_initial_conditions_unchanged(self):\n        audit=json.loads((FIXTURE/\"audit_before.json\").read_text(encoding=\"utf-8\"))\n        for name,digest in audit[\"python_before\"].items():\n            if name.startswith(\"src/hpv/models/\") and name.endswith((\"/equations.py\",\"/initial_conditions.py\")):\n                self.assertEqual(hashlib.sha256((ROOT/name).read_bytes()).hexdigest(),digest,name)",
+      "original_assertions": [
+        {
+          "line": 139,
+          "expression": "self.assertEqual(hashlib.sha256((ROOT/name).read_bytes()).hexdigest(),digest,name)"
+        }
+      ],
+      "original_record_numbers": [
+        26
+      ],
+      "complementary_tests": [
+        {
+          "id": "test_historical_snapshot_integrity.HistoricalSnapshotIntegrityTests.test_archived_references_and_manifest_coverage",
+          "status": "passed"
+        },
+        {
+          "id": "test_source_revision_traceability.KnownRevisionTraceabilityTests.test_known_33_and_extra_are_assessed_without_approval",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case0__constant_population__h0p025",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case0__constant_population__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case0__constant_population__h0p1",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case0__constant_population_differentiated__h0p025",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case0__constant_population_differentiated__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case0__constant_population_differentiated__h0p1",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case0__original__h0p025",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case0__original__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case0__original__h0p1",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case1__constant_population__h0p025",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case1__constant_population__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case1__constant_population__h0p1",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case1__constant_population_differentiated__h0p025",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case1__constant_population_differentiated__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case1__constant_population_differentiated__h0p1",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case1__original__h0p025",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case1__original__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case1__original__h0p1",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case1_diagnostic__constant_population__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case1_diagnostic__constant_population_differentiated__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case0__constant_population__h0p025",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case0__constant_population__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case0__constant_population__h0p1",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case0__constant_population_differentiated__h0p025",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case0__constant_population_differentiated__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case0__constant_population_differentiated__h0p1",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case0__original__h0p025",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case0__original__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case0__original__h0p1",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case1__constant_population__h0p025",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case1__constant_population__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case1__constant_population__h0p1",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case1__constant_population_differentiated__h0p025",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case1__constant_population_differentiated__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case1__constant_population_differentiated__h0p1",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case1__original__h0p025",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case1__original__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case1__original__h0p1",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case4__constant_population__h0p025",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case4__constant_population__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case4__constant_population__h0p1",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case4__constant_population_differentiated__h0p025",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case4__constant_population_differentiated__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case4__constant_population_differentiated__h0p1",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case4__original__h0p025",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case4__original__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case4__original__h0p1",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case4_diagnostic__constant_population__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case4_diagnostic__constant_population_differentiated__h0p05",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_scientific_contracts.ScientificContractsTests.test_all_49_population_balances",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_scientific_contracts.ScientificContractsTests.test_balances_recruitment_and_cancer_outflow",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_scientific_contracts.ScientificContractsTests.test_initial_policies_with_positive_vm",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_scientific_contracts.ScientificContractsTests.test_nonunit_totals_and_rk4_current_states",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_scientific_contracts.ScientificContractsTests.test_original_default_at_all_public_interfaces",
+          "status": "passed"
+        },
+        {
+          "id": "test_tr6_tr8_scientific_contracts.ScientificContractsTests.test_vm_in_male_denominator",
+          "status": "passed"
+        }
+      ],
+      "gap": "No se demuestra continuidad de los tramos E ni autorización de todo el delta. No se ejecuta MATLAB actual; las etapas de anticuerpos y progression conservan referencias diferentes. La cobertura actual Tr6/Tr8 no sustituye las ecuaciones/CI de Tr0/Tr4 ni su identidad histórica.",
+      "decision": "Revisión documental/científica explícita por tramo antes de modificar la prueba; conservar expectativas.",
+      "equivalence_claim": false
+    }
+  ],
+  "new_failure_ids": [],
+  "execution_errors": [
+    {
+      "kind": "error",
+      "id": "test_antibody_comparison.AntibodyComparisonTests.test_cli_overlay_implies_compare_and_prints_table",
+      "parent": "test_antibody_comparison.AntibodyComparisonTests.test_cli_overlay_implies_compare_and_prints_table",
+      "traceback": "Traceback (most recent call last):\n  File \"G:\\Mi unidad\\4 - Simulación\\Python_HPV\\tests\\test_antibody_comparison.py\", line 162, in test_cli_overlay_implies_compare_and_prints_table\n    self.assertIn(\"Err.K[%]\",result.stdout)\n    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\bojor\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\unittest\\case.py\", line 1171, in assertIn\n    if member not in container:\n       ^^^^^^^^^^^^^^^^^^^^^^^\nTypeError: argument of type 'NoneType' is not iterable\n"
+    }
+  ],
+  "comparison_rule": "Exact AssertionError payload, including expected/actual values; stack locations are not the cause."
+}

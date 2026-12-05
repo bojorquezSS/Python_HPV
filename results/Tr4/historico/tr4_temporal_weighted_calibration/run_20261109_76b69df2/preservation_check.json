@@ -1,0 +1,9 @@
+{
+  "historical_files_checked": 1902,
+  "missing": [],
+  "changed": [
+    "docs/tr4_temporal_weighted_calibration_protocol.md"
+  ],
+  "authorized_change": "docs/tr4_temporal_weighted_calibration_protocol.md",
+  "historical_outputs_preserved": true
+}

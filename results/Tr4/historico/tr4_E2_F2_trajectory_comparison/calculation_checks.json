@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "annual_prediction_rows": 64,
+  "observations_per_model": 31,
+  "interannual_pairs_per_model": 27,
+  "interannual_rows": 54,
+  "event_rows": 24,
+  "CC_first_comparable_change": "2017→2018",
+  "archived_J_bal_reproduced": {
+    "E2": 0.46667902466074135,
+    "F2": 0.15308835184301733
+  },
+  "archived_level_metrics_reproduced": true,
+  "archived_direction_counts_reproduced": true,
+  "source_observations_identical": true,
+  "all_MAPE_and_growth_denominators_positive": true,
+  "no_simulation": true,
+  "no_optimization": true
+}

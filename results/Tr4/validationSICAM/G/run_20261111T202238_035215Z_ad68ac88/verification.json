@@ -1,0 +1,31 @@
+{
+  "passed": true,
+  "comparable_observations": 31,
+  "annual_predictions": 32,
+  "trajectory_shape": [
+    801,
+    8
+  ],
+  "limits": {
+    "states": 1e-11,
+    "counts": 1e-08,
+    "accumulations": 1e-08,
+    "objective": 1e-11,
+    "time": 1e-12
+  },
+  "max_state_difference": 0.0,
+  "max_time_difference": 0.0,
+  "max_calendar_difference": 0.0,
+  "max_annual_prediction_difference": 0.0,
+  "max_comparable_prediction_difference": 0.0,
+  "max_observed_data_difference": 0.0,
+  "max_boundary_state_difference": 0.0,
+  "max_accumulation_difference": 0.0,
+  "max_accumulation_calendar_difference": 0.0,
+  "max_objective_difference": 0.0,
+  "objectives": {
+    "J_bal": 0.5258325528419844,
+    "J_raw": 0.49925127793266694,
+    "J_uniform": 0.5267356689679984
+  }
+}

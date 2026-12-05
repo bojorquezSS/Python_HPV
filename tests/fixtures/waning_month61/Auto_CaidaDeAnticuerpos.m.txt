@@ -1,0 +1,72 @@
+%% SBS - 10/05/2026
+
+% IDEAS:
+%   1) Autoajustar K, para mejorar resultados?
+%   2) Modelar por trozos?
+%   3) Modelar aumento de anticuerpos, para estimar efecto del boost del
+%   mes 60. (Suponer mes 0 de las niñas (grupos CyD) aprox 0.
+
+% Base de datos INSP
+% Grupos:
+% Rando de edad: 
+%  I) 18-24 años
+%     A) Esquema de vacunación: 0, 1,  6
+%     B) Esquema de vacunación: 0, 6, 60
+%  II) 9-10 años
+%     C) Esquema de vacunación: 0, 1,  6
+%     D) Esquema de vacunación: 0, 6, 60
+% Los 4 grupos tienen anticuerpos de HPV 16 y 18.
+
+close all
+clear
+clc
+
+%% Paso 1: Carga de Datos %%
+
+load('BD_params.mat');
+
+%% Paso 2: Modelo de caida de anticuerpos %%
+t = 7:1:60;
+
+% Modelo GTM
+% modelo  =  PicoGTM  *exp(-K    * t_Pico);
+model.A16 = GTM.A16(2)*exp(-K.A16*(t- t_peak)); % Con medición en tiempo 0
+% model.A18 = GTM.A18(2)*exp(-K.A18*(t- t_peak)); % Con medición en tiempo 0
+% 
+% model.B16 = GTM.B16(2)*exp(-K.B16*(t- t_peak)); % Con medición en tiempo 0 Y booster
+% model.B18 = GTM.B18(2)*exp(-K.B18*(t- t_peak)); % Con medición en tiempo 0 Y booster
+% 
+% model.C16 = GTM.C16(1)*exp(-K.C16*t);
+% model.C18 = GTM.C18(1)*exp(-K.C18*t);
+% 
+% model.D16 = GTM.D16(1)*exp(-K.D16*t); % Booster
+% model.D18 = GTM.D18(1)*exp(-K.D18*t); % Booster
+
+%% Paso 3: Graficar %%
+
+% HPV 16 booster_time, booster_GTM
+f_Graf_CaidaAnticuerpos(td.m, GTM.A16, ICL.A16, ICH.A16, t, model.A16, 'grupo A (HPV 16)', [], [])
+% f_Graf_CaidaAnticuerpos(td.m, GTM.B16, ICL.B16, ICH.B16, t, model.B16, 'grupo B (HPV 16)', 60, GTM.B16(end))
+% f_Graf_CaidaAnticuerpos(td.n, GTM.C16, ICL.C16, ICH.C16, t, model.C16, 'grupo C (HPV 16)', [], [])
+% f_Graf_CaidaAnticuerpos(td.n, GTM.D16, ICL.D16, ICH.D16, t, model.D16, 'grupo D (HPV 16)', 60, GTM.D16(end))
+% 
+% % HPV 18
+% f_Graf_CaidaAnticuerpos(td.m, GTM.A18, ICL.A18, ICH.A18, t, model.A18, 'grupo A (HPV 18)', [], [])
+% f_Graf_CaidaAnticuerpos(td.m, GTM.B18, ICL.B18, ICH.B18, t, model.B18, 'grupo B (HPV 18)', 60, GTM.B18(end))
+% f_Graf_CaidaAnticuerpos(td.n, GTM.C18, ICL.C18, ICH.C18, t, model.C18, 'grupo C (HPV 18)', [], [])
+% f_Graf_CaidaAnticuerpos(td.n, GTM.D18, ICL.D18, ICH.D18, t, model.D18, 'grupo D (HPV 18)', 60, GTM.D18(end))
+
+ %% FIN %%
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 

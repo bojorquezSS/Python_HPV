@@ -1,0 +1,302 @@
+[
+  {
+    "beta": "anchor2016",
+    "scenario": "central",
+    "min_state": 0.0002550235875585691,
+    "min_accumulator": -1.0037869820555493e-18,
+    "max_balance_error": 1.5543122344752192e-15,
+    "end_t": 8.0,
+    "method": "LSODA",
+    "demography_mode": "constant_population_differentiated"
+  },
+  {
+    "beta": "anchor2016",
+    "scenario": "Vf_half",
+    "min_state": 0.000255048416247075,
+    "min_accumulator": -3.6280141666575794e-19,
+    "max_balance_error": 1.2212453270876722e-15,
+    "end_t": 8.0,
+    "method": "LSODA",
+    "demography_mode": "constant_population_differentiated"
+  },
+  {
+    "beta": "anchor2016",
+    "scenario": "Vf_double",
+    "min_state": 0.0002549739302415042,
+    "min_accumulator": 0.0,
+    "max_balance_error": 1.1102230246251565e-15,
+    "end_t": 8.0,
+    "method": "LSODA",
+    "demography_mode": "constant_population_differentiated"
+  },
+  {
+    "beta": "anchor2016",
+    "scenario": "Cf_half",
+    "min_state": 0.00015900000000000002,
+    "min_accumulator": -1.017789495464847e-18,
+    "max_balance_error": 2.886579864025407e-15,
+    "end_t": 8.0,
+    "method": "LSODA",
+    "demography_mode": "constant_population_differentiated"
+  },
+  {
+    "beta": "anchor2016",
+    "scenario": "Cf_double",
+    "min_state": 0.00025502288595212366,
+    "min_accumulator": -4.774287972309063e-19,
+    "max_balance_error": 2.6645352591003757e-15,
+    "end_t": 8.0,
+    "method": "LSODA",
+    "demography_mode": "constant_population_differentiated"
+  },
+  {
+    "beta": "anchor2016",
+    "scenario": "both_half",
+    "min_state": 0.00015900000000000002,
+    "min_accumulator": -7.108757097056218e-19,
+    "max_balance_error": 1.6653345369377348e-15,
+    "end_t": 8.0,
+    "method": "LSODA",
+    "demography_mode": "constant_population_differentiated"
+  },
+  {
+    "beta": "anchor2016",
+    "scenario": "both_double",
+    "min_state": 0.00025497322863727933,
+    "min_accumulator": -9.825317490353867e-19,
+    "max_balance_error": 1.3322676295501878e-15,
+    "end_t": 8.0,
+    "method": "LSODA",
+    "demography_mode": "constant_population_differentiated"
+  },
+  {
+    "beta": "half_anchor",
+    "scenario": "central",
+    "min_state": 0.00012725947432448242,
+    "min_accumulator": -3.106956555198176e-19,
+    "max_balance_error": 1.1102230246251565e-15,
+    "end_t": 8.0,
+    "method": "LSODA",
+    "demography_mode": "constant_population_differentiated"
+  },
+  {
+    "beta": "half_anchor",
+    "scenario": "Vf_half",
+    "min_state": 0.00012726565498428794,
+    "min_accumulator": -2.252909116349426e-19,
+    "max_balance_error": 8.881784197001252e-16,
+    "end_t": 8.0,
+    "method": "LSODA",
+    "demography_mode": "constant_population_differentiated"
+  },
+  {
+    "beta": "half_anchor",
+    "scenario": "Vf_double",
+    "min_state": 0.0001272471130089285,
+    "min_accumulator": -7.293086024757534e-19,
+    "max_balance_error": 1.5543122344752192e-15,
+    "end_t": 8.0,
+    "method": "LSODA",
+    "demography_mode": "constant_population_differentiated"
+  },
+  {
+    "beta": "half_anchor",
+    "scenario": "Cf_half",
+    "min_state": 0.0001272595618415741,
+    "min_accumulator": -2.57524485744909e-19,
+    "max_balance_error": 1.7763568394002505e-15,
+    "end_t": 8.0,
+    "method": "LSODA",
+    "demography_mode": "constant_population_differentiated"
+  },
+  {
+    "beta": "half_anchor",
+    "scenario": "Cf_double",
+    "min_state": 0.00012725929929082363,
+    "min_accumulator": -6.932170579888397e-19,
+    "max_balance_error": 6.661338147750939e-16,
+    "end_t": 8.0,
+    "method": "LSODA",
+    "demography_mode": "constant_population_differentiated"
+  },
+  {
+    "beta": "half_anchor",
+    "scenario": "both_half",
+    "min_state": 0.00012726574250112875,
+    "min_accumulator": -5.522853339445051e-19,
+    "max_balance_error": 1.5543122344752192e-15,
+    "end_t": 8.0,
+    "method": "LSODA",
+    "demography_mode": "constant_population_differentiated"
+  },
+  {
+    "beta": "half_anchor",
+    "scenario": "both_double",
+    "min_state": 0.00012724693797529611,
+    "min_accumulator": -5.940877333804849e-19,
+    "max_balance_error": 1.5543122344752192e-15,
+    "end_t": 8.0,
+    "method": "LSODA",
+    "demography_mode": "constant_population_differentiated"
+  },
+  {
+    "beta": "double_anchor",
+    "scenario": "central",
+    "min_state": 0.00031800000000000003,
+    "min_accumulator": -1.0070957045057614e-18,
+    "max_balance_error": 1.1102230246251565e-15,
+    "end_t": 8.0,
+    "method": "LSODA",
+    "demography_mode": "constant_population_differentiated"
+  },
+  {
+    "beta": "double_anchor",
+    "scenario": "Vf_half",
+    "min_state": 0.00031800000000000003,
+    "min_accumulator": -7.810967262664734e-19,
+    "max_balance_error": 1.3322676295501878e-15,
+    "end_t": 8.0,
+    "method": "LSODA",
+    "demography_mode": "constant_population_differentiated"
+  },
+  {
+    "beta": "double_anchor",
+    "scenario": "Vf_double",
+    "min_state": 0.000318,
+    "min_accumulator": -3.3954771528566722e-19,
+    "max_balance_error": 7.105427357601002e-15,
+    "end_t": 8.0,
+    "method": "LSODA",
+    "demography_mode": "constant_population_differentiated"
+  },
+  {
+    "beta": "double_anchor",
+    "scenario": "Cf_half",
+    "min_state": 0.00015900000000000002,
+    "min_accumulator": -3.2155488260141377e-19,
+    "max_balance_error": 1.1102230246251565e-15,
+    "end_t": 8.0,
+    "method": "LSODA",
+    "demography_mode": "constant_population_differentiated"
+  },
+  {
+    "beta": "double_anchor",
+    "scenario": "Cf_double",
+    "min_state": 0.00046714537415191065,
+    "min_accumulator": -6.966647467819608e-19,
+    "max_balance_error": 1.3322676295501878e-15,
+    "end_t": 8.0,
+    "method": "LSODA",
+    "demography_mode": "constant_population_differentiated"
+  },
+  {
+    "beta": "double_anchor",
+    "scenario": "both_half",
+    "min_state": 0.00015900000000000002,
+    "min_accumulator": -3.75281917747958e-19,
+    "max_balance_error": 1.5543122344752192e-15,
+    "end_t": 8.0,
+    "method": "LSODA",
+    "demography_mode": "constant_population_differentiated"
+  },
+  {
+    "beta": "double_anchor",
+    "scenario": "both_double",
+    "min_state": 0.00046696298250110144,
+    "min_accumulator": -7.86939930113548e-19,
+    "max_balance_error": 1.4432899320127035e-15,
+    "end_t": 8.0,
+    "method": "LSODA",
+    "demography_mode": "constant_population_differentiated"
+  },
+  {
+    "beta": "unit_exploratory",
+    "scenario": "central",
+    "min_state": 0.00031800000000000003,
+    "min_accumulator": -3.868995040151428e-18,
+    "max_balance_error": 2.4424906541753444e-15,
+    "end_t": 8.0,
+    "method": "LSODA",
+    "demography_mode": "constant_population_differentiated"
+  },
+  {
+    "beta": "unit_exploratory",
+    "scenario": "Vf_half",
+    "min_state": 0.00031800000000000003,
+    "min_accumulator": -4.238777861187133e-18,
+    "max_balance_error": 1.7763568394002505e-15,
+    "end_t": 8.0,
+    "method": "LSODA",
+    "demography_mode": "constant_population_differentiated"
+  },
+  {
+    "beta": "unit_exploratory",
+    "scenario": "Vf_double",
+    "min_state": 0.00031800000000000003,
+    "min_accumulator": -4.815746264610221e-18,
+    "max_balance_error": 1.7763568394002505e-15,
+    "end_t": 8.0,
+    "method": "LSODA",
+    "demography_mode": "constant_population_differentiated"
+  },
+  {
+    "beta": "unit_exploratory",
+    "scenario": "Cf_half",
+    "min_state": 0.00015900000000000002,
+    "min_accumulator": -5.821644211589005e-18,
+    "max_balance_error": 1.2212453270876722e-15,
+    "end_t": 8.0,
+    "method": "LSODA",
+    "demography_mode": "constant_population_differentiated"
+  },
+  {
+    "beta": "unit_exploratory",
+    "scenario": "Cf_double",
+    "min_state": 0.0006360000000000001,
+    "min_accumulator": -5.642384246681414e-18,
+    "max_balance_error": 2.1094237467877974e-15,
+    "end_t": 8.0,
+    "method": "LSODA",
+    "demography_mode": "constant_population_differentiated"
+  },
+  {
+    "beta": "unit_exploratory",
+    "scenario": "both_half",
+    "min_state": 0.00015900000000000002,
+    "min_accumulator": -2.106974603960371e-18,
+    "max_balance_error": 4.6629367034256575e-15,
+    "end_t": 8.0,
+    "method": "LSODA",
+    "demography_mode": "constant_population_differentiated"
+  },
+  {
+    "beta": "unit_exploratory",
+    "scenario": "both_double",
+    "min_state": 0.0006360000000000001,
+    "min_accumulator": 0.0,
+    "max_balance_error": 2.1094237467877974e-15,
+    "end_t": 8.0,
+    "method": "LSODA",
+    "demography_mode": "constant_population_differentiated"
+  },
+  {
+    "beta": "anchor2016",
+    "repeat_max_abs": 0.0,
+    "tight_tolerance_max_relative": 1.4864367128486083e-09
+  },
+  {
+    "beta": "half_anchor",
+    "repeat_max_abs": 0.0,
+    "tight_tolerance_max_relative": 1.1395158517249492e-09
+  },
+  {
+    "beta": "double_anchor",
+    "repeat_max_abs": 0.0,
+    "tight_tolerance_max_relative": 8.808603412758161e-10
+  },
+  {
+    "beta": "unit_exploratory",
+    "repeat_max_abs": 0.0,
+    "tight_tolerance_max_relative": 6.684197435174563e-10
+  }
+]

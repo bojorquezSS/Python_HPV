@@ -1,0 +1,11 @@
+docs/ contiene explicaciones científicas y metodológicas.
+
+src/ contiene implementaciones científicas.
+
+examples/ contiene ejecutores de simulaciones.
+
+tests/ contiene pruebas automatizadas.
+
+results/ contiene resultados.
+
+audits/ contiene herramientas y evidencias técnicas de auditoría.

@@ -1,0 +1,38 @@
+{
+  "created_utc": "2026-11-10T22:22:35.091305+00:00",
+  "source_directories": {
+    "E2": "G:\\Mi unidad\\4 - Simulación\\Python_HPV\\results\\tr4_four_transmission_blocks_experiment_E\\run_20261110_4f29c8d6\\E2",
+    "F2": "G:\\Mi unidad\\4 - Simulación\\Python_HPV\\results\\tr4_four_progression_blocks_experiment_F\\run_20261110_9d6a31f4\\F2"
+  },
+  "source_sha256": {
+    "results/tr4_four_transmission_blocks_experiment_E/run_20261110_4f29c8d6/E2/annual_predictions_2016_2023.csv": "7ceced015c05949882cd7adb910970788a647d2b87fa631d46c59d88dfdbd330",
+    "results/tr4_four_transmission_blocks_experiment_E/run_20261110_4f29c8d6/E2/selected_solution.json": "5aff9b0936428974cae2ff93b0a225fac34bee7f3be152813aef966450334ec4",
+    "results/tr4_four_transmission_blocks_experiment_E/run_20261110_4f29c8d6/E2/estimated_parameters.csv": "274d1ab280d4a8d47de341e55ddc814ed1ddb53cf82fa7938ec4a3bc916b645d",
+    "results/tr4_four_transmission_blocks_experiment_E/run_20261110_4f29c8d6/E2/initial_conditions.csv": "7ddeefa5fd3e9695598e6ff9b12faf8d9ec0b7c0623c2d8a057d54ddacea6bbb",
+    "results/tr4_four_transmission_blocks_experiment_E/run_20261110_4f29c8d6/E2/objective_contributions.csv": "d2ab595b4f0268ad31c6d774788d0bd98d9958356256f1b6c5ddca2fde4acd57",
+    "results/tr4_four_transmission_blocks_experiment_E/run_20261110_4f29c8d6/E2/selection_freeze_manifest.json": "86b0dcf2b569e0e053dace31842c7480984e809d2def98fbc9a0b2373ff5a965",
+    "results/tr4_four_transmission_blocks_experiment_E/run_20261110_4f29c8d6/observations_all_fit.csv": "7b5bbd5d2a9b88779f3915dc8cb748c1fbdabab3e90377c5a1a6dacee8dcf90e",
+    "results/tr4_four_transmission_blocks_experiment_E/run_20261110_4f29c8d6/scales.csv": "cf4dd323fe97c734e2967ec4740df47c227b9b63d43e340afd29642b577ecc59",
+    "results/tr4_four_transmission_blocks_experiment_E/run_20261110_4f29c8d6/scientific_and_effective_weights.csv": "67e7a1e0912027822c3e054026150357ebf1018785dabc94b0ce27c5bd205c89",
+    "results/tr4_four_transmission_blocks_experiment_E/run_20261110_4f29c8d6/metrics_by_indicator_period.csv": "e362c284321c91c37c609c6dc382fcb0624e99427000f4cf57ec4b6ff1165f18",
+    "results/tr4_four_transmission_blocks_experiment_E/run_20261110_4f29c8d6/direction_agreement.csv": "9674fb1653d8b6d49a99e849d604b2aacf5a1dc6723cde8107203d72bc3b7ca5",
+    "results/tr4_four_progression_blocks_experiment_F/run_20261110_9d6a31f4/F2/annual_predictions_2016_2023.csv": "8c33867b969712480484d7a10a4c8ec24e09ce2d1f1631a454059a65c0171e8b",
+    "results/tr4_four_progression_blocks_experiment_F/run_20261110_9d6a31f4/F2/selected_solution.json": "1b8e6cccfe11307de9626679ab4a617a3dbcddc448b4003cfe01462186fd4df5",
+    "results/tr4_four_progression_blocks_experiment_F/run_20261110_9d6a31f4/F2/estimated_parameters.csv": "2a71fef8a7706f520a880ee14dff70b708290c2d2922521234092ea9fd236a6f",
+    "results/tr4_four_progression_blocks_experiment_F/run_20261110_9d6a31f4/F2/initial_conditions.csv": "562535ddc5dff774c35874f2562d4f440ff84a7d824682872ed8ab4b8298a5a2",
+    "results/tr4_four_progression_blocks_experiment_F/run_20261110_9d6a31f4/F2/objective_contributions.csv": "ae13c8a31e1c2121193b81d165293a7ce344198372c931bf16975ba8e420e469",
+    "results/tr4_four_progression_blocks_experiment_F/run_20261110_9d6a31f4/F2/selection_freeze_manifest.json": "b15487c27b27880358588a1f3f2adc09875fb49e22f1f5d45c16741cb3ca4e04",
+    "results/tr4_four_progression_blocks_experiment_F/run_20261110_9d6a31f4/observations_all_fit.csv": "7b5bbd5d2a9b88779f3915dc8cb748c1fbdabab3e90377c5a1a6dacee8dcf90e",
+    "results/tr4_four_progression_blocks_experiment_F/run_20261110_9d6a31f4/scales.csv": "cf4dd323fe97c734e2967ec4740df47c227b9b63d43e340afd29642b577ecc59",
+    "results/tr4_four_progression_blocks_experiment_F/run_20261110_9d6a31f4/scientific_and_effective_weights.csv": "67e7a1e0912027822c3e054026150357ebf1018785dabc94b0ce27c5bd205c89",
+    "results/tr4_four_progression_blocks_experiment_F/run_20261110_9d6a31f4/metrics_by_indicator_period.csv": "d1df91a776bc9ba58855aa9b489b13730a5bb43c8bd72614f0212f5cc199b6b8",
+    "results/tr4_four_progression_blocks_experiment_F/run_20261110_9d6a31f4/direction_agreement.csv": "c9b00476e2028822f9bcbe47bd0e7ff988bf989c49ccad1952338cdeb58db1db"
+  },
+  "script_sha256": "7cf8277009b4c15da09627f16acbc24bd67f466d0fb6496e5e2ef7abf3e73a94",
+  "observations": 31,
+  "simulations": 0,
+  "optimizations": 0,
+  "archived_parameters_changed": false,
+  "objective_redefined": false,
+  "statistical_selection_performed": false
+}

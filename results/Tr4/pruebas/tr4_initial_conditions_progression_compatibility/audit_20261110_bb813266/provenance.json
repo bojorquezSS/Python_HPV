@@ -1,0 +1,27 @@
+{
+  "reference": "results\\tr4_zero_initial_vaccination\\run_20261110_72e9b4a6",
+  "conditioning": {
+    "vf0": 0.0,
+    "cf0": 0.00031800000000000003,
+    "im0": 0.05,
+    "gamma_f": 0.72,
+    "gamma_m": 1.36,
+    "r_I": 0.32,
+    "r_L": 0.22,
+    "eV": 0.93
+  },
+  "theta": {
+    "If0": 2.0573077536530067e-23,
+    "L0": 0.002327358314453417,
+    "H0": 5.1777070320010925e-05,
+    "beta_f1": 0.010098273026854438,
+    "beta_m1": 179.73059534979762,
+    "a2": 1.045430834228871,
+    "PL": 2.451304102902968,
+    "PH": 0.06610679178100064,
+    "PrC": 0.8437956613180275
+  },
+  "design": "Read-only compatibility audit of 2016-2023 frozen path; no alternative simulations",
+  "coarse_check": "Composite Simpson on 101 vs 51 saved time nodes; not an independent ODE accuracy estimate",
+  "path_decomposition": "Duhamel formula with scalar first-progression kernels; sources remain conditioned on the same coupled path"
+}

@@ -1,0 +1,209 @@
+{
+  "calibracion": [
+    {
+      "path": "results/Tr4/calibracion/F1",
+      "subdirectories": [
+        "run_20261110_9d6a31f4"
+      ],
+      "files": 257
+    },
+    {
+      "path": "results/Tr4/calibracion/G",
+      "subdirectories": [
+        "run_20261110_G01"
+      ],
+      "files": 207
+    }
+  ],
+  "pruebas": [
+    {
+      "path": "results/Tr4/pruebas/organizacion_resultados_20261111",
+      "subdirectories": [],
+      "files": 25
+    },
+    {
+      "path": "results/Tr4/pruebas/tr4_constant_progression_audit",
+      "subdirectories": [
+        "audit_20261105"
+      ],
+      "files": 3
+    },
+    {
+      "path": "results/Tr4/pruebas/tr4_epidemiological_plausibility",
+      "subdirectories": [
+        "audit_20261109_2507d8a3",
+        "audit_20261109_34f12ab0"
+      ],
+      "files": 24
+    },
+    {
+      "path": "results/Tr4/pruebas/tr4_initial_conditions_progression_compatibility",
+      "subdirectories": [
+        "audit_20261110_bb813266"
+      ],
+      "files": 10
+    },
+    {
+      "path": "results/Tr4/pruebas/tr4_stage2_discrepancy",
+      "subdirectories": [
+        "diagnostic_20261105"
+      ],
+      "files": 20
+    },
+    {
+      "path": "results/Tr4/pruebas/tr4_stage2_initial_conditions",
+      "subdirectories": [
+        "diagnostic_20261105"
+      ],
+      "files": 13
+    },
+    {
+      "path": "results/Tr4/pruebas/tr4_vaccination_population_selector",
+      "subdirectories": [
+        "validation_20261109"
+      ],
+      "files": 13
+    },
+    {
+      "path": "results/Tr4/pruebas/tr4_vaccination_quinquennial_study",
+      "subdirectories": [
+        "study_20261109"
+      ],
+      "files": 8
+    },
+    {
+      "path": "results/Tr4/pruebas/tr4_vaccination_scientific_audit",
+      "subdirectories": [
+        "audit_20261106"
+      ],
+      "files": 12
+    },
+    {
+      "path": "results/Tr4/pruebas/validacion_modelo",
+      "subdirectories": [],
+      "files": 14
+    }
+  ],
+  "historico": [
+    {
+      "path": "results/Tr4/historico/retrospective_reconstruction",
+      "subdirectories": [
+        "run_20261030T210541_027655Z"
+      ],
+      "files": 98
+    },
+    {
+      "path": "results/Tr4/historico/tr4_constant_progression_calibration",
+      "subdirectories": [
+        "run_20261105"
+      ],
+      "files": 54
+    },
+    {
+      "path": "results/Tr4/historico/tr4_E2_F2_trajectory_comparison",
+      "subdirectories": [
+        "figures",
+        "completion"
+      ],
+      "files": 29
+    },
+    {
+      "path": "results/Tr4/historico/tr4_epidemiological_seed_time_varying_progression",
+      "subdirectories": [
+        "run_20261110_b73e60a2"
+      ],
+      "files": 164
+    },
+    {
+      "path": "results/Tr4/historico/tr4_fixed_epidemiological_initial_conditions",
+      "subdirectories": [
+        "run_20261110_8dc32f71"
+      ],
+      "files": 120
+    },
+    {
+      "path": "results/Tr4/historico/tr4_four_transmission_blocks_experiment_E",
+      "subdirectories": [
+        "run_20261110_4f29c8d6"
+      ],
+      "files": 261
+    },
+    {
+      "path": "results/Tr4/historico/tr4_joint_calibration",
+      "subdirectories": [
+        "run_20261109_1c0e0fe1"
+      ],
+      "files": 145
+    },
+    {
+      "path": "results/Tr4/historico/tr4_stage2_constrained_calibration",
+      "subdirectories": [
+        "analysis_20261105"
+      ],
+      "files": 54
+    },
+    {
+      "path": "results/Tr4/historico/tr4_stage2_joint_least_squares",
+      "subdirectories": [
+        "calibration_20261105"
+      ],
+      "files": 32
+    },
+    {
+      "path": "results/Tr4/historico/tr4_stage2_pl_calibration",
+      "subdirectories": [
+        "calibration_20261105"
+      ],
+      "files": 19
+    },
+    {
+      "path": "results/Tr4/historico/tr4_temporal_weighted_calibration",
+      "subdirectories": [
+        "run_20261109_76b69df2"
+      ],
+      "files": 92
+    },
+    {
+      "path": "results/Tr4/historico/tr4_time_varying_beta",
+      "subdirectories": [
+        "run_20261109_96a35f13"
+      ],
+      "files": 63
+    },
+    {
+      "path": "results/Tr4/historico/tr4_time_varying_progression",
+      "subdirectories": [
+        "run_20261109_5a73c9e1"
+      ],
+      "files": 86
+    },
+    {
+      "path": "results/Tr4/historico/tr4_zero_initial_vaccination",
+      "subdirectories": [
+        "run_20261110_72e9b4a6"
+      ],
+      "files": 92
+    }
+  ],
+  "simulaciones": [
+    {
+      "path": "results/Tr4/simulaciones/F1",
+      "subdirectories": [
+        "run_20261111T195910_285482Z_dbfae470",
+        "run_20261111T202019_006532Z_faf1e599",
+        "run_20261111T224349_902883Z_3f3e01fb"
+      ],
+      "files": 60
+    },
+    {
+      "path": "results/Tr4/simulaciones/G",
+      "subdirectories": [
+        "run_20261111T195946_220833Z_6ab53665",
+        "run_20261111T202238_035215Z_ad68ac88",
+        "run_20261111T224406_997030Z_9e557ee6"
+      ],
+      "files": 60
+    }
+  ],
+  "retrospectivo": []
+}

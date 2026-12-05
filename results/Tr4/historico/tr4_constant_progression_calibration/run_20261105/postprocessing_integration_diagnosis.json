@@ -1,0 +1,141 @@
+[
+  {
+    "candidate": "cancer_stock_seed",
+    "reference": {
+      "passed": false,
+      "message": "Population, quadrature or gross-flow budget verification failed"
+    },
+    "strict": {
+      "passed": true,
+      "max_quadrature_error": 2.16338058578458e-12,
+      "max_flow_budget_error": 2.418287792238516e-12
+    }
+  },
+  {
+    "candidate": "fast_progression_seed",
+    "reference": {
+      "passed": false,
+      "message": "Population, quadrature or gross-flow budget verification failed"
+    },
+    "strict": {
+      "passed": true,
+      "max_quadrature_error": 5.351274978693255e-13,
+      "max_flow_budget_error": 9.040233839296974e-13
+    }
+  },
+  {
+    "candidate": "male_reservoir_seed",
+    "reference": {
+      "passed": true,
+      "max_quadrature_error": 9.640534898158748e-13,
+      "max_flow_budget_error": 3.546440745239021e-11
+    },
+    "strict": {
+      "passed": true,
+      "max_quadrature_error": 2.267717263970681e-14,
+      "max_flow_budget_error": 5.482714976468017e-13
+    }
+  },
+  {
+    "candidate": "previous_central",
+    "reference": {
+      "passed": true,
+      "max_quadrature_error": 1.5867307467942737e-12,
+      "max_flow_budget_error": 2.7020399806509943e-11
+    },
+    "strict": {
+      "passed": true,
+      "max_quadrature_error": 2.2235685515070713e-14,
+      "max_flow_budget_error": 2.280173662730367e-13
+    }
+  },
+  {
+    "candidate": "previous_joint",
+    "reference": {
+      "passed": false,
+      "message": "Population, quadrature or gross-flow budget verification failed"
+    },
+    "strict": {
+      "passed": true,
+      "max_quadrature_error": 1.779465463869201e-12,
+      "max_flow_budget_error": 2.008115895790752e-12
+    }
+  },
+  {
+    "candidate": "simplex_seed_20261105",
+    "reference": {
+      "passed": true,
+      "max_quadrature_error": 9.628600000644028e-13,
+      "max_flow_budget_error": 3.5401695464010174e-11
+    },
+    "strict": {
+      "passed": true,
+      "max_quadrature_error": 2.267120952775814e-14,
+      "max_flow_budget_error": 5.558973420471958e-13
+    }
+  },
+  {
+    "candidate": "small_reservoir",
+    "reference": {
+      "passed": false,
+      "message": "Population, quadrature or gross-flow budget verification failed"
+    },
+    "strict": {
+      "passed": true,
+      "max_quadrature_error": 5.203615316418109e-13,
+      "max_flow_budget_error": 9.02108249212219e-13
+    }
+  },
+  {
+    "candidate": "strict_male_reservoir_seed",
+    "reference": {
+      "passed": true,
+      "max_quadrature_error": 9.679756995950584e-13,
+      "max_flow_budget_error": 3.564297641756031e-11
+    },
+    "strict": {
+      "passed": true,
+      "max_quadrature_error": 2.4052157834852927e-14,
+      "max_flow_budget_error": 5.46158604453062e-13
+    }
+  },
+  {
+    "candidate": "strict_simplex_seed_20261105",
+    "reference": {
+      "passed": true,
+      "max_quadrature_error": 9.652044788421854e-13,
+      "max_flow_budget_error": 3.555938356269994e-11
+    },
+    "strict": {
+      "passed": true,
+      "max_quadrature_error": 2.2914938176132882e-14,
+      "max_flow_budget_error": 5.503288796893102e-13
+    }
+  },
+  {
+    "candidate": "strict_vaccinated_seed",
+    "reference": {
+      "passed": true,
+      "max_quadrature_error": 9.734001799044378e-13,
+      "max_flow_budget_error": 3.576787303838369e-11
+    },
+    "strict": {
+      "passed": true,
+      "max_quadrature_error": 2.405942198940858e-14,
+      "max_flow_budget_error": 5.454144080818679e-13
+    }
+  },
+  {
+    "candidate": "vaccinated_seed",
+    "reference": {
+      "passed": true,
+      "max_quadrature_error": 9.65839387634393e-13,
+      "max_flow_budget_error": 3.562293515724235e-11
+    },
+    "strict": {
+      "passed": true,
+      "max_quadrature_error": 2.308862736416506e-14,
+      "max_flow_budget_error": 5.514616541191231e-13
+    }
+  }
+]

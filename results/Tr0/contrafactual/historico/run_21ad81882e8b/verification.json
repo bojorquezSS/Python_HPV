@@ -1,0 +1,81 @@
+{
+  "vaccination_exactly_matches_ea": true,
+  "same_initial_conditions": true,
+  "only_kF_kM_differ": true,
+  "counterfactual_kF_kM_zero": true,
+  "paired_noise_identical": true,
+  "regenerated_seed_bank_matches_archive": true,
+  "deterministic_replay_identical": true,
+  "continuity": [
+    {
+      "year": 2016,
+      "maximum_initial_state_difference": 0.0,
+      "paired_increments_identical": true,
+      "increments_sha256": "261debc79e603f8475e5147ee577dc795d04d81c30c996e89014cd1331c01003"
+    },
+    {
+      "year": 2017,
+      "maximum_initial_state_difference": 0.0,
+      "paired_increments_identical": true,
+      "increments_sha256": "f6adb6f6c9beb5bb8d958b86c3c075c02def603b449e58746eb1e3f3ab6dcdf5"
+    },
+    {
+      "year": 2018,
+      "maximum_initial_state_difference": 0.0,
+      "paired_increments_identical": true,
+      "increments_sha256": "7cd21fc075caad7c627e171577a1dc55c6350e5944c0c9f32f0be2df1f4f011c"
+    },
+    {
+      "year": 2019,
+      "maximum_initial_state_difference": 0.0,
+      "paired_increments_identical": true,
+      "increments_sha256": "7cf0c3e8170e1be339fc417465724fd477f814c6b4ce51dbb70320a9cf3ee690"
+    },
+    {
+      "year": 2020,
+      "maximum_initial_state_difference": 0.0,
+      "paired_increments_identical": true,
+      "increments_sha256": "0060b1f90c635fbf4afbc2a01f4cfc082489422a51c61023a6fb9e4156a8b934"
+    },
+    {
+      "year": 2021,
+      "maximum_initial_state_difference": 0.0,
+      "paired_increments_identical": true,
+      "increments_sha256": "d90e6fe43ec7590df6d09541ba48c4e3f3f43d2310619e3313394077ecb7c064"
+    },
+    {
+      "year": 2022,
+      "maximum_initial_state_difference": 0.0,
+      "paired_increments_identical": true,
+      "increments_sha256": "fa70b089f333d686726d0c894c059b983253c2a7775f32480f91be3d911d54e9"
+    },
+    {
+      "year": 2023,
+      "maximum_initial_state_difference": 0.0,
+      "paired_increments_identical": true,
+      "increments_sha256": "df5ab4da4245b450c701a0d36d2f2896f09f242e0d14a6f5f394ff6dc7a89998"
+    }
+  ],
+  "numerical": {
+    "historical": {
+      "all_finite": true,
+      "minimum_state": 0.0,
+      "maximum_male_population_error": 2.6645352591003757e-15,
+      "maximum_female_population_deviation": 6.204286305822038e-07,
+      "maximum_stochastic_balance_residual": 4.317398168949522e-16
+    },
+    "no_vaccination": {
+      "all_finite": true,
+      "minimum_state": 0.0,
+      "maximum_male_population_error": 1.887379141862766e-15,
+      "maximum_female_population_deviation": 1.3738755655356982e-06,
+      "maximum_stochastic_balance_residual": 4.0618365497109767e-16
+    }
+  },
+  "historical_matches_archive": true,
+  "archive_maximum_absolute_difference": {
+    "If": 0.0,
+    "Im": 0.0,
+    "Cf": 0.0
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "historical_files_unchanged": 2230,
+  "new_ODE_integrations": 0,
+  "new_optimizations": 0,
+  "parameter_sweeps": 0,
+  "root_finding": 0,
+  "figures_generated": 0,
+  "prohibited_solver_guards_enabled": true,
+  "max_decomposition_difference_cases": 8.051925033214502e-05,
+  "max_state_variation_formula_difference": 3.262832387086745e-12,
+  "CC2016_observation_absent": true,
+  "scalar_quadrature_only": true,
+  "source_script_sha256": "ca8c1dbc22689bcb86152e8d2434d2e86799d8708e45742b01e0dabc427058c6"
+}

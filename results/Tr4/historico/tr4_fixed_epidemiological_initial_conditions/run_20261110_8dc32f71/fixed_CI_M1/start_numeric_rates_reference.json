@@ -1,0 +1,104 @@
+{
+  "label": "numeric_rates_reference",
+  "order": 2,
+  "theta_initial": [
+    0.1,
+    1.0,
+    1.0,
+    0.1,
+    0.1,
+    0.05
+  ],
+  "theta": [
+    0.00776710762423644,
+    36.01284985676146,
+    2.222258273991842,
+    0.12607764491192475,
+    0.046784242637322455,
+    0.23480263895804077
+  ],
+  "J_bal": 1.5559972550734715,
+  "success": true,
+  "message": "`ftol` termination condition is satisfied.",
+  "status": 2,
+  "blocks": [
+    {
+      "label": "rates",
+      "theta_initial": [
+        0.1,
+        1.0,
+        1.0,
+        0.1,
+        0.1,
+        0.05
+      ],
+      "theta": [
+        0.007755719656795103,
+        36.073330880117474,
+        2.221526105383282,
+        0.12613527740005867,
+        0.046752628684126274,
+        0.23480165233834716
+      ],
+      "J_bal": 1.5559982725391268,
+      "success": false,
+      "status": 0,
+      "message": "The maximum number of function evaluations is exceeded.",
+      "nfev": 15,
+      "njev": 12,
+      "optimality": 0.011380616007867356,
+      "active_mask": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "actual_simulations": 87,
+      "elapsed_seconds": 2.4496880000224337,
+      "budget_exhausted": true,
+      "numerical_failure": false
+    },
+    {
+      "label": "joint_six_rates",
+      "theta_initial": [
+        0.007755719656795103,
+        36.073330880117474,
+        2.221526105383282,
+        0.12613527740005867,
+        0.046752628684126274,
+        0.23480165233834716
+      ],
+      "theta": [
+        0.00776710762423644,
+        36.01284985676146,
+        2.222258273991842,
+        0.12607764491192475,
+        0.046784242637322455,
+        0.23480263895804077
+      ],
+      "J_bal": 1.5559972550734715,
+      "success": true,
+      "status": 2,
+      "message": "`ftol` termination condition is satisfied.",
+      "nfev": 7,
+      "njev": 4,
+      "optimality": 5.232654228995907e-05,
+      "active_mask": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "actual_simulations": 31,
+      "elapsed_seconds": 0.8854099999880418,
+      "budget_exhausted": false,
+      "numerical_failure": false
+    }
+  ],
+  "actual_simulations": 118,
+  "elapsed_seconds": 3.3352249999297783
+}

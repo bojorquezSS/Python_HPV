@@ -1,0 +1,7 @@
+{
+  "tests_passed": false,
+  "tests": 10,
+  "actual_simulations": 6,
+  "elapsed_seconds": 1.4166418000822887,
+  "scope": "Six fixed full trajectories including exact D nesting/reproduction, strict E1 and E2; charged to E1 only; no optimization"
+}

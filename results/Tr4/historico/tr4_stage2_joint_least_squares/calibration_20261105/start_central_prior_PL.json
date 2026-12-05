@@ -1,0 +1,46 @@
+{
+  "label": "central_prior_PL",
+  "theta_initial": [
+    0.024,
+    0.0062832,
+    0.0007176,
+    0.025636122368848543,
+    0.06014420963108964,
+    0.046451243475563404
+  ],
+  "theta": [
+    1.1808454483972548e-18,
+    0.0007668060705986359,
+    0.00013423902659760446,
+    0.0784311473744464,
+    57.7514998139949,
+    1.040956703319367
+  ],
+  "J": 4.088670929142995,
+  "success": true,
+  "status": 2,
+  "message": "`ftol` termination condition is satisfied.",
+  "nfev": 22,
+  "njev": 18,
+  "optimality_coordinate_units": 4.0909630360809534e-05,
+  "active_coordinate_mask": [
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "coordinates": [
+    1.2149785650389044e-18,
+    0.0007889711059000744,
+    0.00013822835238948714,
+    0.5790326118243396,
+    6.360464472209413,
+    3.082787294300638
+  ],
+  "budget_exhausted": false,
+  "elapsed_seconds": 7.150761500000954,
+  "actual_simulations": 130,
+  "final_is_budget_checkpoint": false
+}

@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "compartments": [
+    "Sf",
+    "If",
+    "L",
+    "H",
+    "Cf",
+    "Sm",
+    "Im"
+  ],
+  "state_units": "normalized quantities; separate initial sex totals equal one",
+  "accumulator_units": "normalized events since historical start",
+  "count_conversion": "fixed 2016 SICAM populations times annual accumulator differences; no extra division",
+  "scope": "Computational exercise; HPV16/SICAM population correspondence unconfirmed",
+  "equation_sha256": {
+    "models\\tr4\\equations.py": "10341357fce439152e9e9f7230003aaa43e54722929065ca2bdab7c6e4828e9b",
+    "models\\tr6\\equations.py": "cc212e652780160e98aee49aa5be75530ca8a6eec31f7c441cdd1de81a0a45e4",
+    "models\\tr8\\equations.py": "ead80f6c618abf2951c3b23c3ea1377c2ada874e84bb569c8c0d9576dab1c0f2"
+  },
+  "metadata": {
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "python": "3.13.16",
+    "central_inputs_sha256": "0e01d6101c6aab53ae6f6d2cda4e5abd8b1be68a03e1edaf895d27a52d772ad4",
+    "central_inputs": "../central_inputs.json",
+    "timestamp_utc": "2026-10-30T21:05:41.069146+00:00"
+  }
+}

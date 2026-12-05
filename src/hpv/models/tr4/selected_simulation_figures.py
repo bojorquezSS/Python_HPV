@@ -1,0 +1,3 @@
+"""Compatibility entrypoint; actual selected Tr4 implementation lives in calibrations/tr4/selected."""
+from hpv.calibrations.tr4.shared._compat import bind_legacy as _bind_shared_legacy
+_bind_shared_legacy(__name__, {'write_figures': ['hpv.calibrations.tr4.selected.selected_simulation_figures', 'write_figures'], 'INDICATORS': ['hpv.calibrations.tr4.selected.selected_simulation_figures', 'INDICATORS'], 'plt': ['hpv.calibrations.tr4.selected.selected_simulation_figures', 'plt'], 'COMPARTMENTS': ['hpv.calibrations.tr4.selected.selected_simulation_figures', 'COMPARTMENTS'], 'np': ['hpv.calibrations.tr4.selected.selected_simulation_figures', 'np'], 'matplotlib': ['hpv.calibrations.tr4.selected.selected_simulation_figures', 'matplotlib']})

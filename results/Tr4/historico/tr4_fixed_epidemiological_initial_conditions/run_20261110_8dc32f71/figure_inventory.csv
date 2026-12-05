@@ -1,0 +1,12 @@
+filename,description
+annual_incidence_A_B_fixed_CI_SICAM.png,"Incidencias anuales de A, B y CI fijas frente a SICAM."
+interannual_changes_A_B_fixed_CI.png,Cambios interanuales de los tres candidatos y de los registros.
+HPV_f_annual_accumulation_A_B_fixed_CI.png,HPV femenino: acumulación intranual en ocho paneles; totales SICAM sin trayectoria mensual inventada.
+LSIL_annual_accumulation_A_B_fixed_CI.png,LSIL: acumulación intranual en ocho paneles; totales SICAM sin trayectoria mensual inventada.
+HSIL_annual_accumulation_A_B_fixed_CI.png,HSIL: acumulación intranual en ocho paneles; totales SICAM sin trayectoria mensual inventada.
+CC_annual_accumulation_A_B_fixed_CI.png,CC: acumulación intranual en ocho paneles; totales SICAM sin trayectoria mensual inventada.
+eight_compartments_A_B_fixed_CI.png,Evolución de los ocho compartimentos de los tres candidatos.
+forces_of_infection_A_B_fixed_CI.png,Fuerzas de infección femenina y masculina.
+progression_rates_probabilities_A_B_fixed_CI.png,"PL, PH, PrC y probabilidades anuales de primera progresión."
+vaccination_effective_susceptibility_A_B_fixed_CI.png,Evolución de Vf y susceptibilidad efectiva femenina.
+transmission_by_period_A_B_fixed_CI.png,Coeficientes de transmisión de ambos sexos por periodo.

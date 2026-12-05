@@ -1,0 +1,444 @@
+{
+  "previous_tests": 494,
+  "previous_passed": 476,
+  "current_tests": 596,
+  "current_passed": 578,
+  "added_methods": 102,
+  "expected_added_by_stage": {
+    "B2_2": 35,
+    "B2_3": 25,
+    "B2_4": 14,
+    "B2_5": 28
+  },
+  "new_failure_ids": [],
+  "missing_previous_failure_ids": [],
+  "changed_assertion_messages": [],
+  "original_26": [
+    {
+      "number": 1,
+      "original_id": "test_demography.DemographyEquivalenceTests.test_reference_matches_current_matlab_files_when_available (file='main_BD_ParamRev2016_2040.m.txt')",
+      "parent": "test_demography.DemographyEquivalenceTests.test_reference_matches_current_matlab_files_when_available",
+      "parent_still_fails": true,
+      "exact_original_id_still_present": true,
+      "current_parent_failure_ids": [
+        "test_demography.DemographyEquivalenceTests.test_reference_matches_current_matlab_files_when_available (file='main_BD_ParamRev2016_2040.m.txt')"
+      ],
+      "original_assertion_message": "'721f50f0456587ba375d22cfa0a47f1a7d697b9a525d2cb1be80cb25631a8c21' != '9fbf82174343751089e2e53b5fab78d06ff39f02e4dc3f7f24f4e3dbc8e86209'\n- 721f50f0456587ba375d22cfa0a47f1a7d697b9a525d2cb1be80cb25631a8c21\n+ 9fbf82174343751089e2e53b5fab78d06ff39f02e4dc3f7f24f4e3dbc8e86209",
+      "current_exact_message": "'721f50f0456587ba375d22cfa0a47f1a7d697b9a525d2cb1be80cb25631a8c21' != '9fbf82174343751089e2e53b5fab78d06ff39f02e4dc3f7f24f4e3dbc8e86209'\n- 721f50f0456587ba375d22cfa0a47f1a7d697b9a525d2cb1be80cb25631a8c21\n+ 9fbf82174343751089e2e53b5fab78d06ff39f02e4dc3f7f24f4e3dbc8e86209",
+      "resolved": false
+    },
+    {
+      "number": 2,
+      "original_id": "test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_all_associated_comments_preserved_verbatim",
+      "parent": "test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_all_associated_comments_preserved_verbatim",
+      "parent_still_fails": true,
+      "exact_original_id_still_present": true,
+      "current_parent_failure_ids": [
+        "test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_all_associated_comments_preserved_verbatim"
+      ],
+      "original_assertion_message": "Counter({'# OJO REVIZAR UBICACIÓN DE ESTA CI.': 1, '# Programa masculino no introducido hasta 2025.': 1, '# escala100milH: 100,000 habitantes.': 1, '# 2016 R344 y 341; 2017-2023 - R442.': 1, '# ¿Normalizar? No (comentario original; se conserva la operación).': 1, '# Mantener ambas operaciones, sin simplificar el recorrido numérico.': 1, '# N0_z y vacunación proceden de demography; infección de transmission.': 1}) is not false",
+      "current_exact_message": "Counter({'# OJO REVIZAR UBICACIÓN DE ESTA CI.': 1, '# Programa masculino no introducido hasta 2025.': 1, '# escala100milH: 100,000 habitantes.': 1, '# 2016 R344 y 341; 2017-2023 - R442.': 1, '# ¿Normalizar? No (comentario original; se conserva la operación).': 1, '# Mantener ambas operaciones, sin simplificar el recorrido numérico.': 1, '# N0_z y vacunación proceden de demography; infección de transmission.': 1}) is not false",
+      "resolved": false
+    },
+    {
+      "number": 3,
+      "original_id": "test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_all_model_files_unchanged",
+      "parent": "test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_all_model_files_unchanged",
+      "parent_still_fails": true,
+      "exact_original_id_still_present": false,
+      "current_parent_failure_ids": [
+        "test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_all_model_files_unchanged (point='M03.a', path='src/hpv/models/tr0/__init__.py')",
+        "test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_all_model_files_unchanged (point='M03.a', path='src/hpv/models/tr0/initial_conditions.py')",
+        "test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_all_model_files_unchanged (point='M03.a', path='src/hpv/models/tr0/vaccination.py')",
+        "test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_all_model_files_unchanged (point='M03.a', path='src/hpv/models/tr0/parameters.py')",
+        "test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_all_model_files_unchanged (point='M03.a', path='src/hpv/models/tr0/equations.py')",
+        "test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_all_model_files_unchanged (point='M03.a', path='src/hpv/models/tr0/simulation.py')",
+        "test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_all_model_files_unchanged (point='M03.a', path='src/hpv/models/tr0/diagnostics.py')",
+        "test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_all_model_files_unchanged (point='M03.a', path='src/hpv/models/tr0/plotting.py')",
+        "test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_all_model_files_unchanged (point='M03.a', path='src/hpv/models/tr0/main.py')",
+        "test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_all_model_files_unchanged (point='M03.a', path='src/hpv/models/tr4/__init__.py')",
+        "test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_all_model_files_unchanged (point='M03.a', path='src/hpv/models/tr4/parameters.py')",
+        "test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_all_model_files_unchanged (point='M03.a', path='src/hpv/models/tr4/initial_conditions.py')",
+        "test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_all_model_files_unchanged (point='M03.a', path='src/hpv/models/tr4/equations.py')",
+        "test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_all_model_files_unchanged (point='M03.a', path='src/hpv/models/tr6/parameters.py')",
+        "test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_all_model_files_unchanged (point='M03.a', path='src/hpv/models/tr6/initial_conditions.py')",
+        "test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_all_model_files_unchanged (point='M03.a', path='src/hpv/models/tr6/equations.py')",
+        "test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_all_model_files_unchanged (point='M03.a', path='src/hpv/models/tr6/__init__.py')",
+        "test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_all_model_files_unchanged (point='M03.a', path='src/hpv/models/tr8/parameters.py')",
+        "test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_all_model_files_unchanged (point='M03.a', path='src/hpv/models/tr8/initial_conditions.py')",
+        "test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_all_model_files_unchanged (point='M03.a', path='src/hpv/models/tr8/equations.py')",
+        "test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_all_model_files_unchanged (point='M03.a', path='src/hpv/models/tr8/__init__.py')"
+      ],
+      "original_assertion_message": "'e82c69de50c5a1de637edbebf20faa21aedc781a1010aaa77085e4ff46f206bf' != '27a5fd460bb8e56e83c4be521e5e4ceb010ddcecfde60066f41948a5e633e7a5'\n- e82c69de50c5a1de637edbebf20faa21aedc781a1010aaa77085e4ff46f206bf\n+ 27a5fd460bb8e56e83c4be521e5e4ceb010ddcecfde60066f41948a5e633e7a5\n : src/hpv/models/tr0/__init__.py",
+      "current_exact_message": null,
+      "resolved": false
+    },
+    {
+      "number": 4,
+      "original_id": "test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_historical_manifests_preserved_and_new_source_hashes",
+      "parent": "test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_historical_manifests_preserved_and_new_source_hashes",
+      "parent_still_fails": true,
+      "exact_original_id_still_present": true,
+      "current_parent_failure_ids": [
+        "test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_historical_manifests_preserved_and_new_source_hashes"
+      ],
+      "original_assertion_message": "'e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e' != '837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d'\n- e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e\n+ 837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d\n : src/hpv/parameters/demography.py",
+      "current_exact_message": "'e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e' != '837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d'\n- e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e\n+ 837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d\n : src/hpv/parameters/demography.py",
+      "resolved": false
+    },
+    {
+      "number": 5,
+      "original_id": "test_projections.ProjectionEquivalenceTests.test_earlier_module_hashes_and_matlab_references_remain_unchanged (module='demography.py')",
+      "parent": "test_projections.ProjectionEquivalenceTests.test_earlier_module_hashes_and_matlab_references_remain_unchanged",
+      "parent_still_fails": true,
+      "exact_original_id_still_present": true,
+      "current_parent_failure_ids": [
+        "test_projections.ProjectionEquivalenceTests.test_earlier_module_hashes_and_matlab_references_remain_unchanged (module='demography.py')",
+        "test_projections.ProjectionEquivalenceTests.test_earlier_module_hashes_and_matlab_references_remain_unchanged (module='__init__.py')",
+        "test_projections.ProjectionEquivalenceTests.test_earlier_module_hashes_and_matlab_references_remain_unchanged (module='transmission.py')",
+        "test_projections.ProjectionEquivalenceTests.test_earlier_module_hashes_and_matlab_references_remain_unchanged (module='progression.py')",
+        "test_projections.ProjectionEquivalenceTests.test_earlier_module_hashes_and_matlab_references_remain_unchanged (module='waning.py')",
+        "test_projections.ProjectionEquivalenceTests.test_earlier_module_hashes_and_matlab_references_remain_unchanged"
+      ],
+      "original_assertion_message": "'e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e' != '837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d'\n- e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e\n+ 837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d\n : Source changed after recorded relocation: src/hpv/parameters/demography.py",
+      "current_exact_message": "'e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e' != '837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d'\n- e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e\n+ 837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d\n : Source changed after recorded relocation: src/hpv/parameters/demography.py",
+      "resolved": false
+    },
+    {
+      "number": 6,
+      "original_id": "test_projections.ProjectionEquivalenceTests.test_earlier_module_hashes_and_matlab_references_remain_unchanged (module='__init__.py')",
+      "parent": "test_projections.ProjectionEquivalenceTests.test_earlier_module_hashes_and_matlab_references_remain_unchanged",
+      "parent_still_fails": true,
+      "exact_original_id_still_present": true,
+      "current_parent_failure_ids": [
+        "test_projections.ProjectionEquivalenceTests.test_earlier_module_hashes_and_matlab_references_remain_unchanged (module='demography.py')",
+        "test_projections.ProjectionEquivalenceTests.test_earlier_module_hashes_and_matlab_references_remain_unchanged (module='__init__.py')",
+        "test_projections.ProjectionEquivalenceTests.test_earlier_module_hashes_and_matlab_references_remain_unchanged (module='transmission.py')",
+        "test_projections.ProjectionEquivalenceTests.test_earlier_module_hashes_and_matlab_references_remain_unchanged (module='progression.py')",
+        "test_projections.ProjectionEquivalenceTests.test_earlier_module_hashes_and_matlab_references_remain_unchanged (module='waning.py')",
+        "test_projections.ProjectionEquivalenceTests.test_earlier_module_hashes_and_matlab_references_remain_unchanged"
+      ],
+      "original_assertion_message": "'ecbd281febfb5733d012d4de6d908cf6ae39ed47b8fb4cb3173f33f6db7207d4' != '76fdfafc3864124655e6a7a774b524a0cfd18ea34bc7918c2fc3e0d8d5775585'\n- ecbd281febfb5733d012d4de6d908cf6ae39ed47b8fb4cb3173f33f6db7207d4\n+ 76fdfafc3864124655e6a7a774b524a0cfd18ea34bc7918c2fc3e0d8d5775585\n : Source changed after recorded relocation: src/hpv/parameters/__init__.py",
+      "current_exact_message": "'ecbd281febfb5733d012d4de6d908cf6ae39ed47b8fb4cb3173f33f6db7207d4' != '76fdfafc3864124655e6a7a774b524a0cfd18ea34bc7918c2fc3e0d8d5775585'\n- ecbd281febfb5733d012d4de6d908cf6ae39ed47b8fb4cb3173f33f6db7207d4\n+ 76fdfafc3864124655e6a7a774b524a0cfd18ea34bc7918c2fc3e0d8d5775585\n : Source changed after recorded relocation: src/hpv/parameters/__init__.py",
+      "resolved": false
+    },
+    {
+      "number": 7,
+      "original_id": "test_projections.ProjectionEquivalenceTests.test_earlier_module_hashes_and_matlab_references_remain_unchanged (module='transmission.py')",
+      "parent": "test_projections.ProjectionEquivalenceTests.test_earlier_module_hashes_and_matlab_references_remain_unchanged",
+      "parent_still_fails": true,
+      "exact_original_id_still_present": true,
+      "current_parent_failure_ids": [
+        "test_projections.ProjectionEquivalenceTests.test_earlier_module_hashes_and_matlab_references_remain_unchanged (module='demography.py')",
+        "test_projections.ProjectionEquivalenceTests.test_earlier_module_hashes_and_matlab_references_remain_unchanged (module='__init__.py')",
+        "test_projections.ProjectionEquivalenceTests.test_earlier_module_hashes_and_matlab_references_remain_unchanged (module='transmission.py')",
+        "test_projections.ProjectionEquivalenceTests.test_earlier_module_hashes_and_matlab_references_remain_unchanged (module='progression.py')",
+        "test_projections.ProjectionEquivalenceTests.test_earlier_module_hashes_and_matlab_references_remain_unchanged (module='waning.py')",
+        "test_projections.ProjectionEquivalenceTests.test_earlier_module_hashes_and_matlab_references_remain_unchanged"
+      ],
+      "original_assertion_message": "'4feb6945aae4b448d2f809cf183493411dab531410ea90dba040c01741a8809c' != '5dd8b9f9cc6149c25364bad4756a63dc520be6cb42a7d7aa23af7ade9794ecb5'\n- 4feb6945aae4b448d2f809cf183493411dab531410ea90dba040c01741a8809c\n+ 5dd8b9f9cc6149c25364bad4756a63dc520be6cb42a7d7aa23af7ade9794ecb5\n : Source changed after recorded relocation: src/hpv/parameters/transmission.py",
+      "current_exact_message": "'4feb6945aae4b448d2f809cf183493411dab531410ea90dba040c01741a8809c' != '5dd8b9f9cc6149c25364bad4756a63dc520be6cb42a7d7aa23af7ade9794ecb5'\n- 4feb6945aae4b448d2f809cf183493411dab531410ea90dba040c01741a8809c\n+ 5dd8b9f9cc6149c25364bad4756a63dc520be6cb42a7d7aa23af7ade9794ecb5\n : Source changed after recorded relocation: src/hpv/parameters/transmission.py",
+      "resolved": false
+    },
+    {
+      "number": 8,
+      "original_id": "test_projections.ProjectionEquivalenceTests.test_earlier_module_hashes_and_matlab_references_remain_unchanged (module='progression.py')",
+      "parent": "test_projections.ProjectionEquivalenceTests.test_earlier_module_hashes_and_matlab_references_remain_unchanged",
+      "parent_still_fails": true,
+      "exact_original_id_still_present": true,
+      "current_parent_failure_ids": [
+        "test_projections.ProjectionEquivalenceTests.test_earlier_module_hashes_and_matlab_references_remain_unchanged (module='demography.py')",
+        "test_projections.ProjectionEquivalenceTests.test_earlier_module_hashes_and_matlab_references_remain_unchanged (module='__init__.py')",
+        "test_projections.ProjectionEquivalenceTests.test_earlier_module_hashes_and_matlab_references_remain_unchanged (module='transmission.py')",
+        "test_projections.ProjectionEquivalenceTests.test_earlier_module_hashes_and_matlab_references_remain_unchanged (module='progression.py')",
+        "test_projections.ProjectionEquivalenceTests.test_earlier_module_hashes_and_matlab_references_remain_unchanged (module='waning.py')",
+        "test_projections.ProjectionEquivalenceTests.test_earlier_module_hashes_and_matlab_references_remain_unchanged"
+      ],
+      "original_assertion_message": "'1aa333ee93372dc69b453c9ba027f25c8fe765f9813ba1c7358c400db1070081' != 'c1654e46bf01cc9e14da4a69d0e310267207f21dec8f7838cd06cba8a90b5edc'\n- 1aa333ee93372dc69b453c9ba027f25c8fe765f9813ba1c7358c400db1070081\n+ c1654e46bf01cc9e14da4a69d0e310267207f21dec8f7838cd06cba8a90b5edc\n : Source changed after recorded relocation: src/hpv/parameters/progression.py",
+      "current_exact_message": "'1aa333ee93372dc69b453c9ba027f25c8fe765f9813ba1c7358c400db1070081' != 'c1654e46bf01cc9e14da4a69d0e310267207f21dec8f7838cd06cba8a90b5edc'\n- 1aa333ee93372dc69b453c9ba027f25c8fe765f9813ba1c7358c400db1070081\n+ c1654e46bf01cc9e14da4a69d0e310267207f21dec8f7838cd06cba8a90b5edc\n : Source changed after recorded relocation: src/hpv/parameters/progression.py",
+      "resolved": false
+    },
+    {
+      "number": 9,
+      "original_id": "test_projections.ProjectionEquivalenceTests.test_earlier_module_hashes_and_matlab_references_remain_unchanged (module='waning.py')",
+      "parent": "test_projections.ProjectionEquivalenceTests.test_earlier_module_hashes_and_matlab_references_remain_unchanged",
+      "parent_still_fails": true,
+      "exact_original_id_still_present": true,
+      "current_parent_failure_ids": [
+        "test_projections.ProjectionEquivalenceTests.test_earlier_module_hashes_and_matlab_references_remain_unchanged (module='demography.py')",
+        "test_projections.ProjectionEquivalenceTests.test_earlier_module_hashes_and_matlab_references_remain_unchanged (module='__init__.py')",
+        "test_projections.ProjectionEquivalenceTests.test_earlier_module_hashes_and_matlab_references_remain_unchanged (module='transmission.py')",
+        "test_projections.ProjectionEquivalenceTests.test_earlier_module_hashes_and_matlab_references_remain_unchanged (module='progression.py')",
+        "test_projections.ProjectionEquivalenceTests.test_earlier_module_hashes_and_matlab_references_remain_unchanged (module='waning.py')",
+        "test_projections.ProjectionEquivalenceTests.test_earlier_module_hashes_and_matlab_references_remain_unchanged"
+      ],
+      "original_assertion_message": "'c80227f8564644a75ac8c399ba34b2f618aa3586bf913f451899f09a57cc27c3' != '135f02baff9a7c1d210c4d4218b51d944964970c1804a6488244f47a28bbeba6'\n- c80227f8564644a75ac8c399ba34b2f618aa3586bf913f451899f09a57cc27c3\n+ 135f02baff9a7c1d210c4d4218b51d944964970c1804a6488244f47a28bbeba6\n : Source changed after recorded relocation: src/hpv/parameters/waning.py",
+      "current_exact_message": "'c80227f8564644a75ac8c399ba34b2f618aa3586bf913f451899f09a57cc27c3' != '135f02baff9a7c1d210c4d4218b51d944964970c1804a6488244f47a28bbeba6'\n- c80227f8564644a75ac8c399ba34b2f618aa3586bf913f451899f09a57cc27c3\n+ 135f02baff9a7c1d210c4d4218b51d944964970c1804a6488244f47a28bbeba6\n : Source changed after recorded relocation: src/hpv/parameters/waning.py",
+      "resolved": false
+    },
+    {
+      "number": 10,
+      "original_id": "test_projections.ProjectionEquivalenceTests.test_earlier_module_hashes_and_matlab_references_remain_unchanged",
+      "parent": "test_projections.ProjectionEquivalenceTests.test_earlier_module_hashes_and_matlab_references_remain_unchanged",
+      "parent_still_fails": true,
+      "exact_original_id_still_present": true,
+      "current_parent_failure_ids": [
+        "test_projections.ProjectionEquivalenceTests.test_earlier_module_hashes_and_matlab_references_remain_unchanged (module='demography.py')",
+        "test_projections.ProjectionEquivalenceTests.test_earlier_module_hashes_and_matlab_references_remain_unchanged (module='__init__.py')",
+        "test_projections.ProjectionEquivalenceTests.test_earlier_module_hashes_and_matlab_references_remain_unchanged (module='transmission.py')",
+        "test_projections.ProjectionEquivalenceTests.test_earlier_module_hashes_and_matlab_references_remain_unchanged (module='progression.py')",
+        "test_projections.ProjectionEquivalenceTests.test_earlier_module_hashes_and_matlab_references_remain_unchanged (module='waning.py')",
+        "test_projections.ProjectionEquivalenceTests.test_earlier_module_hashes_and_matlab_references_remain_unchanged"
+      ],
+      "original_assertion_message": "'721f50f0456587ba375d22cfa0a47f1a7d697b9a525d2cb1be80cb25631a8c21' != '9fbf82174343751089e2e53b5fab78d06ff39f02e4dc3f7f24f4e3dbc8e86209'\n- 721f50f0456587ba375d22cfa0a47f1a7d697b9a525d2cb1be80cb25631a8c21\n+ 9fbf82174343751089e2e53b5fab78d06ff39f02e4dc3f7f24f4e3dbc8e86209",
+      "current_exact_message": "'721f50f0456587ba375d22cfa0a47f1a7d697b9a525d2cb1be80cb25631a8c21' != '9fbf82174343751089e2e53b5fab78d06ff39f02e4dc3f7f24f4e3dbc8e86209'\n- 721f50f0456587ba375d22cfa0a47f1a7d697b9a525d2cb1be80cb25631a8c21\n+ 9fbf82174343751089e2e53b5fab78d06ff39f02e4dc3f7f24f4e3dbc8e86209",
+      "resolved": false
+    },
+    {
+      "number": 11,
+      "original_id": "test_tr0.Tr0Tests.test_reference_and_existing_module_integrity",
+      "parent": "test_tr0.Tr0Tests.test_reference_and_existing_module_integrity",
+      "parent_still_fails": true,
+      "exact_original_id_still_present": true,
+      "current_parent_failure_ids": [
+        "test_tr0.Tr0Tests.test_reference_and_existing_module_integrity"
+      ],
+      "original_assertion_message": "'e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e' != '837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d'\n- e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e\n+ 837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d\n : Source changed after recorded relocation: src/hpv/parameters/demography.py",
+      "current_exact_message": "'e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e' != '837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d'\n- e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e\n+ 837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d\n : Source changed after recorded relocation: src/hpv/parameters/demography.py",
+      "resolved": false
+    },
+    {
+      "number": 12,
+      "original_id": "test_tr0_diagnostics.Tr0DiagnosticsTests.test_original_sources_and_existing_modules_unchanged",
+      "parent": "test_tr0_diagnostics.Tr0DiagnosticsTests.test_original_sources_and_existing_modules_unchanged",
+      "parent_still_fails": true,
+      "exact_original_id_still_present": true,
+      "current_parent_failure_ids": [
+        "test_tr0_diagnostics.Tr0DiagnosticsTests.test_original_sources_and_existing_modules_unchanged"
+      ],
+      "original_assertion_message": "'e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e' != '837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d'\n- e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e\n+ 837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d\n : Source changed after recorded relocation: src/hpv/parameters/demography.py",
+      "current_exact_message": "'e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e' != '837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d'\n- e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e\n+ 837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d\n : Source changed after recorded relocation: src/hpv/parameters/demography.py",
+      "resolved": false
+    },
+    {
+      "number": 13,
+      "original_id": "test_tr0_main.Tr0MainTests.test_all_previous_sources_and_packaging_unchanged",
+      "parent": "test_tr0_main.Tr0MainTests.test_all_previous_sources_and_packaging_unchanged",
+      "parent_still_fails": true,
+      "exact_original_id_still_present": true,
+      "current_parent_failure_ids": [
+        "test_tr0_main.Tr0MainTests.test_all_previous_sources_and_packaging_unchanged"
+      ],
+      "original_assertion_message": "'e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e' != '837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d'\n- e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e\n+ 837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d\n : Source changed after recorded relocation: src/hpv/parameters/demography.py",
+      "current_exact_message": "'e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e' != '837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d'\n- e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e\n+ 837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d\n : Source changed after recorded relocation: src/hpv/parameters/demography.py",
+      "resolved": false
+    },
+    {
+      "number": 14,
+      "original_id": "test_tr0_plotting.Tr0PlottingTests.test_all_previous_python_and_matlab_sources_unchanged",
+      "parent": "test_tr0_plotting.Tr0PlottingTests.test_all_previous_python_and_matlab_sources_unchanged",
+      "parent_still_fails": true,
+      "exact_original_id_still_present": true,
+      "current_parent_failure_ids": [
+        "test_tr0_plotting.Tr0PlottingTests.test_all_previous_python_and_matlab_sources_unchanged"
+      ],
+      "original_assertion_message": "'e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e' != '837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d'\n- e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e\n+ 837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d\n : Source changed after recorded relocation: src/hpv/parameters/demography.py",
+      "current_exact_message": "'e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e' != '837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d'\n- e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e\n+ 837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d\n : Source changed after recorded relocation: src/hpv/parameters/demography.py",
+      "resolved": false
+    },
+    {
+      "number": 15,
+      "original_id": "test_tr6.Tr6Tests.test_source_snapshot",
+      "parent": "test_tr6.Tr6Tests.test_source_snapshot",
+      "parent_still_fails": true,
+      "exact_original_id_still_present": true,
+      "current_parent_failure_ids": [
+        "test_tr6.Tr6Tests.test_source_snapshot"
+      ],
+      "original_assertion_message": "'e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e' != '837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d'\n- e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e\n+ 837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d\n : Source changed after recorded relocation: src/hpv/parameters/demography.py",
+      "current_exact_message": "'e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e' != '837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d'\n- e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e\n+ 837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d\n : Source changed after recorded relocation: src/hpv/parameters/demography.py",
+      "resolved": false
+    },
+    {
+      "number": 16,
+      "original_id": "test_tr8.Tr8Tests.test_source_snapshot",
+      "parent": "test_tr8.Tr8Tests.test_source_snapshot",
+      "parent_still_fails": true,
+      "exact_original_id_still_present": true,
+      "current_parent_failure_ids": [
+        "test_tr8.Tr8Tests.test_source_snapshot"
+      ],
+      "original_assertion_message": "'e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e' != '837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d'\n- e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e\n+ 837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d\n : Source changed after recorded relocation: src/hpv/parameters/demography.py",
+      "current_exact_message": "'e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e' != '837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d'\n- e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e\n+ 837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d\n : Source changed after recorded relocation: src/hpv/parameters/demography.py",
+      "resolved": false
+    },
+    {
+      "number": 17,
+      "original_id": "test_utils.UtilitiesTests.test_coverage_exact_function_and_import_compatibility",
+      "parent": "test_utils.UtilitiesTests.test_coverage_exact_function_and_import_compatibility",
+      "parent_still_fails": true,
+      "exact_original_id_still_present": true,
+      "current_parent_failure_ids": [
+        "test_utils.UtilitiesTests.test_coverage_exact_function_and_import_compatibility"
+      ],
+      "original_assertion_message": "\"Func[176 chars]ody=[Expr(value=Constant(value='-log(1-c)/T [y[2021 chars]))])\" != \"Func[176 chars]ody=[Assign(targets=[Name(id='values', ctx=Sto[1937 chars]))])\"\nDiff is 5237 characters long. Set self.maxDiff to None to see it.",
+      "current_exact_message": "\"Func[176 chars]ody=[Expr(value=Constant(value='-log(1-c)/T [y[2021 chars]))])\" != \"Func[176 chars]ody=[Assign(targets=[Name(id='values', ctx=Sto[1937 chars]))])\"\nDiff is 5237 characters long. Set self.maxDiff to None to see it.",
+      "resolved": false
+    },
+    {
+      "number": 18,
+      "original_id": "test_utils.UtilitiesTests.test_hash_lineage_sources_and_all_utility_files",
+      "parent": "test_utils.UtilitiesTests.test_hash_lineage_sources_and_all_utility_files",
+      "parent_still_fails": true,
+      "exact_original_id_still_present": true,
+      "current_parent_failure_ids": [
+        "test_utils.UtilitiesTests.test_hash_lineage_sources_and_all_utility_files"
+      ],
+      "original_assertion_message": "'654e2aab5ba19a09ce5b8f936ecad9568c5e4ab6802778f41fcb97dcc314977e' != '440e1106bda854ba51cf598a3e67cdd8f268451d4b7c7421152efc9b981a057f'\n- 654e2aab5ba19a09ce5b8f936ecad9568c5e4ab6802778f41fcb97dcc314977e\n+ 440e1106bda854ba51cf598a3e67cdd8f268451d4b7c7421152efc9b981a057f\n : Source changed after recorded relocation: src/hpv/models/tr0/vaccination.py",
+      "current_exact_message": "'654e2aab5ba19a09ce5b8f936ecad9568c5e4ab6802778f41fcb97dcc314977e' != '440e1106bda854ba51cf598a3e67cdd8f268451d4b7c7421152efc9b981a057f'\n- 654e2aab5ba19a09ce5b8f936ecad9568c5e4ab6802778f41fcb97dcc314977e\n+ 440e1106bda854ba51cf598a3e67cdd8f268451d4b7c7421152efc9b981a057f\n : Source changed after recorded relocation: src/hpv/models/tr0/vaccination.py",
+      "resolved": false
+    },
+    {
+      "number": 19,
+      "original_id": "test_utils.UtilitiesTests.test_rounding_original_function_and_alias",
+      "parent": "test_utils.UtilitiesTests.test_rounding_original_function_and_alias",
+      "parent_still_fails": true,
+      "exact_original_id_still_present": true,
+      "current_parent_failure_ids": [
+        "test_utils.UtilitiesTests.test_rounding_original_function_and_alias"
+      ],
+      "original_assertion_message": "\"Func[162 chars]ody=[Expr(value=Constant(value='Redondeo al má[1212 chars]))])\" != \"Func[162 chars]ody=[Assign(targets=[Name(id='scale', ctx=Stor[1124 chars]))])\"\nDiff is 3037 characters long. Set self.maxDiff to None to see it.",
+      "current_exact_message": "\"Func[162 chars]ody=[Expr(value=Constant(value='Redondeo al má[1212 chars]))])\" != \"Func[162 chars]ody=[Assign(targets=[Name(id='scale', ctx=Stor[1124 chars]))])\"\nDiff is 3037 characters long. Set self.maxDiff to None to see it.",
+      "resolved": false
+    },
+    {
+      "number": 20,
+      "original_id": "test_waning.WaningEquivalenceTests.test_current_matlab_sources_match_snapshots_when_available (file='CaidaDeAnticuerpos.m')",
+      "parent": "test_waning.WaningEquivalenceTests.test_current_matlab_sources_match_snapshots_when_available",
+      "parent_still_fails": true,
+      "exact_original_id_still_present": true,
+      "current_parent_failure_ids": [
+        "test_waning.WaningEquivalenceTests.test_current_matlab_sources_match_snapshots_when_available (file='CaidaDeAnticuerpos.m')"
+      ],
+      "original_assertion_message": "'f64d7bc9ff6bd5f9edec12288d29d10980b235e7af25417304a6245eb308a683' != 'c51249da78f660026b6cbf4beb918c7e3661487f4c6e86c70bc834c09cd701c8'\n- f64d7bc9ff6bd5f9edec12288d29d10980b235e7af25417304a6245eb308a683\n+ c51249da78f660026b6cbf4beb918c7e3661487f4c6e86c70bc834c09cd701c8",
+      "current_exact_message": "'f64d7bc9ff6bd5f9edec12288d29d10980b235e7af25417304a6245eb308a683' != 'c51249da78f660026b6cbf4beb918c7e3661487f4c6e86c70bc834c09cd701c8'\n- f64d7bc9ff6bd5f9edec12288d29d10980b235e7af25417304a6245eb308a683\n+ c51249da78f660026b6cbf4beb918c7e3661487f4c6e86c70bc834c09cd701c8",
+      "resolved": false
+    },
+    {
+      "number": 21,
+      "original_id": "test_waning.WaningEquivalenceTests.test_snapshot_integrity_and_earlier_modules_unchanged (module='demography.py')",
+      "parent": "test_waning.WaningEquivalenceTests.test_snapshot_integrity_and_earlier_modules_unchanged",
+      "parent_still_fails": true,
+      "exact_original_id_still_present": true,
+      "current_parent_failure_ids": [
+        "test_waning.WaningEquivalenceTests.test_snapshot_integrity_and_earlier_modules_unchanged (module='demography.py')",
+        "test_waning.WaningEquivalenceTests.test_snapshot_integrity_and_earlier_modules_unchanged (module='__init__.py')",
+        "test_waning.WaningEquivalenceTests.test_snapshot_integrity_and_earlier_modules_unchanged (module='transmission.py')",
+        "test_waning.WaningEquivalenceTests.test_snapshot_integrity_and_earlier_modules_unchanged (module='progression.py')"
+      ],
+      "original_assertion_message": "'e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e' != '837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d'\n- e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e\n+ 837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d\n : Source changed after recorded relocation: src/hpv/parameters/demography.py",
+      "current_exact_message": "'e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e' != '837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d'\n- e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e\n+ 837381dcaefd04ea4e42eeff7090578598d22f0b0ad34d176fbeeebee459404d\n : Source changed after recorded relocation: src/hpv/parameters/demography.py",
+      "resolved": false
+    },
+    {
+      "number": 22,
+      "original_id": "test_waning.WaningEquivalenceTests.test_snapshot_integrity_and_earlier_modules_unchanged (module='__init__.py')",
+      "parent": "test_waning.WaningEquivalenceTests.test_snapshot_integrity_and_earlier_modules_unchanged",
+      "parent_still_fails": true,
+      "exact_original_id_still_present": true,
+      "current_parent_failure_ids": [
+        "test_waning.WaningEquivalenceTests.test_snapshot_integrity_and_earlier_modules_unchanged (module='demography.py')",
+        "test_waning.WaningEquivalenceTests.test_snapshot_integrity_and_earlier_modules_unchanged (module='__init__.py')",
+        "test_waning.WaningEquivalenceTests.test_snapshot_integrity_and_earlier_modules_unchanged (module='transmission.py')",
+        "test_waning.WaningEquivalenceTests.test_snapshot_integrity_and_earlier_modules_unchanged (module='progression.py')"
+      ],
+      "original_assertion_message": "'ecbd281febfb5733d012d4de6d908cf6ae39ed47b8fb4cb3173f33f6db7207d4' != '76fdfafc3864124655e6a7a774b524a0cfd18ea34bc7918c2fc3e0d8d5775585'\n- ecbd281febfb5733d012d4de6d908cf6ae39ed47b8fb4cb3173f33f6db7207d4\n+ 76fdfafc3864124655e6a7a774b524a0cfd18ea34bc7918c2fc3e0d8d5775585\n : Source changed after recorded relocation: src/hpv/parameters/__init__.py",
+      "current_exact_message": "'ecbd281febfb5733d012d4de6d908cf6ae39ed47b8fb4cb3173f33f6db7207d4' != '76fdfafc3864124655e6a7a774b524a0cfd18ea34bc7918c2fc3e0d8d5775585'\n- ecbd281febfb5733d012d4de6d908cf6ae39ed47b8fb4cb3173f33f6db7207d4\n+ 76fdfafc3864124655e6a7a774b524a0cfd18ea34bc7918c2fc3e0d8d5775585\n : Source changed after recorded relocation: src/hpv/parameters/__init__.py",
+      "resolved": false
+    },
+    {
+      "number": 23,
+      "original_id": "test_waning.WaningEquivalenceTests.test_snapshot_integrity_and_earlier_modules_unchanged (module='transmission.py')",
+      "parent": "test_waning.WaningEquivalenceTests.test_snapshot_integrity_and_earlier_modules_unchanged",
+      "parent_still_fails": true,
+      "exact_original_id_still_present": true,
+      "current_parent_failure_ids": [
+        "test_waning.WaningEquivalenceTests.test_snapshot_integrity_and_earlier_modules_unchanged (module='demography.py')",
+        "test_waning.WaningEquivalenceTests.test_snapshot_integrity_and_earlier_modules_unchanged (module='__init__.py')",
+        "test_waning.WaningEquivalenceTests.test_snapshot_integrity_and_earlier_modules_unchanged (module='transmission.py')",
+        "test_waning.WaningEquivalenceTests.test_snapshot_integrity_and_earlier_modules_unchanged (module='progression.py')"
+      ],
+      "original_assertion_message": "'4feb6945aae4b448d2f809cf183493411dab531410ea90dba040c01741a8809c' != '5dd8b9f9cc6149c25364bad4756a63dc520be6cb42a7d7aa23af7ade9794ecb5'\n- 4feb6945aae4b448d2f809cf183493411dab531410ea90dba040c01741a8809c\n+ 5dd8b9f9cc6149c25364bad4756a63dc520be6cb42a7d7aa23af7ade9794ecb5\n : Source changed after recorded relocation: src/hpv/parameters/transmission.py",
+      "current_exact_message": "'4feb6945aae4b448d2f809cf183493411dab531410ea90dba040c01741a8809c' != '5dd8b9f9cc6149c25364bad4756a63dc520be6cb42a7d7aa23af7ade9794ecb5'\n- 4feb6945aae4b448d2f809cf183493411dab531410ea90dba040c01741a8809c\n+ 5dd8b9f9cc6149c25364bad4756a63dc520be6cb42a7d7aa23af7ade9794ecb5\n : Source changed after recorded relocation: src/hpv/parameters/transmission.py",
+      "resolved": false
+    },
+    {
+      "number": 24,
+      "original_id": "test_waning.WaningEquivalenceTests.test_snapshot_integrity_and_earlier_modules_unchanged (module='progression.py')",
+      "parent": "test_waning.WaningEquivalenceTests.test_snapshot_integrity_and_earlier_modules_unchanged",
+      "parent_still_fails": true,
+      "exact_original_id_still_present": true,
+      "current_parent_failure_ids": [
+        "test_waning.WaningEquivalenceTests.test_snapshot_integrity_and_earlier_modules_unchanged (module='demography.py')",
+        "test_waning.WaningEquivalenceTests.test_snapshot_integrity_and_earlier_modules_unchanged (module='__init__.py')",
+        "test_waning.WaningEquivalenceTests.test_snapshot_integrity_and_earlier_modules_unchanged (module='transmission.py')",
+        "test_waning.WaningEquivalenceTests.test_snapshot_integrity_and_earlier_modules_unchanged (module='progression.py')"
+      ],
+      "original_assertion_message": "'1aa333ee93372dc69b453c9ba027f25c8fe765f9813ba1c7358c400db1070081' != 'c1654e46bf01cc9e14da4a69d0e310267207f21dec8f7838cd06cba8a90b5edc'\n- 1aa333ee93372dc69b453c9ba027f25c8fe765f9813ba1c7358c400db1070081\n+ c1654e46bf01cc9e14da4a69d0e310267207f21dec8f7838cd06cba8a90b5edc\n : Source changed after recorded relocation: src/hpv/parameters/progression.py",
+      "current_exact_message": "'1aa333ee93372dc69b453c9ba027f25c8fe765f9813ba1c7358c400db1070081' != 'c1654e46bf01cc9e14da4a69d0e310267207f21dec8f7838cd06cba8a90b5edc'\n- 1aa333ee93372dc69b453c9ba027f25c8fe765f9813ba1c7358c400db1070081\n+ c1654e46bf01cc9e14da4a69d0e310267207f21dec8f7838cd06cba8a90b5edc\n : Source changed after recorded relocation: src/hpv/parameters/progression.py",
+      "resolved": false
+    },
+    {
+      "number": 25,
+      "original_id": "test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged",
+      "parent": "test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged",
+      "parent_still_fails": true,
+      "exact_original_id_still_present": false,
+      "current_parent_failure_ids": [
+        "test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged (point='M17.a', path='src/hpv/parameters/progression.py')",
+        "test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged (point='M17.a', path='src/hpv/data/__init__.py')",
+        "test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged (point='M17.a', path='src/hpv/utils/vaccination.py')",
+        "test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged (point='M17.a', path='src/hpv/utils/numerics.py')",
+        "test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged (point='M17.a', path='src/hpv/utils/colors.py')",
+        "test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged (point='M17.a', path='src/hpv/utils/plotting.py')",
+        "test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged (point='M17.a', path='src/hpv/utils/__init__.py')",
+        "test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged (point='M17.a', path='src/hpv/utils/metrics.py')",
+        "test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged (point='M17.a', path='src/hpv/models/tr0/__init__.py')",
+        "test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged (point='M17.a', path='src/hpv/models/tr0/initial_conditions.py')",
+        "test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged (point='M17.a', path='src/hpv/models/tr0/vaccination.py')",
+        "test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged (point='M17.a', path='src/hpv/models/tr0/parameters.py')",
+        "test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged (point='M17.a', path='src/hpv/models/tr0/equations.py')",
+        "test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged (point='M17.a', path='src/hpv/models/tr0/simulation.py')",
+        "test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged (point='M17.a', path='src/hpv/models/tr0/diagnostics.py')",
+        "test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged (point='M17.a', path='src/hpv/models/tr0/plotting.py')",
+        "test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged (point='M17.a', path='src/hpv/models/tr0/main.py')",
+        "test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged (point='M17.a', path='src/hpv/models/tr4/__init__.py')",
+        "test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged (point='M17.a', path='src/hpv/models/tr4/parameters.py')",
+        "test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged (point='M17.a', path='src/hpv/models/tr4/initial_conditions.py')",
+        "test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged (point='M17.a', path='src/hpv/models/tr4/equations.py')",
+        "test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged (point='M17.a', path='src/hpv/models/tr6/initial_conditions.py')",
+        "test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged (point='M17.a', path='src/hpv/models/tr6/equations.py')",
+        "test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged (point='M17.a', path='src/hpv/models/tr6/__init__.py')",
+        "test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged (point='M17.a', path='src/hpv/models/tr8/initial_conditions.py')",
+        "test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged (point='M17.a', path='src/hpv/models/tr8/equations.py')",
+        "test_waning_recalculation.WaningRecalculationTests.test_other_production_modules_are_unchanged (point='M17.a', path='src/hpv/models/tr8/__init__.py')"
+      ],
+      "original_assertion_message": "'1aa333ee93372dc69b453c9ba027f25c8fe765f9813ba1c7358c400db1070081' != '0c2398cb73addf77ba9ac6536051f70f573e6448d690cae30e4f50ac97fce82e'\n- 1aa333ee93372dc69b453c9ba027f25c8fe765f9813ba1c7358c400db1070081\n+ 0c2398cb73addf77ba9ac6536051f70f573e6448d690cae30e4f50ac97fce82e\n : src/hpv/parameters/progression.py",
+      "current_exact_message": null,
+      "resolved": false
+    },
+    {
+      "number": 26,
+      "original_id": "test_waning_scientific_corrections.WaningScientificCorrectionsTests.test_epidemiological_equations_and_initial_conditions_unchanged",
+      "parent": "test_waning_scientific_corrections.WaningScientificCorrectionsTests.test_epidemiological_equations_and_initial_conditions_unchanged",
+      "parent_still_fails": true,
+      "exact_original_id_still_present": true,
+      "current_parent_failure_ids": [
+        "test_waning_scientific_corrections.WaningScientificCorrectionsTests.test_epidemiological_equations_and_initial_conditions_unchanged"
+      ],
+      "original_assertion_message": "'c3e15f38b173b9c8fe59082eb72c54e849520af737d0b068eefe71ccaf98f2ab' != '40cf992e68ce723edc97f1e15f21da92fee1a5fe5d7669a0d11b4be8d8fd9990'\n- c3e15f38b173b9c8fe59082eb72c54e849520af737d0b068eefe71ccaf98f2ab\n+ 40cf992e68ce723edc97f1e15f21da92fee1a5fe5d7669a0d11b4be8d8fd9990\n : src/hpv/models/tr0/initial_conditions.py",
+      "current_exact_message": "'c3e15f38b173b9c8fe59082eb72c54e849520af737d0b068eefe71ccaf98f2ab' != '40cf992e68ce723edc97f1e15f21da92fee1a5fe5d7669a0d11b4be8d8fd9990'\n- c3e15f38b173b9c8fe59082eb72c54e849520af737d0b068eefe71ccaf98f2ab\n+ 40cf992e68ce723edc97f1e15f21da92fee1a5fe5d7669a0d11b4be8d8fd9990\n : src/hpv/models/tr0/initial_conditions.py",
+      "resolved": false
+    }
+  ]
+}

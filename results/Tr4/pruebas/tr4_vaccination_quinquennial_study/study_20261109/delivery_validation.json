@@ -1,0 +1,16 @@
+{
+  "prior_files_unchanged": 1652,
+  "new_diagnostic_script_only_correction": [
+    "examples\\tr4_vaccination_quinquennial_study.py"
+  ],
+  "old_script_hash": "0e101203d5988c96a6673462d9d5ae525ba64805c8dbdc441a3cfb40b2f03400",
+  "final_script_hash": "281f52a27bce3103abce83bd839fe8dc775d165e72ba935ef5f5a4ef39eddf0d",
+  "reason": "Corrected final console Unicode output; no calculations repeated or altered. Clarified that preservation hashes may include MATLAB fixtures without extracting scientific data.",
+  "annual_rows_rechecked": 8,
+  "report_links_checked": 7,
+  "spanish_commented_definitions": 5,
+  "syntax_valid": true,
+  "cp1252_console_display_check": true,
+  "ODE_integrations": 0,
+  "least_squares_calls": 0
+}

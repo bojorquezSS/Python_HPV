@@ -1,0 +1,61 @@
+{
+  "execution_command": ".venv/Scripts/python.exe -B examples/tr6_deterministic.py --omega-group A16 --omega-alpha 0.01 --omega-variant central --omega-source group --output docs/tr6_figures",
+  "diagnostic_call": "simulate(parameters, initial, step=0.025), same configuration and explicit omega selection",
+  "initial_state": {
+    "Sf": 0.9409056042577931,
+    "Vf": 0.027775595742206824,
+    "If": 0.024,
+    "L": 0.0062832,
+    "H": 0.0007176,
+    "Cf": 0.00031800000000000003,
+    "Sm": 0.95,
+    "Im": 0.05
+  },
+  "omega": 0.10302999672324445,
+  "omega_selection": {
+    "group": "A16",
+    "alpha": 0.01,
+    "variant": "central",
+    "source": "group"
+  },
+  "default_omega_remains_pending": true,
+  "max_difference_0.1_0.05": 0.00011936520338823309,
+  "max_difference_0.05_0.025": 6.281289967657866e-06,
+  "refinement_ratio": 19.003294546636152,
+  "refined_difference_at": {
+    "year": 2016.25,
+    "compartment": "Sf"
+  },
+  "dt_0.025": {
+    "finite": true,
+    "negative_tolerance": 1e-12,
+    "nonnegative_within_tolerance": true,
+    "minimum_by_compartment": {
+      "Sf": 0.027800394954702254,
+      "Vf": 0.027775595742206824,
+      "If": 1.29724496244758e-06,
+      "L": 1.3103324027753949e-05,
+      "H": 5.97048920664542e-06,
+      "Cf": 0.00031800000000000003,
+      "Sm": 0.95,
+      "Im": 1.8816456893749196e-06
+    },
+    "max_balance_residual_f": 5.030698080332741e-16,
+    "max_balance_residual_m": 1.734723475976807e-17,
+    "max_protection_transfer_residual": 3.7816971776294395e-16,
+    "final_state": {
+      "Sf": 0.9399756258090756,
+      "Vf": 0.10925523100618675,
+      "If": 1.29724496244758e-06,
+      "L": 1.3103324027753949e-05,
+      "H": 5.97048920664542e-06,
+      "Cf": 0.001355438508094774,
+      "Sm": 1.0771487035488854,
+      "Im": 1.8816456893749196e-06
+    },
+    "final_Nf": 1.0506066663815539,
+    "final_Nm": 1.0771505851945748
+  },
+  "parameter_year_alignment_verified": true,
+  "all_exported_grid_states_nonnegative": true
+}

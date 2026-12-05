@@ -1,0 +1,1047 @@
+{
+  "simulate_calls": 252,
+  "completed_24_year_calls": 118,
+  "by_model": {
+    "tr4": 19,
+    "tr6": 42,
+    "tr8": 57
+  },
+  "strict_groups": [
+    {
+      "model": "tr4",
+      "step": 0.025,
+      "duration": 24.0,
+      "mode": "constant_population",
+      "input_sha256": "841a370082c71a3913a4efe8c84b838caa486f8cf36c83732270e95ac85e16ac",
+      "calls": 2,
+      "identical_observed_outputs": true,
+      "tests": [
+        "test_demography_differentiated.DifferentiatedDemographyTests.test_regression_and_full_horizon",
+        "test_demography_modes.DemographyModesTests.test_original_regression_and_constant_horizon"
+      ],
+      "seconds": 2.190357200001017
+    },
+    {
+      "model": "tr4",
+      "step": 0.025,
+      "duration": 24.0,
+      "mode": "original",
+      "input_sha256": "841a370082c71a3913a4efe8c84b838caa486f8cf36c83732270e95ac85e16ac",
+      "calls": 3,
+      "identical_observed_outputs": true,
+      "tests": [
+        "test_demography_differentiated.DifferentiatedDemographyTests.test_regression_and_full_horizon",
+        "test_demography_modes.DemographyModesTests.test_original_regression_and_constant_horizon",
+        "test_tr4_simulation.Tr4SimulationTests.test_step_convergence"
+      ],
+      "seconds": 3.2823502000101143
+    },
+    {
+      "model": "tr4",
+      "step": 0.05,
+      "duration": 24.0,
+      "mode": "constant_population",
+      "input_sha256": "841a370082c71a3913a4efe8c84b838caa486f8cf36c83732270e95ac85e16ac",
+      "calls": 2,
+      "identical_observed_outputs": true,
+      "tests": [
+        "test_demography_differentiated.DifferentiatedDemographyTests.test_regression_and_full_horizon",
+        "test_demography_modes.DemographyModesTests.test_original_regression_and_constant_horizon"
+      ],
+      "seconds": 1.097483400008059
+    },
+    {
+      "model": "tr4",
+      "step": 0.05,
+      "duration": 24.0,
+      "mode": "original",
+      "input_sha256": "841a370082c71a3913a4efe8c84b838caa486f8cf36c83732270e95ac85e16ac",
+      "calls": 3,
+      "identical_observed_outputs": true,
+      "tests": [
+        "test_demography_differentiated.DifferentiatedDemographyTests.test_regression_and_full_horizon",
+        "test_demography_modes.DemographyModesTests.test_original_regression_and_constant_horizon",
+        "class_or_module_fixture"
+      ],
+      "seconds": 1.64831740000227
+    },
+    {
+      "model": "tr4",
+      "step": 0.1,
+      "duration": 24.0,
+      "mode": "constant_population",
+      "input_sha256": "841a370082c71a3913a4efe8c84b838caa486f8cf36c83732270e95ac85e16ac",
+      "calls": 2,
+      "identical_observed_outputs": true,
+      "tests": [
+        "test_demography_differentiated.DifferentiatedDemographyTests.test_regression_and_full_horizon",
+        "test_demography_modes.DemographyModesTests.test_original_regression_and_constant_horizon"
+      ],
+      "seconds": 0.5213222000020323
+    },
+    {
+      "model": "tr4",
+      "step": 0.1,
+      "duration": 24.0,
+      "mode": "original",
+      "input_sha256": "841a370082c71a3913a4efe8c84b838caa486f8cf36c83732270e95ac85e16ac",
+      "calls": 4,
+      "identical_observed_outputs": true,
+      "tests": [
+        "test_demography_differentiated.DifferentiatedDemographyTests.test_regression_and_full_horizon",
+        "test_demography_modes.DemographyModesTests.test_original_regression_and_constant_horizon",
+        "class_or_module_fixture",
+        "test_tr4_simulation.Tr4SimulationTests.test_reproducibility_finiteness_and_nonnegativity"
+      ],
+      "seconds": 1.0813390999974217
+    },
+    {
+      "model": "tr6",
+      "step": 0.025,
+      "duration": 24.0,
+      "mode": "constant_population",
+      "input_sha256": "2ee7ce99d101e1624087354146d790caf120e54827bc34f1e7968178cc66af9d",
+      "calls": 3,
+      "identical_observed_outputs": true,
+      "tests": [
+        "test_demography_differentiated.DifferentiatedDemographyTests.test_regression_and_full_horizon",
+        "test_demography_modes.DemographyModesTests.test_original_regression_and_constant_horizon",
+        "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_reduction_and_active_male_vaccination"
+      ],
+      "seconds": 3.3404981999919983
+    },
+    {
+      "model": "tr6",
+      "step": 0.025,
+      "duration": 24.0,
+      "mode": "constant_population_differentiated",
+      "input_sha256": "2ee7ce99d101e1624087354146d790caf120e54827bc34f1e7968178cc66af9d",
+      "calls": 2,
+      "identical_observed_outputs": true,
+      "tests": [
+        "test_demography_differentiated.DifferentiatedDemographyTests.test_regression_and_full_horizon",
+        "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_reduction_and_active_male_vaccination"
+      ],
+      "seconds": 2.176475099986419
+    },
+    {
+      "model": "tr6",
+      "step": 0.025,
+      "duration": 24.0,
+      "mode": "original",
+      "input_sha256": "2ee7ce99d101e1624087354146d790caf120e54827bc34f1e7968178cc66af9d",
+      "calls": 3,
+      "identical_observed_outputs": true,
+      "tests": [
+        "test_demography_differentiated.DifferentiatedDemographyTests.test_regression_and_full_horizon",
+        "test_demography_modes.DemographyModesTests.test_original_regression_and_constant_horizon",
+        "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_reduction_and_active_male_vaccination"
+      ],
+      "seconds": 3.4190635999984806
+    },
+    {
+      "model": "tr6",
+      "step": 0.05,
+      "duration": 24.0,
+      "mode": "constant_population",
+      "input_sha256": "2ee7ce99d101e1624087354146d790caf120e54827bc34f1e7968178cc66af9d",
+      "calls": 3,
+      "identical_observed_outputs": true,
+      "tests": [
+        "test_demography_differentiated.DifferentiatedDemographyTests.test_regression_and_full_horizon",
+        "test_demography_modes.DemographyModesTests.test_original_regression_and_constant_horizon",
+        "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_reduction_and_active_male_vaccination"
+      ],
+      "seconds": 1.858201299997745
+    },
+    {
+      "model": "tr6",
+      "step": 0.05,
+      "duration": 24.0,
+      "mode": "constant_population_differentiated",
+      "input_sha256": "2ee7ce99d101e1624087354146d790caf120e54827bc34f1e7968178cc66af9d",
+      "calls": 2,
+      "identical_observed_outputs": true,
+      "tests": [
+        "test_demography_differentiated.DifferentiatedDemographyTests.test_regression_and_full_horizon",
+        "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_reduction_and_active_male_vaccination"
+      ],
+      "seconds": 1.0881475999922259
+    },
+    {
+      "model": "tr6",
+      "step": 0.05,
+      "duration": 24.0,
+      "mode": "original",
+      "input_sha256": "2ee7ce99d101e1624087354146d790caf120e54827bc34f1e7968178cc66af9d",
+      "calls": 4,
+      "identical_observed_outputs": true,
+      "tests": [
+        "test_demography_differentiated.DifferentiatedDemographyTests.test_regression_and_full_horizon",
+        "test_demography_modes.DemographyModesTests.test_original_regression_and_constant_horizon",
+        "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_reduction_and_active_male_vaccination",
+        "test_tr8_simulation.Tr8SimulationTests.test_dynamic_reduction_to_tr6_and_zero_vm"
+      ],
+      "seconds": 2.248614899988752
+    },
+    {
+      "model": "tr6",
+      "step": 0.05,
+      "duration": 24.0,
+      "mode": "original",
+      "input_sha256": "dab2ce5ab46fa111e3825c3f755eb31a477cf52a3cd2d8364ce088dcf2852d48",
+      "calls": 2,
+      "identical_observed_outputs": true,
+      "tests": [
+        "test_tr6_simulation.Tr6SimulationTests.test_analytic_protection_transfer_and_balances",
+        "test_tr6_simulation.Tr6SimulationTests.test_deterministic_reproducibility_and_convergence"
+      ],
+      "seconds": 0.4673478000040632
+    },
+    {
+      "model": "tr6",
+      "step": 0.1,
+      "duration": 24.0,
+      "mode": "constant_population",
+      "input_sha256": "2ee7ce99d101e1624087354146d790caf120e54827bc34f1e7968178cc66af9d",
+      "calls": 3,
+      "identical_observed_outputs": true,
+      "tests": [
+        "test_demography_differentiated.DifferentiatedDemographyTests.test_regression_and_full_horizon",
+        "test_demography_modes.DemographyModesTests.test_original_regression_and_constant_horizon",
+        "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_reduction_and_active_male_vaccination"
+      ],
+      "seconds": 0.9217562999838265
+    },
+    {
+      "model": "tr6",
+      "step": 0.1,
+      "duration": 24.0,
+      "mode": "constant_population_differentiated",
+      "input_sha256": "2ee7ce99d101e1624087354146d790caf120e54827bc34f1e7968178cc66af9d",
+      "calls": 2,
+      "identical_observed_outputs": true,
+      "tests": [
+        "test_demography_differentiated.DifferentiatedDemographyTests.test_regression_and_full_horizon",
+        "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_reduction_and_active_male_vaccination"
+      ],
+      "seconds": 0.5452397000044584
+    },
+    {
+      "model": "tr6",
+      "step": 0.1,
+      "duration": 24.0,
+      "mode": "original",
+      "input_sha256": "2ee7ce99d101e1624087354146d790caf120e54827bc34f1e7968178cc66af9d",
+      "calls": 4,
+      "identical_observed_outputs": true,
+      "tests": [
+        "test_demography_differentiated.DifferentiatedDemographyTests.test_regression_and_full_horizon",
+        "test_demography_modes.DemographyModesTests.test_original_regression_and_constant_horizon",
+        "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_immutable_in_memory_cache",
+        "test_tr8_simulation.Tr8SimulationTests.test_dynamic_reduction_to_tr6_and_zero_vm"
+      ],
+      "seconds": 1.1327115000021877
+    },
+    {
+      "model": "tr6",
+      "step": 0.1,
+      "duration": 24.0,
+      "mode": "original",
+      "input_sha256": "dab2ce5ab46fa111e3825c3f755eb31a477cf52a3cd2d8364ce088dcf2852d48",
+      "calls": 3,
+      "identical_observed_outputs": true,
+      "tests": [
+        "test_tr6_simulation.Tr6SimulationTests.test_analytic_protection_transfer_and_balances",
+        "test_tr6_simulation.Tr6SimulationTests.test_deterministic_reproducibility_and_convergence",
+        "test_tr6_simulation.Tr6SimulationTests.test_deterministic_reproducibility_and_convergence"
+      ],
+      "seconds": 0.3620855000335723
+    },
+    {
+      "model": "tr8",
+      "step": 0.025,
+      "duration": 24.0,
+      "mode": "constant_population",
+      "input_sha256": "2f7e15c96db0c4584b1f44e2f6cf8f7cea6cea7b94354a8373d7373e8457a88d",
+      "calls": 2,
+      "identical_observed_outputs": true,
+      "tests": [
+        "test_demography_differentiated.DifferentiatedDemographyTests.test_regression_and_full_horizon",
+        "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_reduction_and_active_male_vaccination"
+      ],
+      "seconds": 2.39883770000597
+    },
+    {
+      "model": "tr8",
+      "step": 0.025,
+      "duration": 24.0,
+      "mode": "constant_population",
+      "input_sha256": "5012bf36a108874e46a876399c8cfaf8220c98aa1f12a0e52e0a7b5330a7160f",
+      "calls": 3,
+      "identical_observed_outputs": true,
+      "tests": [
+        "test_demography_differentiated.DifferentiatedDemographyTests.test_regression_and_full_horizon",
+        "test_demography_modes.DemographyModesTests.test_original_regression_and_constant_horizon",
+        "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_reduction_and_active_male_vaccination"
+      ],
+      "seconds": 3.492553299991414
+    },
+    {
+      "model": "tr8",
+      "step": 0.025,
+      "duration": 24.0,
+      "mode": "constant_population_differentiated",
+      "input_sha256": "2f7e15c96db0c4584b1f44e2f6cf8f7cea6cea7b94354a8373d7373e8457a88d",
+      "calls": 2,
+      "identical_observed_outputs": true,
+      "tests": [
+        "test_demography_differentiated.DifferentiatedDemographyTests.test_regression_and_full_horizon",
+        "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_reduction_and_active_male_vaccination"
+      ],
+      "seconds": 2.4314759999979287
+    },
+    {
+      "model": "tr8",
+      "step": 0.025,
+      "duration": 24.0,
+      "mode": "constant_population_differentiated",
+      "input_sha256": "5012bf36a108874e46a876399c8cfaf8220c98aa1f12a0e52e0a7b5330a7160f",
+      "calls": 2,
+      "identical_observed_outputs": true,
+      "tests": [
+        "test_demography_differentiated.DifferentiatedDemographyTests.test_regression_and_full_horizon",
+        "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_reduction_and_active_male_vaccination"
+      ],
+      "seconds": 2.359460699997726
+    },
+    {
+      "model": "tr8",
+      "step": 0.025,
+      "duration": 24.0,
+      "mode": "original",
+      "input_sha256": "2f7e15c96db0c4584b1f44e2f6cf8f7cea6cea7b94354a8373d7373e8457a88d",
+      "calls": 3,
+      "identical_observed_outputs": true,
+      "tests": [
+        "test_demography_differentiated.DifferentiatedDemographyTests.test_regression_and_full_horizon",
+        "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_reduction_and_active_male_vaccination",
+        "test_tr8_simulation.Tr8SimulationTests.test_convergence"
+      ],
+      "seconds": 3.5558661999966716
+    },
+    {
+      "model": "tr8",
+      "step": 0.025,
+      "duration": 24.0,
+      "mode": "original",
+      "input_sha256": "5012bf36a108874e46a876399c8cfaf8220c98aa1f12a0e52e0a7b5330a7160f",
+      "calls": 3,
+      "identical_observed_outputs": true,
+      "tests": [
+        "test_demography_differentiated.DifferentiatedDemographyTests.test_regression_and_full_horizon",
+        "test_demography_modes.DemographyModesTests.test_original_regression_and_constant_horizon",
+        "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_reduction_and_active_male_vaccination"
+      ],
+      "seconds": 3.4708759999921313
+    },
+    {
+      "model": "tr8",
+      "step": 0.05,
+      "duration": 24.0,
+      "mode": "constant_population",
+      "input_sha256": "2f7e15c96db0c4584b1f44e2f6cf8f7cea6cea7b94354a8373d7373e8457a88d",
+      "calls": 2,
+      "identical_observed_outputs": true,
+      "tests": [
+        "test_demography_differentiated.DifferentiatedDemographyTests.test_regression_and_full_horizon",
+        "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_reduction_and_active_male_vaccination"
+      ],
+      "seconds": 1.4649791999981971
+    },
+    {
+      "model": "tr8",
+      "step": 0.05,
+      "duration": 24.0,
+      "mode": "constant_population",
+      "input_sha256": "5012bf36a108874e46a876399c8cfaf8220c98aa1f12a0e52e0a7b5330a7160f",
+      "calls": 3,
+      "identical_observed_outputs": true,
+      "tests": [
+        "test_demography_differentiated.DifferentiatedDemographyTests.test_regression_and_full_horizon",
+        "test_demography_modes.DemographyModesTests.test_original_regression_and_constant_horizon",
+        "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_reduction_and_active_male_vaccination"
+      ],
+      "seconds": 1.7904015999956755
+    },
+    {
+      "model": "tr8",
+      "step": 0.05,
+      "duration": 24.0,
+      "mode": "constant_population_differentiated",
+      "input_sha256": "2f7e15c96db0c4584b1f44e2f6cf8f7cea6cea7b94354a8373d7373e8457a88d",
+      "calls": 2,
+      "identical_observed_outputs": true,
+      "tests": [
+        "test_demography_differentiated.DifferentiatedDemographyTests.test_regression_and_full_horizon",
+        "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_reduction_and_active_male_vaccination"
+      ],
+      "seconds": 1.255816999997478
+    },
+    {
+      "model": "tr8",
+      "step": 0.05,
+      "duration": 24.0,
+      "mode": "constant_population_differentiated",
+      "input_sha256": "5012bf36a108874e46a876399c8cfaf8220c98aa1f12a0e52e0a7b5330a7160f",
+      "calls": 2,
+      "identical_observed_outputs": true,
+      "tests": [
+        "test_demography_differentiated.DifferentiatedDemographyTests.test_regression_and_full_horizon",
+        "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_reduction_and_active_male_vaccination"
+      ],
+      "seconds": 1.181553200003691
+    },
+    {
+      "model": "tr8",
+      "step": 0.05,
+      "duration": 24.0,
+      "mode": "original",
+      "input_sha256": "2f7e15c96db0c4584b1f44e2f6cf8f7cea6cea7b94354a8373d7373e8457a88d",
+      "calls": 3,
+      "identical_observed_outputs": true,
+      "tests": [
+        "test_demography_differentiated.DifferentiatedDemographyTests.test_regression_and_full_horizon",
+        "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_reduction_and_active_male_vaccination",
+        "class_or_module_fixture"
+      ],
+      "seconds": 1.7888082999998005
+    },
+    {
+      "model": "tr8",
+      "step": 0.05,
+      "duration": 24.0,
+      "mode": "original",
+      "input_sha256": "5012bf36a108874e46a876399c8cfaf8220c98aa1f12a0e52e0a7b5330a7160f",
+      "calls": 3,
+      "identical_observed_outputs": true,
+      "tests": [
+        "test_demography_differentiated.DifferentiatedDemographyTests.test_regression_and_full_horizon",
+        "test_demography_modes.DemographyModesTests.test_original_regression_and_constant_horizon",
+        "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_reduction_and_active_male_vaccination"
+      ],
+      "seconds": 1.9535050999838859
+    },
+    {
+      "model": "tr8",
+      "step": 0.1,
+      "duration": 24.0,
+      "mode": "constant_population",
+      "input_sha256": "2f7e15c96db0c4584b1f44e2f6cf8f7cea6cea7b94354a8373d7373e8457a88d",
+      "calls": 2,
+      "identical_observed_outputs": true,
+      "tests": [
+        "test_demography_differentiated.DifferentiatedDemographyTests.test_regression_and_full_horizon",
+        "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_reduction_and_active_male_vaccination"
+      ],
+      "seconds": 0.5795854000170948
+    },
+    {
+      "model": "tr8",
+      "step": 0.1,
+      "duration": 24.0,
+      "mode": "constant_population",
+      "input_sha256": "5012bf36a108874e46a876399c8cfaf8220c98aa1f12a0e52e0a7b5330a7160f",
+      "calls": 3,
+      "identical_observed_outputs": true,
+      "tests": [
+        "test_demography_differentiated.DifferentiatedDemographyTests.test_regression_and_full_horizon",
+        "test_demography_modes.DemographyModesTests.test_original_regression_and_constant_horizon",
+        "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_reduction_and_active_male_vaccination"
+      ],
+      "seconds": 0.8862696000287542
+    },
+    {
+      "model": "tr8",
+      "step": 0.1,
+      "duration": 24.0,
+      "mode": "constant_population_differentiated",
+      "input_sha256": "2f7e15c96db0c4584b1f44e2f6cf8f7cea6cea7b94354a8373d7373e8457a88d",
+      "calls": 2,
+      "identical_observed_outputs": true,
+      "tests": [
+        "test_demography_differentiated.DifferentiatedDemographyTests.test_regression_and_full_horizon",
+        "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_reduction_and_active_male_vaccination"
+      ],
+      "seconds": 0.575743399997009
+    },
+    {
+      "model": "tr8",
+      "step": 0.1,
+      "duration": 24.0,
+      "mode": "constant_population_differentiated",
+      "input_sha256": "5012bf36a108874e46a876399c8cfaf8220c98aa1f12a0e52e0a7b5330a7160f",
+      "calls": 2,
+      "identical_observed_outputs": true,
+      "tests": [
+        "test_demography_differentiated.DifferentiatedDemographyTests.test_regression_and_full_horizon",
+        "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_reduction_and_active_male_vaccination"
+      ],
+      "seconds": 0.5713942000002135
+    },
+    {
+      "model": "tr8",
+      "step": 0.1,
+      "duration": 24.0,
+      "mode": "original",
+      "input_sha256": "2f7e15c96db0c4584b1f44e2f6cf8f7cea6cea7b94354a8373d7373e8457a88d",
+      "calls": 4,
+      "identical_observed_outputs": true,
+      "tests": [
+        "test_demography_differentiated.DifferentiatedDemographyTests.test_regression_and_full_horizon",
+        "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_reduction_and_active_male_vaccination",
+        "class_or_module_fixture",
+        "test_tr8_simulation.Tr8SimulationTests.test_shape_finiteness_nonnegativity_and_reproducibility"
+      ],
+      "seconds": 1.1647657999856165
+    },
+    {
+      "model": "tr8",
+      "step": 0.1,
+      "duration": 24.0,
+      "mode": "original",
+      "input_sha256": "5012bf36a108874e46a876399c8cfaf8220c98aa1f12a0e52e0a7b5330a7160f",
+      "calls": 3,
+      "identical_observed_outputs": true,
+      "tests": [
+        "test_demography_differentiated.DifferentiatedDemographyTests.test_regression_and_full_horizon",
+        "test_demography_modes.DemographyModesTests.test_original_regression_and_constant_horizon",
+        "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_reduction_and_active_male_vaccination"
+      ],
+      "seconds": 0.8575337000074796
+    }
+  ],
+  "numeric_candidate_groups": [
+    {
+      "model": "tr4",
+      "step": 0.025,
+      "duration": 24.0,
+      "mode": "constant_population",
+      "input_sha256": "c7a280200df0f7e873a8f707fef2823f9ad587d863249183e2ad6efbd6c6db08",
+      "calls": 2,
+      "identical_observed_outputs": true,
+      "tests": [
+        "test_demography_differentiated.DifferentiatedDemographyTests.test_regression_and_full_horizon",
+        "test_demography_modes.DemographyModesTests.test_original_regression_and_constant_horizon"
+      ],
+      "seconds": 2.190357200001017
+    },
+    {
+      "model": "tr4",
+      "step": 0.025,
+      "duration": 24.0,
+      "mode": "original",
+      "input_sha256": "c7a280200df0f7e873a8f707fef2823f9ad587d863249183e2ad6efbd6c6db08",
+      "calls": 3,
+      "identical_observed_outputs": true,
+      "tests": [
+        "test_demography_differentiated.DifferentiatedDemographyTests.test_regression_and_full_horizon",
+        "test_demography_modes.DemographyModesTests.test_original_regression_and_constant_horizon",
+        "test_tr4_simulation.Tr4SimulationTests.test_step_convergence"
+      ],
+      "seconds": 3.2823502000101143
+    },
+    {
+      "model": "tr4",
+      "step": 0.05,
+      "duration": 24.0,
+      "mode": "constant_population",
+      "input_sha256": "c7a280200df0f7e873a8f707fef2823f9ad587d863249183e2ad6efbd6c6db08",
+      "calls": 2,
+      "identical_observed_outputs": true,
+      "tests": [
+        "test_demography_differentiated.DifferentiatedDemographyTests.test_regression_and_full_horizon",
+        "test_demography_modes.DemographyModesTests.test_original_regression_and_constant_horizon"
+      ],
+      "seconds": 1.097483400008059
+    },
+    {
+      "model": "tr4",
+      "step": 0.05,
+      "duration": 24.0,
+      "mode": "original",
+      "input_sha256": "c7a280200df0f7e873a8f707fef2823f9ad587d863249183e2ad6efbd6c6db08",
+      "calls": 3,
+      "identical_observed_outputs": true,
+      "tests": [
+        "test_demography_differentiated.DifferentiatedDemographyTests.test_regression_and_full_horizon",
+        "test_demography_modes.DemographyModesTests.test_original_regression_and_constant_horizon",
+        "class_or_module_fixture"
+      ],
+      "seconds": 1.64831740000227
+    },
+    {
+      "model": "tr4",
+      "step": 0.1,
+      "duration": 24.0,
+      "mode": "constant_population",
+      "input_sha256": "c7a280200df0f7e873a8f707fef2823f9ad587d863249183e2ad6efbd6c6db08",
+      "calls": 2,
+      "identical_observed_outputs": true,
+      "tests": [
+        "test_demography_differentiated.DifferentiatedDemographyTests.test_regression_and_full_horizon",
+        "test_demography_modes.DemographyModesTests.test_original_regression_and_constant_horizon"
+      ],
+      "seconds": 0.5213222000020323
+    },
+    {
+      "model": "tr4",
+      "step": 0.1,
+      "duration": 24.0,
+      "mode": "original",
+      "input_sha256": "c7a280200df0f7e873a8f707fef2823f9ad587d863249183e2ad6efbd6c6db08",
+      "calls": 4,
+      "identical_observed_outputs": true,
+      "tests": [
+        "test_demography_differentiated.DifferentiatedDemographyTests.test_regression_and_full_horizon",
+        "test_demography_modes.DemographyModesTests.test_original_regression_and_constant_horizon",
+        "class_or_module_fixture",
+        "test_tr4_simulation.Tr4SimulationTests.test_reproducibility_finiteness_and_nonnegativity"
+      ],
+      "seconds": 1.0813390999974217
+    },
+    {
+      "model": "tr6",
+      "step": 0.025,
+      "duration": 24.0,
+      "mode": "constant_population",
+      "input_sha256": "e9439243f39b815e6adafdf7b90ad289a69ad6a96711d70f186acbfafda04251",
+      "calls": 3,
+      "identical_observed_outputs": true,
+      "tests": [
+        "test_demography_differentiated.DifferentiatedDemographyTests.test_regression_and_full_horizon",
+        "test_demography_modes.DemographyModesTests.test_original_regression_and_constant_horizon",
+        "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_reduction_and_active_male_vaccination"
+      ],
+      "seconds": 3.3404981999919983
+    },
+    {
+      "model": "tr6",
+      "step": 0.025,
+      "duration": 24.0,
+      "mode": "constant_population_differentiated",
+      "input_sha256": "e9439243f39b815e6adafdf7b90ad289a69ad6a96711d70f186acbfafda04251",
+      "calls": 2,
+      "identical_observed_outputs": true,
+      "tests": [
+        "test_demography_differentiated.DifferentiatedDemographyTests.test_regression_and_full_horizon",
+        "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_reduction_and_active_male_vaccination"
+      ],
+      "seconds": 2.176475099986419
+    },
+    {
+      "model": "tr6",
+      "step": 0.025,
+      "duration": 24.0,
+      "mode": "original",
+      "input_sha256": "e9439243f39b815e6adafdf7b90ad289a69ad6a96711d70f186acbfafda04251",
+      "calls": 3,
+      "identical_observed_outputs": true,
+      "tests": [
+        "test_demography_differentiated.DifferentiatedDemographyTests.test_regression_and_full_horizon",
+        "test_demography_modes.DemographyModesTests.test_original_regression_and_constant_horizon",
+        "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_reduction_and_active_male_vaccination"
+      ],
+      "seconds": 3.4190635999984806
+    },
+    {
+      "model": "tr6",
+      "step": 0.05,
+      "duration": 24.0,
+      "mode": "constant_population",
+      "input_sha256": "e9439243f39b815e6adafdf7b90ad289a69ad6a96711d70f186acbfafda04251",
+      "calls": 3,
+      "identical_observed_outputs": true,
+      "tests": [
+        "test_demography_differentiated.DifferentiatedDemographyTests.test_regression_and_full_horizon",
+        "test_demography_modes.DemographyModesTests.test_original_regression_and_constant_horizon",
+        "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_reduction_and_active_male_vaccination"
+      ],
+      "seconds": 1.858201299997745
+    },
+    {
+      "model": "tr6",
+      "step": 0.05,
+      "duration": 24.0,
+      "mode": "constant_population_differentiated",
+      "input_sha256": "e9439243f39b815e6adafdf7b90ad289a69ad6a96711d70f186acbfafda04251",
+      "calls": 2,
+      "identical_observed_outputs": true,
+      "tests": [
+        "test_demography_differentiated.DifferentiatedDemographyTests.test_regression_and_full_horizon",
+        "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_reduction_and_active_male_vaccination"
+      ],
+      "seconds": 1.0881475999922259
+    },
+    {
+      "model": "tr6",
+      "step": 0.05,
+      "duration": 24.0,
+      "mode": "original",
+      "input_sha256": "d0985a17155a2282c6b068657db6a273dea24115535b76679ecf6599e02495b7",
+      "calls": 2,
+      "identical_observed_outputs": true,
+      "tests": [
+        "test_tr6_simulation.Tr6SimulationTests.test_analytic_protection_transfer_and_balances",
+        "test_tr6_simulation.Tr6SimulationTests.test_deterministic_reproducibility_and_convergence"
+      ],
+      "seconds": 0.4673478000040632
+    },
+    {
+      "model": "tr6",
+      "step": 0.05,
+      "duration": 24.0,
+      "mode": "original",
+      "input_sha256": "e9439243f39b815e6adafdf7b90ad289a69ad6a96711d70f186acbfafda04251",
+      "calls": 4,
+      "identical_observed_outputs": true,
+      "tests": [
+        "test_demography_differentiated.DifferentiatedDemographyTests.test_regression_and_full_horizon",
+        "test_demography_modes.DemographyModesTests.test_original_regression_and_constant_horizon",
+        "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_reduction_and_active_male_vaccination",
+        "test_tr8_simulation.Tr8SimulationTests.test_dynamic_reduction_to_tr6_and_zero_vm"
+      ],
+      "seconds": 2.248614899988752
+    },
+    {
+      "model": "tr6",
+      "step": 0.1,
+      "duration": 24.0,
+      "mode": "constant_population",
+      "input_sha256": "e9439243f39b815e6adafdf7b90ad289a69ad6a96711d70f186acbfafda04251",
+      "calls": 3,
+      "identical_observed_outputs": true,
+      "tests": [
+        "test_demography_differentiated.DifferentiatedDemographyTests.test_regression_and_full_horizon",
+        "test_demography_modes.DemographyModesTests.test_original_regression_and_constant_horizon",
+        "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_reduction_and_active_male_vaccination"
+      ],
+      "seconds": 0.9217562999838265
+    },
+    {
+      "model": "tr6",
+      "step": 0.1,
+      "duration": 24.0,
+      "mode": "constant_population_differentiated",
+      "input_sha256": "e9439243f39b815e6adafdf7b90ad289a69ad6a96711d70f186acbfafda04251",
+      "calls": 2,
+      "identical_observed_outputs": true,
+      "tests": [
+        "test_demography_differentiated.DifferentiatedDemographyTests.test_regression_and_full_horizon",
+        "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_reduction_and_active_male_vaccination"
+      ],
+      "seconds": 0.5452397000044584
+    },
+    {
+      "model": "tr6",
+      "step": 0.1,
+      "duration": 24.0,
+      "mode": "original",
+      "input_sha256": "d0985a17155a2282c6b068657db6a273dea24115535b76679ecf6599e02495b7",
+      "calls": 3,
+      "identical_observed_outputs": true,
+      "tests": [
+        "test_tr6_simulation.Tr6SimulationTests.test_analytic_protection_transfer_and_balances",
+        "test_tr6_simulation.Tr6SimulationTests.test_deterministic_reproducibility_and_convergence",
+        "test_tr6_simulation.Tr6SimulationTests.test_deterministic_reproducibility_and_convergence"
+      ],
+      "seconds": 0.3620855000335723
+    },
+    {
+      "model": "tr6",
+      "step": 0.1,
+      "duration": 24.0,
+      "mode": "original",
+      "input_sha256": "e9439243f39b815e6adafdf7b90ad289a69ad6a96711d70f186acbfafda04251",
+      "calls": 4,
+      "identical_observed_outputs": true,
+      "tests": [
+        "test_demography_differentiated.DifferentiatedDemographyTests.test_regression_and_full_horizon",
+        "test_demography_modes.DemographyModesTests.test_original_regression_and_constant_horizon",
+        "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_immutable_in_memory_cache",
+        "test_tr8_simulation.Tr8SimulationTests.test_dynamic_reduction_to_tr6_and_zero_vm"
+      ],
+      "seconds": 1.1327115000021877
+    },
+    {
+      "model": "tr8",
+      "step": 0.025,
+      "duration": 24.0,
+      "mode": "constant_population",
+      "input_sha256": "2d973628431c84dd0f86745be48a92cff5384dae84a52fc9e22c0246addc9747",
+      "calls": 2,
+      "identical_observed_outputs": true,
+      "tests": [
+        "test_demography_differentiated.DifferentiatedDemographyTests.test_regression_and_full_horizon",
+        "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_reduction_and_active_male_vaccination"
+      ],
+      "seconds": 2.39883770000597
+    },
+    {
+      "model": "tr8",
+      "step": 0.025,
+      "duration": 24.0,
+      "mode": "constant_population",
+      "input_sha256": "a0f5e5f4355dd5d3767a34ed846c060b1564136bca20c80918541990ff8bdb2a",
+      "calls": 3,
+      "identical_observed_outputs": true,
+      "tests": [
+        "test_demography_differentiated.DifferentiatedDemographyTests.test_regression_and_full_horizon",
+        "test_demography_modes.DemographyModesTests.test_original_regression_and_constant_horizon",
+        "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_reduction_and_active_male_vaccination"
+      ],
+      "seconds": 3.492553299991414
+    },
+    {
+      "model": "tr8",
+      "step": 0.025,
+      "duration": 24.0,
+      "mode": "constant_population_differentiated",
+      "input_sha256": "2d973628431c84dd0f86745be48a92cff5384dae84a52fc9e22c0246addc9747",
+      "calls": 2,
+      "identical_observed_outputs": true,
+      "tests": [
+        "test_demography_differentiated.DifferentiatedDemographyTests.test_regression_and_full_horizon",
+        "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_reduction_and_active_male_vaccination"
+      ],
+      "seconds": 2.4314759999979287
+    },
+    {
+      "model": "tr8",
+      "step": 0.025,
+      "duration": 24.0,
+      "mode": "constant_population_differentiated",
+      "input_sha256": "a0f5e5f4355dd5d3767a34ed846c060b1564136bca20c80918541990ff8bdb2a",
+      "calls": 2,
+      "identical_observed_outputs": true,
+      "tests": [
+        "test_demography_differentiated.DifferentiatedDemographyTests.test_regression_and_full_horizon",
+        "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_reduction_and_active_male_vaccination"
+      ],
+      "seconds": 2.359460699997726
+    },
+    {
+      "model": "tr8",
+      "step": 0.025,
+      "duration": 24.0,
+      "mode": "original",
+      "input_sha256": "2d973628431c84dd0f86745be48a92cff5384dae84a52fc9e22c0246addc9747",
+      "calls": 3,
+      "identical_observed_outputs": true,
+      "tests": [
+        "test_demography_differentiated.DifferentiatedDemographyTests.test_regression_and_full_horizon",
+        "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_reduction_and_active_male_vaccination",
+        "test_tr8_simulation.Tr8SimulationTests.test_convergence"
+      ],
+      "seconds": 3.5558661999966716
+    },
+    {
+      "model": "tr8",
+      "step": 0.025,
+      "duration": 24.0,
+      "mode": "original",
+      "input_sha256": "a0f5e5f4355dd5d3767a34ed846c060b1564136bca20c80918541990ff8bdb2a",
+      "calls": 3,
+      "identical_observed_outputs": true,
+      "tests": [
+        "test_demography_differentiated.DifferentiatedDemographyTests.test_regression_and_full_horizon",
+        "test_demography_modes.DemographyModesTests.test_original_regression_and_constant_horizon",
+        "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_reduction_and_active_male_vaccination"
+      ],
+      "seconds": 3.4708759999921313
+    },
+    {
+      "model": "tr8",
+      "step": 0.05,
+      "duration": 24.0,
+      "mode": "constant_population",
+      "input_sha256": "2d973628431c84dd0f86745be48a92cff5384dae84a52fc9e22c0246addc9747",
+      "calls": 2,
+      "identical_observed_outputs": true,
+      "tests": [
+        "test_demography_differentiated.DifferentiatedDemographyTests.test_regression_and_full_horizon",
+        "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_reduction_and_active_male_vaccination"
+      ],
+      "seconds": 1.4649791999981971
+    },
+    {
+      "model": "tr8",
+      "step": 0.05,
+      "duration": 24.0,
+      "mode": "constant_population",
+      "input_sha256": "a0f5e5f4355dd5d3767a34ed846c060b1564136bca20c80918541990ff8bdb2a",
+      "calls": 3,
+      "identical_observed_outputs": true,
+      "tests": [
+        "test_demography_differentiated.DifferentiatedDemographyTests.test_regression_and_full_horizon",
+        "test_demography_modes.DemographyModesTests.test_original_regression_and_constant_horizon",
+        "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_reduction_and_active_male_vaccination"
+      ],
+      "seconds": 1.7904015999956755
+    },
+    {
+      "model": "tr8",
+      "step": 0.05,
+      "duration": 24.0,
+      "mode": "constant_population_differentiated",
+      "input_sha256": "2d973628431c84dd0f86745be48a92cff5384dae84a52fc9e22c0246addc9747",
+      "calls": 2,
+      "identical_observed_outputs": true,
+      "tests": [
+        "test_demography_differentiated.DifferentiatedDemographyTests.test_regression_and_full_horizon",
+        "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_reduction_and_active_male_vaccination"
+      ],
+      "seconds": 1.255816999997478
+    },
+    {
+      "model": "tr8",
+      "step": 0.05,
+      "duration": 24.0,
+      "mode": "constant_population_differentiated",
+      "input_sha256": "a0f5e5f4355dd5d3767a34ed846c060b1564136bca20c80918541990ff8bdb2a",
+      "calls": 2,
+      "identical_observed_outputs": true,
+      "tests": [
+        "test_demography_differentiated.DifferentiatedDemographyTests.test_regression_and_full_horizon",
+        "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_reduction_and_active_male_vaccination"
+      ],
+      "seconds": 1.181553200003691
+    },
+    {
+      "model": "tr8",
+      "step": 0.05,
+      "duration": 24.0,
+      "mode": "original",
+      "input_sha256": "2d973628431c84dd0f86745be48a92cff5384dae84a52fc9e22c0246addc9747",
+      "calls": 3,
+      "identical_observed_outputs": true,
+      "tests": [
+        "test_demography_differentiated.DifferentiatedDemographyTests.test_regression_and_full_horizon",
+        "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_reduction_and_active_male_vaccination",
+        "class_or_module_fixture"
+      ],
+      "seconds": 1.7888082999998005
+    },
+    {
+      "model": "tr8",
+      "step": 0.05,
+      "duration": 24.0,
+      "mode": "original",
+      "input_sha256": "a0f5e5f4355dd5d3767a34ed846c060b1564136bca20c80918541990ff8bdb2a",
+      "calls": 3,
+      "identical_observed_outputs": true,
+      "tests": [
+        "test_demography_differentiated.DifferentiatedDemographyTests.test_regression_and_full_horizon",
+        "test_demography_modes.DemographyModesTests.test_original_regression_and_constant_horizon",
+        "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_reduction_and_active_male_vaccination"
+      ],
+      "seconds": 1.9535050999838859
+    },
+    {
+      "model": "tr8",
+      "step": 0.1,
+      "duration": 24.0,
+      "mode": "constant_population",
+      "input_sha256": "2d973628431c84dd0f86745be48a92cff5384dae84a52fc9e22c0246addc9747",
+      "calls": 2,
+      "identical_observed_outputs": true,
+      "tests": [
+        "test_demography_differentiated.DifferentiatedDemographyTests.test_regression_and_full_horizon",
+        "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_reduction_and_active_male_vaccination"
+      ],
+      "seconds": 0.5795854000170948
+    },
+    {
+      "model": "tr8",
+      "step": 0.1,
+      "duration": 24.0,
+      "mode": "constant_population",
+      "input_sha256": "a0f5e5f4355dd5d3767a34ed846c060b1564136bca20c80918541990ff8bdb2a",
+      "calls": 3,
+      "identical_observed_outputs": true,
+      "tests": [
+        "test_demography_differentiated.DifferentiatedDemographyTests.test_regression_and_full_horizon",
+        "test_demography_modes.DemographyModesTests.test_original_regression_and_constant_horizon",
+        "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_reduction_and_active_male_vaccination"
+      ],
+      "seconds": 0.8862696000287542
+    },
+    {
+      "model": "tr8",
+      "step": 0.1,
+      "duration": 24.0,
+      "mode": "constant_population_differentiated",
+      "input_sha256": "2d973628431c84dd0f86745be48a92cff5384dae84a52fc9e22c0246addc9747",
+      "calls": 2,
+      "identical_observed_outputs": true,
+      "tests": [
+        "test_demography_differentiated.DifferentiatedDemographyTests.test_regression_and_full_horizon",
+        "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_reduction_and_active_male_vaccination"
+      ],
+      "seconds": 0.575743399997009
+    },
+    {
+      "model": "tr8",
+      "step": 0.1,
+      "duration": 24.0,
+      "mode": "constant_population_differentiated",
+      "input_sha256": "a0f5e5f4355dd5d3767a34ed846c060b1564136bca20c80918541990ff8bdb2a",
+      "calls": 2,
+      "identical_observed_outputs": true,
+      "tests": [
+        "test_demography_differentiated.DifferentiatedDemographyTests.test_regression_and_full_horizon",
+        "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_reduction_and_active_male_vaccination"
+      ],
+      "seconds": 0.5713942000002135
+    },
+    {
+      "model": "tr8",
+      "step": 0.1,
+      "duration": 24.0,
+      "mode": "original",
+      "input_sha256": "2d973628431c84dd0f86745be48a92cff5384dae84a52fc9e22c0246addc9747",
+      "calls": 4,
+      "identical_observed_outputs": true,
+      "tests": [
+        "test_demography_differentiated.DifferentiatedDemographyTests.test_regression_and_full_horizon",
+        "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_reduction_and_active_male_vaccination",
+        "class_or_module_fixture",
+        "test_tr8_simulation.Tr8SimulationTests.test_shape_finiteness_nonnegativity_and_reproducibility"
+      ],
+      "seconds": 1.1647657999856165
+    },
+    {
+      "model": "tr8",
+      "step": 0.1,
+      "duration": 24.0,
+      "mode": "original",
+      "input_sha256": "a0f5e5f4355dd5d3767a34ed846c060b1564136bca20c80918541990ff8bdb2a",
+      "calls": 3,
+      "identical_observed_outputs": true,
+      "tests": [
+        "test_demography_differentiated.DifferentiatedDemographyTests.test_regression_and_full_horizon",
+        "test_demography_modes.DemographyModesTests.test_original_regression_and_constant_horizon",
+        "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_reduction_and_active_male_vaccination"
+      ],
+      "seconds": 0.8575337000074796
+    }
+  ],
+  "strict_redundant_calls": 58,
+  "candidate_redundant_calls": 58,
+  "limitations": [
+    "Current process only; calls in CLI subprocesses are not profiled.",
+    "Class fixtures appear as class_or_module_fixture.",
+    "Numeric candidates can differ in metadata/API assertions: not automatically interchangeable.",
+    "Matching outputs certify only observed runs; no caching refactor was implemented."
+  ]
+}

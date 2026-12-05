@@ -1,0 +1,3334 @@
+{
+  "scope": "B2.4-independent-F",
+  "results": [
+    {
+      "instance_id": "pei1:instance:8c0508579112d4a9cdd1b89b65764885be0c5a3ff7612348b6294fa1ef029eb0",
+      "legacy_instance_id": "[\"test_utils.UtilitiesTests.test_coverage_exact_function_and_import_compatibility\", \"M12.a\", \"tests/fixtures/utils/manifest.json\", \"python/src/hpv/models/tr0/vaccination.py\", \"coverage_to_rate\", \"src/hpv/utils/vaccination.py\", \"function_before_to_current\", null]",
+      "point_id": "M12.a",
+      "method_id": "test_utils.UtilitiesTests.test_coverage_exact_function_and_import_compatibility",
+      "original_anchor": {
+        "comparison_path": "docs/test_separation_2D1_2026-11-03/comparison.json",
+        "method_index": 11,
+        "assertion_index": 0,
+        "source_file": "tests/test_utils.py",
+        "source_sha256": "8358f23a7cdc2f547537ed1bb9d7d314e0c6efa46c45819f888705b14900c707",
+        "line": 47,
+        "expression": "self.assertIs(old,coverage_to_rate)"
+      },
+      "manifest_origin": {
+        "path": "tests/fixtures/utils/manifest.json",
+        "version_reference": null
+      },
+      "revision_stage": "function_before_to_current",
+      "arguments": {
+        "values": null,
+        "duration": null
+      },
+      "original_failure_links": [
+        {
+          "original_failure_id": "test_utils.UtilitiesTests.test_coverage_exact_function_and_import_compatibility",
+          "coverage": "contextual"
+        }
+      ],
+      "observation": {
+        "protocol_version": "PEI-1",
+        "observation_id": "pei1:observation:9cd1c370df6fd7cd0cb1f9b526aaa3868349a12ca83e6ce9be8772439c4025be",
+        "run_id": "B2.4",
+        "instance_id": "pei1:instance:8c0508579112d4a9cdd1b89b65764885be0c5a3ff7612348b6294fa1ef029eb0",
+        "attempt": 0,
+        "obligation": null,
+        "execution_origin": "independiente",
+        "execution": {
+          "status": "completada",
+          "reason_code": null,
+          "blocked_by": [],
+          "branch": null,
+          "read_attempt": false,
+          "sequence": null
+        },
+        "comparison": {
+          "status": "coincide",
+          "boolean": true,
+          "expected": {
+            "kind": "function",
+            "module": "hpv.utils.vaccination",
+            "qualname": "coverage_to_rate",
+            "code_filename": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\utils\\vaccination.py"
+          },
+          "observed": {
+            "kind": "function",
+            "module": "hpv.utils.vaccination",
+            "qualname": "coverage_to_rate",
+            "code_filename": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\utils\\vaccination.py"
+          },
+          "predicate_kind": "assertion"
+        },
+        "assertion_result": true,
+        "raw_exception": null,
+        "original_execution": {
+          "status": "no_observada",
+          "evidence_refs": []
+        },
+        "source_observations": [
+          {
+            "current_modules": [
+              {
+                "module": "hpv.utils",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\utils\\__init__.py",
+                "sha256": "9920ef5ab85fc76cafd1a9b90c2106cd66810b893f7bad2f59cbeb4ad7b59081"
+              },
+              {
+                "module": "hpv.utils.vaccination",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\utils\\vaccination.py",
+                "sha256": "f192730ac2bdce8cabc8fd701253f9d7feb9a1b075437108bf58cec152a7a337"
+              },
+              {
+                "module": "hpv.utils.numerics",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\utils\\numerics.py",
+                "sha256": "d09bf93e3b4417c6c0f8a1e14cbf5f75a55acf739edb5cb8d2940a3d1a2347b3"
+              },
+              {
+                "module": "hpv.models.tr0.vaccination",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\models\\tr0\\vaccination.py",
+                "sha256": "654e2aab5ba19a09ce5b8f936ecad9568c5e4ab6802778f41fcb97dcc314977e"
+              },
+              {
+                "module": "hpv.parameters.progression",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\parameters\\progression.py",
+                "sha256": "1aa333ee93372dc69b453c9ba027f25c8fe765f9813ba1c7358c400db1070081"
+              }
+            ],
+            "historical_function": {
+              "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\tests\\fixtures\\utils\\python_before\\src\\hpv\\models\\tr0\\vaccination.py",
+              "archived_path": "tests/fixtures/utils/python_before/src/hpv/models/tr0/vaccination.py",
+              "sha256": "d5d68bf2beccf177dd04d2ef17fdd57b875ac87c7db433194e0cc9757e96baf0",
+              "bytes": 1426,
+              "function": "coverage_to_rate",
+              "ast_sha256": "0a4681ca2ae1968a146c46a34b36e904e05724eb6b706d5523e79afd0db5982b",
+              "compiled_top_level_nodes": 1,
+              "namespace_registered_in_sys_modules": false,
+              "module_imported": false,
+              "docstring_preserved": true
+            },
+            "historical_function_required": false
+          }
+        ],
+        "evidence_refs": [
+          "docs/test_separation_2D2C_B1_1_2026-11-04/mapping_diagnostics.json",
+          "tests/fixtures/utils/manifest.json",
+          "tests/fixtures/utils/python_before/src/hpv/models/tr0/vaccination.py"
+        ],
+        "traceability_context": {
+          "classification_changed": false,
+          "historical_continuity_claim": false,
+          "representations_are_not_comparison_operands": true
+        },
+        "approval_context": {
+          "status": "not_established",
+          "decision_ref": null,
+          "scope": []
+        },
+        "environment": {
+          "python": "3.13.16 (tags/v3.13.16:cbc944f, Sep 30 2026, 19:17:50) [MSC v.1944 64 bit (AMD64)]",
+          "numpy": "2.5.4",
+          "evaluator": "B2.4"
+        }
+      },
+      "operation": "is"
+    },
+    {
+      "instance_id": "pei1:instance:e3ae98efad24ed271bd69eb02cae59689830698b18e25e14205f95fe75efaee6",
+      "legacy_instance_id": "[\"test_utils.UtilitiesTests.test_coverage_exact_function_and_import_compatibility\", \"M12.c\", \"tests/fixtures/utils/manifest.json\", \"python/src/hpv/models/tr0/vaccination.py\", \"0:0.5\", \"src/hpv/utils/vaccination.py\", \"function_before_to_current\", null]",
+      "point_id": "M12.c",
+      "method_id": "test_utils.UtilitiesTests.test_coverage_exact_function_and_import_compatibility",
+      "original_anchor": {
+        "comparison_path": "docs/test_separation_2D1_2026-11-03/comparison.json",
+        "method_index": 11,
+        "assertion_index": 3,
+        "source_file": "tests/test_utils.py",
+        "source_sha256": "8358f23a7cdc2f547537ed1bb9d7d314e0c6efa46c45819f888705b14900c707",
+        "line": 57,
+        "expression": "assert_array_equal(coverage_to_rate(values,duration),old_function(values,duration))"
+      },
+      "manifest_origin": {
+        "path": "tests/fixtures/utils/manifest.json",
+        "version_reference": null
+      },
+      "revision_stage": "function_before_to_current",
+      "arguments": {
+        "values": 0.48,
+        "duration": 0.5
+      },
+      "original_failure_links": [
+        {
+          "original_failure_id": "test_utils.UtilitiesTests.test_coverage_exact_function_and_import_compatibility",
+          "coverage": "contextual"
+        }
+      ],
+      "observation": {
+        "protocol_version": "PEI-1",
+        "observation_id": "pei1:observation:0b6adb72a3db220f70c233da5da48f7de778c086d399d14ba289c5bf5440336e",
+        "run_id": "B2.4",
+        "instance_id": "pei1:instance:e3ae98efad24ed271bd69eb02cae59689830698b18e25e14205f95fe75efaee6",
+        "attempt": 0,
+        "obligation": null,
+        "execution_origin": "independiente",
+        "execution": {
+          "status": "completada",
+          "reason_code": null,
+          "blocked_by": [],
+          "branch": null,
+          "read_attempt": false,
+          "sequence": null
+        },
+        "comparison": {
+          "status": "coincide",
+          "boolean": true,
+          "expected": {
+            "kind": "ndarray",
+            "dtype": "<f8",
+            "shape": [],
+            "values": {
+              "type": "float",
+              "value": "0x1.4ecf732f00389p+0"
+            }
+          },
+          "observed": {
+            "kind": "ndarray",
+            "dtype": "<f8",
+            "shape": [],
+            "values": {
+              "type": "float",
+              "value": "0x1.4ecf732f00389p+0"
+            }
+          },
+          "predicate_kind": "assertion"
+        },
+        "assertion_result": true,
+        "raw_exception": null,
+        "original_execution": {
+          "status": "no_observada",
+          "evidence_refs": []
+        },
+        "source_observations": [
+          {
+            "current_modules": [
+              {
+                "module": "hpv.utils",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\utils\\__init__.py",
+                "sha256": "9920ef5ab85fc76cafd1a9b90c2106cd66810b893f7bad2f59cbeb4ad7b59081"
+              },
+              {
+                "module": "hpv.utils.vaccination",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\utils\\vaccination.py",
+                "sha256": "f192730ac2bdce8cabc8fd701253f9d7feb9a1b075437108bf58cec152a7a337"
+              },
+              {
+                "module": "hpv.utils.numerics",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\utils\\numerics.py",
+                "sha256": "d09bf93e3b4417c6c0f8a1e14cbf5f75a55acf739edb5cb8d2940a3d1a2347b3"
+              },
+              {
+                "module": "hpv.models.tr0.vaccination",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\models\\tr0\\vaccination.py",
+                "sha256": "654e2aab5ba19a09ce5b8f936ecad9568c5e4ab6802778f41fcb97dcc314977e"
+              },
+              {
+                "module": "hpv.parameters.progression",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\parameters\\progression.py",
+                "sha256": "1aa333ee93372dc69b453c9ba027f25c8fe765f9813ba1c7358c400db1070081"
+              }
+            ],
+            "historical_function": {
+              "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\tests\\fixtures\\utils\\python_before\\src\\hpv\\models\\tr0\\vaccination.py",
+              "archived_path": "tests/fixtures/utils/python_before/src/hpv/models/tr0/vaccination.py",
+              "sha256": "d5d68bf2beccf177dd04d2ef17fdd57b875ac87c7db433194e0cc9757e96baf0",
+              "bytes": 1426,
+              "function": "coverage_to_rate",
+              "ast_sha256": "0a4681ca2ae1968a146c46a34b36e904e05724eb6b706d5523e79afd0db5982b",
+              "compiled_top_level_nodes": 1,
+              "namespace_registered_in_sys_modules": false,
+              "module_imported": false,
+              "docstring_preserved": true
+            },
+            "historical_function_required": true
+          }
+        ],
+        "evidence_refs": [
+          "docs/test_separation_2D2C_B1_1_2026-11-04/mapping_diagnostics.json",
+          "tests/fixtures/utils/manifest.json",
+          "tests/fixtures/utils/python_before/src/hpv/models/tr0/vaccination.py"
+        ],
+        "traceability_context": {
+          "classification_changed": false,
+          "historical_continuity_claim": false,
+          "representations_are_not_comparison_operands": true
+        },
+        "approval_context": {
+          "status": "not_established",
+          "decision_ref": null,
+          "scope": []
+        },
+        "environment": {
+          "python": "3.13.16 (tags/v3.13.16:cbc944f, Sep 30 2026, 19:17:50) [MSC v.1944 64 bit (AMD64)]",
+          "numpy": "2.5.4",
+          "evaluator": "B2.4"
+        }
+      },
+      "operation": "numpy.testing.assert_array_equal(defaults)"
+    },
+    {
+      "instance_id": "pei1:instance:3d103d005569b6f51baa53b6ec9fb0616a170ed29acef315cb0adc7f86bb7cc2",
+      "legacy_instance_id": "[\"test_utils.UtilitiesTests.test_coverage_exact_function_and_import_compatibility\", \"M12.c\", \"tests/fixtures/utils/manifest.json\", \"python/src/hpv/models/tr0/vaccination.py\", \"0:1\", \"src/hpv/utils/vaccination.py\", \"function_before_to_current\", null]",
+      "point_id": "M12.c",
+      "method_id": "test_utils.UtilitiesTests.test_coverage_exact_function_and_import_compatibility",
+      "original_anchor": {
+        "comparison_path": "docs/test_separation_2D1_2026-11-03/comparison.json",
+        "method_index": 11,
+        "assertion_index": 3,
+        "source_file": "tests/test_utils.py",
+        "source_sha256": "8358f23a7cdc2f547537ed1bb9d7d314e0c6efa46c45819f888705b14900c707",
+        "line": 57,
+        "expression": "assert_array_equal(coverage_to_rate(values,duration),old_function(values,duration))"
+      },
+      "manifest_origin": {
+        "path": "tests/fixtures/utils/manifest.json",
+        "version_reference": null
+      },
+      "revision_stage": "function_before_to_current",
+      "arguments": {
+        "values": 0.48,
+        "duration": 1
+      },
+      "original_failure_links": [
+        {
+          "original_failure_id": "test_utils.UtilitiesTests.test_coverage_exact_function_and_import_compatibility",
+          "coverage": "contextual"
+        }
+      ],
+      "observation": {
+        "protocol_version": "PEI-1",
+        "observation_id": "pei1:observation:18e87f184f2d350e9850330e97e9d3ebd00f0da56cc5070ad79a62d33992f5d8",
+        "run_id": "B2.4",
+        "instance_id": "pei1:instance:3d103d005569b6f51baa53b6ec9fb0616a170ed29acef315cb0adc7f86bb7cc2",
+        "attempt": 0,
+        "obligation": null,
+        "execution_origin": "independiente",
+        "execution": {
+          "status": "completada",
+          "reason_code": null,
+          "blocked_by": [],
+          "branch": null,
+          "read_attempt": false,
+          "sequence": null
+        },
+        "comparison": {
+          "status": "coincide",
+          "boolean": true,
+          "expected": {
+            "kind": "ndarray",
+            "dtype": "<f8",
+            "shape": [],
+            "values": {
+              "type": "float",
+              "value": "0x1.4ecf732f00389p-1"
+            }
+          },
+          "observed": {
+            "kind": "ndarray",
+            "dtype": "<f8",
+            "shape": [],
+            "values": {
+              "type": "float",
+              "value": "0x1.4ecf732f00389p-1"
+            }
+          },
+          "predicate_kind": "assertion"
+        },
+        "assertion_result": true,
+        "raw_exception": null,
+        "original_execution": {
+          "status": "no_observada",
+          "evidence_refs": []
+        },
+        "source_observations": [
+          {
+            "current_modules": [
+              {
+                "module": "hpv.utils",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\utils\\__init__.py",
+                "sha256": "9920ef5ab85fc76cafd1a9b90c2106cd66810b893f7bad2f59cbeb4ad7b59081"
+              },
+              {
+                "module": "hpv.utils.vaccination",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\utils\\vaccination.py",
+                "sha256": "f192730ac2bdce8cabc8fd701253f9d7feb9a1b075437108bf58cec152a7a337"
+              },
+              {
+                "module": "hpv.utils.numerics",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\utils\\numerics.py",
+                "sha256": "d09bf93e3b4417c6c0f8a1e14cbf5f75a55acf739edb5cb8d2940a3d1a2347b3"
+              },
+              {
+                "module": "hpv.models.tr0.vaccination",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\models\\tr0\\vaccination.py",
+                "sha256": "654e2aab5ba19a09ce5b8f936ecad9568c5e4ab6802778f41fcb97dcc314977e"
+              },
+              {
+                "module": "hpv.parameters.progression",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\parameters\\progression.py",
+                "sha256": "1aa333ee93372dc69b453c9ba027f25c8fe765f9813ba1c7358c400db1070081"
+              }
+            ],
+            "historical_function": {
+              "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\tests\\fixtures\\utils\\python_before\\src\\hpv\\models\\tr0\\vaccination.py",
+              "archived_path": "tests/fixtures/utils/python_before/src/hpv/models/tr0/vaccination.py",
+              "sha256": "d5d68bf2beccf177dd04d2ef17fdd57b875ac87c7db433194e0cc9757e96baf0",
+              "bytes": 1426,
+              "function": "coverage_to_rate",
+              "ast_sha256": "0a4681ca2ae1968a146c46a34b36e904e05724eb6b706d5523e79afd0db5982b",
+              "compiled_top_level_nodes": 1,
+              "namespace_registered_in_sys_modules": false,
+              "module_imported": false,
+              "docstring_preserved": true
+            },
+            "historical_function_required": true
+          }
+        ],
+        "evidence_refs": [
+          "docs/test_separation_2D2C_B1_1_2026-11-04/mapping_diagnostics.json",
+          "tests/fixtures/utils/manifest.json",
+          "tests/fixtures/utils/python_before/src/hpv/models/tr0/vaccination.py"
+        ],
+        "traceability_context": {
+          "classification_changed": false,
+          "historical_continuity_claim": false,
+          "representations_are_not_comparison_operands": true
+        },
+        "approval_context": {
+          "status": "not_established",
+          "decision_ref": null,
+          "scope": []
+        },
+        "environment": {
+          "python": "3.13.16 (tags/v3.13.16:cbc944f, Sep 30 2026, 19:17:50) [MSC v.1944 64 bit (AMD64)]",
+          "numpy": "2.5.4",
+          "evaluator": "B2.4"
+        }
+      },
+      "operation": "numpy.testing.assert_array_equal(defaults)"
+    },
+    {
+      "instance_id": "pei1:instance:61814711b0a797a1dc4e5913be77607f2409ed10a1dc8a3af468f448071bd178",
+      "legacy_instance_id": "[\"test_utils.UtilitiesTests.test_coverage_exact_function_and_import_compatibility\", \"M12.c\", \"tests/fixtures/utils/manifest.json\", \"python/src/hpv/models/tr0/vaccination.py\", \"0:2\", \"src/hpv/utils/vaccination.py\", \"function_before_to_current\", null]",
+      "point_id": "M12.c",
+      "method_id": "test_utils.UtilitiesTests.test_coverage_exact_function_and_import_compatibility",
+      "original_anchor": {
+        "comparison_path": "docs/test_separation_2D1_2026-11-03/comparison.json",
+        "method_index": 11,
+        "assertion_index": 3,
+        "source_file": "tests/test_utils.py",
+        "source_sha256": "8358f23a7cdc2f547537ed1bb9d7d314e0c6efa46c45819f888705b14900c707",
+        "line": 57,
+        "expression": "assert_array_equal(coverage_to_rate(values,duration),old_function(values,duration))"
+      },
+      "manifest_origin": {
+        "path": "tests/fixtures/utils/manifest.json",
+        "version_reference": null
+      },
+      "revision_stage": "function_before_to_current",
+      "arguments": {
+        "values": 0.48,
+        "duration": 2
+      },
+      "original_failure_links": [
+        {
+          "original_failure_id": "test_utils.UtilitiesTests.test_coverage_exact_function_and_import_compatibility",
+          "coverage": "contextual"
+        }
+      ],
+      "observation": {
+        "protocol_version": "PEI-1",
+        "observation_id": "pei1:observation:4205d08acfc5a5d06ec7dd9b7b1f22c6bcc93b3cc5bfd931115b40ce3b63b2d1",
+        "run_id": "B2.4",
+        "instance_id": "pei1:instance:61814711b0a797a1dc4e5913be77607f2409ed10a1dc8a3af468f448071bd178",
+        "attempt": 0,
+        "obligation": null,
+        "execution_origin": "independiente",
+        "execution": {
+          "status": "completada",
+          "reason_code": null,
+          "blocked_by": [],
+          "branch": null,
+          "read_attempt": false,
+          "sequence": null
+        },
+        "comparison": {
+          "status": "coincide",
+          "boolean": true,
+          "expected": {
+            "kind": "ndarray",
+            "dtype": "<f8",
+            "shape": [],
+            "values": {
+              "type": "float",
+              "value": "0x1.4ecf732f00389p-2"
+            }
+          },
+          "observed": {
+            "kind": "ndarray",
+            "dtype": "<f8",
+            "shape": [],
+            "values": {
+              "type": "float",
+              "value": "0x1.4ecf732f00389p-2"
+            }
+          },
+          "predicate_kind": "assertion"
+        },
+        "assertion_result": true,
+        "raw_exception": null,
+        "original_execution": {
+          "status": "no_observada",
+          "evidence_refs": []
+        },
+        "source_observations": [
+          {
+            "current_modules": [
+              {
+                "module": "hpv.utils",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\utils\\__init__.py",
+                "sha256": "9920ef5ab85fc76cafd1a9b90c2106cd66810b893f7bad2f59cbeb4ad7b59081"
+              },
+              {
+                "module": "hpv.utils.vaccination",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\utils\\vaccination.py",
+                "sha256": "f192730ac2bdce8cabc8fd701253f9d7feb9a1b075437108bf58cec152a7a337"
+              },
+              {
+                "module": "hpv.utils.numerics",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\utils\\numerics.py",
+                "sha256": "d09bf93e3b4417c6c0f8a1e14cbf5f75a55acf739edb5cb8d2940a3d1a2347b3"
+              },
+              {
+                "module": "hpv.models.tr0.vaccination",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\models\\tr0\\vaccination.py",
+                "sha256": "654e2aab5ba19a09ce5b8f936ecad9568c5e4ab6802778f41fcb97dcc314977e"
+              },
+              {
+                "module": "hpv.parameters.progression",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\parameters\\progression.py",
+                "sha256": "1aa333ee93372dc69b453c9ba027f25c8fe765f9813ba1c7358c400db1070081"
+              }
+            ],
+            "historical_function": {
+              "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\tests\\fixtures\\utils\\python_before\\src\\hpv\\models\\tr0\\vaccination.py",
+              "archived_path": "tests/fixtures/utils/python_before/src/hpv/models/tr0/vaccination.py",
+              "sha256": "d5d68bf2beccf177dd04d2ef17fdd57b875ac87c7db433194e0cc9757e96baf0",
+              "bytes": 1426,
+              "function": "coverage_to_rate",
+              "ast_sha256": "0a4681ca2ae1968a146c46a34b36e904e05724eb6b706d5523e79afd0db5982b",
+              "compiled_top_level_nodes": 1,
+              "namespace_registered_in_sys_modules": false,
+              "module_imported": false,
+              "docstring_preserved": true
+            },
+            "historical_function_required": true
+          }
+        ],
+        "evidence_refs": [
+          "docs/test_separation_2D2C_B1_1_2026-11-04/mapping_diagnostics.json",
+          "tests/fixtures/utils/manifest.json",
+          "tests/fixtures/utils/python_before/src/hpv/models/tr0/vaccination.py"
+        ],
+        "traceability_context": {
+          "classification_changed": false,
+          "historical_continuity_claim": false,
+          "representations_are_not_comparison_operands": true
+        },
+        "approval_context": {
+          "status": "not_established",
+          "decision_ref": null,
+          "scope": []
+        },
+        "environment": {
+          "python": "3.13.16 (tags/v3.13.16:cbc944f, Sep 30 2026, 19:17:50) [MSC v.1944 64 bit (AMD64)]",
+          "numpy": "2.5.4",
+          "evaluator": "B2.4"
+        }
+      },
+      "operation": "numpy.testing.assert_array_equal(defaults)"
+    },
+    {
+      "instance_id": "pei1:instance:82ae0521a04a270b33bfd4bb4253bb971ae8a27f0031c1daf40ffd4b3f1251c0",
+      "legacy_instance_id": "[\"test_utils.UtilitiesTests.test_coverage_exact_function_and_import_compatibility\", \"M12.c\", \"tests/fixtures/utils/manifest.json\", \"python/src/hpv/models/tr0/vaccination.py\", \"1:0.5\", \"src/hpv/utils/vaccination.py\", \"function_before_to_current\", null]",
+      "point_id": "M12.c",
+      "method_id": "test_utils.UtilitiesTests.test_coverage_exact_function_and_import_compatibility",
+      "original_anchor": {
+        "comparison_path": "docs/test_separation_2D1_2026-11-03/comparison.json",
+        "method_index": 11,
+        "assertion_index": 3,
+        "source_file": "tests/test_utils.py",
+        "source_sha256": "8358f23a7cdc2f547537ed1bb9d7d314e0c6efa46c45819f888705b14900c707",
+        "line": 57,
+        "expression": "assert_array_equal(coverage_to_rate(values,duration),old_function(values,duration))"
+      },
+      "manifest_origin": {
+        "path": "tests/fixtures/utils/manifest.json",
+        "version_reference": null
+      },
+      "revision_stage": "function_before_to_current",
+      "arguments": {
+        "values": [
+          0,
+          0.48,
+          0.7,
+          0.9
+        ],
+        "duration": 0.5
+      },
+      "original_failure_links": [
+        {
+          "original_failure_id": "test_utils.UtilitiesTests.test_coverage_exact_function_and_import_compatibility",
+          "coverage": "contextual"
+        }
+      ],
+      "observation": {
+        "protocol_version": "PEI-1",
+        "observation_id": "pei1:observation:0b50598293a7823e0ab3417adc9d99c332fecc5d7b1c2f3373daee146ee3d5f0",
+        "run_id": "B2.4",
+        "instance_id": "pei1:instance:82ae0521a04a270b33bfd4bb4253bb971ae8a27f0031c1daf40ffd4b3f1251c0",
+        "attempt": 0,
+        "obligation": null,
+        "execution_origin": "independiente",
+        "execution": {
+          "status": "completada",
+          "reason_code": null,
+          "blocked_by": [],
+          "branch": null,
+          "read_attempt": false,
+          "sequence": null
+        },
+        "comparison": {
+          "status": "coincide",
+          "boolean": true,
+          "expected": {
+            "kind": "ndarray",
+            "dtype": "<f8",
+            "shape": [
+              4
+            ],
+            "values": {
+              "type": "list",
+              "value": [
+                {
+                  "type": "float",
+                  "value": "0x0.0p+0"
+                },
+                {
+                  "type": "float",
+                  "value": "0x1.4ecf732f00389p+0"
+                },
+                {
+                  "type": "float",
+                  "value": "0x1.34378fcbda720p+1"
+                },
+                {
+                  "type": "float",
+                  "value": "0x1.26bb1bbb55516p+2"
+                }
+              ]
+            }
+          },
+          "observed": {
+            "kind": "ndarray",
+            "dtype": "<f8",
+            "shape": [
+              4
+            ],
+            "values": {
+              "type": "list",
+              "value": [
+                {
+                  "type": "float",
+                  "value": "0x0.0p+0"
+                },
+                {
+                  "type": "float",
+                  "value": "0x1.4ecf732f00389p+0"
+                },
+                {
+                  "type": "float",
+                  "value": "0x1.34378fcbda720p+1"
+                },
+                {
+                  "type": "float",
+                  "value": "0x1.26bb1bbb55516p+2"
+                }
+              ]
+            }
+          },
+          "predicate_kind": "assertion"
+        },
+        "assertion_result": true,
+        "raw_exception": null,
+        "original_execution": {
+          "status": "no_observada",
+          "evidence_refs": []
+        },
+        "source_observations": [
+          {
+            "current_modules": [
+              {
+                "module": "hpv.utils",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\utils\\__init__.py",
+                "sha256": "9920ef5ab85fc76cafd1a9b90c2106cd66810b893f7bad2f59cbeb4ad7b59081"
+              },
+              {
+                "module": "hpv.utils.vaccination",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\utils\\vaccination.py",
+                "sha256": "f192730ac2bdce8cabc8fd701253f9d7feb9a1b075437108bf58cec152a7a337"
+              },
+              {
+                "module": "hpv.utils.numerics",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\utils\\numerics.py",
+                "sha256": "d09bf93e3b4417c6c0f8a1e14cbf5f75a55acf739edb5cb8d2940a3d1a2347b3"
+              },
+              {
+                "module": "hpv.models.tr0.vaccination",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\models\\tr0\\vaccination.py",
+                "sha256": "654e2aab5ba19a09ce5b8f936ecad9568c5e4ab6802778f41fcb97dcc314977e"
+              },
+              {
+                "module": "hpv.parameters.progression",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\parameters\\progression.py",
+                "sha256": "1aa333ee93372dc69b453c9ba027f25c8fe765f9813ba1c7358c400db1070081"
+              }
+            ],
+            "historical_function": {
+              "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\tests\\fixtures\\utils\\python_before\\src\\hpv\\models\\tr0\\vaccination.py",
+              "archived_path": "tests/fixtures/utils/python_before/src/hpv/models/tr0/vaccination.py",
+              "sha256": "d5d68bf2beccf177dd04d2ef17fdd57b875ac87c7db433194e0cc9757e96baf0",
+              "bytes": 1426,
+              "function": "coverage_to_rate",
+              "ast_sha256": "0a4681ca2ae1968a146c46a34b36e904e05724eb6b706d5523e79afd0db5982b",
+              "compiled_top_level_nodes": 1,
+              "namespace_registered_in_sys_modules": false,
+              "module_imported": false,
+              "docstring_preserved": true
+            },
+            "historical_function_required": true
+          }
+        ],
+        "evidence_refs": [
+          "docs/test_separation_2D2C_B1_1_2026-11-04/mapping_diagnostics.json",
+          "tests/fixtures/utils/manifest.json",
+          "tests/fixtures/utils/python_before/src/hpv/models/tr0/vaccination.py"
+        ],
+        "traceability_context": {
+          "classification_changed": false,
+          "historical_continuity_claim": false,
+          "representations_are_not_comparison_operands": true
+        },
+        "approval_context": {
+          "status": "not_established",
+          "decision_ref": null,
+          "scope": []
+        },
+        "environment": {
+          "python": "3.13.16 (tags/v3.13.16:cbc944f, Sep 30 2026, 19:17:50) [MSC v.1944 64 bit (AMD64)]",
+          "numpy": "2.5.4",
+          "evaluator": "B2.4"
+        }
+      },
+      "operation": "numpy.testing.assert_array_equal(defaults)"
+    },
+    {
+      "instance_id": "pei1:instance:c07e3eead57e666d3bc298583b5ce8ef055e9d13d90f9d440ad8ca178c9df5b2",
+      "legacy_instance_id": "[\"test_utils.UtilitiesTests.test_coverage_exact_function_and_import_compatibility\", \"M12.c\", \"tests/fixtures/utils/manifest.json\", \"python/src/hpv/models/tr0/vaccination.py\", \"1:1\", \"src/hpv/utils/vaccination.py\", \"function_before_to_current\", null]",
+      "point_id": "M12.c",
+      "method_id": "test_utils.UtilitiesTests.test_coverage_exact_function_and_import_compatibility",
+      "original_anchor": {
+        "comparison_path": "docs/test_separation_2D1_2026-11-03/comparison.json",
+        "method_index": 11,
+        "assertion_index": 3,
+        "source_file": "tests/test_utils.py",
+        "source_sha256": "8358f23a7cdc2f547537ed1bb9d7d314e0c6efa46c45819f888705b14900c707",
+        "line": 57,
+        "expression": "assert_array_equal(coverage_to_rate(values,duration),old_function(values,duration))"
+      },
+      "manifest_origin": {
+        "path": "tests/fixtures/utils/manifest.json",
+        "version_reference": null
+      },
+      "revision_stage": "function_before_to_current",
+      "arguments": {
+        "values": [
+          0,
+          0.48,
+          0.7,
+          0.9
+        ],
+        "duration": 1
+      },
+      "original_failure_links": [
+        {
+          "original_failure_id": "test_utils.UtilitiesTests.test_coverage_exact_function_and_import_compatibility",
+          "coverage": "contextual"
+        }
+      ],
+      "observation": {
+        "protocol_version": "PEI-1",
+        "observation_id": "pei1:observation:35b4920b98c5eae5841df5c9dab1a4b83a3d590a81afd4ba61cf3dc036a8f22b",
+        "run_id": "B2.4",
+        "instance_id": "pei1:instance:c07e3eead57e666d3bc298583b5ce8ef055e9d13d90f9d440ad8ca178c9df5b2",
+        "attempt": 0,
+        "obligation": null,
+        "execution_origin": "independiente",
+        "execution": {
+          "status": "completada",
+          "reason_code": null,
+          "blocked_by": [],
+          "branch": null,
+          "read_attempt": false,
+          "sequence": null
+        },
+        "comparison": {
+          "status": "coincide",
+          "boolean": true,
+          "expected": {
+            "kind": "ndarray",
+            "dtype": "<f8",
+            "shape": [
+              4
+            ],
+            "values": {
+              "type": "list",
+              "value": [
+                {
+                  "type": "float",
+                  "value": "0x0.0p+0"
+                },
+                {
+                  "type": "float",
+                  "value": "0x1.4ecf732f00389p-1"
+                },
+                {
+                  "type": "float",
+                  "value": "0x1.34378fcbda720p+0"
+                },
+                {
+                  "type": "float",
+                  "value": "0x1.26bb1bbb55516p+1"
+                }
+              ]
+            }
+          },
+          "observed": {
+            "kind": "ndarray",
+            "dtype": "<f8",
+            "shape": [
+              4
+            ],
+            "values": {
+              "type": "list",
+              "value": [
+                {
+                  "type": "float",
+                  "value": "0x0.0p+0"
+                },
+                {
+                  "type": "float",
+                  "value": "0x1.4ecf732f00389p-1"
+                },
+                {
+                  "type": "float",
+                  "value": "0x1.34378fcbda720p+0"
+                },
+                {
+                  "type": "float",
+                  "value": "0x1.26bb1bbb55516p+1"
+                }
+              ]
+            }
+          },
+          "predicate_kind": "assertion"
+        },
+        "assertion_result": true,
+        "raw_exception": null,
+        "original_execution": {
+          "status": "no_observada",
+          "evidence_refs": []
+        },
+        "source_observations": [
+          {
+            "current_modules": [
+              {
+                "module": "hpv.utils",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\utils\\__init__.py",
+                "sha256": "9920ef5ab85fc76cafd1a9b90c2106cd66810b893f7bad2f59cbeb4ad7b59081"
+              },
+              {
+                "module": "hpv.utils.vaccination",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\utils\\vaccination.py",
+                "sha256": "f192730ac2bdce8cabc8fd701253f9d7feb9a1b075437108bf58cec152a7a337"
+              },
+              {
+                "module": "hpv.utils.numerics",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\utils\\numerics.py",
+                "sha256": "d09bf93e3b4417c6c0f8a1e14cbf5f75a55acf739edb5cb8d2940a3d1a2347b3"
+              },
+              {
+                "module": "hpv.models.tr0.vaccination",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\models\\tr0\\vaccination.py",
+                "sha256": "654e2aab5ba19a09ce5b8f936ecad9568c5e4ab6802778f41fcb97dcc314977e"
+              },
+              {
+                "module": "hpv.parameters.progression",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\parameters\\progression.py",
+                "sha256": "1aa333ee93372dc69b453c9ba027f25c8fe765f9813ba1c7358c400db1070081"
+              }
+            ],
+            "historical_function": {
+              "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\tests\\fixtures\\utils\\python_before\\src\\hpv\\models\\tr0\\vaccination.py",
+              "archived_path": "tests/fixtures/utils/python_before/src/hpv/models/tr0/vaccination.py",
+              "sha256": "d5d68bf2beccf177dd04d2ef17fdd57b875ac87c7db433194e0cc9757e96baf0",
+              "bytes": 1426,
+              "function": "coverage_to_rate",
+              "ast_sha256": "0a4681ca2ae1968a146c46a34b36e904e05724eb6b706d5523e79afd0db5982b",
+              "compiled_top_level_nodes": 1,
+              "namespace_registered_in_sys_modules": false,
+              "module_imported": false,
+              "docstring_preserved": true
+            },
+            "historical_function_required": true
+          }
+        ],
+        "evidence_refs": [
+          "docs/test_separation_2D2C_B1_1_2026-11-04/mapping_diagnostics.json",
+          "tests/fixtures/utils/manifest.json",
+          "tests/fixtures/utils/python_before/src/hpv/models/tr0/vaccination.py"
+        ],
+        "traceability_context": {
+          "classification_changed": false,
+          "historical_continuity_claim": false,
+          "representations_are_not_comparison_operands": true
+        },
+        "approval_context": {
+          "status": "not_established",
+          "decision_ref": null,
+          "scope": []
+        },
+        "environment": {
+          "python": "3.13.16 (tags/v3.13.16:cbc944f, Sep 30 2026, 19:17:50) [MSC v.1944 64 bit (AMD64)]",
+          "numpy": "2.5.4",
+          "evaluator": "B2.4"
+        }
+      },
+      "operation": "numpy.testing.assert_array_equal(defaults)"
+    },
+    {
+      "instance_id": "pei1:instance:243e8eacd1f464c783244c2396dafac55523f7dd282a468b61f2c635443956d7",
+      "legacy_instance_id": "[\"test_utils.UtilitiesTests.test_coverage_exact_function_and_import_compatibility\", \"M12.c\", \"tests/fixtures/utils/manifest.json\", \"python/src/hpv/models/tr0/vaccination.py\", \"1:2\", \"src/hpv/utils/vaccination.py\", \"function_before_to_current\", null]",
+      "point_id": "M12.c",
+      "method_id": "test_utils.UtilitiesTests.test_coverage_exact_function_and_import_compatibility",
+      "original_anchor": {
+        "comparison_path": "docs/test_separation_2D1_2026-11-03/comparison.json",
+        "method_index": 11,
+        "assertion_index": 3,
+        "source_file": "tests/test_utils.py",
+        "source_sha256": "8358f23a7cdc2f547537ed1bb9d7d314e0c6efa46c45819f888705b14900c707",
+        "line": 57,
+        "expression": "assert_array_equal(coverage_to_rate(values,duration),old_function(values,duration))"
+      },
+      "manifest_origin": {
+        "path": "tests/fixtures/utils/manifest.json",
+        "version_reference": null
+      },
+      "revision_stage": "function_before_to_current",
+      "arguments": {
+        "values": [
+          0,
+          0.48,
+          0.7,
+          0.9
+        ],
+        "duration": 2
+      },
+      "original_failure_links": [
+        {
+          "original_failure_id": "test_utils.UtilitiesTests.test_coverage_exact_function_and_import_compatibility",
+          "coverage": "contextual"
+        }
+      ],
+      "observation": {
+        "protocol_version": "PEI-1",
+        "observation_id": "pei1:observation:055a97f5d0dac54fc35c456ed23a8be7bbe15ba81cac5a8d21989abb0b91a685",
+        "run_id": "B2.4",
+        "instance_id": "pei1:instance:243e8eacd1f464c783244c2396dafac55523f7dd282a468b61f2c635443956d7",
+        "attempt": 0,
+        "obligation": null,
+        "execution_origin": "independiente",
+        "execution": {
+          "status": "completada",
+          "reason_code": null,
+          "blocked_by": [],
+          "branch": null,
+          "read_attempt": false,
+          "sequence": null
+        },
+        "comparison": {
+          "status": "coincide",
+          "boolean": true,
+          "expected": {
+            "kind": "ndarray",
+            "dtype": "<f8",
+            "shape": [
+              4
+            ],
+            "values": {
+              "type": "list",
+              "value": [
+                {
+                  "type": "float",
+                  "value": "0x0.0p+0"
+                },
+                {
+                  "type": "float",
+                  "value": "0x1.4ecf732f00389p-2"
+                },
+                {
+                  "type": "float",
+                  "value": "0x1.34378fcbda720p-1"
+                },
+                {
+                  "type": "float",
+                  "value": "0x1.26bb1bbb55516p+0"
+                }
+              ]
+            }
+          },
+          "observed": {
+            "kind": "ndarray",
+            "dtype": "<f8",
+            "shape": [
+              4
+            ],
+            "values": {
+              "type": "list",
+              "value": [
+                {
+                  "type": "float",
+                  "value": "0x0.0p+0"
+                },
+                {
+                  "type": "float",
+                  "value": "0x1.4ecf732f00389p-2"
+                },
+                {
+                  "type": "float",
+                  "value": "0x1.34378fcbda720p-1"
+                },
+                {
+                  "type": "float",
+                  "value": "0x1.26bb1bbb55516p+0"
+                }
+              ]
+            }
+          },
+          "predicate_kind": "assertion"
+        },
+        "assertion_result": true,
+        "raw_exception": null,
+        "original_execution": {
+          "status": "no_observada",
+          "evidence_refs": []
+        },
+        "source_observations": [
+          {
+            "current_modules": [
+              {
+                "module": "hpv.utils",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\utils\\__init__.py",
+                "sha256": "9920ef5ab85fc76cafd1a9b90c2106cd66810b893f7bad2f59cbeb4ad7b59081"
+              },
+              {
+                "module": "hpv.utils.vaccination",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\utils\\vaccination.py",
+                "sha256": "f192730ac2bdce8cabc8fd701253f9d7feb9a1b075437108bf58cec152a7a337"
+              },
+              {
+                "module": "hpv.utils.numerics",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\utils\\numerics.py",
+                "sha256": "d09bf93e3b4417c6c0f8a1e14cbf5f75a55acf739edb5cb8d2940a3d1a2347b3"
+              },
+              {
+                "module": "hpv.models.tr0.vaccination",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\models\\tr0\\vaccination.py",
+                "sha256": "654e2aab5ba19a09ce5b8f936ecad9568c5e4ab6802778f41fcb97dcc314977e"
+              },
+              {
+                "module": "hpv.parameters.progression",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\parameters\\progression.py",
+                "sha256": "1aa333ee93372dc69b453c9ba027f25c8fe765f9813ba1c7358c400db1070081"
+              }
+            ],
+            "historical_function": {
+              "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\tests\\fixtures\\utils\\python_before\\src\\hpv\\models\\tr0\\vaccination.py",
+              "archived_path": "tests/fixtures/utils/python_before/src/hpv/models/tr0/vaccination.py",
+              "sha256": "d5d68bf2beccf177dd04d2ef17fdd57b875ac87c7db433194e0cc9757e96baf0",
+              "bytes": 1426,
+              "function": "coverage_to_rate",
+              "ast_sha256": "0a4681ca2ae1968a146c46a34b36e904e05724eb6b706d5523e79afd0db5982b",
+              "compiled_top_level_nodes": 1,
+              "namespace_registered_in_sys_modules": false,
+              "module_imported": false,
+              "docstring_preserved": true
+            },
+            "historical_function_required": true
+          }
+        ],
+        "evidence_refs": [
+          "docs/test_separation_2D2C_B1_1_2026-11-04/mapping_diagnostics.json",
+          "tests/fixtures/utils/manifest.json",
+          "tests/fixtures/utils/python_before/src/hpv/models/tr0/vaccination.py"
+        ],
+        "traceability_context": {
+          "classification_changed": false,
+          "historical_continuity_claim": false,
+          "representations_are_not_comparison_operands": true
+        },
+        "approval_context": {
+          "status": "not_established",
+          "decision_ref": null,
+          "scope": []
+        },
+        "environment": {
+          "python": "3.13.16 (tags/v3.13.16:cbc944f, Sep 30 2026, 19:17:50) [MSC v.1944 64 bit (AMD64)]",
+          "numpy": "2.5.4",
+          "evaluator": "B2.4"
+        }
+      },
+      "operation": "numpy.testing.assert_array_equal(defaults)"
+    },
+    {
+      "instance_id": "pei1:instance:fcc0752ba13e9b73865c4567047d1cf42d6d62db8ace3e64d93a27eb492e5c31",
+      "legacy_instance_id": "[\"test_utils.UtilitiesTests.test_coverage_exact_function_and_import_compatibility\", \"M12.c\", \"tests/fixtures/utils/manifest.json\", \"python/src/hpv/models/tr0/vaccination.py\", \"2:0.5\", \"src/hpv/utils/vaccination.py\", \"function_before_to_current\", null]",
+      "point_id": "M12.c",
+      "method_id": "test_utils.UtilitiesTests.test_coverage_exact_function_and_import_compatibility",
+      "original_anchor": {
+        "comparison_path": "docs/test_separation_2D1_2026-11-03/comparison.json",
+        "method_index": 11,
+        "assertion_index": 3,
+        "source_file": "tests/test_utils.py",
+        "source_sha256": "8358f23a7cdc2f547537ed1bb9d7d314e0c6efa46c45819f888705b14900c707",
+        "line": 57,
+        "expression": "assert_array_equal(coverage_to_rate(values,duration),old_function(values,duration))"
+      },
+      "manifest_origin": {
+        "path": "tests/fixtures/utils/manifest.json",
+        "version_reference": null
+      },
+      "revision_stage": "function_before_to_current",
+      "arguments": {
+        "values": [
+          [
+            0,
+            0.2
+          ],
+          [
+            0.4,
+            0.9
+          ]
+        ],
+        "duration": 0.5
+      },
+      "original_failure_links": [
+        {
+          "original_failure_id": "test_utils.UtilitiesTests.test_coverage_exact_function_and_import_compatibility",
+          "coverage": "contextual"
+        }
+      ],
+      "observation": {
+        "protocol_version": "PEI-1",
+        "observation_id": "pei1:observation:cd83ca79346093cfcb07bb3e416c9028a5a9bfcd57814206c3d56b2cd59b06e0",
+        "run_id": "B2.4",
+        "instance_id": "pei1:instance:fcc0752ba13e9b73865c4567047d1cf42d6d62db8ace3e64d93a27eb492e5c31",
+        "attempt": 0,
+        "obligation": null,
+        "execution_origin": "independiente",
+        "execution": {
+          "status": "completada",
+          "reason_code": null,
+          "blocked_by": [],
+          "branch": null,
+          "read_attempt": false,
+          "sequence": null
+        },
+        "comparison": {
+          "status": "coincide",
+          "boolean": true,
+          "expected": {
+            "kind": "ndarray",
+            "dtype": "<f8",
+            "shape": [
+              2,
+              2
+            ],
+            "values": {
+              "type": "list",
+              "value": [
+                {
+                  "type": "list",
+                  "value": [
+                    {
+                      "type": "float",
+                      "value": "0x0.0p+0"
+                    },
+                    {
+                      "type": "float",
+                      "value": "0x1.c8ff7c79a9a20p-2"
+                    }
+                  ]
+                },
+                {
+                  "type": "list",
+                  "value": [
+                    {
+                      "type": "float",
+                      "value": "0x1.058aefa811452p+0"
+                    },
+                    {
+                      "type": "float",
+                      "value": "0x1.26bb1bbb55516p+2"
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "observed": {
+            "kind": "ndarray",
+            "dtype": "<f8",
+            "shape": [
+              2,
+              2
+            ],
+            "values": {
+              "type": "list",
+              "value": [
+                {
+                  "type": "list",
+                  "value": [
+                    {
+                      "type": "float",
+                      "value": "0x0.0p+0"
+                    },
+                    {
+                      "type": "float",
+                      "value": "0x1.c8ff7c79a9a20p-2"
+                    }
+                  ]
+                },
+                {
+                  "type": "list",
+                  "value": [
+                    {
+                      "type": "float",
+                      "value": "0x1.058aefa811452p+0"
+                    },
+                    {
+                      "type": "float",
+                      "value": "0x1.26bb1bbb55516p+2"
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "predicate_kind": "assertion"
+        },
+        "assertion_result": true,
+        "raw_exception": null,
+        "original_execution": {
+          "status": "no_observada",
+          "evidence_refs": []
+        },
+        "source_observations": [
+          {
+            "current_modules": [
+              {
+                "module": "hpv.utils",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\utils\\__init__.py",
+                "sha256": "9920ef5ab85fc76cafd1a9b90c2106cd66810b893f7bad2f59cbeb4ad7b59081"
+              },
+              {
+                "module": "hpv.utils.vaccination",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\utils\\vaccination.py",
+                "sha256": "f192730ac2bdce8cabc8fd701253f9d7feb9a1b075437108bf58cec152a7a337"
+              },
+              {
+                "module": "hpv.utils.numerics",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\utils\\numerics.py",
+                "sha256": "d09bf93e3b4417c6c0f8a1e14cbf5f75a55acf739edb5cb8d2940a3d1a2347b3"
+              },
+              {
+                "module": "hpv.models.tr0.vaccination",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\models\\tr0\\vaccination.py",
+                "sha256": "654e2aab5ba19a09ce5b8f936ecad9568c5e4ab6802778f41fcb97dcc314977e"
+              },
+              {
+                "module": "hpv.parameters.progression",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\parameters\\progression.py",
+                "sha256": "1aa333ee93372dc69b453c9ba027f25c8fe765f9813ba1c7358c400db1070081"
+              }
+            ],
+            "historical_function": {
+              "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\tests\\fixtures\\utils\\python_before\\src\\hpv\\models\\tr0\\vaccination.py",
+              "archived_path": "tests/fixtures/utils/python_before/src/hpv/models/tr0/vaccination.py",
+              "sha256": "d5d68bf2beccf177dd04d2ef17fdd57b875ac87c7db433194e0cc9757e96baf0",
+              "bytes": 1426,
+              "function": "coverage_to_rate",
+              "ast_sha256": "0a4681ca2ae1968a146c46a34b36e904e05724eb6b706d5523e79afd0db5982b",
+              "compiled_top_level_nodes": 1,
+              "namespace_registered_in_sys_modules": false,
+              "module_imported": false,
+              "docstring_preserved": true
+            },
+            "historical_function_required": true
+          }
+        ],
+        "evidence_refs": [
+          "docs/test_separation_2D2C_B1_1_2026-11-04/mapping_diagnostics.json",
+          "tests/fixtures/utils/manifest.json",
+          "tests/fixtures/utils/python_before/src/hpv/models/tr0/vaccination.py"
+        ],
+        "traceability_context": {
+          "classification_changed": false,
+          "historical_continuity_claim": false,
+          "representations_are_not_comparison_operands": true
+        },
+        "approval_context": {
+          "status": "not_established",
+          "decision_ref": null,
+          "scope": []
+        },
+        "environment": {
+          "python": "3.13.16 (tags/v3.13.16:cbc944f, Sep 30 2026, 19:17:50) [MSC v.1944 64 bit (AMD64)]",
+          "numpy": "2.5.4",
+          "evaluator": "B2.4"
+        }
+      },
+      "operation": "numpy.testing.assert_array_equal(defaults)"
+    },
+    {
+      "instance_id": "pei1:instance:0a892a7b5f8bd24e1218b12dd5ad20fddf98e10ed7a0a11908537d13d4784b38",
+      "legacy_instance_id": "[\"test_utils.UtilitiesTests.test_coverage_exact_function_and_import_compatibility\", \"M12.c\", \"tests/fixtures/utils/manifest.json\", \"python/src/hpv/models/tr0/vaccination.py\", \"2:1\", \"src/hpv/utils/vaccination.py\", \"function_before_to_current\", null]",
+      "point_id": "M12.c",
+      "method_id": "test_utils.UtilitiesTests.test_coverage_exact_function_and_import_compatibility",
+      "original_anchor": {
+        "comparison_path": "docs/test_separation_2D1_2026-11-03/comparison.json",
+        "method_index": 11,
+        "assertion_index": 3,
+        "source_file": "tests/test_utils.py",
+        "source_sha256": "8358f23a7cdc2f547537ed1bb9d7d314e0c6efa46c45819f888705b14900c707",
+        "line": 57,
+        "expression": "assert_array_equal(coverage_to_rate(values,duration),old_function(values,duration))"
+      },
+      "manifest_origin": {
+        "path": "tests/fixtures/utils/manifest.json",
+        "version_reference": null
+      },
+      "revision_stage": "function_before_to_current",
+      "arguments": {
+        "values": [
+          [
+            0,
+            0.2
+          ],
+          [
+            0.4,
+            0.9
+          ]
+        ],
+        "duration": 1
+      },
+      "original_failure_links": [
+        {
+          "original_failure_id": "test_utils.UtilitiesTests.test_coverage_exact_function_and_import_compatibility",
+          "coverage": "contextual"
+        }
+      ],
+      "observation": {
+        "protocol_version": "PEI-1",
+        "observation_id": "pei1:observation:102f42ddd0fa80fac3b056e3dbad7573ffc0d7d18641e8f667916d6970117b08",
+        "run_id": "B2.4",
+        "instance_id": "pei1:instance:0a892a7b5f8bd24e1218b12dd5ad20fddf98e10ed7a0a11908537d13d4784b38",
+        "attempt": 0,
+        "obligation": null,
+        "execution_origin": "independiente",
+        "execution": {
+          "status": "completada",
+          "reason_code": null,
+          "blocked_by": [],
+          "branch": null,
+          "read_attempt": false,
+          "sequence": null
+        },
+        "comparison": {
+          "status": "coincide",
+          "boolean": true,
+          "expected": {
+            "kind": "ndarray",
+            "dtype": "<f8",
+            "shape": [
+              2,
+              2
+            ],
+            "values": {
+              "type": "list",
+              "value": [
+                {
+                  "type": "list",
+                  "value": [
+                    {
+                      "type": "float",
+                      "value": "0x0.0p+0"
+                    },
+                    {
+                      "type": "float",
+                      "value": "0x1.c8ff7c79a9a20p-3"
+                    }
+                  ]
+                },
+                {
+                  "type": "list",
+                  "value": [
+                    {
+                      "type": "float",
+                      "value": "0x1.058aefa811452p-1"
+                    },
+                    {
+                      "type": "float",
+                      "value": "0x1.26bb1bbb55516p+1"
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "observed": {
+            "kind": "ndarray",
+            "dtype": "<f8",
+            "shape": [
+              2,
+              2
+            ],
+            "values": {
+              "type": "list",
+              "value": [
+                {
+                  "type": "list",
+                  "value": [
+                    {
+                      "type": "float",
+                      "value": "0x0.0p+0"
+                    },
+                    {
+                      "type": "float",
+                      "value": "0x1.c8ff7c79a9a20p-3"
+                    }
+                  ]
+                },
+                {
+                  "type": "list",
+                  "value": [
+                    {
+                      "type": "float",
+                      "value": "0x1.058aefa811452p-1"
+                    },
+                    {
+                      "type": "float",
+                      "value": "0x1.26bb1bbb55516p+1"
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "predicate_kind": "assertion"
+        },
+        "assertion_result": true,
+        "raw_exception": null,
+        "original_execution": {
+          "status": "no_observada",
+          "evidence_refs": []
+        },
+        "source_observations": [
+          {
+            "current_modules": [
+              {
+                "module": "hpv.utils",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\utils\\__init__.py",
+                "sha256": "9920ef5ab85fc76cafd1a9b90c2106cd66810b893f7bad2f59cbeb4ad7b59081"
+              },
+              {
+                "module": "hpv.utils.vaccination",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\utils\\vaccination.py",
+                "sha256": "f192730ac2bdce8cabc8fd701253f9d7feb9a1b075437108bf58cec152a7a337"
+              },
+              {
+                "module": "hpv.utils.numerics",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\utils\\numerics.py",
+                "sha256": "d09bf93e3b4417c6c0f8a1e14cbf5f75a55acf739edb5cb8d2940a3d1a2347b3"
+              },
+              {
+                "module": "hpv.models.tr0.vaccination",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\models\\tr0\\vaccination.py",
+                "sha256": "654e2aab5ba19a09ce5b8f936ecad9568c5e4ab6802778f41fcb97dcc314977e"
+              },
+              {
+                "module": "hpv.parameters.progression",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\parameters\\progression.py",
+                "sha256": "1aa333ee93372dc69b453c9ba027f25c8fe765f9813ba1c7358c400db1070081"
+              }
+            ],
+            "historical_function": {
+              "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\tests\\fixtures\\utils\\python_before\\src\\hpv\\models\\tr0\\vaccination.py",
+              "archived_path": "tests/fixtures/utils/python_before/src/hpv/models/tr0/vaccination.py",
+              "sha256": "d5d68bf2beccf177dd04d2ef17fdd57b875ac87c7db433194e0cc9757e96baf0",
+              "bytes": 1426,
+              "function": "coverage_to_rate",
+              "ast_sha256": "0a4681ca2ae1968a146c46a34b36e904e05724eb6b706d5523e79afd0db5982b",
+              "compiled_top_level_nodes": 1,
+              "namespace_registered_in_sys_modules": false,
+              "module_imported": false,
+              "docstring_preserved": true
+            },
+            "historical_function_required": true
+          }
+        ],
+        "evidence_refs": [
+          "docs/test_separation_2D2C_B1_1_2026-11-04/mapping_diagnostics.json",
+          "tests/fixtures/utils/manifest.json",
+          "tests/fixtures/utils/python_before/src/hpv/models/tr0/vaccination.py"
+        ],
+        "traceability_context": {
+          "classification_changed": false,
+          "historical_continuity_claim": false,
+          "representations_are_not_comparison_operands": true
+        },
+        "approval_context": {
+          "status": "not_established",
+          "decision_ref": null,
+          "scope": []
+        },
+        "environment": {
+          "python": "3.13.16 (tags/v3.13.16:cbc944f, Sep 30 2026, 19:17:50) [MSC v.1944 64 bit (AMD64)]",
+          "numpy": "2.5.4",
+          "evaluator": "B2.4"
+        }
+      },
+      "operation": "numpy.testing.assert_array_equal(defaults)"
+    },
+    {
+      "instance_id": "pei1:instance:a5faed3dd7866774d2e585c0da8ebe2ef6d1e8c4e34d0d0d89decfc2928d12e1",
+      "legacy_instance_id": "[\"test_utils.UtilitiesTests.test_coverage_exact_function_and_import_compatibility\", \"M12.c\", \"tests/fixtures/utils/manifest.json\", \"python/src/hpv/models/tr0/vaccination.py\", \"2:2\", \"src/hpv/utils/vaccination.py\", \"function_before_to_current\", null]",
+      "point_id": "M12.c",
+      "method_id": "test_utils.UtilitiesTests.test_coverage_exact_function_and_import_compatibility",
+      "original_anchor": {
+        "comparison_path": "docs/test_separation_2D1_2026-11-03/comparison.json",
+        "method_index": 11,
+        "assertion_index": 3,
+        "source_file": "tests/test_utils.py",
+        "source_sha256": "8358f23a7cdc2f547537ed1bb9d7d314e0c6efa46c45819f888705b14900c707",
+        "line": 57,
+        "expression": "assert_array_equal(coverage_to_rate(values,duration),old_function(values,duration))"
+      },
+      "manifest_origin": {
+        "path": "tests/fixtures/utils/manifest.json",
+        "version_reference": null
+      },
+      "revision_stage": "function_before_to_current",
+      "arguments": {
+        "values": [
+          [
+            0,
+            0.2
+          ],
+          [
+            0.4,
+            0.9
+          ]
+        ],
+        "duration": 2
+      },
+      "original_failure_links": [
+        {
+          "original_failure_id": "test_utils.UtilitiesTests.test_coverage_exact_function_and_import_compatibility",
+          "coverage": "contextual"
+        }
+      ],
+      "observation": {
+        "protocol_version": "PEI-1",
+        "observation_id": "pei1:observation:750a5c60a7933139a152be358a068699dd24f2c561e2a924ef253a49c9ee87d9",
+        "run_id": "B2.4",
+        "instance_id": "pei1:instance:a5faed3dd7866774d2e585c0da8ebe2ef6d1e8c4e34d0d0d89decfc2928d12e1",
+        "attempt": 0,
+        "obligation": null,
+        "execution_origin": "independiente",
+        "execution": {
+          "status": "completada",
+          "reason_code": null,
+          "blocked_by": [],
+          "branch": null,
+          "read_attempt": false,
+          "sequence": null
+        },
+        "comparison": {
+          "status": "coincide",
+          "boolean": true,
+          "expected": {
+            "kind": "ndarray",
+            "dtype": "<f8",
+            "shape": [
+              2,
+              2
+            ],
+            "values": {
+              "type": "list",
+              "value": [
+                {
+                  "type": "list",
+                  "value": [
+                    {
+                      "type": "float",
+                      "value": "0x0.0p+0"
+                    },
+                    {
+                      "type": "float",
+                      "value": "0x1.c8ff7c79a9a20p-4"
+                    }
+                  ]
+                },
+                {
+                  "type": "list",
+                  "value": [
+                    {
+                      "type": "float",
+                      "value": "0x1.058aefa811452p-2"
+                    },
+                    {
+                      "type": "float",
+                      "value": "0x1.26bb1bbb55516p+0"
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "observed": {
+            "kind": "ndarray",
+            "dtype": "<f8",
+            "shape": [
+              2,
+              2
+            ],
+            "values": {
+              "type": "list",
+              "value": [
+                {
+                  "type": "list",
+                  "value": [
+                    {
+                      "type": "float",
+                      "value": "0x0.0p+0"
+                    },
+                    {
+                      "type": "float",
+                      "value": "0x1.c8ff7c79a9a20p-4"
+                    }
+                  ]
+                },
+                {
+                  "type": "list",
+                  "value": [
+                    {
+                      "type": "float",
+                      "value": "0x1.058aefa811452p-2"
+                    },
+                    {
+                      "type": "float",
+                      "value": "0x1.26bb1bbb55516p+0"
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "predicate_kind": "assertion"
+        },
+        "assertion_result": true,
+        "raw_exception": null,
+        "original_execution": {
+          "status": "no_observada",
+          "evidence_refs": []
+        },
+        "source_observations": [
+          {
+            "current_modules": [
+              {
+                "module": "hpv.utils",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\utils\\__init__.py",
+                "sha256": "9920ef5ab85fc76cafd1a9b90c2106cd66810b893f7bad2f59cbeb4ad7b59081"
+              },
+              {
+                "module": "hpv.utils.vaccination",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\utils\\vaccination.py",
+                "sha256": "f192730ac2bdce8cabc8fd701253f9d7feb9a1b075437108bf58cec152a7a337"
+              },
+              {
+                "module": "hpv.utils.numerics",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\utils\\numerics.py",
+                "sha256": "d09bf93e3b4417c6c0f8a1e14cbf5f75a55acf739edb5cb8d2940a3d1a2347b3"
+              },
+              {
+                "module": "hpv.models.tr0.vaccination",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\models\\tr0\\vaccination.py",
+                "sha256": "654e2aab5ba19a09ce5b8f936ecad9568c5e4ab6802778f41fcb97dcc314977e"
+              },
+              {
+                "module": "hpv.parameters.progression",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\parameters\\progression.py",
+                "sha256": "1aa333ee93372dc69b453c9ba027f25c8fe765f9813ba1c7358c400db1070081"
+              }
+            ],
+            "historical_function": {
+              "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\tests\\fixtures\\utils\\python_before\\src\\hpv\\models\\tr0\\vaccination.py",
+              "archived_path": "tests/fixtures/utils/python_before/src/hpv/models/tr0/vaccination.py",
+              "sha256": "d5d68bf2beccf177dd04d2ef17fdd57b875ac87c7db433194e0cc9757e96baf0",
+              "bytes": 1426,
+              "function": "coverage_to_rate",
+              "ast_sha256": "0a4681ca2ae1968a146c46a34b36e904e05724eb6b706d5523e79afd0db5982b",
+              "compiled_top_level_nodes": 1,
+              "namespace_registered_in_sys_modules": false,
+              "module_imported": false,
+              "docstring_preserved": true
+            },
+            "historical_function_required": true
+          }
+        ],
+        "evidence_refs": [
+          "docs/test_separation_2D2C_B1_1_2026-11-04/mapping_diagnostics.json",
+          "tests/fixtures/utils/manifest.json",
+          "tests/fixtures/utils/python_before/src/hpv/models/tr0/vaccination.py"
+        ],
+        "traceability_context": {
+          "classification_changed": false,
+          "historical_continuity_claim": false,
+          "representations_are_not_comparison_operands": true
+        },
+        "approval_context": {
+          "status": "not_established",
+          "decision_ref": null,
+          "scope": []
+        },
+        "environment": {
+          "python": "3.13.16 (tags/v3.13.16:cbc944f, Sep 30 2026, 19:17:50) [MSC v.1944 64 bit (AMD64)]",
+          "numpy": "2.5.4",
+          "evaluator": "B2.4"
+        }
+      },
+      "operation": "numpy.testing.assert_array_equal(defaults)"
+    },
+    {
+      "instance_id": "pei1:instance:96593c5bd12344adf7cbf44ed928cc1001108c02eed3ccc6197c0c57933b8c8c",
+      "legacy_instance_id": "[\"test_utils.UtilitiesTests.test_coverage_exact_function_and_import_compatibility\", \"M12.d\", \"tests/fixtures/utils/manifest.json\", \"python/src/hpv/models/tr0/vaccination.py\", \"0:0.5\", \"src/hpv/utils/vaccination.py\", \"function_before_to_current\", null]",
+      "point_id": "M12.d",
+      "method_id": "test_utils.UtilitiesTests.test_coverage_exact_function_and_import_compatibility",
+      "original_anchor": {
+        "comparison_path": "docs/test_separation_2D1_2026-11-03/comparison.json",
+        "method_index": 11,
+        "assertion_index": 4,
+        "source_file": "tests/test_utils.py",
+        "source_sha256": "8358f23a7cdc2f547537ed1bb9d7d314e0c6efa46c45819f888705b14900c707",
+        "line": 58,
+        "expression": "self.assertEqual(type(coverage_to_rate(values,duration)),type(old_function(values,duration)))"
+      },
+      "manifest_origin": {
+        "path": "tests/fixtures/utils/manifest.json",
+        "version_reference": null
+      },
+      "revision_stage": "function_before_to_current",
+      "arguments": {
+        "values": 0.48,
+        "duration": 0.5
+      },
+      "original_failure_links": [
+        {
+          "original_failure_id": "test_utils.UtilitiesTests.test_coverage_exact_function_and_import_compatibility",
+          "coverage": "contextual"
+        }
+      ],
+      "observation": {
+        "protocol_version": "PEI-1",
+        "observation_id": "pei1:observation:61a42224df7dd0e823d5029e856c1bec9269759199acf9f396f5103a08e4513a",
+        "run_id": "B2.4",
+        "instance_id": "pei1:instance:96593c5bd12344adf7cbf44ed928cc1001108c02eed3ccc6197c0c57933b8c8c",
+        "attempt": 0,
+        "obligation": null,
+        "execution_origin": "independiente",
+        "execution": {
+          "status": "completada",
+          "reason_code": null,
+          "blocked_by": [],
+          "branch": null,
+          "read_attempt": false,
+          "sequence": null
+        },
+        "comparison": {
+          "status": "coincide",
+          "boolean": true,
+          "expected": {
+            "kind": "type",
+            "module": "numpy",
+            "qualname": "ndarray",
+            "label_only": true
+          },
+          "observed": {
+            "kind": "type",
+            "module": "numpy",
+            "qualname": "ndarray",
+            "label_only": true
+          },
+          "predicate_kind": "assertion"
+        },
+        "assertion_result": true,
+        "raw_exception": null,
+        "original_execution": {
+          "status": "no_observada",
+          "evidence_refs": []
+        },
+        "source_observations": [
+          {
+            "current_modules": [
+              {
+                "module": "hpv.utils",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\utils\\__init__.py",
+                "sha256": "9920ef5ab85fc76cafd1a9b90c2106cd66810b893f7bad2f59cbeb4ad7b59081"
+              },
+              {
+                "module": "hpv.utils.vaccination",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\utils\\vaccination.py",
+                "sha256": "f192730ac2bdce8cabc8fd701253f9d7feb9a1b075437108bf58cec152a7a337"
+              },
+              {
+                "module": "hpv.utils.numerics",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\utils\\numerics.py",
+                "sha256": "d09bf93e3b4417c6c0f8a1e14cbf5f75a55acf739edb5cb8d2940a3d1a2347b3"
+              },
+              {
+                "module": "hpv.models.tr0.vaccination",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\models\\tr0\\vaccination.py",
+                "sha256": "654e2aab5ba19a09ce5b8f936ecad9568c5e4ab6802778f41fcb97dcc314977e"
+              },
+              {
+                "module": "hpv.parameters.progression",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\parameters\\progression.py",
+                "sha256": "1aa333ee93372dc69b453c9ba027f25c8fe765f9813ba1c7358c400db1070081"
+              }
+            ],
+            "historical_function": {
+              "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\tests\\fixtures\\utils\\python_before\\src\\hpv\\models\\tr0\\vaccination.py",
+              "archived_path": "tests/fixtures/utils/python_before/src/hpv/models/tr0/vaccination.py",
+              "sha256": "d5d68bf2beccf177dd04d2ef17fdd57b875ac87c7db433194e0cc9757e96baf0",
+              "bytes": 1426,
+              "function": "coverage_to_rate",
+              "ast_sha256": "0a4681ca2ae1968a146c46a34b36e904e05724eb6b706d5523e79afd0db5982b",
+              "compiled_top_level_nodes": 1,
+              "namespace_registered_in_sys_modules": false,
+              "module_imported": false,
+              "docstring_preserved": true
+            },
+            "historical_function_required": true
+          }
+        ],
+        "evidence_refs": [
+          "docs/test_separation_2D2C_B1_1_2026-11-04/mapping_diagnostics.json",
+          "tests/fixtures/utils/manifest.json",
+          "tests/fixtures/utils/python_before/src/hpv/models/tr0/vaccination.py"
+        ],
+        "traceability_context": {
+          "classification_changed": false,
+          "historical_continuity_claim": false,
+          "representations_are_not_comparison_operands": true
+        },
+        "approval_context": {
+          "status": "not_established",
+          "decision_ref": null,
+          "scope": []
+        },
+        "environment": {
+          "python": "3.13.16 (tags/v3.13.16:cbc944f, Sep 30 2026, 19:17:50) [MSC v.1944 64 bit (AMD64)]",
+          "numpy": "2.5.4",
+          "evaluator": "B2.4"
+        }
+      },
+      "operation": "assertEqual(type(current(...)), type(historical(...)))"
+    },
+    {
+      "instance_id": "pei1:instance:361d2623cc70819b6c5332088a5948274b40c39f56a423bf9025c34362076c49",
+      "legacy_instance_id": "[\"test_utils.UtilitiesTests.test_coverage_exact_function_and_import_compatibility\", \"M12.d\", \"tests/fixtures/utils/manifest.json\", \"python/src/hpv/models/tr0/vaccination.py\", \"0:1\", \"src/hpv/utils/vaccination.py\", \"function_before_to_current\", null]",
+      "point_id": "M12.d",
+      "method_id": "test_utils.UtilitiesTests.test_coverage_exact_function_and_import_compatibility",
+      "original_anchor": {
+        "comparison_path": "docs/test_separation_2D1_2026-11-03/comparison.json",
+        "method_index": 11,
+        "assertion_index": 4,
+        "source_file": "tests/test_utils.py",
+        "source_sha256": "8358f23a7cdc2f547537ed1bb9d7d314e0c6efa46c45819f888705b14900c707",
+        "line": 58,
+        "expression": "self.assertEqual(type(coverage_to_rate(values,duration)),type(old_function(values,duration)))"
+      },
+      "manifest_origin": {
+        "path": "tests/fixtures/utils/manifest.json",
+        "version_reference": null
+      },
+      "revision_stage": "function_before_to_current",
+      "arguments": {
+        "values": 0.48,
+        "duration": 1
+      },
+      "original_failure_links": [
+        {
+          "original_failure_id": "test_utils.UtilitiesTests.test_coverage_exact_function_and_import_compatibility",
+          "coverage": "contextual"
+        }
+      ],
+      "observation": {
+        "protocol_version": "PEI-1",
+        "observation_id": "pei1:observation:52b86cf0b95968ace6c4ad4db32f5aeb144608609627f187def42127d30c0008",
+        "run_id": "B2.4",
+        "instance_id": "pei1:instance:361d2623cc70819b6c5332088a5948274b40c39f56a423bf9025c34362076c49",
+        "attempt": 0,
+        "obligation": null,
+        "execution_origin": "independiente",
+        "execution": {
+          "status": "completada",
+          "reason_code": null,
+          "blocked_by": [],
+          "branch": null,
+          "read_attempt": false,
+          "sequence": null
+        },
+        "comparison": {
+          "status": "coincide",
+          "boolean": true,
+          "expected": {
+            "kind": "type",
+            "module": "numpy",
+            "qualname": "ndarray",
+            "label_only": true
+          },
+          "observed": {
+            "kind": "type",
+            "module": "numpy",
+            "qualname": "ndarray",
+            "label_only": true
+          },
+          "predicate_kind": "assertion"
+        },
+        "assertion_result": true,
+        "raw_exception": null,
+        "original_execution": {
+          "status": "no_observada",
+          "evidence_refs": []
+        },
+        "source_observations": [
+          {
+            "current_modules": [
+              {
+                "module": "hpv.utils",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\utils\\__init__.py",
+                "sha256": "9920ef5ab85fc76cafd1a9b90c2106cd66810b893f7bad2f59cbeb4ad7b59081"
+              },
+              {
+                "module": "hpv.utils.vaccination",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\utils\\vaccination.py",
+                "sha256": "f192730ac2bdce8cabc8fd701253f9d7feb9a1b075437108bf58cec152a7a337"
+              },
+              {
+                "module": "hpv.utils.numerics",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\utils\\numerics.py",
+                "sha256": "d09bf93e3b4417c6c0f8a1e14cbf5f75a55acf739edb5cb8d2940a3d1a2347b3"
+              },
+              {
+                "module": "hpv.models.tr0.vaccination",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\models\\tr0\\vaccination.py",
+                "sha256": "654e2aab5ba19a09ce5b8f936ecad9568c5e4ab6802778f41fcb97dcc314977e"
+              },
+              {
+                "module": "hpv.parameters.progression",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\parameters\\progression.py",
+                "sha256": "1aa333ee93372dc69b453c9ba027f25c8fe765f9813ba1c7358c400db1070081"
+              }
+            ],
+            "historical_function": {
+              "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\tests\\fixtures\\utils\\python_before\\src\\hpv\\models\\tr0\\vaccination.py",
+              "archived_path": "tests/fixtures/utils/python_before/src/hpv/models/tr0/vaccination.py",
+              "sha256": "d5d68bf2beccf177dd04d2ef17fdd57b875ac87c7db433194e0cc9757e96baf0",
+              "bytes": 1426,
+              "function": "coverage_to_rate",
+              "ast_sha256": "0a4681ca2ae1968a146c46a34b36e904e05724eb6b706d5523e79afd0db5982b",
+              "compiled_top_level_nodes": 1,
+              "namespace_registered_in_sys_modules": false,
+              "module_imported": false,
+              "docstring_preserved": true
+            },
+            "historical_function_required": true
+          }
+        ],
+        "evidence_refs": [
+          "docs/test_separation_2D2C_B1_1_2026-11-04/mapping_diagnostics.json",
+          "tests/fixtures/utils/manifest.json",
+          "tests/fixtures/utils/python_before/src/hpv/models/tr0/vaccination.py"
+        ],
+        "traceability_context": {
+          "classification_changed": false,
+          "historical_continuity_claim": false,
+          "representations_are_not_comparison_operands": true
+        },
+        "approval_context": {
+          "status": "not_established",
+          "decision_ref": null,
+          "scope": []
+        },
+        "environment": {
+          "python": "3.13.16 (tags/v3.13.16:cbc944f, Sep 30 2026, 19:17:50) [MSC v.1944 64 bit (AMD64)]",
+          "numpy": "2.5.4",
+          "evaluator": "B2.4"
+        }
+      },
+      "operation": "assertEqual(type(current(...)), type(historical(...)))"
+    },
+    {
+      "instance_id": "pei1:instance:098bd76adfd1e6533a731394a69fa1cf5ee690faf4c178c6781f385cc546bbe6",
+      "legacy_instance_id": "[\"test_utils.UtilitiesTests.test_coverage_exact_function_and_import_compatibility\", \"M12.d\", \"tests/fixtures/utils/manifest.json\", \"python/src/hpv/models/tr0/vaccination.py\", \"0:2\", \"src/hpv/utils/vaccination.py\", \"function_before_to_current\", null]",
+      "point_id": "M12.d",
+      "method_id": "test_utils.UtilitiesTests.test_coverage_exact_function_and_import_compatibility",
+      "original_anchor": {
+        "comparison_path": "docs/test_separation_2D1_2026-11-03/comparison.json",
+        "method_index": 11,
+        "assertion_index": 4,
+        "source_file": "tests/test_utils.py",
+        "source_sha256": "8358f23a7cdc2f547537ed1bb9d7d314e0c6efa46c45819f888705b14900c707",
+        "line": 58,
+        "expression": "self.assertEqual(type(coverage_to_rate(values,duration)),type(old_function(values,duration)))"
+      },
+      "manifest_origin": {
+        "path": "tests/fixtures/utils/manifest.json",
+        "version_reference": null
+      },
+      "revision_stage": "function_before_to_current",
+      "arguments": {
+        "values": 0.48,
+        "duration": 2
+      },
+      "original_failure_links": [
+        {
+          "original_failure_id": "test_utils.UtilitiesTests.test_coverage_exact_function_and_import_compatibility",
+          "coverage": "contextual"
+        }
+      ],
+      "observation": {
+        "protocol_version": "PEI-1",
+        "observation_id": "pei1:observation:13c531fc1a666e956590c8599aa174c47ee454d02a3ebd893519bad4fdc1180c",
+        "run_id": "B2.4",
+        "instance_id": "pei1:instance:098bd76adfd1e6533a731394a69fa1cf5ee690faf4c178c6781f385cc546bbe6",
+        "attempt": 0,
+        "obligation": null,
+        "execution_origin": "independiente",
+        "execution": {
+          "status": "completada",
+          "reason_code": null,
+          "blocked_by": [],
+          "branch": null,
+          "read_attempt": false,
+          "sequence": null
+        },
+        "comparison": {
+          "status": "coincide",
+          "boolean": true,
+          "expected": {
+            "kind": "type",
+            "module": "numpy",
+            "qualname": "ndarray",
+            "label_only": true
+          },
+          "observed": {
+            "kind": "type",
+            "module": "numpy",
+            "qualname": "ndarray",
+            "label_only": true
+          },
+          "predicate_kind": "assertion"
+        },
+        "assertion_result": true,
+        "raw_exception": null,
+        "original_execution": {
+          "status": "no_observada",
+          "evidence_refs": []
+        },
+        "source_observations": [
+          {
+            "current_modules": [
+              {
+                "module": "hpv.utils",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\utils\\__init__.py",
+                "sha256": "9920ef5ab85fc76cafd1a9b90c2106cd66810b893f7bad2f59cbeb4ad7b59081"
+              },
+              {
+                "module": "hpv.utils.vaccination",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\utils\\vaccination.py",
+                "sha256": "f192730ac2bdce8cabc8fd701253f9d7feb9a1b075437108bf58cec152a7a337"
+              },
+              {
+                "module": "hpv.utils.numerics",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\utils\\numerics.py",
+                "sha256": "d09bf93e3b4417c6c0f8a1e14cbf5f75a55acf739edb5cb8d2940a3d1a2347b3"
+              },
+              {
+                "module": "hpv.models.tr0.vaccination",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\models\\tr0\\vaccination.py",
+                "sha256": "654e2aab5ba19a09ce5b8f936ecad9568c5e4ab6802778f41fcb97dcc314977e"
+              },
+              {
+                "module": "hpv.parameters.progression",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\parameters\\progression.py",
+                "sha256": "1aa333ee93372dc69b453c9ba027f25c8fe765f9813ba1c7358c400db1070081"
+              }
+            ],
+            "historical_function": {
+              "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\tests\\fixtures\\utils\\python_before\\src\\hpv\\models\\tr0\\vaccination.py",
+              "archived_path": "tests/fixtures/utils/python_before/src/hpv/models/tr0/vaccination.py",
+              "sha256": "d5d68bf2beccf177dd04d2ef17fdd57b875ac87c7db433194e0cc9757e96baf0",
+              "bytes": 1426,
+              "function": "coverage_to_rate",
+              "ast_sha256": "0a4681ca2ae1968a146c46a34b36e904e05724eb6b706d5523e79afd0db5982b",
+              "compiled_top_level_nodes": 1,
+              "namespace_registered_in_sys_modules": false,
+              "module_imported": false,
+              "docstring_preserved": true
+            },
+            "historical_function_required": true
+          }
+        ],
+        "evidence_refs": [
+          "docs/test_separation_2D2C_B1_1_2026-11-04/mapping_diagnostics.json",
+          "tests/fixtures/utils/manifest.json",
+          "tests/fixtures/utils/python_before/src/hpv/models/tr0/vaccination.py"
+        ],
+        "traceability_context": {
+          "classification_changed": false,
+          "historical_continuity_claim": false,
+          "representations_are_not_comparison_operands": true
+        },
+        "approval_context": {
+          "status": "not_established",
+          "decision_ref": null,
+          "scope": []
+        },
+        "environment": {
+          "python": "3.13.16 (tags/v3.13.16:cbc944f, Sep 30 2026, 19:17:50) [MSC v.1944 64 bit (AMD64)]",
+          "numpy": "2.5.4",
+          "evaluator": "B2.4"
+        }
+      },
+      "operation": "assertEqual(type(current(...)), type(historical(...)))"
+    },
+    {
+      "instance_id": "pei1:instance:204703bb7ea8197a809ce41a397e740537aee9eadb7b1c977817e8a7356cd30b",
+      "legacy_instance_id": "[\"test_utils.UtilitiesTests.test_coverage_exact_function_and_import_compatibility\", \"M12.d\", \"tests/fixtures/utils/manifest.json\", \"python/src/hpv/models/tr0/vaccination.py\", \"1:0.5\", \"src/hpv/utils/vaccination.py\", \"function_before_to_current\", null]",
+      "point_id": "M12.d",
+      "method_id": "test_utils.UtilitiesTests.test_coverage_exact_function_and_import_compatibility",
+      "original_anchor": {
+        "comparison_path": "docs/test_separation_2D1_2026-11-03/comparison.json",
+        "method_index": 11,
+        "assertion_index": 4,
+        "source_file": "tests/test_utils.py",
+        "source_sha256": "8358f23a7cdc2f547537ed1bb9d7d314e0c6efa46c45819f888705b14900c707",
+        "line": 58,
+        "expression": "self.assertEqual(type(coverage_to_rate(values,duration)),type(old_function(values,duration)))"
+      },
+      "manifest_origin": {
+        "path": "tests/fixtures/utils/manifest.json",
+        "version_reference": null
+      },
+      "revision_stage": "function_before_to_current",
+      "arguments": {
+        "values": [
+          0,
+          0.48,
+          0.7,
+          0.9
+        ],
+        "duration": 0.5
+      },
+      "original_failure_links": [
+        {
+          "original_failure_id": "test_utils.UtilitiesTests.test_coverage_exact_function_and_import_compatibility",
+          "coverage": "contextual"
+        }
+      ],
+      "observation": {
+        "protocol_version": "PEI-1",
+        "observation_id": "pei1:observation:d033b8e3b474ea02fd7e885d6f2d73211d96df06659421d1b5d3444d48cb29df",
+        "run_id": "B2.4",
+        "instance_id": "pei1:instance:204703bb7ea8197a809ce41a397e740537aee9eadb7b1c977817e8a7356cd30b",
+        "attempt": 0,
+        "obligation": null,
+        "execution_origin": "independiente",
+        "execution": {
+          "status": "completada",
+          "reason_code": null,
+          "blocked_by": [],
+          "branch": null,
+          "read_attempt": false,
+          "sequence": null
+        },
+        "comparison": {
+          "status": "coincide",
+          "boolean": true,
+          "expected": {
+            "kind": "type",
+            "module": "numpy",
+            "qualname": "ndarray",
+            "label_only": true
+          },
+          "observed": {
+            "kind": "type",
+            "module": "numpy",
+            "qualname": "ndarray",
+            "label_only": true
+          },
+          "predicate_kind": "assertion"
+        },
+        "assertion_result": true,
+        "raw_exception": null,
+        "original_execution": {
+          "status": "no_observada",
+          "evidence_refs": []
+        },
+        "source_observations": [
+          {
+            "current_modules": [
+              {
+                "module": "hpv.utils",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\utils\\__init__.py",
+                "sha256": "9920ef5ab85fc76cafd1a9b90c2106cd66810b893f7bad2f59cbeb4ad7b59081"
+              },
+              {
+                "module": "hpv.utils.vaccination",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\utils\\vaccination.py",
+                "sha256": "f192730ac2bdce8cabc8fd701253f9d7feb9a1b075437108bf58cec152a7a337"
+              },
+              {
+                "module": "hpv.utils.numerics",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\utils\\numerics.py",
+                "sha256": "d09bf93e3b4417c6c0f8a1e14cbf5f75a55acf739edb5cb8d2940a3d1a2347b3"
+              },
+              {
+                "module": "hpv.models.tr0.vaccination",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\models\\tr0\\vaccination.py",
+                "sha256": "654e2aab5ba19a09ce5b8f936ecad9568c5e4ab6802778f41fcb97dcc314977e"
+              },
+              {
+                "module": "hpv.parameters.progression",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\parameters\\progression.py",
+                "sha256": "1aa333ee93372dc69b453c9ba027f25c8fe765f9813ba1c7358c400db1070081"
+              }
+            ],
+            "historical_function": {
+              "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\tests\\fixtures\\utils\\python_before\\src\\hpv\\models\\tr0\\vaccination.py",
+              "archived_path": "tests/fixtures/utils/python_before/src/hpv/models/tr0/vaccination.py",
+              "sha256": "d5d68bf2beccf177dd04d2ef17fdd57b875ac87c7db433194e0cc9757e96baf0",
+              "bytes": 1426,
+              "function": "coverage_to_rate",
+              "ast_sha256": "0a4681ca2ae1968a146c46a34b36e904e05724eb6b706d5523e79afd0db5982b",
+              "compiled_top_level_nodes": 1,
+              "namespace_registered_in_sys_modules": false,
+              "module_imported": false,
+              "docstring_preserved": true
+            },
+            "historical_function_required": true
+          }
+        ],
+        "evidence_refs": [
+          "docs/test_separation_2D2C_B1_1_2026-11-04/mapping_diagnostics.json",
+          "tests/fixtures/utils/manifest.json",
+          "tests/fixtures/utils/python_before/src/hpv/models/tr0/vaccination.py"
+        ],
+        "traceability_context": {
+          "classification_changed": false,
+          "historical_continuity_claim": false,
+          "representations_are_not_comparison_operands": true
+        },
+        "approval_context": {
+          "status": "not_established",
+          "decision_ref": null,
+          "scope": []
+        },
+        "environment": {
+          "python": "3.13.16 (tags/v3.13.16:cbc944f, Sep 30 2026, 19:17:50) [MSC v.1944 64 bit (AMD64)]",
+          "numpy": "2.5.4",
+          "evaluator": "B2.4"
+        }
+      },
+      "operation": "assertEqual(type(current(...)), type(historical(...)))"
+    },
+    {
+      "instance_id": "pei1:instance:1fe781dae376af85d8e31516f5e43ad7ad520542f6dc35ae594777554988f172",
+      "legacy_instance_id": "[\"test_utils.UtilitiesTests.test_coverage_exact_function_and_import_compatibility\", \"M12.d\", \"tests/fixtures/utils/manifest.json\", \"python/src/hpv/models/tr0/vaccination.py\", \"1:1\", \"src/hpv/utils/vaccination.py\", \"function_before_to_current\", null]",
+      "point_id": "M12.d",
+      "method_id": "test_utils.UtilitiesTests.test_coverage_exact_function_and_import_compatibility",
+      "original_anchor": {
+        "comparison_path": "docs/test_separation_2D1_2026-11-03/comparison.json",
+        "method_index": 11,
+        "assertion_index": 4,
+        "source_file": "tests/test_utils.py",
+        "source_sha256": "8358f23a7cdc2f547537ed1bb9d7d314e0c6efa46c45819f888705b14900c707",
+        "line": 58,
+        "expression": "self.assertEqual(type(coverage_to_rate(values,duration)),type(old_function(values,duration)))"
+      },
+      "manifest_origin": {
+        "path": "tests/fixtures/utils/manifest.json",
+        "version_reference": null
+      },
+      "revision_stage": "function_before_to_current",
+      "arguments": {
+        "values": [
+          0,
+          0.48,
+          0.7,
+          0.9
+        ],
+        "duration": 1
+      },
+      "original_failure_links": [
+        {
+          "original_failure_id": "test_utils.UtilitiesTests.test_coverage_exact_function_and_import_compatibility",
+          "coverage": "contextual"
+        }
+      ],
+      "observation": {
+        "protocol_version": "PEI-1",
+        "observation_id": "pei1:observation:f18817265dc6574d727a895ee6f14f928449017ef589c8160a4ff18c0e758aa2",
+        "run_id": "B2.4",
+        "instance_id": "pei1:instance:1fe781dae376af85d8e31516f5e43ad7ad520542f6dc35ae594777554988f172",
+        "attempt": 0,
+        "obligation": null,
+        "execution_origin": "independiente",
+        "execution": {
+          "status": "completada",
+          "reason_code": null,
+          "blocked_by": [],
+          "branch": null,
+          "read_attempt": false,
+          "sequence": null
+        },
+        "comparison": {
+          "status": "coincide",
+          "boolean": true,
+          "expected": {
+            "kind": "type",
+            "module": "numpy",
+            "qualname": "ndarray",
+            "label_only": true
+          },
+          "observed": {
+            "kind": "type",
+            "module": "numpy",
+            "qualname": "ndarray",
+            "label_only": true
+          },
+          "predicate_kind": "assertion"
+        },
+        "assertion_result": true,
+        "raw_exception": null,
+        "original_execution": {
+          "status": "no_observada",
+          "evidence_refs": []
+        },
+        "source_observations": [
+          {
+            "current_modules": [
+              {
+                "module": "hpv.utils",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\utils\\__init__.py",
+                "sha256": "9920ef5ab85fc76cafd1a9b90c2106cd66810b893f7bad2f59cbeb4ad7b59081"
+              },
+              {
+                "module": "hpv.utils.vaccination",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\utils\\vaccination.py",
+                "sha256": "f192730ac2bdce8cabc8fd701253f9d7feb9a1b075437108bf58cec152a7a337"
+              },
+              {
+                "module": "hpv.utils.numerics",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\utils\\numerics.py",
+                "sha256": "d09bf93e3b4417c6c0f8a1e14cbf5f75a55acf739edb5cb8d2940a3d1a2347b3"
+              },
+              {
+                "module": "hpv.models.tr0.vaccination",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\models\\tr0\\vaccination.py",
+                "sha256": "654e2aab5ba19a09ce5b8f936ecad9568c5e4ab6802778f41fcb97dcc314977e"
+              },
+              {
+                "module": "hpv.parameters.progression",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\parameters\\progression.py",
+                "sha256": "1aa333ee93372dc69b453c9ba027f25c8fe765f9813ba1c7358c400db1070081"
+              }
+            ],
+            "historical_function": {
+              "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\tests\\fixtures\\utils\\python_before\\src\\hpv\\models\\tr0\\vaccination.py",
+              "archived_path": "tests/fixtures/utils/python_before/src/hpv/models/tr0/vaccination.py",
+              "sha256": "d5d68bf2beccf177dd04d2ef17fdd57b875ac87c7db433194e0cc9757e96baf0",
+              "bytes": 1426,
+              "function": "coverage_to_rate",
+              "ast_sha256": "0a4681ca2ae1968a146c46a34b36e904e05724eb6b706d5523e79afd0db5982b",
+              "compiled_top_level_nodes": 1,
+              "namespace_registered_in_sys_modules": false,
+              "module_imported": false,
+              "docstring_preserved": true
+            },
+            "historical_function_required": true
+          }
+        ],
+        "evidence_refs": [
+          "docs/test_separation_2D2C_B1_1_2026-11-04/mapping_diagnostics.json",
+          "tests/fixtures/utils/manifest.json",
+          "tests/fixtures/utils/python_before/src/hpv/models/tr0/vaccination.py"
+        ],
+        "traceability_context": {
+          "classification_changed": false,
+          "historical_continuity_claim": false,
+          "representations_are_not_comparison_operands": true
+        },
+        "approval_context": {
+          "status": "not_established",
+          "decision_ref": null,
+          "scope": []
+        },
+        "environment": {
+          "python": "3.13.16 (tags/v3.13.16:cbc944f, Sep 30 2026, 19:17:50) [MSC v.1944 64 bit (AMD64)]",
+          "numpy": "2.5.4",
+          "evaluator": "B2.4"
+        }
+      },
+      "operation": "assertEqual(type(current(...)), type(historical(...)))"
+    },
+    {
+      "instance_id": "pei1:instance:9d1f08d61d5f879e154aaf957a522247dde0b7539808232aa197ad4e9c645cf0",
+      "legacy_instance_id": "[\"test_utils.UtilitiesTests.test_coverage_exact_function_and_import_compatibility\", \"M12.d\", \"tests/fixtures/utils/manifest.json\", \"python/src/hpv/models/tr0/vaccination.py\", \"1:2\", \"src/hpv/utils/vaccination.py\", \"function_before_to_current\", null]",
+      "point_id": "M12.d",
+      "method_id": "test_utils.UtilitiesTests.test_coverage_exact_function_and_import_compatibility",
+      "original_anchor": {
+        "comparison_path": "docs/test_separation_2D1_2026-11-03/comparison.json",
+        "method_index": 11,
+        "assertion_index": 4,
+        "source_file": "tests/test_utils.py",
+        "source_sha256": "8358f23a7cdc2f547537ed1bb9d7d314e0c6efa46c45819f888705b14900c707",
+        "line": 58,
+        "expression": "self.assertEqual(type(coverage_to_rate(values,duration)),type(old_function(values,duration)))"
+      },
+      "manifest_origin": {
+        "path": "tests/fixtures/utils/manifest.json",
+        "version_reference": null
+      },
+      "revision_stage": "function_before_to_current",
+      "arguments": {
+        "values": [
+          0,
+          0.48,
+          0.7,
+          0.9
+        ],
+        "duration": 2
+      },
+      "original_failure_links": [
+        {
+          "original_failure_id": "test_utils.UtilitiesTests.test_coverage_exact_function_and_import_compatibility",
+          "coverage": "contextual"
+        }
+      ],
+      "observation": {
+        "protocol_version": "PEI-1",
+        "observation_id": "pei1:observation:f696dcc8ebee7657fd30aa1e9bc32da77e8c27d40b6c7b27bb6d6125126815d2",
+        "run_id": "B2.4",
+        "instance_id": "pei1:instance:9d1f08d61d5f879e154aaf957a522247dde0b7539808232aa197ad4e9c645cf0",
+        "attempt": 0,
+        "obligation": null,
+        "execution_origin": "independiente",
+        "execution": {
+          "status": "completada",
+          "reason_code": null,
+          "blocked_by": [],
+          "branch": null,
+          "read_attempt": false,
+          "sequence": null
+        },
+        "comparison": {
+          "status": "coincide",
+          "boolean": true,
+          "expected": {
+            "kind": "type",
+            "module": "numpy",
+            "qualname": "ndarray",
+            "label_only": true
+          },
+          "observed": {
+            "kind": "type",
+            "module": "numpy",
+            "qualname": "ndarray",
+            "label_only": true
+          },
+          "predicate_kind": "assertion"
+        },
+        "assertion_result": true,
+        "raw_exception": null,
+        "original_execution": {
+          "status": "no_observada",
+          "evidence_refs": []
+        },
+        "source_observations": [
+          {
+            "current_modules": [
+              {
+                "module": "hpv.utils",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\utils\\__init__.py",
+                "sha256": "9920ef5ab85fc76cafd1a9b90c2106cd66810b893f7bad2f59cbeb4ad7b59081"
+              },
+              {
+                "module": "hpv.utils.vaccination",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\utils\\vaccination.py",
+                "sha256": "f192730ac2bdce8cabc8fd701253f9d7feb9a1b075437108bf58cec152a7a337"
+              },
+              {
+                "module": "hpv.utils.numerics",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\utils\\numerics.py",
+                "sha256": "d09bf93e3b4417c6c0f8a1e14cbf5f75a55acf739edb5cb8d2940a3d1a2347b3"
+              },
+              {
+                "module": "hpv.models.tr0.vaccination",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\models\\tr0\\vaccination.py",
+                "sha256": "654e2aab5ba19a09ce5b8f936ecad9568c5e4ab6802778f41fcb97dcc314977e"
+              },
+              {
+                "module": "hpv.parameters.progression",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\parameters\\progression.py",
+                "sha256": "1aa333ee93372dc69b453c9ba027f25c8fe765f9813ba1c7358c400db1070081"
+              }
+            ],
+            "historical_function": {
+              "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\tests\\fixtures\\utils\\python_before\\src\\hpv\\models\\tr0\\vaccination.py",
+              "archived_path": "tests/fixtures/utils/python_before/src/hpv/models/tr0/vaccination.py",
+              "sha256": "d5d68bf2beccf177dd04d2ef17fdd57b875ac87c7db433194e0cc9757e96baf0",
+              "bytes": 1426,
+              "function": "coverage_to_rate",
+              "ast_sha256": "0a4681ca2ae1968a146c46a34b36e904e05724eb6b706d5523e79afd0db5982b",
+              "compiled_top_level_nodes": 1,
+              "namespace_registered_in_sys_modules": false,
+              "module_imported": false,
+              "docstring_preserved": true
+            },
+            "historical_function_required": true
+          }
+        ],
+        "evidence_refs": [
+          "docs/test_separation_2D2C_B1_1_2026-11-04/mapping_diagnostics.json",
+          "tests/fixtures/utils/manifest.json",
+          "tests/fixtures/utils/python_before/src/hpv/models/tr0/vaccination.py"
+        ],
+        "traceability_context": {
+          "classification_changed": false,
+          "historical_continuity_claim": false,
+          "representations_are_not_comparison_operands": true
+        },
+        "approval_context": {
+          "status": "not_established",
+          "decision_ref": null,
+          "scope": []
+        },
+        "environment": {
+          "python": "3.13.16 (tags/v3.13.16:cbc944f, Sep 30 2026, 19:17:50) [MSC v.1944 64 bit (AMD64)]",
+          "numpy": "2.5.4",
+          "evaluator": "B2.4"
+        }
+      },
+      "operation": "assertEqual(type(current(...)), type(historical(...)))"
+    },
+    {
+      "instance_id": "pei1:instance:d284f503e85264678ed0daf05ab8eb02e6ea8b86cb810b739f3a14acec151441",
+      "legacy_instance_id": "[\"test_utils.UtilitiesTests.test_coverage_exact_function_and_import_compatibility\", \"M12.d\", \"tests/fixtures/utils/manifest.json\", \"python/src/hpv/models/tr0/vaccination.py\", \"2:0.5\", \"src/hpv/utils/vaccination.py\", \"function_before_to_current\", null]",
+      "point_id": "M12.d",
+      "method_id": "test_utils.UtilitiesTests.test_coverage_exact_function_and_import_compatibility",
+      "original_anchor": {
+        "comparison_path": "docs/test_separation_2D1_2026-11-03/comparison.json",
+        "method_index": 11,
+        "assertion_index": 4,
+        "source_file": "tests/test_utils.py",
+        "source_sha256": "8358f23a7cdc2f547537ed1bb9d7d314e0c6efa46c45819f888705b14900c707",
+        "line": 58,
+        "expression": "self.assertEqual(type(coverage_to_rate(values,duration)),type(old_function(values,duration)))"
+      },
+      "manifest_origin": {
+        "path": "tests/fixtures/utils/manifest.json",
+        "version_reference": null
+      },
+      "revision_stage": "function_before_to_current",
+      "arguments": {
+        "values": [
+          [
+            0,
+            0.2
+          ],
+          [
+            0.4,
+            0.9
+          ]
+        ],
+        "duration": 0.5
+      },
+      "original_failure_links": [
+        {
+          "original_failure_id": "test_utils.UtilitiesTests.test_coverage_exact_function_and_import_compatibility",
+          "coverage": "contextual"
+        }
+      ],
+      "observation": {
+        "protocol_version": "PEI-1",
+        "observation_id": "pei1:observation:fdafceba59da8f6910070125f6b97d2e53414116fec45a1b74138ac88743db21",
+        "run_id": "B2.4",
+        "instance_id": "pei1:instance:d284f503e85264678ed0daf05ab8eb02e6ea8b86cb810b739f3a14acec151441",
+        "attempt": 0,
+        "obligation": null,
+        "execution_origin": "independiente",
+        "execution": {
+          "status": "completada",
+          "reason_code": null,
+          "blocked_by": [],
+          "branch": null,
+          "read_attempt": false,
+          "sequence": null
+        },
+        "comparison": {
+          "status": "coincide",
+          "boolean": true,
+          "expected": {
+            "kind": "type",
+            "module": "numpy",
+            "qualname": "ndarray",
+            "label_only": true
+          },
+          "observed": {
+            "kind": "type",
+            "module": "numpy",
+            "qualname": "ndarray",
+            "label_only": true
+          },
+          "predicate_kind": "assertion"
+        },
+        "assertion_result": true,
+        "raw_exception": null,
+        "original_execution": {
+          "status": "no_observada",
+          "evidence_refs": []
+        },
+        "source_observations": [
+          {
+            "current_modules": [
+              {
+                "module": "hpv.utils",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\utils\\__init__.py",
+                "sha256": "9920ef5ab85fc76cafd1a9b90c2106cd66810b893f7bad2f59cbeb4ad7b59081"
+              },
+              {
+                "module": "hpv.utils.vaccination",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\utils\\vaccination.py",
+                "sha256": "f192730ac2bdce8cabc8fd701253f9d7feb9a1b075437108bf58cec152a7a337"
+              },
+              {
+                "module": "hpv.utils.numerics",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\utils\\numerics.py",
+                "sha256": "d09bf93e3b4417c6c0f8a1e14cbf5f75a55acf739edb5cb8d2940a3d1a2347b3"
+              },
+              {
+                "module": "hpv.models.tr0.vaccination",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\models\\tr0\\vaccination.py",
+                "sha256": "654e2aab5ba19a09ce5b8f936ecad9568c5e4ab6802778f41fcb97dcc314977e"
+              },
+              {
+                "module": "hpv.parameters.progression",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\parameters\\progression.py",
+                "sha256": "1aa333ee93372dc69b453c9ba027f25c8fe765f9813ba1c7358c400db1070081"
+              }
+            ],
+            "historical_function": {
+              "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\tests\\fixtures\\utils\\python_before\\src\\hpv\\models\\tr0\\vaccination.py",
+              "archived_path": "tests/fixtures/utils/python_before/src/hpv/models/tr0/vaccination.py",
+              "sha256": "d5d68bf2beccf177dd04d2ef17fdd57b875ac87c7db433194e0cc9757e96baf0",
+              "bytes": 1426,
+              "function": "coverage_to_rate",
+              "ast_sha256": "0a4681ca2ae1968a146c46a34b36e904e05724eb6b706d5523e79afd0db5982b",
+              "compiled_top_level_nodes": 1,
+              "namespace_registered_in_sys_modules": false,
+              "module_imported": false,
+              "docstring_preserved": true
+            },
+            "historical_function_required": true
+          }
+        ],
+        "evidence_refs": [
+          "docs/test_separation_2D2C_B1_1_2026-11-04/mapping_diagnostics.json",
+          "tests/fixtures/utils/manifest.json",
+          "tests/fixtures/utils/python_before/src/hpv/models/tr0/vaccination.py"
+        ],
+        "traceability_context": {
+          "classification_changed": false,
+          "historical_continuity_claim": false,
+          "representations_are_not_comparison_operands": true
+        },
+        "approval_context": {
+          "status": "not_established",
+          "decision_ref": null,
+          "scope": []
+        },
+        "environment": {
+          "python": "3.13.16 (tags/v3.13.16:cbc944f, Sep 30 2026, 19:17:50) [MSC v.1944 64 bit (AMD64)]",
+          "numpy": "2.5.4",
+          "evaluator": "B2.4"
+        }
+      },
+      "operation": "assertEqual(type(current(...)), type(historical(...)))"
+    },
+    {
+      "instance_id": "pei1:instance:98763556c319da259d136cb117fe526ccdbe70b3c25bf57e5edb94b2ff4e1165",
+      "legacy_instance_id": "[\"test_utils.UtilitiesTests.test_coverage_exact_function_and_import_compatibility\", \"M12.d\", \"tests/fixtures/utils/manifest.json\", \"python/src/hpv/models/tr0/vaccination.py\", \"2:1\", \"src/hpv/utils/vaccination.py\", \"function_before_to_current\", null]",
+      "point_id": "M12.d",
+      "method_id": "test_utils.UtilitiesTests.test_coverage_exact_function_and_import_compatibility",
+      "original_anchor": {
+        "comparison_path": "docs/test_separation_2D1_2026-11-03/comparison.json",
+        "method_index": 11,
+        "assertion_index": 4,
+        "source_file": "tests/test_utils.py",
+        "source_sha256": "8358f23a7cdc2f547537ed1bb9d7d314e0c6efa46c45819f888705b14900c707",
+        "line": 58,
+        "expression": "self.assertEqual(type(coverage_to_rate(values,duration)),type(old_function(values,duration)))"
+      },
+      "manifest_origin": {
+        "path": "tests/fixtures/utils/manifest.json",
+        "version_reference": null
+      },
+      "revision_stage": "function_before_to_current",
+      "arguments": {
+        "values": [
+          [
+            0,
+            0.2
+          ],
+          [
+            0.4,
+            0.9
+          ]
+        ],
+        "duration": 1
+      },
+      "original_failure_links": [
+        {
+          "original_failure_id": "test_utils.UtilitiesTests.test_coverage_exact_function_and_import_compatibility",
+          "coverage": "contextual"
+        }
+      ],
+      "observation": {
+        "protocol_version": "PEI-1",
+        "observation_id": "pei1:observation:77fec41a07a39814b48a5890537947c10ef6b0c326636821bb92f5cb13d183d2",
+        "run_id": "B2.4",
+        "instance_id": "pei1:instance:98763556c319da259d136cb117fe526ccdbe70b3c25bf57e5edb94b2ff4e1165",
+        "attempt": 0,
+        "obligation": null,
+        "execution_origin": "independiente",
+        "execution": {
+          "status": "completada",
+          "reason_code": null,
+          "blocked_by": [],
+          "branch": null,
+          "read_attempt": false,
+          "sequence": null
+        },
+        "comparison": {
+          "status": "coincide",
+          "boolean": true,
+          "expected": {
+            "kind": "type",
+            "module": "numpy",
+            "qualname": "ndarray",
+            "label_only": true
+          },
+          "observed": {
+            "kind": "type",
+            "module": "numpy",
+            "qualname": "ndarray",
+            "label_only": true
+          },
+          "predicate_kind": "assertion"
+        },
+        "assertion_result": true,
+        "raw_exception": null,
+        "original_execution": {
+          "status": "no_observada",
+          "evidence_refs": []
+        },
+        "source_observations": [
+          {
+            "current_modules": [
+              {
+                "module": "hpv.utils",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\utils\\__init__.py",
+                "sha256": "9920ef5ab85fc76cafd1a9b90c2106cd66810b893f7bad2f59cbeb4ad7b59081"
+              },
+              {
+                "module": "hpv.utils.vaccination",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\utils\\vaccination.py",
+                "sha256": "f192730ac2bdce8cabc8fd701253f9d7feb9a1b075437108bf58cec152a7a337"
+              },
+              {
+                "module": "hpv.utils.numerics",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\utils\\numerics.py",
+                "sha256": "d09bf93e3b4417c6c0f8a1e14cbf5f75a55acf739edb5cb8d2940a3d1a2347b3"
+              },
+              {
+                "module": "hpv.models.tr0.vaccination",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\models\\tr0\\vaccination.py",
+                "sha256": "654e2aab5ba19a09ce5b8f936ecad9568c5e4ab6802778f41fcb97dcc314977e"
+              },
+              {
+                "module": "hpv.parameters.progression",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\parameters\\progression.py",
+                "sha256": "1aa333ee93372dc69b453c9ba027f25c8fe765f9813ba1c7358c400db1070081"
+              }
+            ],
+            "historical_function": {
+              "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\tests\\fixtures\\utils\\python_before\\src\\hpv\\models\\tr0\\vaccination.py",
+              "archived_path": "tests/fixtures/utils/python_before/src/hpv/models/tr0/vaccination.py",
+              "sha256": "d5d68bf2beccf177dd04d2ef17fdd57b875ac87c7db433194e0cc9757e96baf0",
+              "bytes": 1426,
+              "function": "coverage_to_rate",
+              "ast_sha256": "0a4681ca2ae1968a146c46a34b36e904e05724eb6b706d5523e79afd0db5982b",
+              "compiled_top_level_nodes": 1,
+              "namespace_registered_in_sys_modules": false,
+              "module_imported": false,
+              "docstring_preserved": true
+            },
+            "historical_function_required": true
+          }
+        ],
+        "evidence_refs": [
+          "docs/test_separation_2D2C_B1_1_2026-11-04/mapping_diagnostics.json",
+          "tests/fixtures/utils/manifest.json",
+          "tests/fixtures/utils/python_before/src/hpv/models/tr0/vaccination.py"
+        ],
+        "traceability_context": {
+          "classification_changed": false,
+          "historical_continuity_claim": false,
+          "representations_are_not_comparison_operands": true
+        },
+        "approval_context": {
+          "status": "not_established",
+          "decision_ref": null,
+          "scope": []
+        },
+        "environment": {
+          "python": "3.13.16 (tags/v3.13.16:cbc944f, Sep 30 2026, 19:17:50) [MSC v.1944 64 bit (AMD64)]",
+          "numpy": "2.5.4",
+          "evaluator": "B2.4"
+        }
+      },
+      "operation": "assertEqual(type(current(...)), type(historical(...)))"
+    },
+    {
+      "instance_id": "pei1:instance:7d4e86e91b6ef2d8dc6a2228069c278886de106fd4d95d87cf83681a8867fabe",
+      "legacy_instance_id": "[\"test_utils.UtilitiesTests.test_coverage_exact_function_and_import_compatibility\", \"M12.d\", \"tests/fixtures/utils/manifest.json\", \"python/src/hpv/models/tr0/vaccination.py\", \"2:2\", \"src/hpv/utils/vaccination.py\", \"function_before_to_current\", null]",
+      "point_id": "M12.d",
+      "method_id": "test_utils.UtilitiesTests.test_coverage_exact_function_and_import_compatibility",
+      "original_anchor": {
+        "comparison_path": "docs/test_separation_2D1_2026-11-03/comparison.json",
+        "method_index": 11,
+        "assertion_index": 4,
+        "source_file": "tests/test_utils.py",
+        "source_sha256": "8358f23a7cdc2f547537ed1bb9d7d314e0c6efa46c45819f888705b14900c707",
+        "line": 58,
+        "expression": "self.assertEqual(type(coverage_to_rate(values,duration)),type(old_function(values,duration)))"
+      },
+      "manifest_origin": {
+        "path": "tests/fixtures/utils/manifest.json",
+        "version_reference": null
+      },
+      "revision_stage": "function_before_to_current",
+      "arguments": {
+        "values": [
+          [
+            0,
+            0.2
+          ],
+          [
+            0.4,
+            0.9
+          ]
+        ],
+        "duration": 2
+      },
+      "original_failure_links": [
+        {
+          "original_failure_id": "test_utils.UtilitiesTests.test_coverage_exact_function_and_import_compatibility",
+          "coverage": "contextual"
+        }
+      ],
+      "observation": {
+        "protocol_version": "PEI-1",
+        "observation_id": "pei1:observation:288adfddb5c1ca0e9e102ee4953815e86a1c4b1192b4e7513e9619874fea43f4",
+        "run_id": "B2.4",
+        "instance_id": "pei1:instance:7d4e86e91b6ef2d8dc6a2228069c278886de106fd4d95d87cf83681a8867fabe",
+        "attempt": 0,
+        "obligation": null,
+        "execution_origin": "independiente",
+        "execution": {
+          "status": "completada",
+          "reason_code": null,
+          "blocked_by": [],
+          "branch": null,
+          "read_attempt": false,
+          "sequence": null
+        },
+        "comparison": {
+          "status": "coincide",
+          "boolean": true,
+          "expected": {
+            "kind": "type",
+            "module": "numpy",
+            "qualname": "ndarray",
+            "label_only": true
+          },
+          "observed": {
+            "kind": "type",
+            "module": "numpy",
+            "qualname": "ndarray",
+            "label_only": true
+          },
+          "predicate_kind": "assertion"
+        },
+        "assertion_result": true,
+        "raw_exception": null,
+        "original_execution": {
+          "status": "no_observada",
+          "evidence_refs": []
+        },
+        "source_observations": [
+          {
+            "current_modules": [
+              {
+                "module": "hpv.utils",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\utils\\__init__.py",
+                "sha256": "9920ef5ab85fc76cafd1a9b90c2106cd66810b893f7bad2f59cbeb4ad7b59081"
+              },
+              {
+                "module": "hpv.utils.vaccination",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\utils\\vaccination.py",
+                "sha256": "f192730ac2bdce8cabc8fd701253f9d7feb9a1b075437108bf58cec152a7a337"
+              },
+              {
+                "module": "hpv.utils.numerics",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\utils\\numerics.py",
+                "sha256": "d09bf93e3b4417c6c0f8a1e14cbf5f75a55acf739edb5cb8d2940a3d1a2347b3"
+              },
+              {
+                "module": "hpv.models.tr0.vaccination",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\models\\tr0\\vaccination.py",
+                "sha256": "654e2aab5ba19a09ce5b8f936ecad9568c5e4ab6802778f41fcb97dcc314977e"
+              },
+              {
+                "module": "hpv.parameters.progression",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\parameters\\progression.py",
+                "sha256": "1aa333ee93372dc69b453c9ba027f25c8fe765f9813ba1c7358c400db1070081"
+              }
+            ],
+            "historical_function": {
+              "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\tests\\fixtures\\utils\\python_before\\src\\hpv\\models\\tr0\\vaccination.py",
+              "archived_path": "tests/fixtures/utils/python_before/src/hpv/models/tr0/vaccination.py",
+              "sha256": "d5d68bf2beccf177dd04d2ef17fdd57b875ac87c7db433194e0cc9757e96baf0",
+              "bytes": 1426,
+              "function": "coverage_to_rate",
+              "ast_sha256": "0a4681ca2ae1968a146c46a34b36e904e05724eb6b706d5523e79afd0db5982b",
+              "compiled_top_level_nodes": 1,
+              "namespace_registered_in_sys_modules": false,
+              "module_imported": false,
+              "docstring_preserved": true
+            },
+            "historical_function_required": true
+          }
+        ],
+        "evidence_refs": [
+          "docs/test_separation_2D2C_B1_1_2026-11-04/mapping_diagnostics.json",
+          "tests/fixtures/utils/manifest.json",
+          "tests/fixtures/utils/python_before/src/hpv/models/tr0/vaccination.py"
+        ],
+        "traceability_context": {
+          "classification_changed": false,
+          "historical_continuity_claim": false,
+          "representations_are_not_comparison_operands": true
+        },
+        "approval_context": {
+          "status": "not_established",
+          "decision_ref": null,
+          "scope": []
+        },
+        "environment": {
+          "python": "3.13.16 (tags/v3.13.16:cbc944f, Sep 30 2026, 19:17:50) [MSC v.1944 64 bit (AMD64)]",
+          "numpy": "2.5.4",
+          "evaluator": "B2.4"
+        }
+      },
+      "operation": "assertEqual(type(current(...)), type(historical(...)))"
+    },
+    {
+      "instance_id": "pei1:instance:78dd3b1cc8ea65c8da47edc2d269dd805648ab1bf007dd41974a406f9ce5fe9d",
+      "legacy_instance_id": "[\"test_utils.UtilitiesTests.test_coverage_exact_function_and_import_compatibility\", \"M12.e\", \"tests/fixtures/utils/manifest.json\", \"python/src/hpv/models/tr0/vaccination.py\", \"coverage_to_rate\", \"src/hpv/utils/vaccination.py\", \"function_before_to_current\", null]",
+      "point_id": "M12.e",
+      "method_id": "test_utils.UtilitiesTests.test_coverage_exact_function_and_import_compatibility",
+      "original_anchor": {
+        "comparison_path": "docs/test_separation_2D1_2026-11-03/comparison.json",
+        "method_index": 11,
+        "assertion_index": 2,
+        "source_file": "tests/test_utils.py",
+        "source_sha256": "8358f23a7cdc2f547537ed1bb9d7d314e0c6efa46c45819f888705b14900c707",
+        "line": 59,
+        "expression": "self.assertEqual(inspect.signature(coverage_to_rate),inspect.signature(old_function))"
+      },
+      "manifest_origin": {
+        "path": "tests/fixtures/utils/manifest.json",
+        "version_reference": null
+      },
+      "revision_stage": "function_before_to_current",
+      "arguments": {
+        "values": null,
+        "duration": null
+      },
+      "original_failure_links": [
+        {
+          "original_failure_id": "test_utils.UtilitiesTests.test_coverage_exact_function_and_import_compatibility",
+          "coverage": "contextual"
+        }
+      ],
+      "observation": {
+        "protocol_version": "PEI-1",
+        "observation_id": "pei1:observation:baefe8f3e432deff789e5c89b3ca430aa3042f6e86e901ceb3cc58461ceeab13",
+        "run_id": "B2.4",
+        "instance_id": "pei1:instance:78dd3b1cc8ea65c8da47edc2d269dd805648ab1bf007dd41974a406f9ce5fe9d",
+        "attempt": 0,
+        "obligation": null,
+        "execution_origin": "independiente",
+        "execution": {
+          "status": "completada",
+          "reason_code": null,
+          "blocked_by": [],
+          "branch": null,
+          "read_attempt": false,
+          "sequence": null
+        },
+        "comparison": {
+          "status": "coincide",
+          "boolean": true,
+          "expected": {
+            "kind": "inspect.Signature",
+            "presentation": "(coverage, target_years: float = 1.0)",
+            "label_only": true
+          },
+          "observed": {
+            "kind": "inspect.Signature",
+            "presentation": "(coverage, target_years: float = 1.0)",
+            "label_only": true
+          },
+          "predicate_kind": "assertion"
+        },
+        "assertion_result": true,
+        "raw_exception": null,
+        "original_execution": {
+          "status": "no_observada",
+          "evidence_refs": []
+        },
+        "source_observations": [
+          {
+            "current_modules": [
+              {
+                "module": "hpv.utils",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\utils\\__init__.py",
+                "sha256": "9920ef5ab85fc76cafd1a9b90c2106cd66810b893f7bad2f59cbeb4ad7b59081"
+              },
+              {
+                "module": "hpv.utils.vaccination",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\utils\\vaccination.py",
+                "sha256": "f192730ac2bdce8cabc8fd701253f9d7feb9a1b075437108bf58cec152a7a337"
+              },
+              {
+                "module": "hpv.utils.numerics",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\utils\\numerics.py",
+                "sha256": "d09bf93e3b4417c6c0f8a1e14cbf5f75a55acf739edb5cb8d2940a3d1a2347b3"
+              },
+              {
+                "module": "hpv.models.tr0.vaccination",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\models\\tr0\\vaccination.py",
+                "sha256": "654e2aab5ba19a09ce5b8f936ecad9568c5e4ab6802778f41fcb97dcc314977e"
+              },
+              {
+                "module": "hpv.parameters.progression",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\parameters\\progression.py",
+                "sha256": "1aa333ee93372dc69b453c9ba027f25c8fe765f9813ba1c7358c400db1070081"
+              }
+            ],
+            "historical_function": {
+              "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\tests\\fixtures\\utils\\python_before\\src\\hpv\\models\\tr0\\vaccination.py",
+              "archived_path": "tests/fixtures/utils/python_before/src/hpv/models/tr0/vaccination.py",
+              "sha256": "d5d68bf2beccf177dd04d2ef17fdd57b875ac87c7db433194e0cc9757e96baf0",
+              "bytes": 1426,
+              "function": "coverage_to_rate",
+              "ast_sha256": "0a4681ca2ae1968a146c46a34b36e904e05724eb6b706d5523e79afd0db5982b",
+              "compiled_top_level_nodes": 1,
+              "namespace_registered_in_sys_modules": false,
+              "module_imported": false,
+              "docstring_preserved": true
+            },
+            "historical_function_required": true
+          }
+        ],
+        "evidence_refs": [
+          "docs/test_separation_2D2C_B1_1_2026-11-04/mapping_diagnostics.json",
+          "tests/fixtures/utils/manifest.json",
+          "tests/fixtures/utils/python_before/src/hpv/models/tr0/vaccination.py"
+        ],
+        "traceability_context": {
+          "classification_changed": false,
+          "historical_continuity_claim": false,
+          "representations_are_not_comparison_operands": true
+        },
+        "approval_context": {
+          "status": "not_established",
+          "decision_ref": null,
+          "scope": []
+        },
+        "environment": {
+          "python": "3.13.16 (tags/v3.13.16:cbc944f, Sep 30 2026, 19:17:50) [MSC v.1944 64 bit (AMD64)]",
+          "numpy": "2.5.4",
+          "evaluator": "B2.4"
+        }
+      },
+      "operation": "assertEqual(inspect.signature(current), inspect.signature(historical))"
+    },
+    {
+      "instance_id": "pei1:instance:874e293455f1bf1074bba6a3600484389b076858054f0d07761a7d181295715e",
+      "legacy_instance_id": "[\"test_utils.UtilitiesTests.test_rounding_original_function_and_alias\", \"M14.a\", \"tests/fixtures/utils/manifest.json\", \"python/src/hpv/parameters/progression.py\", \"matlab_round\", \"src/hpv/utils/numerics.py\", \"function_before_to_current\", null]",
+      "point_id": "M14.a",
+      "method_id": "test_utils.UtilitiesTests.test_rounding_original_function_and_alias",
+      "original_anchor": {
+        "comparison_path": "docs/test_separation_2D1_2026-11-03/comparison.json",
+        "method_index": 13,
+        "assertion_index": 0,
+        "source_file": "tests/test_utils.py",
+        "source_sha256": "8358f23a7cdc2f547537ed1bb9d7d314e0c6efa46c45819f888705b14900c707",
+        "line": 68,
+        "expression": "self.assertIs(_matlab_round,matlab_round)"
+      },
+      "manifest_origin": {
+        "path": "tests/fixtures/utils/manifest.json",
+        "version_reference": null
+      },
+      "revision_stage": "function_before_to_current",
+      "arguments": {
+        "values": null,
+        "duration": null
+      },
+      "original_failure_links": [
+        {
+          "original_failure_id": "test_utils.UtilitiesTests.test_rounding_original_function_and_alias",
+          "coverage": "contextual"
+        }
+      ],
+      "observation": {
+        "protocol_version": "PEI-1",
+        "observation_id": "pei1:observation:a674a8def41502a07bff4b42b32a04be098a70d1a89db9d682b6fa5a6ca51a5d",
+        "run_id": "B2.4",
+        "instance_id": "pei1:instance:874e293455f1bf1074bba6a3600484389b076858054f0d07761a7d181295715e",
+        "attempt": 0,
+        "obligation": null,
+        "execution_origin": "independiente",
+        "execution": {
+          "status": "completada",
+          "reason_code": null,
+          "blocked_by": [],
+          "branch": null,
+          "read_attempt": false,
+          "sequence": null
+        },
+        "comparison": {
+          "status": "coincide",
+          "boolean": true,
+          "expected": {
+            "kind": "function",
+            "module": "hpv.utils.numerics",
+            "qualname": "matlab_round",
+            "code_filename": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\utils\\numerics.py"
+          },
+          "observed": {
+            "kind": "function",
+            "module": "hpv.utils.numerics",
+            "qualname": "matlab_round",
+            "code_filename": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\utils\\numerics.py"
+          },
+          "predicate_kind": "assertion"
+        },
+        "assertion_result": true,
+        "raw_exception": null,
+        "original_execution": {
+          "status": "no_observada",
+          "evidence_refs": []
+        },
+        "source_observations": [
+          {
+            "current_modules": [
+              {
+                "module": "hpv.utils",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\utils\\__init__.py",
+                "sha256": "9920ef5ab85fc76cafd1a9b90c2106cd66810b893f7bad2f59cbeb4ad7b59081"
+              },
+              {
+                "module": "hpv.utils.vaccination",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\utils\\vaccination.py",
+                "sha256": "f192730ac2bdce8cabc8fd701253f9d7feb9a1b075437108bf58cec152a7a337"
+              },
+              {
+                "module": "hpv.utils.numerics",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\utils\\numerics.py",
+                "sha256": "d09bf93e3b4417c6c0f8a1e14cbf5f75a55acf739edb5cb8d2940a3d1a2347b3"
+              },
+              {
+                "module": "hpv.models.tr0.vaccination",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\models\\tr0\\vaccination.py",
+                "sha256": "654e2aab5ba19a09ce5b8f936ecad9568c5e4ab6802778f41fcb97dcc314977e"
+              },
+              {
+                "module": "hpv.parameters.progression",
+                "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\parameters\\progression.py",
+                "sha256": "1aa333ee93372dc69b453c9ba027f25c8fe765f9813ba1c7358c400db1070081"
+              }
+            ],
+            "historical_function": {
+              "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\tests\\fixtures\\utils\\python_before\\src\\hpv\\models\\tr0\\vaccination.py",
+              "archived_path": "tests/fixtures/utils/python_before/src/hpv/models/tr0/vaccination.py",
+              "sha256": "d5d68bf2beccf177dd04d2ef17fdd57b875ac87c7db433194e0cc9757e96baf0",
+              "bytes": 1426,
+              "function": "coverage_to_rate",
+              "ast_sha256": "0a4681ca2ae1968a146c46a34b36e904e05724eb6b706d5523e79afd0db5982b",
+              "compiled_top_level_nodes": 1,
+              "namespace_registered_in_sys_modules": false,
+              "module_imported": false,
+              "docstring_preserved": true
+            },
+            "historical_function_required": false
+          }
+        ],
+        "evidence_refs": [
+          "docs/test_separation_2D2C_B1_1_2026-11-04/mapping_diagnostics.json",
+          "tests/fixtures/utils/manifest.json",
+          "tests/fixtures/utils/python_before/src/hpv/models/tr0/vaccination.py"
+        ],
+        "traceability_context": {
+          "classification_changed": false,
+          "historical_continuity_claim": false,
+          "representations_are_not_comparison_operands": true
+        },
+        "approval_context": {
+          "status": "not_established",
+          "decision_ref": null,
+          "scope": []
+        },
+        "environment": {
+          "python": "3.13.16 (tags/v3.13.16:cbc944f, Sep 30 2026, 19:17:50) [MSC v.1944 64 bit (AMD64)]",
+          "numpy": "2.5.4",
+          "evaluator": "B2.4"
+        }
+      },
+      "operation": "is"
+    }
+  ],
+  "counts": {
+    "instances": 21,
+    "by_point": {
+      "M12.a": 1,
+      "M12.c": 9,
+      "M12.d": 9,
+      "M12.e": 1,
+      "M14.a": 1
+    },
+    "comparison": {
+      "coincide": 21
+    },
+    "execution": {
+      "completada": 21
+    }
+  },
+  "historical_source": {
+    "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\tests\\fixtures\\utils\\python_before\\src\\hpv\\models\\tr0\\vaccination.py",
+    "archived_path": "tests/fixtures/utils/python_before/src/hpv/models/tr0/vaccination.py",
+    "sha256": "d5d68bf2beccf177dd04d2ef17fdd57b875ac87c7db433194e0cc9757e96baf0",
+    "bytes": 1426,
+    "function": "coverage_to_rate",
+    "ast_sha256": "0a4681ca2ae1968a146c46a34b36e904e05724eb6b706d5523e79afd0db5982b",
+    "compiled_top_level_nodes": 1,
+    "namespace_registered_in_sys_modules": false,
+    "module_imported": false,
+    "docstring_preserved": true
+  },
+  "current_sources": [
+    {
+      "module": "hpv.utils",
+      "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\utils\\__init__.py",
+      "sha256": "9920ef5ab85fc76cafd1a9b90c2106cd66810b893f7bad2f59cbeb4ad7b59081"
+    },
+    {
+      "module": "hpv.utils.vaccination",
+      "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\utils\\vaccination.py",
+      "sha256": "f192730ac2bdce8cabc8fd701253f9d7feb9a1b075437108bf58cec152a7a337"
+    },
+    {
+      "module": "hpv.utils.numerics",
+      "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\utils\\numerics.py",
+      "sha256": "d09bf93e3b4417c6c0f8a1e14cbf5f75a55acf739edb5cb8d2940a3d1a2347b3"
+    },
+    {
+      "module": "hpv.models.tr0.vaccination",
+      "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\models\\tr0\\vaccination.py",
+      "sha256": "654e2aab5ba19a09ce5b8f936ecad9568c5e4ab6802778f41fcb97dcc314977e"
+    },
+    {
+      "module": "hpv.parameters.progression",
+      "path": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Python_HPV\\src\\hpv\\parameters\\progression.py",
+      "sha256": "1aa333ee93372dc69b453c9ba027f25c8fe765f9813ba1c7358c400db1070081"
+    }
+  ],
+  "audit_categories": {
+    "E": 28,
+    "A": 3,
+    "C": 3
+  },
+  "historical_checks_resolved": false,
+  "historical_continuity_claim": false,
+  "historical_modules_imported": false,
+  "B2_5_implemented": false
+}

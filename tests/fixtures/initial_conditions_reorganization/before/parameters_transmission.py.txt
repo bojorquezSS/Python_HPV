@@ -1,0 +1,188 @@
+"""Incidencias históricas de la parametrización revisada, sin cambios numéricos.
+
+Fuente: 9 - Parametrización Revisada/main_BD_ParamRev2016_2040.m.
+Comentarios y referencias completos: snapshot en tests/fixtures/demography.
+Se preserva el orden de operaciones de MATLAB, incluido dividir la incidencia
+por 100 000 después de haberla multiplicado por esa escala.
+
+Observaciones: poblaciones SICAM y casos femeninos, 2016-2023.
+Referencias del original para casos: 2016 R344 y 341; 2017-2023 R442.
+Los casos masculinos NO son observaciones: se estiman mediante mean([1.2 1.5]).
+Hipótesis textual: «Los casos reportados representan los casos considerados
+existentes para la estimación de los parámetros». No se recalibra beta usando
+susceptibles ni prevalencia del otro sexo, ni se aplica corrección por HPV16.
+
+La tasa HPV por 100 000 es de presentación. Incidencia y recuperación se expresan
+como año^-1 en el original. eV y prevalencias iniciales son adimensionales.
+La población SICAM se conserva; no se sustituye por la población demográfica.
+Las incidencias retornadas tienen ocho valores históricos, NO 25 valores.
+MATLAB las denomina beta.f/m y pf.beta_f/pm.beta_m. No son beta calibradas.
+Se mantienen los nombres de clases/funciones para limitar el cambio de API.
+No se calculan ni se cargan las proyecciones 2024-2040; quedan para projections.
+No hay lectura de archivos, ejecución MATLAB, EDO ni escritura al importar.
+"""
+from dataclasses import dataclass
+import numpy as np
+from numpy.typing import NDArray
+
+MATLAB_SOURCE = "9 - Parametrización Revisada/main_BD_ParamRev2016_2040.m"
+MATLAB_INCIDENCE_NAMES = {"incidence_f": "beta_f", "incidence_m": "beta_m"}
+SCALE_100K = 1e5  # escala100milH: 100,000 habitantes.
+# Datos SICAM originales. Casos nuevos observados en mujeres:
+# 2016 R344 y 341; 2017-2023 - R442.
+_OBSERVED_COUNTS = {
+    "Pob_F": (
+        22604760,  # 2016
+        22906326,  # 2017
+        23203138,  # 2018
+        23485575,  # 2019
+        23738279,  # 2020
+        23957350,  # 2021
+        24168619,  # 2022
+        24380849,  # 2023
+    ),
+    "Pob_M": (
+        20821319,  # 2016
+        21118686,  # 2017
+        21439364,  # 2018
+        21772805,  # 2019
+        22027835,  # 2020
+        22239878,  # 2021
+        22514043,  # 2022
+        22773100,  # 2023
+    ),
+    "casos_HPV_f": (
+        27319,  # 2016
+        22360,  # 2017
+        18316,  # 2018
+        22393,  # 2019
+        6686,  # 2020
+        10349,  # 2021
+        14118,  # 2022
+        15900,  # 2023
+    ),
+}
+
+@dataclass
+class TransmissionObservations:
+    """Entradas observadas separadas de las estimaciones masculinas.
+
+    Pob_F y Pob_M: personas de referencia SICAM; casos_HPV_f: casos nuevos
+    anuales. Los tres arrays tienen ocho posiciones (2016-2023).
+    """
+    years: NDArray[np.int64]
+    Pob_F: NDArray[np.int64]
+    Pob_M: NDArray[np.int64]
+    casos_HPV_f: NDArray[np.int64]
+
+@dataclass
+class TransmissionEstimates:
+    """Supuesto masculino y conteos estimados, no observaciones."""
+    factor_HPV_m: float
+    casos_HPV_m: NDArray[np.float64]
+
+@dataclass
+class TransmissionParameters:
+    """Parámetros fijos y resultados históricos, sin proyecciones.
+
+    pf.incidence_f / pm.incidence_m corresponden a beta.f / beta.m de MATLAB antes de concatenar
+    la proyección. Unidades: año^-1. tasa.HPV_f/m: casos/100 000/año.
+    gamma*: año^-1; CI_If, CI_Im y eV: proporciones.
+    """
+    years: NDArray[np.int64]
+    estimated: TransmissionEstimates
+    tasa: dict[str, NDArray[np.float64]]
+    pf: dict[str, float | NDArray[np.float64]]
+    pm: dict[str, float | NDArray[np.float64]]
+    pV: dict[str, float]
+
+def original_observations() -> TransmissionObservations:
+    """Copias independientes de las tres series originales SICAM."""
+    return TransmissionObservations(
+        years=np.arange(2016, 2024, dtype=np.int64),
+        **{name: np.array(values, dtype=np.int64)
+           for name, values in _OBSERVED_COUNTS.items()},
+    )
+
+def calculate_transmission(
+    observed: TransmissionObservations | None = None, *,
+    male_factors=(1.2, 1.5), gammaf=0.72, gammam=1.36, gammamR=1.63,
+    gammamL=1.17, CI_If=0.024, CI_Im=0.05, eV=0.93,
+) -> TransmissionParameters:
+    """Reproduce la estimación 2016-2023 sin ajustar datos ni hipótesis.
+
+    Las verificaciones de forma y eje evitan broadcasting involuntario.
+    No se imponen límites epidemiológicos ni se suaviza el descenso de 2020.
+    """
+    if observed is None:
+        observed = original_observations()
+    if not np.array_equal(observed.years, np.arange(2016, 2024)):
+        raise ValueError("El eje de transmisión histórica debe ser 2016-2023.")
+    for name in _OBSERVED_COUNTS:
+        if np.asarray(getattr(observed, name)).shape != (8,):
+            raise ValueError(f"{name} debe tener ocho valores en una dimensión.")
+
+    # Paso 1: casos nuevos de HPV femenino por cada 100,000 mujeres y año.
+    tasa_f = observed.casos_HPV_f / observed.Pob_F * SCALE_100K
+
+    # Paso 2: se estima que los casos masculinos son 1.35 veces los femeninos.
+    factor = float(np.mean(male_factors))
+    cases_m = observed.casos_HPV_f * factor
+    tasa_m = cases_m / observed.Pob_M * SCALE_100K
+
+    # Paso 3: incidencia normalizada, denominada beta en MATLAB.
+    # ¿Normalizar? No (comentario original; se conserva la operación).
+    # Mantener ambas operaciones, sin simplificar el recorrido numérico.
+    incidence_f = tasa_f / SCALE_100K
+    incidence_m = tasa_m / SCALE_100K
+
+    # Recuperación de infección por HPV, 2016 [año^-1].
+    pf = {
+        "gammaf": gammaf,
+        # Infección activa, acotado a HPV 16: 2.4 % (IC 95 % 2.1-2.8). R521.
+        "CI_If": CI_If,
+        "incidence_f": incidence_f,
+    }
+    pm = {
+        "gammam": gammam,   # Valor nominal.
+        "gammamR": gammamR,  # Aclaramiento Rápido.
+        "gammamL": gammamL,  # Aclaramiento Lento.
+        # 5.0 % (IC 95 % 4.0-7.0). R523 - Mundial.
+        "CI_Im": CI_Im,
+        "incidence_m": incidence_m,
+    }
+    pV = {"eV": eV}  # Eficacia de la vacuna 2vHPV, adimensional.
+    return TransmissionParameters(
+        observed.years.copy(), TransmissionEstimates(factor, cases_m),
+        {"HPV_f": tasa_f, "HPV_m": tasa_m}, pf, pm, pV,
+    )
+
+def extract_a2_2022(result: TransmissionParameters) -> dict[str, dict[str, float]]:
+    """Extrae recuperación e incidencias A2 de 2022 con nombres Python.
+
+    Para las claves beta_f/beta_m originales usar extract_a2_2022_matlab().
+
+    No incluye campos demográficos ni PrC; éstos pertenecen a otros módulos.
+    """
+    index = int(np.flatnonzero(result.years == 2022)[0])
+    return {
+        "A2_2022_pf": {
+            "gammaf": float(result.pf["gammaf"]),
+            "incidence_f": float(result.pf["incidence_f"][index]),
+        },
+        "A2_2022_pm": {
+            "gammam": float(result.pm["gammam"]),
+            "gammamR": float(result.pm["gammamR"]),
+            "gammamL": float(result.pm["gammamL"]),
+            "incidence_m": float(result.pm["incidence_m"][index]),
+        },
+    }
+
+
+def extract_a2_2022_matlab(result: TransmissionParameters) -> dict[str, dict[str, float]]:
+    """Adaptador explícito a nombres MATLAB; no estima beta ni cambia valores."""
+    canonical = extract_a2_2022(result)
+    return {
+        group: {MATLAB_INCIDENCE_NAMES.get(name, name): value for name, value in values.items()}
+        for group, values in canonical.items()
+    }

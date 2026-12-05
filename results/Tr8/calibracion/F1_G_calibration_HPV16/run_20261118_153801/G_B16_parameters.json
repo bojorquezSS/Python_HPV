@@ -1,0 +1,98 @@
+{
+  "model": "Tr8",
+  "candidate": "G",
+  "group": "B16",
+  "origin": "calibrated_in_Tr6_transferred_to_Tr8",
+  "vaccination_formulation": "weighted_coverage",
+  "quinquennia": [
+    "15_19"
+  ],
+  "target_years": 1.0,
+  "vaccination_flow": "k_f*Sf; no additional population weight",
+  "optimization_performed": false,
+  "source_Tr6_run": "G:\\Mi unidad\\4 - Simulación\\Python_HPV\\results\\Tr6\\calibracion\\F1_G_calibration_HPV16\\run_20261114_121125",
+  "source_Tr6_parameters": "G:\\Mi unidad\\4 - Simulación\\Python_HPV\\results\\Tr6\\calibracion\\F1_G_calibration_HPV16\\run_20261114_121125\\G_B16_parameters.json",
+  "source_calibration_converged": true,
+  "source_calibration_status": "converged",
+  "alpha": 0.01,
+  "omega_variant": "central",
+  "omega_fixed": 0.1967471761661783,
+  "k_m": 0.0,
+  "Vm0": 0.0,
+  "parameter_names": [
+    "If0",
+    "L0",
+    "H0",
+    "beta_f1",
+    "beta_m1",
+    "a2",
+    "a3",
+    "a4",
+    "PL1",
+    "PH1",
+    "PrC1",
+    "b2",
+    "b3",
+    "b4"
+  ],
+  "parameters": {
+    "If0": 0.021,
+    "L0": 0.007233599999983008,
+    "H0": 0.0008555999999999846,
+    "beta_f1": 0.017263715634135535,
+    "beta_m1": 6.546597831397579,
+    "a2": 1.496696515579854,
+    "a3": 1.138531127456584,
+    "a4": 1.6649079145172898,
+    "PL1": 0.12318032048328571,
+    "PH1": 0.019568425401905357,
+    "PrC1": 0.1543829618079501,
+    "b2": 2.364281234016945,
+    "b3": 1.7906388815148824,
+    "b4": 4.56962086457388
+  },
+  "conditioning": {
+    "vf0": 0.0,
+    "cf0": 0.00031800000000000003,
+    "im0": 0.05,
+    "gamma_f": 0.72,
+    "gamma_m": 1.36,
+    "r_I": 0.32,
+    "r_L": 0.22,
+    "eV": 0.93
+  },
+  "compartments": [
+    "Sf",
+    "Vf",
+    "If",
+    "L",
+    "H",
+    "Cf",
+    "Sm",
+    "Vm",
+    "Im"
+  ],
+  "initial_state": [
+    0.970592800000017,
+    0.0,
+    0.021,
+    0.007233599999983008,
+    0.0008555999999999846,
+    0.00031800000000000003,
+    0.95,
+    0.0,
+    0.05
+  ],
+  "strict_tolerances": {
+    "rtol": 1e-11,
+    "atol": 1e-14
+  },
+  "max_step": 0.2,
+  "demography_mode": "constant_population_differentiated",
+  "scientific_inputs": "src/hpv/calibrations/tr4/selected/scientific_configuration.json",
+  "state_comparison_tolerances": {
+    "rtol": 1e-10,
+    "atol": 1e-13
+  },
+  "incidence_comparison_atol": "normalized atol multiplied by the original annual denominator"
+}

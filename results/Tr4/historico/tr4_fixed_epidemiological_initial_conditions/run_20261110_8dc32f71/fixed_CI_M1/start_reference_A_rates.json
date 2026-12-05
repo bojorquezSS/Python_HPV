@@ -1,0 +1,104 @@
+{
+  "label": "reference_A_rates",
+  "order": 0,
+  "theta_initial": [
+    0.010482947459255418,
+    175.85498595142008,
+    1.0348804526391873,
+    2.449666988281436,
+    0.0660770725249304,
+    0.8432773018628599
+  ],
+  "theta": [
+    0.007774493184974925,
+    35.96430024991168,
+    2.2223495639762705,
+    0.12607883979370457,
+    0.04678395381523373,
+    0.23480406742006443
+  ],
+  "J_bal": 1.555997239770434,
+  "success": true,
+  "message": "`gtol` termination condition is satisfied.",
+  "status": 1,
+  "blocks": [
+    {
+      "label": "rates",
+      "theta_initial": [
+        0.010482947459255418,
+        175.85498595142008,
+        1.0348804526391873,
+        2.449666988281436,
+        0.0660770725249304,
+        0.8432773018628599
+      ],
+      "theta": [
+        0.007773139203418546,
+        35.97340055335477,
+        2.222324834291041,
+        0.12607865939294008,
+        0.04678401302718332,
+        0.23480545700526473
+      ],
+      "J_bal": 1.5559972401399786,
+      "success": true,
+      "status": 2,
+      "message": "`ftol` termination condition is satisfied.",
+      "nfev": 13,
+      "njev": 11,
+      "optimality": 1.3562912588591927e-05,
+      "active_mask": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "actual_simulations": 79,
+      "elapsed_seconds": 2.2600774000165984,
+      "budget_exhausted": false,
+      "numerical_failure": false
+    },
+    {
+      "label": "joint_six_rates",
+      "theta_initial": [
+        0.007773139203418546,
+        35.97340055335477,
+        2.222324834291041,
+        0.12607865939294008,
+        0.04678401302718332,
+        0.23480545700526473
+      ],
+      "theta": [
+        0.007774493184974925,
+        35.96430024991168,
+        2.2223495639762705,
+        0.12607883979370457,
+        0.04678395381523373,
+        0.23480406742006443
+      ],
+      "J_bal": 1.555997239770434,
+      "success": true,
+      "status": 1,
+      "message": "`gtol` termination condition is satisfied.",
+      "nfev": 5,
+      "njev": 3,
+      "optimality": 8.032858823161088e-07,
+      "active_mask": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "actual_simulations": 23,
+      "elapsed_seconds": 0.6328345000511035,
+      "budget_exhausted": false,
+      "numerical_failure": false
+    }
+  ],
+  "actual_simulations": 102,
+  "elapsed_seconds": 2.8930931000504643
+}

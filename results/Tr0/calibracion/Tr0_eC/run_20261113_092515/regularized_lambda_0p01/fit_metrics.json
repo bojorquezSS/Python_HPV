@@ -1,0 +1,43 @@
+{
+  "strength": 0.01,
+  "start_label": "neutral_ratio_0.0625",
+  "initial_theta": [
+    0.031532950000000004,
+    0.05000000000000001,
+    0.0003179999999999999,
+    0.2757848888780194,
+    4.412558222048311,
+    0.06269027024487048
+  ],
+  "theta": [
+    0.02697670000018232,
+    2.9606194432642366e-07,
+    2.959681207040238e-07,
+    2.1701629602052472,
+    14.285512499357829,
+    0.01466936476147764
+  ],
+  "prediction": [
+    0.002121470008369178,
+    0.00016463496252709436
+  ],
+  "residual": [
+    6.869141149872927e-09,
+    -7.956857990620675e-08
+  ],
+  "data_objective": 6.378344008427285e-15,
+  "regularization_objective": 2.9109693723003462e-05,
+  "total_objective": 2.9109693729381807e-05,
+  "success": true,
+  "message": "`ftol` termination condition is satisfied.",
+  "nfev": 32,
+  "simulations_evaluations": 189,
+  "optimality": 7.50150086259901e-08,
+  "experiment": "Tr0_eC",
+  "mode": "regularized_lambda_0p01",
+  "methodology_version": "constraints_only_multistart_v2",
+  "nonfit_relative_rmse_q_I": 55.29453771714521,
+  "nonfit_count_q_I": 7,
+  "nonfit_relative_rmse_q_C": 13.66836263272121,
+  "nonfit_count_q_C": 6
+}

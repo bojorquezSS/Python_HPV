@@ -1,0 +1,23 @@
+{
+  "frozen_files": {
+    "selected_solution.json": true,
+    "configuration.json": true,
+    "scientific_diagnostics.json": true,
+    "protocol_frozen.md": true,
+    "source_hashes.json": true,
+    "input_provenance.json": true,
+    "training_scales.csv": true,
+    "observations_training.csv": true,
+    "training_external_inputs.csv": true
+  },
+  "source_files": {
+    "src\\hpv\\models\\tr4\\joint_temporal_calibration.py": true,
+    "src\\hpv\\models\\tr4\\equations.py": true,
+    "src\\hpv\\models\\tr4\\joint_temporal_report.py": true,
+    "tests\\test_tr4_joint_temporal_calibration.py": true,
+    "docs\\tr4_joint_calibration_protocol.md": true
+  },
+  "all_frozen_unchanged": true,
+  "all_fit_sources_unchanged": true,
+  "checked_utc": "2026-11-09T19:49:18.136086+00:00"
+}

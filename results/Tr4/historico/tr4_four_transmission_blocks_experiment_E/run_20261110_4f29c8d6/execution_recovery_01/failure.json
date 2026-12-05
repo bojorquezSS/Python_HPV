@@ -1,0 +1,8 @@
+{
+  "error": "NameError: ARMS is not defined in E1 focal_identifiability",
+  "stage": "After all six strict candidate checks and candidate selection; first diagnostic center trajectory completed",
+  "E1_additional_completed_diagnostic_trajectories": 1,
+  "E1_search_repeated": false,
+  "E2_started": false,
+  "time_accounting": "Exact E1 diagnostic clock was not persisted after fatal error. Last complete center integration passed Budget.check under remaining 60s reserve; record conservative <=60s including preflight. No E1 simulation will be repeated."
+}

@@ -1,0 +1,25 @@
+{
+  "passed": true,
+  "observations_per_model": 31,
+  "annual_comparison_rows": 32,
+  "interannual_rows": 54,
+  "normalized_rows": 62,
+  "events": 24,
+  "figures": 6,
+  "verified_figure_panels": 12,
+  "no_optimizer_or_ODE_imports": true,
+  "simulations": 0,
+  "optimizations": 0,
+  "historical_files_unchanged": 3075,
+  "source_hashes_verified": true,
+  "report_sha256": "a6aabe39bc100338a3c4de84a090cbc91174adbe3e761fd150480bd50d2d17f2",
+  "audit_script_sha256": "1d40e7d2b3ba127a3eed7ef6df2d639d7c5696d46d97be38deb9994c89fbb088",
+  "figure_sha256": {
+    "HPV_f_E2_F2_SICAM.png": "a64ef67d489940a63bfa61f7fc3ebd6670c657ac9cc088951a3fa888ebed560c",
+    "LSIL_E2_F2_SICAM.png": "c343b2b07f2abbfda457ebe434094fbfa8f29fa7f151dee51bbd6944e0529aa1",
+    "HSIL_E2_F2_SICAM.png": "c04a96d77738ab4b6c967175505d3e5e27da57e406aacd3b9872422f5cab153e",
+    "CC_E2_F2_SICAM.png": "bac498ab440623b135bfb3fb0993799a6ed1c54f5d7cc067e44e7d48f15520f5",
+    "four_indicators_E2_F2_SICAM.png": "07fabd6b93235ace1b54bb2f321f56d4d32a78cee7977367c61448e806b1ded0",
+    "normalized_shape_E2_F2_SICAM.png": "280e2825eb47b3a1b167f2e8d6e3b61702b23b149ad35bbbd968d2cd7244b273"
+  }
+}

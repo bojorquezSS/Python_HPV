@@ -1,0 +1,17 @@
+{
+  "reason": "Third demographic mode authorized; previous manifests unchanged",
+  "python": {
+    "src/hpv/models/tr4/equations.py": {
+      "before_sha256": "538660ca373bd5126d32f0ce73e938da8f4babf0d2ed736584abed8df3ea432c",
+      "after_sha256": "e6eeb48ab0482372a7bff2b1c6173980c9dba51ae7f9e08e23b343d4577ca0bc"
+    },
+    "src/hpv/models/tr6/equations.py": {
+      "before_sha256": "d5193e49faf13a8523786d33c11bb5ad8920adcc8aea8d2a684419c94414ee99",
+      "after_sha256": "1363fdb8734551dea33bd1482ce4787c4146078a08ff11c61c87b70233b14b87"
+    },
+    "src/hpv/models/tr8/equations.py": {
+      "before_sha256": "3f16943bd48f27e6293dd3a447c534536a8833e613cb8ad67e66cdf5fa770185",
+      "after_sha256": "2346b295593c9bc66088c51663e8d3d51ac3f8f64393f9e7ff2d1c16c22c90e8"
+    }
+  }
+}

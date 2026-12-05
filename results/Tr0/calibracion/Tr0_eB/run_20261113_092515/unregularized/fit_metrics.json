@@ -1,0 +1,43 @@
+{
+  "strength": 0.0,
+  "start_label": "neutral_ratio_1",
+  "initial_theta": [
+    0.023999999999999997,
+    0.05000000000000001,
+    0.00031799999999999987,
+    1.0988727980596278,
+    1.098872798059628,
+    0.06269027024487048
+  ],
+  "theta": [
+    0.023359746758667668,
+    0.047418327582344655,
+    0.00031848738054917366,
+    1.6591643251187458,
+    1.6451222096890388,
+    0.028937337462355068
+  ],
+  "prediction": [
+    0.0021214699962301083,
+    0.00016463497540899298
+  ],
+  "residual": [
+    1.147132480012021e-09,
+    -1.3233676145407954e-09
+  ],
+  "data_objective": 3.0672147699139252e-18,
+  "regularization_objective": 0.0,
+  "total_objective": 3.0672147699139252e-18,
+  "success": true,
+  "message": "`xtol` termination condition is satisfied.",
+  "nfev": 39,
+  "simulations_evaluations": 136,
+  "optimality": 1.259122899257078e-09,
+  "experiment": "Tr0_eB",
+  "mode": "unregularized",
+  "methodology_version": "constraints_only_multistart_v2",
+  "nonfit_relative_rmse_q_I": 10.720329163526335,
+  "nonfit_count_q_I": 7,
+  "nonfit_relative_rmse_q_C": 5.243058321800339,
+  "nonfit_count_q_C": 6
+}

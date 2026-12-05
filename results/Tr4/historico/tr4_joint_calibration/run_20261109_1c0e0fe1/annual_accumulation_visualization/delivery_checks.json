@@ -1,0 +1,16 @@
+{
+  "endpoint_checks_passed": 32,
+  "curves": 32,
+  "observed_cells": 31,
+  "figures": 4,
+  "formats": [
+    "png",
+    "pdf",
+    "svg"
+  ],
+  "optimizer_and_ODE_guards_passed": true,
+  "overwrite_rejected": true,
+  "missing_links": [],
+  "max_endpoint_error_cases": 4.096767952432856e-05,
+  "historical_preservation_passed": true
+}

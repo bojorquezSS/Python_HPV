@@ -1,0 +1,18 @@
+{
+  "status": "parameters frozen; no refitting",
+  "reference_Im0": 0.05,
+  "changes": [
+    {
+      "Im0": 0.045000000000000005,
+      "max_absolute_change_cases": 449.84319844906713,
+      "max_change_training_scale": 0.025125524242428556
+    },
+    {
+      "Im0": 0.05500000000000001,
+      "max_absolute_change_cases": 449.6309211525622,
+      "max_change_training_scale": 0.025113667714692138
+    }
+  ],
+  "factors_status": "0.9/1.1 numerical perturbations, not bibliographic intervals",
+  "limitation": "This diagnostic shows dependence only; it does not measure profile uncertainty or infer Im0."
+}

@@ -1,0 +1,20 @@
+{
+  "actual_simulations": 17,
+  "elapsed_seconds": 1.2049571999814361,
+  "preflight": {
+    "tests_passed": true,
+    "tests": 7,
+    "actual_simulations": 4,
+    "elapsed_seconds": 0.4220155000220984,
+    "earlier_failed_attempt_recorded": true,
+    "reference_reproduction_errors": {
+      "A": 0.0,
+      "B": 0.0
+    },
+    "scope": "Four full fixed trajectories: new normal/strict and A/B frozen reproductions; no fitting"
+  },
+  "post_search_simulations": 13,
+  "max_simulations": 120,
+  "max_seconds": 60.0,
+  "scope": "Focused tests, frozen-reference reproductions, strict checks, one local six-rate Jacobian; no CI perturbations"
+}

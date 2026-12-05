@@ -1,0 +1,8 @@
+{
+  "path": "src/hpv/models/tr4/four_transmission_blocks_experiment_E.py",
+  "original_sha256": "e123ac890ecc29112129b0af157822c7975c673ee0c6beff2a3e1128a969cb35",
+  "corrected_sha256": "e93b5b53c65454818231728399bde7a71881aeb3c9bf7e0d6c70c04d6ccfa5d8",
+  "reason": "Define missing ARMS alias used by diagnostic only; search, providers, transforms, data and selection unchanged",
+  "extra_E1_simulations": 0,
+  "extra_E1_optimizations": 0
+}

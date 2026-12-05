@@ -1,0 +1,393 @@
+{
+  "verified_panels": 12,
+  "panels": [
+    {
+      "indicator": "HPV_f",
+      "normalized": false,
+      "same_axis_for_all_series": true,
+      "archived_or_normalized_points_verified": true,
+      "no_interpolation": true,
+      "no_year_jitter": true,
+      "observed_years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "predicted_years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "ylim": [
+        0.0,
+        32227.491366960745
+      ]
+    },
+    {
+      "indicator": "LSIL",
+      "normalized": false,
+      "same_axis_for_all_series": true,
+      "archived_or_normalized_points_verified": true,
+      "no_interpolation": true,
+      "no_year_jitter": true,
+      "observed_years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "predicted_years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "ylim": [
+        0.0,
+        46872.70533142032
+      ]
+    },
+    {
+      "indicator": "HSIL",
+      "normalized": false,
+      "same_axis_for_all_series": true,
+      "archived_or_normalized_points_verified": true,
+      "no_interpolation": true,
+      "no_year_jitter": true,
+      "observed_years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "predicted_years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "ylim": [
+        0.0,
+        7039.071220875013
+      ]
+    },
+    {
+      "indicator": "CC",
+      "normalized": false,
+      "same_axis_for_all_series": true,
+      "archived_or_normalized_points_verified": true,
+      "no_interpolation": true,
+      "no_year_jitter": true,
+      "observed_years": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "predicted_years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "ylim": [
+        0.0,
+        5558.894692507908
+      ]
+    },
+    {
+      "indicator": "HPV_f",
+      "normalized": false,
+      "same_axis_for_all_series": true,
+      "archived_or_normalized_points_verified": true,
+      "no_interpolation": true,
+      "no_year_jitter": true,
+      "observed_years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "predicted_years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "ylim": [
+        0.0,
+        32227.491366960745
+      ]
+    },
+    {
+      "indicator": "LSIL",
+      "normalized": false,
+      "same_axis_for_all_series": true,
+      "archived_or_normalized_points_verified": true,
+      "no_interpolation": true,
+      "no_year_jitter": true,
+      "observed_years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "predicted_years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "ylim": [
+        0.0,
+        46872.70533142032
+      ]
+    },
+    {
+      "indicator": "HSIL",
+      "normalized": false,
+      "same_axis_for_all_series": true,
+      "archived_or_normalized_points_verified": true,
+      "no_interpolation": true,
+      "no_year_jitter": true,
+      "observed_years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "predicted_years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "ylim": [
+        0.0,
+        7039.071220875013
+      ]
+    },
+    {
+      "indicator": "CC",
+      "normalized": false,
+      "same_axis_for_all_series": true,
+      "archived_or_normalized_points_verified": true,
+      "no_interpolation": true,
+      "no_year_jitter": true,
+      "observed_years": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "predicted_years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "ylim": [
+        0.0,
+        5558.894692507908
+      ]
+    },
+    {
+      "indicator": "HPV_f",
+      "normalized": true,
+      "same_axis_for_all_series": true,
+      "archived_or_normalized_points_verified": true,
+      "no_interpolation": true,
+      "no_year_jitter": true,
+      "observed_years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "predicted_years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "ylim": [
+        0.0,
+        1.13
+      ]
+    },
+    {
+      "indicator": "LSIL",
+      "normalized": true,
+      "same_axis_for_all_series": true,
+      "archived_or_normalized_points_verified": true,
+      "no_interpolation": true,
+      "no_year_jitter": true,
+      "observed_years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "predicted_years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "ylim": [
+        0.0,
+        3.6963076495647336
+      ]
+    },
+    {
+      "indicator": "HSIL",
+      "normalized": true,
+      "same_axis_for_all_series": true,
+      "archived_or_normalized_points_verified": true,
+      "no_interpolation": true,
+      "no_year_jitter": true,
+      "observed_years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "predicted_years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "ylim": [
+        0.0,
+        1.89354259574637
+      ]
+    },
+    {
+      "indicator": "CC",
+      "normalized": true,
+      "same_axis_for_all_series": true,
+      "archived_or_normalized_points_verified": true,
+      "no_interpolation": true,
+      "no_year_jitter": true,
+      "observed_years": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "predicted_years": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "ylim": [
+        0.0,
+        1.8358058176100627
+      ]
+    }
+  ],
+  "colors": {
+    "SICAM": "#202020",
+    "E2": "#2874a6",
+    "F2": "#ce681d"
+  },
+  "annual_points_only": true,
+  "all_year_locations_unchanged": true,
+  "CC2016_observation_invented": false
+}

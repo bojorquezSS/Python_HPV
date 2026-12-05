@@ -1,0 +1,7 @@
+{
+  "nonfit_relative_rmse_q_I": 16.478772303686835,
+  "nonfit_count_q_I": 7,
+  "nonfit_relative_rmse_q_C": 7.145418142028443,
+  "nonfit_count_q_C": 6,
+  "interpretation": "Descriptive relative RMSE on comparison-only years, excluding 2022 and missing CC 2016. Never used in the objective or start selection."
+}

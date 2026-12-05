@@ -1,0 +1,278 @@
+{
+  "schema_version": 1,
+  "version": "A1-20261112",
+  "purpose": "Catalog links only; original scientific evidence unchanged",
+  "baseline": "docs/remaining_organization_A0_20261112/manifest.json",
+  "entries": [
+    {
+      "original_path": "results/lsoda_current_sources.json",
+      "catalog_page": "results/validacion_numerica/compartida/README.md",
+      "relative_link": "../../lsoda_current_sources.json",
+      "size_bytes": 1956,
+      "sha256": "68074a7f9b3f5e50023bc14a758e8cbc41e841c2c75a533b97add376084e13d0",
+      "protected_location": false,
+      "group": "A2-6"
+    },
+    {
+      "original_path": "results/lsoda_differentiated_tests.txt",
+      "catalog_page": "results/validacion_numerica/compartida/README.md",
+      "relative_link": "../../lsoda_differentiated_tests.txt",
+      "size_bytes": 916,
+      "sha256": "a0c0a7947c5ca9c98638b91b022c081ab960a075247706e7d2d81ef857f53752",
+      "protected_location": false,
+      "group": "A2-1"
+    },
+    {
+      "original_path": "results/lsoda_final_focused.txt",
+      "catalog_page": "results/validacion_numerica/compartida/README.md",
+      "relative_link": "../../lsoda_final_focused.txt",
+      "size_bytes": 894,
+      "sha256": "3e3afd1ff02ce7b0f2786db9d64c35c44cdfe5e2d582b7383bcba617dfb7aab5",
+      "protected_location": false,
+      "group": "A2-1"
+    },
+    {
+      "original_path": "results/lsoda_full_tests.txt",
+      "catalog_page": "results/validacion_numerica/compartida/README.md",
+      "relative_link": "../../lsoda_full_tests.txt",
+      "size_bytes": 283786,
+      "sha256": "74d27ef1999bbc302ac60720ab1cc4f582f6f26b48a19f7f43f06d9456dace93",
+      "protected_location": false,
+      "group": "A2-1"
+    },
+    {
+      "original_path": "results/lsoda_initial_tests.txt",
+      "catalog_page": "results/validacion_numerica/compartida/README.md",
+      "relative_link": "../../lsoda_initial_tests.txt",
+      "size_bytes": 180184,
+      "sha256": "d3603d25511d178d861f3fe7ef9ba9788217a311be98b820158ed38428c5411a",
+      "protected_location": false,
+      "group": "A2-1"
+    },
+    {
+      "original_path": "results/lsoda_scientific_tests.txt",
+      "catalog_page": "results/validacion_numerica/compartida/README.md",
+      "relative_link": "../../lsoda_scientific_tests.txt",
+      "size_bytes": 5094,
+      "sha256": "42f08215eddc5f82b0bfeaad147c9d19b26abfb83ffc1497ae4d80a79cd2add2",
+      "protected_location": false,
+      "group": "A2-1"
+    },
+    {
+      "original_path": "results/lsoda_tests.txt",
+      "catalog_page": "results/validacion_numerica/compartida/README.md",
+      "relative_link": "../../lsoda_tests.txt",
+      "size_bytes": 4314,
+      "sha256": "65dced65e10bd4c3266e5c28de9bdf6cdbd96346088c50379245c7ed3b023bae",
+      "protected_location": false,
+      "group": "A2-1"
+    },
+    {
+      "original_path": "results/lsoda_tr0_tests.txt",
+      "catalog_page": "results/validacion_numerica/compartida/README.md",
+      "relative_link": "../../lsoda_tr0_tests.txt",
+      "size_bytes": 3438,
+      "sha256": "37d28c468350731598aee84b5f2d4b4a5e43f405a5aad081e76c74f66e4657aa",
+      "protected_location": false,
+      "group": "A2-1"
+    },
+    {
+      "original_path": "results/lsoda_validation.json",
+      "catalog_page": "results/validacion_numerica/compartida/README.md",
+      "relative_link": "../../lsoda_validation.json",
+      "size_bytes": 35816,
+      "sha256": "a9e0e134281fe243da263f515f725d57252dbfe50753f618a435667b9d883d54",
+      "protected_location": true,
+      "group": null
+    },
+    {
+      "original_path": "results/odeint_interface_baseline.npz",
+      "catalog_page": "results/validacion_numerica/compartida/README.md",
+      "relative_link": "../../odeint_interface_baseline.npz",
+      "size_bytes": 205864,
+      "sha256": "28fd2ab03577029666843b4c88976822505101b34da54488f6776cc6aad5b85d",
+      "protected_location": true,
+      "group": null
+    },
+    {
+      "original_path": "results/retrospective_lsoda_comparison_run.txt",
+      "catalog_page": "results/validacion_numerica/retrospectivo_tr4/README.md",
+      "relative_link": "../../retrospective_lsoda_comparison_run.txt",
+      "size_bytes": 278,
+      "sha256": "35b91b5b3c33b2e4c0c3eaf34f837dd12c1d08074f8b1b90a406b3e881c4dacf",
+      "protected_location": false,
+      "group": "A2-3"
+    },
+    {
+      "original_path": "results/retrospective_lsoda_final_tests.txt",
+      "catalog_page": "results/validacion_numerica/retrospectivo_tr4/README.md",
+      "relative_link": "../../retrospective_lsoda_final_tests.txt",
+      "size_bytes": 1026,
+      "sha256": "1480ee5f362b06b0af37bc48a501ae4188dee2b5747e9ac9d18614ecbe0e1fab",
+      "protected_location": false,
+      "group": "A2-3"
+    },
+    {
+      "original_path": "results/retrospective_lsoda_focused_tests.txt",
+      "catalog_page": "results/validacion_numerica/retrospectivo_tr4/README.md",
+      "relative_link": "../../retrospective_lsoda_focused_tests.txt",
+      "size_bytes": 968,
+      "sha256": "41ba694a1205de9d0beddb937153d88734ee02bd0665121266f09585f0926637",
+      "protected_location": false,
+      "group": "A2-3"
+    },
+    {
+      "original_path": "results/retrospective_lsoda_initial_tests.txt",
+      "catalog_page": "results/validacion_numerica/retrospectivo_tr4/README.md",
+      "relative_link": "../../retrospective_lsoda_initial_tests.txt",
+      "size_bytes": 6720,
+      "sha256": "7048f2c25bd9243314aade18d658a842f00c73c2ba3d9ac3bff2b7a68e6f5b1a",
+      "protected_location": false,
+      "group": "A2-3"
+    },
+    {
+      "original_path": "results/rk4_regression_tests.txt",
+      "catalog_page": "results/validacion_numerica/compartida/README.md",
+      "relative_link": "../../rk4_regression_tests.txt",
+      "size_bytes": 976,
+      "sha256": "0621d24541d57847cb495fabc9373c16b28655b8f80ecd6120f6d3558252173e",
+      "protected_location": false,
+      "group": "A2-1"
+    },
+    {
+      "original_path": "results/solve_ivp_focused_tests.txt",
+      "catalog_page": "results/validacion_numerica/compartida/README.md",
+      "relative_link": "../../solve_ivp_focused_tests.txt",
+      "size_bytes": 4080,
+      "sha256": "b01dc7e474ef23f8b63287e12af32d7b59fc24c392455c3a07854f0b22cd2b91",
+      "protected_location": false,
+      "group": "A2-2"
+    },
+    {
+      "original_path": "results/solve_ivp_full_tests.txt",
+      "catalog_page": "results/validacion_numerica/compartida/README.md",
+      "relative_link": "../../solve_ivp_full_tests.txt",
+      "size_bytes": 170940,
+      "sha256": "ca65bddd3c3beba8dc958c75f60736fa36087c4583c66c206e3d763c13198ead",
+      "protected_location": false,
+      "group": "A2-2"
+    },
+    {
+      "original_path": "results/solve_ivp_initial_focused.txt",
+      "catalog_page": "results/validacion_numerica/compartida/README.md",
+      "relative_link": "../../solve_ivp_initial_focused.txt",
+      "size_bytes": 900,
+      "sha256": "e5d7f0ce4f2f557493bec0d3e58e68559aa7df059695deb3eb59c5f710c805e1",
+      "protected_location": false,
+      "group": "A2-2"
+    },
+    {
+      "original_path": "results/solve_ivp_lsoda_validation.json",
+      "catalog_page": "results/validacion_numerica/compartida/README.md",
+      "relative_link": "../../solve_ivp_lsoda_validation.json",
+      "size_bytes": 42571,
+      "sha256": "2c6a1bceaf7bad802b2748d8bbebde8cd3e4958a5ba3bf73578f27a2557511e2",
+      "protected_location": false,
+      "group": "A2-4"
+    },
+    {
+      "original_path": "results/solve_ivp_test_classification.json",
+      "catalog_page": "results/validacion_numerica/compartida/README.md",
+      "relative_link": "../../solve_ivp_test_classification.json",
+      "size_bytes": 15411,
+      "sha256": "84e1c74e64c2554402f49c4a9a795a5fb7ee362a19d16ddfe2c86a7a879eb1ce",
+      "protected_location": false,
+      "group": "A2-5"
+    },
+    {
+      "original_path": "results/retrospective_lsoda_validation/h10_beta0.3_0.5.npz",
+      "catalog_page": "results/validacion_numerica/retrospectivo_tr4/README.md",
+      "relative_link": "../../retrospective_lsoda_validation/h10_beta0.3_0.5.npz",
+      "size_bytes": 105338,
+      "sha256": "5ab2a0bda237b560bd3efdc175f3b71cc196162b8aef29fe8b5b9c798d112f5e",
+      "protected_location": true,
+      "group": null
+    },
+    {
+      "original_path": "results/retrospective_lsoda_validation/h10_beta10.0_10.0.npz",
+      "catalog_page": "results/validacion_numerica/retrospectivo_tr4/README.md",
+      "relative_link": "../../retrospective_lsoda_validation/h10_beta10.0_10.0.npz",
+      "size_bytes": 105803,
+      "sha256": "ad27dc8b6ff1e3798062dd622e91c07f901b945f0403546748132c1c37e22db8",
+      "protected_location": true,
+      "group": null
+    },
+    {
+      "original_path": "results/retrospective_lsoda_validation/h10_beta1_1.npz",
+      "catalog_page": "results/validacion_numerica/retrospectivo_tr4/README.md",
+      "relative_link": "../../retrospective_lsoda_validation/h10_beta1_1.npz",
+      "size_bytes": 105278,
+      "sha256": "3bdf410a880d88d6892c78455cf335f8a3f8fe8ee46caf757c4f1d59a15c6e37",
+      "protected_location": true,
+      "group": null
+    },
+    {
+      "original_path": "results/retrospective_lsoda_validation/h10_beta1e-06_1e-06.npz",
+      "catalog_page": "results/validacion_numerica/retrospectivo_tr4/README.md",
+      "relative_link": "../../retrospective_lsoda_validation/h10_beta1e-06_1e-06.npz",
+      "size_bytes": 105435,
+      "sha256": "0193adebd97f8c6989652e2652e8d04d7084279896c56baeddc208ced5c575ec",
+      "protected_location": true,
+      "group": null
+    },
+    {
+      "original_path": "results/retrospective_lsoda_validation/h10_beta2.0_3.0.npz",
+      "catalog_page": "results/validacion_numerica/retrospectivo_tr4/README.md",
+      "relative_link": "../../retrospective_lsoda_validation/h10_beta2.0_3.0.npz",
+      "size_bytes": 105887,
+      "sha256": "f56924908a3f48bf3f62631281699f0fbcb7bbba595ecac1f5a96785937519c2",
+      "protected_location": true,
+      "group": null
+    },
+    {
+      "original_path": "results/retrospective_lsoda_validation/h15_beta1_1.npz",
+      "catalog_page": "results/validacion_numerica/retrospectivo_tr4/README.md",
+      "relative_link": "../../retrospective_lsoda_validation/h15_beta1_1.npz",
+      "size_bytes": 151200,
+      "sha256": "2027d95723a694a41e411e89c19c056cbad5c345fe076a09f013112ce19729bc",
+      "protected_location": true,
+      "group": null
+    },
+    {
+      "original_path": "results/retrospective_lsoda_validation/h20_beta1_1.npz",
+      "catalog_page": "results/validacion_numerica/retrospectivo_tr4/README.md",
+      "relative_link": "../../retrospective_lsoda_validation/h20_beta1_1.npz",
+      "size_bytes": 196902,
+      "sha256": "5b5fa8211c8fb17b6e03316d0463f7912cb00dfaf24a4ad3b45c33677c1310f8",
+      "protected_location": true,
+      "group": null
+    },
+    {
+      "original_path": "results/retrospective_lsoda_validation/h30_beta1_1.npz",
+      "catalog_page": "results/validacion_numerica/retrospectivo_tr4/README.md",
+      "relative_link": "../../retrospective_lsoda_validation/h30_beta1_1.npz",
+      "size_bytes": 288172,
+      "sha256": "2fd31e0b37e239e0d876ea9ae47363b1bfe8966a874c701c92990c116dda25df",
+      "protected_location": true,
+      "group": null
+    },
+    {
+      "original_path": "results/retrospective_lsoda_validation/h5_beta1_1.npz",
+      "catalog_page": "results/validacion_numerica/retrospectivo_tr4/README.md",
+      "relative_link": "../../retrospective_lsoda_validation/h5_beta1_1.npz",
+      "size_bytes": 59445,
+      "sha256": "4a0bf6bbc3563c2fb94217a939fdffb0fbbcb8bb7016d406139759e60606fae6",
+      "protected_location": true,
+      "group": null
+    },
+    {
+      "original_path": "results/retrospective_lsoda_validation/summary.json",
+      "catalog_page": "results/validacion_numerica/retrospectivo_tr4/README.md",
+      "relative_link": "../../retrospective_lsoda_validation/summary.json",
+      "size_bytes": 73360,
+      "sha256": "183c2b978683411f78c8a554de412762c8e3b98dfd7c72395d728225ed6e1dc5",
+      "protected_location": true,
+      "group": null
+    }
+  ]
+}

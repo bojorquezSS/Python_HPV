@@ -1,0 +1,19 @@
+{
+  "period": "2016-2023 (end of 2023 is closing time t=8)",
+  "models": {
+    "M1-B": "results\\tr4_temporal_weighted_calibration\\run_20261109_76b69df2\\B_temporal",
+    "M3": "results\\tr4_time_varying_progression\\run_20261109_5a73c9e1\\M3"
+  },
+  "conditioning": {
+    "vf0": 0.027775595742206824,
+    "cf0": 0.00031800000000000003,
+    "im0": 0.05,
+    "gamma_f": 0.72,
+    "gamma_m": 1.36,
+    "r_I": 0.32,
+    "r_L": 0.22,
+    "eV": 0.93
+  },
+  "method": "Saved 801 state points; archived 808 accumulator points; existing parameter providers and RHS; Simpson on saved grid; scalar quadrature of analytical first-exit survival, no ODE solver.",
+  "script_sha256": "64e8e38f3fe2f3e3779c941b3abafb06b6616f173f1266467597b74bae8e17a2"
+}

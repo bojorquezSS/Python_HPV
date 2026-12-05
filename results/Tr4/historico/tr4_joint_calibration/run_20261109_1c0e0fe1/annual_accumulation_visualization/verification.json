@@ -1,0 +1,46 @@
+{
+  "saved_trajectory_points": 801,
+  "annual_state_continuity_error": 0.0,
+  "source_ode_integrator": "LSODA",
+  "new_ode_integrations": 0,
+  "new_optimizations": 0,
+  "quadrature": "cumulative Simpson on saved states",
+  "endpoint_atol_cases": 0.001,
+  "endpoint_rtol": 1e-08,
+  "all_annual_endpoints_passed": true,
+  "max_absolute_endpoint_error_cases": 4.096767952432856e-05,
+  "all_annual_curves_start_at_zero": true,
+  "all_annual_curves_nondecreasing": true,
+  "frozen_selection_matches": true,
+  "figures": [
+    "HPV_f_annual_accumulation.png",
+    "HPV_f_annual_accumulation.pdf",
+    "HPV_f_annual_accumulation.svg",
+    "LSIL_annual_accumulation.png",
+    "LSIL_annual_accumulation.pdf",
+    "LSIL_annual_accumulation.svg",
+    "HSIL_annual_accumulation.png",
+    "HSIL_annual_accumulation.pdf",
+    "HSIL_annual_accumulation.svg",
+    "CC_annual_accumulation.png",
+    "CC_annual_accumulation.pdf",
+    "CC_annual_accumulation.svg"
+  ],
+  "comparison_rows": 32,
+  "curve_rows": 3232,
+  "saved_points_per_year": 101,
+  "observation_cells": 31,
+  "newly_selected_parameters": false,
+  "versions": {
+    "python": "3.13.16",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1"
+  },
+  "source": "results/tr4_joint_calibration/run_20261109_1c0e0fe1",
+  "output": "results/tr4_joint_calibration/run_20261109_1c0e0fe1/annual_accumulation_visualization",
+  "preservation": {
+    "protected_files": 1139,
+    "changed_or_missing": [],
+    "passed": true
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "a_L": 0.046451243475563404,
+  "J": 5.158464125403689,
+  "selected_from": "wide_0_10",
+  "optimizations": [
+    {
+      "label": "grid_basin_54",
+      "bounds": [
+        0.03162277660168379,
+        0.05623413251903491
+      ],
+      "a_L": 0.0464512433531685,
+      "J": 5.158464125403696,
+      "success": true,
+      "nfev": 12,
+      "message": "Solution found."
+    },
+    {
+      "label": "wide_0_0p1",
+      "bounds": [
+        0.0,
+        0.1
+      ],
+      "a_L": 0.04645124332464871,
+      "J": 5.158464125403722,
+      "success": true,
+      "nfev": 13,
+      "message": "Solution found."
+    },
+    {
+      "label": "wide_0_1",
+      "bounds": [
+        0.0,
+        1.0
+      ],
+      "a_L": 0.04645124583122435,
+      "J": 5.15846412540373,
+      "success": true,
+      "nfev": 17,
+      "message": "Solution found."
+    },
+    {
+      "label": "wide_0_10",
+      "bounds": [
+        0.0,
+        10.0
+      ],
+      "a_L": 0.046451243475563404,
+      "J": 5.158464125403689,
+      "success": true,
+      "nfev": 22,
+      "message": "Solution found."
+    },
+    {
+      "label": "full_scanned_range",
+      "bounds": [
+        0.0,
+        10000.0
+      ],
+      "a_L": 0.04645124179056707,
+      "J": 5.158464125403847,
+      "success": true,
+      "nfev": 34,
+      "message": "Solution found."
+    }
+  ],
+  "tighter_optimizations": [
+    {
+      "label": "tight_grid_basin",
+      "bounds": [
+        0.03162277660168379,
+        0.05623413251903491
+      ],
+      "a_L": 0.046451242097443037,
+      "J": 5.1584641248718555,
+      "success": true,
+      "nfev": 12
+    },
+    {
+      "label": "tight_0_1",
+      "bounds": [
+        0.0,
+        1.0
+      ],
+      "a_L": 0.04645123868038809,
+      "J": 5.158464124871822,
+      "success": true,
+      "nfev": 23
+    }
+  ],
+  "historical_J": 546.7297442408633,
+  "zero_J": 8.0,
+  "LSIL_J_reduction_fraction": 0.9905648738161004
+}

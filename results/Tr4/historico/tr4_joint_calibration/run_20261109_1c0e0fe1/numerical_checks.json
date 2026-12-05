@@ -1,0 +1,41 @@
+{
+  "training": {
+    "finite": true,
+    "nonnegative_within_tolerance": true,
+    "min_state": 5.130246883979845e-20,
+    "min_accumulator": 0.0,
+    "max_balance_error": 8.881784197001252e-16,
+    "negative_tolerance": 2e-13,
+    "max_quadrature_error_normalized": 3.629301720264877e-14,
+    "rtol": 1e-11,
+    "atol": 1e-14,
+    "rhs_calls": 610,
+    "method": "LSODA",
+    "demography_mode": "constant_population_differentiated",
+    "start_year": 2016,
+    "end_year_exclusive": 2022
+  },
+  "validation": {
+    "finite": true,
+    "nonnegative_within_tolerance": true,
+    "min_state": 0.00011707250099075479,
+    "min_accumulator": 0.0,
+    "max_balance_error": 1.7763568394002505e-15,
+    "negative_tolerance": 2e-13,
+    "max_quadrature_error_normalized": 2.1115921511327684e-14,
+    "rtol": 1e-11,
+    "atol": 1e-14,
+    "rhs_calls": 161,
+    "method": "LSODA",
+    "demography_mode": "constant_population_differentiated",
+    "start_year": 2022,
+    "end_year_exclusive": 2024
+  },
+  "precision": {
+    "max_relative_case_difference": 3.205328288727946e-10,
+    "validation_precision_passed": true,
+    "training_precision_passed": true,
+    "difference_units": "absolute case difference / training indicator mean",
+    "boundary_state_continuity_error": 0.0
+  }
+}

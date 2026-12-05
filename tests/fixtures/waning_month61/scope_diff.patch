@@ -1,0 +1,219 @@
+--- before/src/hpv/parameters/waning.py
++++ after/src/hpv/parameters/waning.py
+@@ -5,7 +5,7 @@
+ 
+     Se distinguen cuatro componentes:
+     1. Mediciones/intervalos de BD_param.m (incluyen 61 meses y C16=17861).
+-    2. Datos de ajuste de Decaimiento_D_Anticuerpos.m (60 meses y C16=17891).
++    2. Datos de ajuste de Decaimiento_D_Anticuerpos.m (61 meses y C16=17891).
+     3. Ajuste log-lineal: A(t)=A0*exp(-K*t), K en mes^-1, A0=exp(intercepto).
+     4. Hipótesis original de protección: 
+             Ac=alpha*A0,
+@@ -44,7 +44,7 @@
+ GROUPS = ("A16", "A18", "B16", "B18", "C16", "C18", "D16", "D18")
+ MEASUREMENTS_SOURCE = "4 - Perdida de inmunidad/BD_param.m"
+ FIT_SOURCE = "4 - Perdida de inmunidad/Decaimiento_D_Anticuerpos.m"
+-LEGACY_K_SOURCE = "4 - Perdida de inmunidad/k_8Grupos.mat"
++LEGACY_K_SOURCE = "tests/fixtures/waning/matlab4/k_8Grupos.mat (snapshot antiguo de MATLAB)"
+ 
+ # Valores centrales de anticuerpos, en EU/mL RINSP.
+ _GTM = {
+@@ -95,6 +95,7 @@
+ }
+ 
+ # K almacenadas originales, NO resultados del ajuste actual. mes^-1.
++# Referencia antigua para comparaciones explícitas; no alimenta el recálculo predeterminado.
+ _LEGACY_K_MONTHLY = {'A16': 0.04519774011299438, 'A18': 0.030508474576271247, 'B16': 0.07329240214888716, 'B18': 0.06830391404451268, 'C16': 0.0531073446327684, 'C18': 0.05310734463276842, 'D16': 0.042210283960092104, 'D18': 0.06331542594013814}
+ 
+ # Mediciones GTM y límites ICL/ICH (EU/mL)
+@@ -139,8 +140,8 @@
+ 
+     # t∗ = el tiempo que tardan los anticuerpos en bajar desde A0 hasta el umbral Ac 
+     #    = duración de la inmunidad efectiva
+-    t_star_months: dict[str, NDArray[np.float64]] # [mes^-1]
+-    t_star_years: dict[str, NDArray[np.float64]]  # [año^-1]
++    t_star_months: dict[str, NDArray[np.float64]] # [meses]
++    t_star_years: dict[str, NDArray[np.float64]]  # [años]
+ 
+     # ω = Tasa de pérdida de inmunidad
+     #   = Qué tan rápido una persona deja de estar protegida 
+@@ -172,7 +173,7 @@
+     alpha5: dict[str, float]
+ 
+ #####
+-# Reproducción de CaidaDeAnticuerpos.m con K históricas por defecto.
++# Reproducción de las ecuaciones de CaidaDeAnticuerpos.m; K actuales salvo selección explícita.
+ @dataclass
+ class LegacyAntibodyCurves:
+     """
+@@ -215,7 +216,8 @@
+ def original_fit_inputs() -> AntibodyFitInputs:
+     """Datos literales del script de ajuste; no toman GTM de BD_params."""
+     return AntibodyFitInputs(
+-        # Corrección confirmada: A/C usan el mes 61; la mención a 60 del encabezado es anterior.
++        # A/C incluyen la medición del mes 61; el mes 60 corresponde al booster B/D.
++        # B/D usan t2: se excluye la medición de 61 porque el booster se administra en 60.
+         np.array([7,21,48,61], dtype=float),
+         np.array([7,21,48], dtype=float),
+         {g: np.array(_FIT_TITERS[g], dtype=float) for g in GROUPS},
+@@ -223,7 +225,7 @@
+ 
+ # Devuelve una copia de las K históricas, sin volver a estimarlas.
+ def legacy_decay_rates_monthly() -> dict[str, float]:
+-    """Copia de las K cargadas por BD_param.m; entradas almacenadas, no ajuste."""
++    """Copia de las K de la versión archivada de BD_param.m; no ajuste actual."""
+     return _LEGACY_K_MONTHLY.copy()
+ 
+ # Ajusta logaritmos de títulos y obtiene K mensual y amplitud extrapolada A0.
+@@ -339,15 +341,15 @@
+     K_monthly: dict[str, float] | None = None,
+     t_months=None, *, relative=(0.01, 0.05), natural=(64, 14.6, 7),
+ ) -> LegacyAntibodyCurves:
+-    """Curvas de visualización originales; por defecto usan K de k_8Grupos.mat.
+-
+-    Para usar explícitamente un ajuste distinto se debe pasar K_monthly.
++    """Curvas de visualización originales; por defecto usan K del ajuste Python.
++
++    K_monthly permite un escenario explícito o comparar las K antiguas almacenadas.
+     No se introduce una continuidad o corrección de origen temporal para C/D.
+     """
+     if measurements is None:
+         measurements = original_measurements()
+-    # Copia las K explícitas o recupera las históricas.
+-    rates = legacy_decay_rates_monthly() if K_monthly is None else K_monthly.copy()
++    # No se carga un MAT: calcula K desde títulos y tiempos, o copia una selección explícita.
++    rates = fit_exponential_decay().K_monthly if K_monthly is None else K_monthly.copy()
+     # Conserva la malla original de 7 a 150 meses, salvo entrada explícita.
+     t = np.arange(7,151,dtype=float) if t_months is None else np.array(t_months,dtype=float,copy=True)
+     if t.ndim != 1:
+--- before/src/hpv/data/recalculate.py
++++ after/src/hpv/data/recalculate.py
+@@ -82,24 +82,26 @@
+ 
+     # Ajusta log(títulos) frente al tiempo usando las entradas específicas del ajuste.
+     # No utiliza aquí GTM, ICL ni ICH del objeto measurements.
++    # A/C incluyen la medición final del mes 61; B/D la excluyen por el booster del mes 60.
++    # Los títulos de ajuste y las mediciones gráficas permanecen separados, incluida C16.
+     fit=w.fit_exponential_decay(w.AntibodyFitInputs(**q["fit_times"],titers=o["fit_titers"]))
+ 
+     # Calcula umbrales, tiempos y omega desde el ajuste actual, con variantes y unidades separadas.
+-    # Conserva la hipótesis original de protección; no utiliza las K históricas de las curvas.
++    # K describe decaimiento de anticuerpos; omega describe la hipótesis de pérdida de protección.
+     wan=w.calculate_waning(fit,**q["waning"])
+     
+     # Reutiliza los umbrales relativos configurados; no crea una copia adicional.
+     relative=q["waning"]["alpha"]
+ 
+-    # Reproduce las curvas exponenciales históricas con mediciones y K históricas.
++    # Conserva las ecuaciones gráficas originales, pero utiliza K recalculadas del escenario.
+     # Sus umbrales se refieren a las mediciones, no a la amplitud del ajuste actual.
+-    curves=w.legacy_antibody_curves(measurements,c["legacy_K_monthly"],q["curve_times_months"],
++    curves=w.legacy_antibody_curves(measurements,fit.K_monthly,q["curve_times_months"],
+                                     relative=relative,natural=c["natural_thresholds"])
+ 
+-    # Genera una variante lineal por grupo usando su K histórica.
++    # Genera la variante lineal con las mismas K mensuales calculadas, sin sustituir la exponencial.
+     # Selecciona la segunda medición para A/B y la primera para C/D.
+     linear={g:w.linear_decline_curve(measurements.GTM[g][1 if g[0] in ("A","B") else 0],
+-                                    c["legacy_K_monthly"][g],q["curve_times_months"]) for g in w.GROUPS}
++                                    fit.K_monthly[g],q["curve_times_months"]) for g in w.GROUPS}
+     
+     # Reúne copias de las cinco series históricas calculadas de 2016–2023.
+     # No son conteos originales ni se recalculan aquí.
+--- before/src/hpv/data/inputs.py
++++ after/src/hpv/data/inputs.py
+@@ -115,7 +115,7 @@
+         # Proporciones y prevalencias utilizadas para construir las condiciones iniciales revisadas.
+         "initial_conditions": initial_defaults,
+         
+-        # K históricas mensuales para las curvas originales; distintas del ajuste actual que produce omega.
++        # Referencia histórica mensual conservada para comparación explícita; recalculate no la utiliza.
+         "legacy_K_monthly": w.legacy_decay_rates_monthly(),
+         
+         # Selecciona la tupla (superior, referencia, inferior), en EU/mL, para las curvas históricas.
+--- before/src/hpv/data/provenance.py
++++ after/src/hpv/data/provenance.py
+@@ -14,6 +14,7 @@
+ from dataclasses import fields, is_dataclass # Examinar clases de datos
+ import numpy as np                           # Importación de NumPy
+ from .schema import Metadata                 # Importación de Metadata
++from hpv.parameters.waning import LEGACY_K_SOURCE
+ 
+ SOURCE9 = "Matlab/9 - Parametrización Revisada/main_BD_ParamRev2016_2040.m" # Fuente/Carpeta de la parametrización revisada
+ SOURCE4 = "Matlab/4 - Perdida de inmunidad/"                                # Fuente/Carpeta de pérdida de inmunidad
+@@ -22,8 +23,8 @@
+ # Advertencias generales conservadas durante la migración.
+ # No se agregan automáticamente a cada metadato ni corrigen los cálculos.
+ DISCREPANCIES = (
+-    "Stored legacy K differ from the eight current fitted K; branches remain independent.",
+-    "C16 measurement 17861 differs from fit input 17891; 61 vs 60 months preserved.",
++    "Las K del snapshot antiguo se conservan solo para comparaciones explícitas; las curvas centrales usan el ajuste actual.",
++    "C16 mantiene 17861 en mediciones y 17891 en ajuste; la medición final es 61 y el booster B/D es 60.",
+     "Original cross-genotype omega matrix cells are preserved.",
+     "Original time shifts and 2023–2024 logistic jumps are preserved.",
+     "NumPy vectors are 1-D; MATLAB row/column storage is not reproduced.",
+@@ -80,7 +81,8 @@
+             
+              # K históricas almacenadas, en meses^-1.
+             elif path.startswith("legacy_K_monthly."):
+-                source=SOURCE4+"k_8Grupos.mat"; units="month^-1"
++                source=LEGACY_K_SOURCE; units="month^-1"
++                note="Referencia histórica no operativa; el recálculo usa K estimada desde las entradas actuales."
+             
+             # Umbrales naturales de anticuerpos, en EU/mL.
+             elif path=="natural_thresholds":
+@@ -332,8 +334,8 @@
+         # Asocia el bloque de condiciones iniciales centrales con su año de construcción.
+         if path.startswith("initial_conditions."):years=(2016,)
+ 
+-        # Identifica el archivo que contiene las K históricas de las curvas.
+-        if path.startswith("legacy_curves.K_monthly."):source=SOURCE4+"k_8Grupos.mat"
++        # Las curvas centrales conservan ecuaciones gráficas y consumen K del ajuste actual, no del snapshot.
++        if path.startswith("legacy_curves.K_monthly."):source=SOURCE4+"Decaimiento_D_Anticuerpos.m"
+ 
+         # Identifica la formulación original de la variante lineal.
+         if path.startswith("linear_curves."):source=SOURCE4+"f_modeloCaida.m"
+--- before/src/hpv/visualization/antibodies.py
++++ after/src/hpv/visualization/antibodies.py
+@@ -39,11 +39,13 @@
+ 
+ 
+ # Prepara cálculos existentes con una elección explícita del conjunto de K.
+-def prepare_data(*, k_source="historical", workflow="caida",
++def prepare_data(*, k_source="recalculated", workflow="caida",
+                  measurements=None, fit_inputs=None) -> AntibodyPlotData:
+     if k_source not in K_SOURCES or workflow not in WORKFLOWS:
+         raise ValueError("Seleccione k_source y workflow reconocidos.")
+     measured = w.original_measurements() if measurements is None else measurements
++    # La rama histórica es una comparación del snapshot antiguo; no el resultado MATLAB actualizado.
++    # El ajuste usa A/C hasta 61 meses y B/D hasta 48, antes de la medición posterior al booster.
+     rates = (w.legacy_decay_rates_monthly() if k_source == "historical"
+              else w.fit_exponential_decay(fit_inputs).K_monthly)
+     # Auto usa 7:60; Caida usa 7:150, siempre en meses y con paso mensual.
+@@ -272,7 +274,7 @@
+ 
+ 
+ # Exporta una ejecución independiente sin sobrescribir carpetas o figuras anteriores.
+-def export_run(*, groups=("A16",), k_source="historical", workflow="caida",
++def export_run(*, groups=("A16",), k_source="recalculated", workflow="caida",
+                output="results/antibodies", dpi=300, compare=False, overlay=False):
+     if not groups or any(g not in w.GROUPS for g in groups):
+         raise ValueError("Seleccione al menos un grupo HPV válido.")
+@@ -349,7 +351,7 @@
+     with (run/"configuration.json").open("x", encoding="utf-8") as handle:
+         json.dump({"workflow": workflow, "groups": list(dict.fromkeys(groups)), "dpi": dpi,
+                    "datasets": records, "comparison": comparison_info, "notes": [
+-                       "Historical K remain the reference; recalculated K are a separate variant.",
++                       "Recalculated K with month-61 measurements are the default; historical K are an archived comparison only.",
+                        "HPV18 has no crossing line: the source provides no active t_cross for HPV18.",
+                        "auto-compat uses the nine-argument VS helper; the current Auto call is incompatible.",
+                        "Rendering, automatic limits and tick locations are approximations; no exact visual equivalence claim."
+@@ -361,7 +363,7 @@
+ def main(argv=None):
+     parser = argparse.ArgumentParser(description="Figuras originales de anticuerpos HPV y variante de K recalculada.")
+     parser.add_argument("--groups", nargs="+", default=["A16"], choices=(*w.GROUPS,"all"))
+-    parser.add_argument("--k-source", default="historical", choices=(*K_SOURCES,"both"))
++    parser.add_argument("--k-source", default="recalculated", choices=(*K_SOURCES,"both"))
+     parser.add_argument("--workflow", default="caida", choices=WORKFLOWS)
+     parser.add_argument("--output", default="results/antibodies")
+     parser.add_argument("--dpi", type=float, default=300)

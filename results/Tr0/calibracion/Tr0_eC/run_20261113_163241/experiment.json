@@ -1,0 +1,277 @@
+{
+  "experiment": "Tr0_eC",
+  "methodology_version": "Tr0_four_temporal_blocks_12_coordinates_v1",
+  "config": {
+    "step": 0.01,
+    "seeds": [
+      202200,
+      202201,
+      202202,
+      202203,
+      202204,
+      202205,
+      202206,
+      202207,
+      202208,
+      202209,
+      202210,
+      202211,
+      202212,
+      202213,
+      202214,
+      202215
+    ],
+    "regularizations": [
+      0.0
+    ],
+    "selected_regularization": 0.0,
+    "max_nfev": 200,
+    "vaccination_formulation": "weighted_coverage"
+  },
+  "structure": {
+    "source": "G:\\Mi unidad\\4 - Simulación\\Python_HPV\\src\\hpv\\calibrations\\tr4\\selected\\scientific_configuration.json",
+    "blocks": [
+      {
+        "start_year": 2016,
+        "end_year_exclusive": 2019,
+        "transmission_multiplier": 1.0,
+        "progression_multiplier": 1.0
+      },
+      {
+        "start_year": 2019,
+        "end_year_exclusive": 2020,
+        "transmission_multiplier": "a2",
+        "progression_multiplier": "b2"
+      },
+      {
+        "start_year": 2020,
+        "end_year_exclusive": 2022,
+        "transmission_multiplier": "a3",
+        "progression_multiplier": "b3"
+      },
+      {
+        "start_year": 2022,
+        "end_year_exclusive": 2024,
+        "transmission_multiplier": "a4",
+        "progression_multiplier": "b4"
+      }
+    ],
+    "tr4_parameter_count": 14,
+    "tr0_full_count": 15,
+    "tr0_effective_count": 12,
+    "observations": 15,
+    "temporal_weights": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.3,
+      0.3,
+      1.5,
+      1.5
+    ],
+    "reduction": "beta_f,b = a_b*beta_f1; beta_m,b = a_b*beta_m1; a_1=b_1=1. prC_b=b_b*prC1. Four direct prC values, not Tr4 HSIL-to-CC rates.",
+    "selected_calibrated_values_used": false
+  },
+  "start": "2016-01-01T00:00:00",
+  "end": "2024-01-01T00:00:00",
+  "observation_operator": "annual_incidence",
+  "observation_hypothesis": "Los registros anuales SICAM y los flujos epidemiológicos son magnitudes distintas. HPV+LSIL+HSIL como objetivo de nuevas infecciones de Tr0 es una hipótesis operativa.",
+  "demography_mode": "constant_population_differentiated",
+  "sigma": 0.0003,
+  "parameter_names": [
+    "If0",
+    "Im0",
+    "Cf0",
+    "beta_f1",
+    "beta_m1",
+    "a2",
+    "a3",
+    "a4",
+    "prC1",
+    "b2",
+    "b3",
+    "b4"
+  ],
+  "scientific_restrictions": {
+    "majority": "If0+Cf0<0.5; Im0<0.5; susceptible by balance",
+    "zero_initial": "Vf0=Vm0=Rf0=Rm0=0",
+    "aggregate_domain": [
+      0.026976700000000003,
+      0.0360892
+    ],
+    "selected_transfer": {
+      "candidate": "G",
+      "experiment": "Tr0_eC",
+      "source": "src\\hpv\\calibrations\\tr4\\selected\\scientific_configuration.json",
+      "source_sha256": "edb6f5a18b7a1e354d5e459ac99dbf26afae208a59cfb099a6f7a8d1c4adfe8d",
+      "original_initial_policy": {
+        "estimated_initial_coordinates": [
+          "If0",
+          "L0",
+          "H0"
+        ],
+        "joint_domain": "nonnegative coordinates with the existing female population-balance constraint",
+        "initial_vaccination": "Vf0 exactly zero",
+        "interpretation": "selected descriptive Tr4 candidate; epidemiological acceptance not established",
+        "conditional_domains": {
+          "If0": [
+            0.021,
+            0.028
+          ],
+          "L0": [
+            0.0053856,
+            0.0072336
+          ],
+          "H0": [
+            0.0005911,
+            0.0008556
+          ]
+        },
+        "domain_interpretation": {
+          "If0": "Conditional R521 interpretation for If outside lesions; not independently verified",
+          "L0": "Sensitivity conditional on general LSIL prevalence fixed at 0.0528; not a complete confidence interval",
+          "H0": "Sensitivity conditional on general HSIL prevalence fixed at 0.0023; not a complete confidence interval",
+          "joint_95_percent_region": false
+        }
+      },
+      "original_conditioning": {
+        "vf0": 0.0,
+        "cf0": 0.00031800000000000003,
+        "im0": 0.05,
+        "gamma_f": 0.72,
+        "gamma_m": 1.36,
+        "r_I": 0.32,
+        "r_L": 0.22,
+        "eV": 0.93
+      },
+      "aggregate_domain": [
+        0.026976700000000003,
+        0.0360892
+      ],
+      "aggregation": "Projection of nonnegative Tr4 If0+L0+H0 onto Tr0 If0; sum of G box endpoints, no selected-state transfer.",
+      "transferred_restrictions": {
+        "common": "Vf0=Vm0=Rf0=Rm0=0; If0+Cf0<0.5; Im0<0.5; nonnegative states; susceptible states by balance",
+        "If0": "G: aggregate conditional domain [0.0269767,0.0360892], not joint 95% confidence interval",
+        "incompatible_fixed_coordinates": "Tr4 fixed Im0/Cf0 are NOT transferred: all six Tr0 coordinates remain free",
+        "rates": "Only nonnegative rates are compatible; no Tr4 rates or temporal multipliers transferred"
+      },
+      "initialization": "Common Tr0 central starting point only; G If0 starts at aggregate interval midpoint, not at selected calibrated state",
+      "selected_parameters_used": false,
+      "selected_initial_state_used": false,
+      "regularization_centers_used": false
+    }
+  },
+  "computational_rate_ceilings": [
+    99.7948898457748,
+    99.97448314915535,
+    99.25486965545089
+  ],
+  "ceiling_justification": "Existing Euler positivity bounds, not clinical intervals; no multiplier priors",
+  "fixed_parameters": {
+    "bF": 0.03154112430050455,
+    "bM": 0.03391681917536824,
+    "dF": 0.025130344549108972,
+    "dM": 0.025516850844651016,
+    "dc": 0.12924154928481277,
+    "gamma_f": 0.72,
+    "gamma_m": 1.36,
+    "eV": 0.93,
+    "sigma": 0.0003,
+    "kM": 0.0
+  },
+  "objective": "Tr4 selected B_temporal J_bal: sum w_y/W_j*((predicted_count-observed_count)/mean_observed_count_j)^2",
+  "residual_scales_counts": [
+    48893.5,
+    3156.8571428571427
+  ],
+  "objective_mask": [
+    [
+      true,
+      false
+    ],
+    [
+      true,
+      true
+    ],
+    [
+      true,
+      true
+    ],
+    [
+      true,
+      true
+    ],
+    [
+      true,
+      true
+    ],
+    [
+      true,
+      true
+    ],
+    [
+      true,
+      true
+    ],
+    [
+      true,
+      true
+    ]
+  ],
+  "counts": [
+    [
+      42434.0,
+      null
+    ],
+    [
+      61733.0,
+      2544.0
+    ],
+    [
+      54773.0,
+      3043.0
+    ],
+    [
+      61021.0,
+      3203.0
+    ],
+    [
+      24846.0,
+      2246.0
+    ],
+    [
+      40138.0,
+      2950.0
+    ],
+    [
+      51273.0,
+      3979.0
+    ],
+    [
+      54930.0,
+      4133.0
+    ]
+  ],
+  "denominators": [
+    22604760.0,
+    22906326.0,
+    23203138.0,
+    23485575.0,
+    23738279.0,
+    23957350.0,
+    24168619.0,
+    24380849.0
+  ],
+  "lambda_regularization": 0,
+  "conditional_identifiability": "12 parameters vs 15 observations; rank and multistart required; count alone is insufficient",
+  "optimizer": {
+    "method": "trf",
+    "ftol": 1e-08,
+    "xtol": 1e-08,
+    "gtol": 1e-07,
+    "max_nfev": 200,
+    "jacobian": "batched central differences, h=1e-4*max(1,abs(z))"
+  },
+  "selection": "minimum weighted all-year objective across starts; convergence recorded separately"
+}

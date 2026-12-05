@@ -1,0 +1,355 @@
+{
+  "operation": "selected_parameter_simulation",
+  "calibration": "G",
+  "reference": "results/tr4_joint_epidemiological_CI_experiment_G/run_20261110_G01/G",
+  "output": "results/Tr4/simulaciones/G/run_20261111T202238_035215Z_ad68ac88",
+  "parameter_names": [
+    "If0",
+    "L0",
+    "H0",
+    "beta_f1",
+    "beta_m1",
+    "a2",
+    "a3",
+    "a4",
+    "PL1",
+    "PH1",
+    "PrC1",
+    "b2",
+    "b3",
+    "b4"
+  ],
+  "conditioning": {
+    "vf0": 0.0,
+    "cf0": 0.00031800000000000003,
+    "im0": 0.05,
+    "gamma_f": 0.72,
+    "gamma_m": 1.36,
+    "r_I": 0.32,
+    "r_L": 0.22,
+    "eV": 0.93
+  },
+  "demography_mode": "constant_population_differentiated",
+  "method": "LSODA",
+  "rtol": 1e-11,
+  "atol": 1e-14,
+  "max_step": 0.2,
+  "dense": true,
+  "check_quadrature": true,
+  "fit_years": [
+    2016,
+    2023
+  ],
+  "end_year_exclusive": 2024,
+  "observations": 31,
+  "optimizer_called": false,
+  "seeds_generated": false,
+  "temporal_dependencies": [
+    "results/tr4_temporal_weighted_calibration/run_20261109_76b69df2/common_configuration.json",
+    "results/tr4_temporal_weighted_calibration/run_20261109_76b69df2/observations_all_fit.csv",
+    "results/tr4_temporal_weighted_calibration/run_20261109_76b69df2/scales.csv",
+    "results/tr4_temporal_weighted_calibration/run_20261109_76b69df2/external_input_nodes.csv"
+  ],
+  "segments": [
+    {
+      "years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021
+      ],
+      "demographic": [
+        [
+          0.023438261775901505,
+          0.02476341649762792,
+          0.12907997095512397
+        ],
+        [
+          0.023855952277483602,
+          0.025418464095000842,
+          0.12908665192608104
+        ],
+        [
+          0.024262448668271614,
+          0.025670250471338894,
+          0.1291345300924163
+        ],
+        [
+          0.02464142421045307,
+          0.025808839824342747,
+          0.12926567887794807
+        ],
+        [
+          0.025490895665058362,
+          0.027416479726301346,
+          0.13247761620139167
+        ],
+        [
+          0.025815271991977234,
+          0.027588426849529613,
+          0.13282516334127453
+        ]
+      ],
+      "k_f": [
+        0.6877762806122891,
+        0.8037068459460981,
+        0.7333816969736046,
+        0.5708378909834572,
+        0.01914744382202518,
+        0.0007177812994202886
+      ],
+      "metadata": {
+        "phase": "training",
+        "closure_year": 2021,
+        "mC_train": 3.8224568549774696e-05,
+        "mCAs_train": 8.54092544305432e-05,
+        "muC_external": 0.1228421625364792,
+        "vaccination_population": "quinquenio_15_19",
+        "coverage": [
+          0.9836,
+          0.9921,
+          0.9884,
+          0.97,
+          0.1122,
+          0.0045
+        ],
+        "vaccination_original_rates": [
+          4.110473944151986,
+          4.8408925195091586,
+          4.456750180869814,
+          3.506557897319981,
+          0.11900878658220215,
+          0.004510155477886019
+        ],
+        "vaccination_weights": [
+          0.1673228659169086,
+          0.1660245177324428,
+          0.16455526273866042,
+          0.16279152025972296,
+          0.1608910095793607,
+          0.15914779500167564
+        ]
+      }
+    },
+    {
+      "years": [
+        2022,
+        2023
+      ],
+      "demographic": [
+        [
+          0.025131337777985555,
+          0.025516850844651016,
+          0.12924175184067552
+        ],
+        [
+          0.025155147475593068,
+          0.025309119527580016,
+          0.12930273330733905
+        ]
+      ],
+      "k_f": [
+        0.10315821087998037,
+        0.13493323870478027
+      ],
+      "metadata": {
+        "phase": "validation",
+        "closure_year": 2023,
+        "mC_train": 3.8224568549774696e-05,
+        "mCAs_train": 8.54092544305432e-05,
+        "muC_external": 0.1228421625364792,
+        "vaccination_population": "quinquenio_15_19",
+        "coverage": [
+          0.4801,
+          0.5775
+        ],
+        "vaccination_original_rates": [
+          0.6541187935924669,
+          0.8615658321849086
+        ],
+        "vaccination_weights": [
+          0.1577056215025227,
+          0.15661396223500773
+        ]
+      }
+    }
+  ],
+  "observation_years": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+  ],
+  "observation_counts": [
+    [
+      27319.0,
+      10798.0,
+      4317.0,
+      0.0
+    ],
+    [
+      22360.0,
+      35321.0,
+      4052.0,
+      2544.0
+    ],
+    [
+      18316.0,
+      32592.0,
+      3865.0,
+      3043.0
+    ],
+    [
+      22393.0,
+      34019.0,
+      4609.0,
+      3203.0
+    ],
+    [
+      6686.0,
+      15929.0,
+      2231.0,
+      2246.0
+    ],
+    [
+      10349.0,
+      26044.0,
+      3745.0,
+      2950.0
+    ],
+    [
+      14118.0,
+      32140.0,
+      5015.0,
+      3979.0
+    ],
+    [
+      15900.0,
+      33705.0,
+      5325.0,
+      4133.0
+    ]
+  ],
+  "observation_mask": [
+    [
+      true,
+      true,
+      true,
+      false
+    ],
+    [
+      true,
+      true,
+      true,
+      true
+    ],
+    [
+      true,
+      true,
+      true,
+      true
+    ],
+    [
+      true,
+      true,
+      true,
+      true
+    ],
+    [
+      true,
+      true,
+      true,
+      true
+    ],
+    [
+      true,
+      true,
+      true,
+      true
+    ],
+    [
+      true,
+      true,
+      true,
+      true
+    ],
+    [
+      true,
+      true,
+      true,
+      true
+    ]
+  ],
+  "denominators": [
+    22604760.0,
+    22906326.0,
+    23203138.0,
+    23485575.0,
+    23738279.0,
+    23957350.0,
+    24168619.0,
+    24380849.0
+  ],
+  "scales": [
+    17180.125,
+    27568.5,
+    4144.875,
+    3156.8571428571427
+  ],
+  "provenance": {
+    "mC_train": 3.8224568549774696e-05,
+    "mCAs_train": 8.54092544305432e-05,
+    "muC_external": 0.1228421625364792,
+    "mortality_window": [
+      2017,
+      2021
+    ],
+    "vaccination_population": "quinquenio_15_19",
+    "no_SICAM_derived_rates": true,
+    "initial_reference": {
+      "If0": 0.024,
+      "L0": 0.0062832,
+      "H0": 0.0007176
+    },
+    "design": "descriptive fit; all 2016-2023 used; no validation set",
+    "fit_years": [
+      2016,
+      2023
+    ],
+    "observations": 31,
+    "historical_fit_seeds_used": true,
+    "synthetic_male_incidence_used": false,
+    "external_provider_segments": [
+      [
+        2016,
+        2021
+      ],
+      [
+        2022,
+        2023
+      ]
+    ],
+    "closure_2021_preserved": true,
+    "closure_2023_preserved": true,
+    "initial_vaccination_policy": "zero_at_start_2016",
+    "historical_kf_before_2016": 0.0,
+    "only_scientific_change": "Vf0=0; Sf0 closes the balance",
+    "reference_initial_vaccinated": 0.027775595742206824,
+    "initial_conditions": "If/L/H free; central prevalences seeds only",
+    "progression": "shared b2 from start 2019",
+    "variant": "G: jointly bounded conditional CI"
+  },
+  "versions": {
+    "python": "3.13.16",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2"
+  },
+  "created_utc": "2026-11-11T20:22:40.657624+00:00"
+}

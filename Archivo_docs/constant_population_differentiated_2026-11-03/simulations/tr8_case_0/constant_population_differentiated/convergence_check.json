@@ -1,0 +1,17 @@
+{
+  "demography_mode": "constant_population_differentiated",
+  "max_difference_0.1_0.05": 0.00011967363315862345,
+  "max_difference_0.05_0.025": 6.297521733478195e-06,
+  "tr8_tr6_max_difference_by_step": {
+    "0.1": 0.0,
+    "0.05": 0.0,
+    "0.025": 0.0
+  },
+  "omega_selection": {
+    "group": "A16",
+    "alpha": 0.01,
+    "variant": "central",
+    "source": "group"
+  },
+  "omega": 0.10302999672324445
+}

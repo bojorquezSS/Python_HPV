@@ -1,0 +1,6 @@
+    def test_other_production_modules_are_unchanged(self):
+        old=json.loads((FIXTURE/"audit_before.json").read_text(encoding="utf-8"))
+        allowed={"src/hpv/parameters/waning.py","src/hpv/data/inputs.py","src/hpv/data/recalculate.py","src/hpv/data/provenance.py","src/hpv/visualization/antibodies.py","src/hpv/models/tr6/parameters.py","src/hpv/models/tr8/parameters.py"}
+        for name,digest in old["before_python_sha256"].items():
+            if name not in allowed:
+                self.assertEqual(hashlib.sha256((ROOT/name).read_bytes()).hexdigest(),digest,name)

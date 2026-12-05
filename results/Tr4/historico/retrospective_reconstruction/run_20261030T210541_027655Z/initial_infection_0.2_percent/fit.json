@@ -1,0 +1,26 @@
+{
+  "betas": [
+    0.5621121658347847,
+    1.0171650606520901
+  ],
+  "success": true,
+  "status": 2,
+  "message": "`ftol` termination condition is satisfied.",
+  "nfev": 25,
+  "njev": 23,
+  "cost": 0.38688067214424327,
+  "weighted_squared_error": 0.7737613442884865,
+  "residuals": [
+    -0.47975022178290366,
+    0.17981100043623308,
+    -0.4266415272516334,
+    0.00026683712297571925,
+    0.5737996245486797
+  ],
+  "optimality": 1.2526128336398122e-05,
+  "active_mask": [
+    0,
+    0
+  ],
+  "invalid_evaluations": []
+}

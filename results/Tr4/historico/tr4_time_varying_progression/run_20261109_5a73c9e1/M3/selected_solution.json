@@ -1,0 +1,25 @@
+{
+  "model": "M3",
+  "arm": "B_temporal",
+  "label": "historical_M1_provisional",
+  "theta": {
+    "If0": 1.1023164418458936e-23,
+    "L0": 0.002868774336441336,
+    "H0": 0.00011059006365578294,
+    "beta_f1": 0.010171940826003908,
+    "beta_m1": 155.5818400665853,
+    "a2": 1.086469695699353,
+    "PL": 1.990994006968518,
+    "PH": 0.05745080313851736,
+    "PrC": 0.7144151506246579,
+    "b2": 1.1245254144479775
+  },
+  "converged": true,
+  "status": "numerical candidate; scientific acceptance not established",
+  "provisional": false,
+  "selection_rule": "Numerically admissible and strictly verified candidates; joint solver convergence preferred, then lowest J_bal in that category; otherwise lowest J_bal provisional. Seed order breaks ties. J_raw is descriptive only. No clinical acceptance is implied.",
+  "J_bal": 0.13249115300272016,
+  "J_raw": 0.12573584267134597,
+  "J_uniform": 0.22764563669639531,
+  "frozen_utc": "2026-11-10T00:47:44.982694+00:00"
+}

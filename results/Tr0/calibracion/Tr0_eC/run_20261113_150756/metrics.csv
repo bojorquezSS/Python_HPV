@@ -1,0 +1,2 @@
+lambda,success,termination,nfev,optimality,data_objective,regularization_objective,total_objective,data_jacobian_rank
+0.0,True,`gtol` termination condition is satisfied.,34,2.613677933266119e-10,1.2869306937086977e-19,0.0,1.2869306937086977e-19,2

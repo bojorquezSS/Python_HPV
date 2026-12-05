@@ -1,0 +1,9 @@
+{
+  "src\\hpv\\models\\tr4\\zero_initial_vaccination_calibration.py": "ce31907bf4e33f577661988425f84100bd8b7ee616e7e09e332bdfe7e714ee47",
+  "src\\hpv\\models\\tr4\\zero_initial_vaccination_report.py": "9dd7c1276b69b265afe425680851c76c0f7991878aaa6e4e8737a2b253f8561b",
+  "tests\\test_tr4_zero_initial_vaccination.py": "5340481dc69f7ebf9840b7bc9eadb60e68f725b1b3853e00a6524dc1297f6759",
+  "docs\\tr4_zero_initial_vaccination_review.md": "6bdd292923249f5d92273d4ee9e93c33f19b2f7b182a89d400c670e034c93ef0",
+  "src\\hpv\\models\\tr4\\temporal_weighted_calibration.py": "48dc2c115e8aaaa51003959e6a0b7a7722a1625be3fb4a26782fc34bc1a2d820",
+  "src\\hpv\\models\\tr4\\time_varying_beta_calibration.py": "8d4a4596e34e76a2657e0138e7cdb709b666601c37f535207fb7d2117b6cbfa2",
+  "src\\hpv\\models\\tr4\\equations.py": "e6eeb48ab0482372a7bff2b1c6173980c9dba51ae7f9e08e23b343d4577ca0bc"
+}

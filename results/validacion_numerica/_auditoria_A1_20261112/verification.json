@@ -1,0 +1,240 @@
+{
+  "passed": true,
+  "links_verified": [
+    {
+      "page": "results/validacion_numerica/_auditoria_A1_20261112/informe.md",
+      "link": "../README.md",
+      "resolved": "results/validacion_numerica/README.md"
+    },
+    {
+      "page": "results/validacion_numerica/compartida/README.md",
+      "link": "../README.md",
+      "resolved": "results/validacion_numerica/README.md"
+    },
+    {
+      "page": "results/validacion_numerica/compartida/README.md",
+      "link": "../../lsoda_current_sources.json",
+      "resolved": "results/lsoda_current_sources.json"
+    },
+    {
+      "page": "results/validacion_numerica/compartida/README.md",
+      "link": "../../lsoda_differentiated_tests.txt",
+      "resolved": "results/lsoda_differentiated_tests.txt"
+    },
+    {
+      "page": "results/validacion_numerica/compartida/README.md",
+      "link": "../../lsoda_final_focused.txt",
+      "resolved": "results/lsoda_final_focused.txt"
+    },
+    {
+      "page": "results/validacion_numerica/compartida/README.md",
+      "link": "../../lsoda_full_tests.txt",
+      "resolved": "results/lsoda_full_tests.txt"
+    },
+    {
+      "page": "results/validacion_numerica/compartida/README.md",
+      "link": "../../lsoda_initial_tests.txt",
+      "resolved": "results/lsoda_initial_tests.txt"
+    },
+    {
+      "page": "results/validacion_numerica/compartida/README.md",
+      "link": "../../lsoda_scientific_tests.txt",
+      "resolved": "results/lsoda_scientific_tests.txt"
+    },
+    {
+      "page": "results/validacion_numerica/compartida/README.md",
+      "link": "../../lsoda_tests.txt",
+      "resolved": "results/lsoda_tests.txt"
+    },
+    {
+      "page": "results/validacion_numerica/compartida/README.md",
+      "link": "../../lsoda_tr0_tests.txt",
+      "resolved": "results/lsoda_tr0_tests.txt"
+    },
+    {
+      "page": "results/validacion_numerica/compartida/README.md",
+      "link": "../../lsoda_validation.json",
+      "resolved": "results/lsoda_validation.json"
+    },
+    {
+      "page": "results/validacion_numerica/compartida/README.md",
+      "link": "../../odeint_interface_baseline.npz",
+      "resolved": "results/odeint_interface_baseline.npz"
+    },
+    {
+      "page": "results/validacion_numerica/compartida/README.md",
+      "link": "../../rk4_regression_tests.txt",
+      "resolved": "results/rk4_regression_tests.txt"
+    },
+    {
+      "page": "results/validacion_numerica/compartida/README.md",
+      "link": "../../solve_ivp_focused_tests.txt",
+      "resolved": "results/solve_ivp_focused_tests.txt"
+    },
+    {
+      "page": "results/validacion_numerica/compartida/README.md",
+      "link": "../../solve_ivp_full_tests.txt",
+      "resolved": "results/solve_ivp_full_tests.txt"
+    },
+    {
+      "page": "results/validacion_numerica/compartida/README.md",
+      "link": "../../solve_ivp_initial_focused.txt",
+      "resolved": "results/solve_ivp_initial_focused.txt"
+    },
+    {
+      "page": "results/validacion_numerica/compartida/README.md",
+      "link": "../../solve_ivp_lsoda_validation.json",
+      "resolved": "results/solve_ivp_lsoda_validation.json"
+    },
+    {
+      "page": "results/validacion_numerica/compartida/README.md",
+      "link": "../../solve_ivp_test_classification.json",
+      "resolved": "results/solve_ivp_test_classification.json"
+    },
+    {
+      "page": "results/validacion_numerica/compartida/README.md",
+      "link": "../catalog.json",
+      "resolved": "results/validacion_numerica/catalog.json"
+    },
+    {
+      "page": "results/validacion_numerica/README.md",
+      "link": "compartida/README.md",
+      "resolved": "results/validacion_numerica/compartida/README.md"
+    },
+    {
+      "page": "results/validacion_numerica/README.md",
+      "link": "retrospectivo_tr4/README.md",
+      "resolved": "results/validacion_numerica/retrospectivo_tr4/README.md"
+    },
+    {
+      "page": "results/validacion_numerica/README.md",
+      "link": "catalog.json",
+      "resolved": "results/validacion_numerica/catalog.json"
+    },
+    {
+      "page": "results/validacion_numerica/README.md",
+      "link": "_auditoria_A1_20261112/informe.md",
+      "resolved": "results/validacion_numerica/_auditoria_A1_20261112/informe.md"
+    },
+    {
+      "page": "results/validacion_numerica/README.md",
+      "link": "_auditoria_A1_20261112/A2_groups.csv",
+      "resolved": "results/validacion_numerica/_auditoria_A1_20261112/A2_groups.csv"
+    },
+    {
+      "page": "results/validacion_numerica/README.md",
+      "link": "../lsoda_validation.json",
+      "resolved": "results/lsoda_validation.json"
+    },
+    {
+      "page": "results/validacion_numerica/README.md",
+      "link": "../odeint_interface_baseline.npz",
+      "resolved": "results/odeint_interface_baseline.npz"
+    },
+    {
+      "page": "results/validacion_numerica/README.md",
+      "link": "../retrospective_lsoda_validation/",
+      "resolved": "results/retrospective_lsoda_validation"
+    },
+    {
+      "page": "results/validacion_numerica/retrospectivo_tr4/README.md",
+      "link": "../README.md",
+      "resolved": "results/validacion_numerica/README.md"
+    },
+    {
+      "page": "results/validacion_numerica/retrospectivo_tr4/README.md",
+      "link": "../../retrospective_lsoda_comparison_run.txt",
+      "resolved": "results/retrospective_lsoda_comparison_run.txt"
+    },
+    {
+      "page": "results/validacion_numerica/retrospectivo_tr4/README.md",
+      "link": "../../retrospective_lsoda_final_tests.txt",
+      "resolved": "results/retrospective_lsoda_final_tests.txt"
+    },
+    {
+      "page": "results/validacion_numerica/retrospectivo_tr4/README.md",
+      "link": "../../retrospective_lsoda_focused_tests.txt",
+      "resolved": "results/retrospective_lsoda_focused_tests.txt"
+    },
+    {
+      "page": "results/validacion_numerica/retrospectivo_tr4/README.md",
+      "link": "../../retrospective_lsoda_initial_tests.txt",
+      "resolved": "results/retrospective_lsoda_initial_tests.txt"
+    },
+    {
+      "page": "results/validacion_numerica/retrospectivo_tr4/README.md",
+      "link": "../../retrospective_lsoda_validation/h10_beta0.3_0.5.npz",
+      "resolved": "results/retrospective_lsoda_validation/h10_beta0.3_0.5.npz"
+    },
+    {
+      "page": "results/validacion_numerica/retrospectivo_tr4/README.md",
+      "link": "../../retrospective_lsoda_validation/h10_beta10.0_10.0.npz",
+      "resolved": "results/retrospective_lsoda_validation/h10_beta10.0_10.0.npz"
+    },
+    {
+      "page": "results/validacion_numerica/retrospectivo_tr4/README.md",
+      "link": "../../retrospective_lsoda_validation/h10_beta1_1.npz",
+      "resolved": "results/retrospective_lsoda_validation/h10_beta1_1.npz"
+    },
+    {
+      "page": "results/validacion_numerica/retrospectivo_tr4/README.md",
+      "link": "../../retrospective_lsoda_validation/h10_beta1e-06_1e-06.npz",
+      "resolved": "results/retrospective_lsoda_validation/h10_beta1e-06_1e-06.npz"
+    },
+    {
+      "page": "results/validacion_numerica/retrospectivo_tr4/README.md",
+      "link": "../../retrospective_lsoda_validation/h10_beta2.0_3.0.npz",
+      "resolved": "results/retrospective_lsoda_validation/h10_beta2.0_3.0.npz"
+    },
+    {
+      "page": "results/validacion_numerica/retrospectivo_tr4/README.md",
+      "link": "../../retrospective_lsoda_validation/h15_beta1_1.npz",
+      "resolved": "results/retrospective_lsoda_validation/h15_beta1_1.npz"
+    },
+    {
+      "page": "results/validacion_numerica/retrospectivo_tr4/README.md",
+      "link": "../../retrospective_lsoda_validation/h20_beta1_1.npz",
+      "resolved": "results/retrospective_lsoda_validation/h20_beta1_1.npz"
+    },
+    {
+      "page": "results/validacion_numerica/retrospectivo_tr4/README.md",
+      "link": "../../retrospective_lsoda_validation/h30_beta1_1.npz",
+      "resolved": "results/retrospective_lsoda_validation/h30_beta1_1.npz"
+    },
+    {
+      "page": "results/validacion_numerica/retrospectivo_tr4/README.md",
+      "link": "../../retrospective_lsoda_validation/h5_beta1_1.npz",
+      "resolved": "results/retrospective_lsoda_validation/h5_beta1_1.npz"
+    },
+    {
+      "page": "results/validacion_numerica/retrospectivo_tr4/README.md",
+      "link": "../../retrospective_lsoda_validation/summary.json",
+      "resolved": "results/retrospective_lsoda_validation/summary.json"
+    },
+    {
+      "page": "results/validacion_numerica/retrospectivo_tr4/README.md",
+      "link": "../catalog.json",
+      "resolved": "results/validacion_numerica/catalog.json"
+    }
+  ],
+  "original_catalog_files_verified": 30,
+  "pending_files_individually_reviewed": 18,
+  "protected_paths": [
+    "results/lsoda_validation.json",
+    "results/odeint_interface_baseline.npz",
+    "results/retrospective_lsoda_validation/"
+  ],
+  "original_files_checked_before_after": 4021,
+  "stage6_protected_files": 3981,
+  "A0_inventory_files": 3617,
+  "original_files_changed": [],
+  "original_file_locations_unchanged": true,
+  "source_implementations_unchanged": true,
+  "A0_manifest_unchanged": true,
+  "moves": 0,
+  "simulations": 0,
+  "optimizations": 0,
+  "seed_generation": 0,
+  "docs_examples_reorganized": false,
+  "A2_started": false
+}

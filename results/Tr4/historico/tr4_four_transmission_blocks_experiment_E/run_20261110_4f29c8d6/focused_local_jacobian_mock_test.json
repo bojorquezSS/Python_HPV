@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "actual_ODE_integrations": 0,
+  "fake_forward_calls": 13,
+  "shape": [
+    31,
+    12
+  ],
+  "analytic_derivatives_verified": true,
+  "elapsed_seconds": 0.0906797000207007
+}

@@ -1,0 +1,35 @@
+.venv/
+__pycache__/
+*.egg-info/
+build/
+dist/
+
+# Caches y archivos locales.
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
+*.swp
+*.swo
+
+# Credenciales locales.
+.env
+.env.*
+!.env.example
+!.env.sample
+/.aws/
+/.codex/
+/.agents/
+
+# Temporales y copias de auditorias de reorganizacion.
+/z_TEMPORAL/
+/Archivo_docs/code_reorganization_*/
+/Archivo_docs/remaining_organization_*/
+/Archivo_docs/results_reorganization_*/
+/Archivo_docs/**/originals/
+/Archivo_docs/**/originales/

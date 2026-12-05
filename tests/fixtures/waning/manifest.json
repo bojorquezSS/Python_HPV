@@ -1,0 +1,91 @@
+{
+  "method": "Read-only snapshots of existing MATLAB scripts and data; no MATLAB execution.",
+  "files": {
+    "matlab4/CaidaDeAnticuerpos.m.txt": {
+      "source": "G:\\Mi unidad\\4 - Simulaci\u00c3\u00b3n\\Matlab\\4 - Perdida de inmunidad\\CaidaDeAnticuerpos.m",
+      "sha256": "f0ba1f9936cc91c6b3a47c2dc278d35f5ef1353ac2d26861cad31aeaf2f57d7b",
+      "bytes": 4721,
+      "workspace_source": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Matlab\\4 - Perdida de inmunidad\\CaidaDeAnticuerpos.m"
+    },
+    "matlab4/BD_param.m.txt": {
+      "source": "G:\\Mi unidad\\4 - Simulaci\u00c3\u00b3n\\Matlab\\4 - Perdida de inmunidad\\BD_param.m",
+      "sha256": "809c4ebd60d96682d1375049f561a39bfba1ed53d4afc3c49a621a0ad3873cc6",
+      "bytes": 1711,
+      "workspace_source": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Matlab\\4 - Perdida de inmunidad\\BD_param.m"
+    },
+    "matlab4/f_Graf_CaidaAnticuerpos.m.txt": {
+      "source": "G:\\Mi unidad\\4 - Simulaci\u00c3\u00b3n\\Matlab\\4 - Perdida de inmunidad\\f_Graf_CaidaAnticuerpos.m",
+      "sha256": "afb1367f153ed2e2c02c075bc19ba677665e7957ab57c0a335c689e69a37c5d7",
+      "bytes": 2991,
+      "workspace_source": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Matlab\\4 - Perdida de inmunidad\\f_Graf_CaidaAnticuerpos.m"
+    },
+    "matlab4/Decaimiento_D_Anticuerpos.m.txt": {
+      "source": "G:\\Mi unidad\\4 - Simulaci\u00c3\u00b3n\\Matlab\\4 - Perdida de inmunidad\\Decaimiento_D_Anticuerpos.m",
+      "sha256": "89fcf4ffee6f4f5ffa0a7b9c547c41728585f9825664a4cebecaf81c05410d07",
+      "bytes": 7975,
+      "workspace_source": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Matlab\\4 - Perdida de inmunidad\\Decaimiento_D_Anticuerpos.m"
+    },
+    "matlab4/f_modeloCaida.m.txt": {
+      "source": "G:\\Mi unidad\\4 - Simulaci\u00c3\u00b3n\\Matlab\\4 - Perdida de inmunidad\\f_modeloCaida.m",
+      "sha256": "ebe18dcdccdc5015764f7e9cc16f6fce15d9fdcb26757016354d8fe9e7764e07",
+      "bytes": 681,
+      "workspace_source": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Matlab\\4 - Perdida de inmunidad\\f_modeloCaida.m"
+    },
+    "matlab4/f_Graf_CaidaAnticuerposVS.m.txt": {
+      "source": "G:\\Mi unidad\\4 - Simulaci\u00c3\u00b3n\\Matlab\\4 - Perdida de inmunidad\\f_Graf_CaidaAnticuerposVS.m",
+      "sha256": "cb8b813d171c43534777bdb2a97b660179a533c59945189d78a8de9113862320",
+      "bytes": 1992,
+      "workspace_source": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Matlab\\4 - Perdida de inmunidad\\f_Graf_CaidaAnticuerposVS.m"
+    },
+    "matlab4/Auto_CaidaDeAnticuerpos.m.txt": {
+      "source": "G:\\Mi unidad\\4 - Simulaci\u00c3\u00b3n\\Matlab\\4 - Perdida de inmunidad\\Auto_CaidaDeAnticuerpos.m",
+      "sha256": "772765d0a599758872833a8a01077fcefd963559e4914d9f2149051a64293b8a",
+      "bytes": 2282,
+      "workspace_source": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Matlab\\4 - Perdida de inmunidad\\Auto_CaidaDeAnticuerpos.m"
+    },
+    "matlab4/Omega_Anual.m.txt": {
+      "source": "G:\\Mi unidad\\4 - Simulaci\u00c3\u00b3n\\Matlab\\4 - Perdida de inmunidad\\Omega_Anual.m",
+      "sha256": "1aee9390b54d6f2a4c98261c0769a3b1ee53e048ae05947bf4d117dbb5446797",
+      "bytes": 336,
+      "workspace_source": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Matlab\\4 - Perdida de inmunidad\\Omega_Anual.m"
+    },
+    "matlab4/BD_params.mat": {
+      "source": "G:\\Mi unidad\\4 - Simulaci\u00c3\u00b3n\\Matlab\\4 - Perdida de inmunidad\\BD_params.mat",
+      "sha256": "1287c81eec4d5d5aa50dd392dd9e84b980d73566308192fb6b3364ad50637c28",
+      "bytes": 1123,
+      "workspace_source": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Matlab\\4 - Perdida de inmunidad\\BD_params.mat"
+    },
+    "matlab4/BD_omegas.mat": {
+      "source": "G:\\Mi unidad\\4 - Simulaci\u00c3\u00b3n\\Matlab\\4 - Perdida de inmunidad\\BD_omegas.mat",
+      "sha256": "0dde7836c7d92c123a1d641e2b4c0d8733147d5e0c8c03748cd7a50cba748cbf",
+      "bytes": 282,
+      "workspace_source": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Matlab\\4 - Perdida de inmunidad\\BD_omegas.mat"
+    },
+    "matlab4/k_8Grupos.mat": {
+      "source": "G:\\Mi unidad\\4 - Simulaci\u00c3\u00b3n\\Matlab\\4 - Perdida de inmunidad\\k_8Grupos.mat",
+      "sha256": "af486178ecc9c49cc1985bda987096e5e92b55469f4ca7ed10dcab3f63733bb6",
+      "bytes": 286,
+      "workspace_source": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Matlab\\4 - Perdida de inmunidad\\k_8Grupos.mat"
+    },
+    "matlab9/BD_omegas.mat": {
+      "source": "G:\\Mi unidad\\4 - Simulaci\u00c3\u00b3n\\Matlab\\9 - Parametrizaci\u00c3\u00b3n Revisada\\BD_omegas.mat",
+      "sha256": "0dde7836c7d92c123a1d641e2b4c0d8733147d5e0c8c03748cd7a50cba748cbf",
+      "bytes": 282,
+      "workspace_source": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Matlab\\9 - Parametrizaci\u00f3n Revisada\\BD_omegas.mat"
+    }
+  },
+  "unchanged_modules": {
+    "demography.py": "595ac46528c3fbdd6c230d77cc0d1187eb3e62fd305919b5b51f4ab28d7a727a",
+    "__init__.py": "76fdfafc3864124655e6a7a774b524a0cfd18ea34bc7918c2fc3e0d8d5775585",
+    "transmission.py": "b0fc2ca762b413daef3e7a8862478be6f8e41cb419e0e9704040b5557a4ea6e9",
+    "progression.py": "45c79d80443b0804be3f9e4a3b9fac8d1807d67294aa080caf8bfc11823fb4d9"
+  },
+  "authorized_module_changes": {
+    "transmission.py": {
+      "previous_sha256": "b0fc2ca762b413daef3e7a8862478be6f8e41cb419e0e9704040b5557a4ea6e9",
+      "current_sha256": "ba236dabdb7b5d2499b54c8382b0c4bb80c74982990837b3659038bf578f4fa4",
+      "reason": "User-authorized incidence field rename; unchanged formulas.",
+      "audit_manifest": "../incidence_rename/manifest.json"
+    }
+  }
+}

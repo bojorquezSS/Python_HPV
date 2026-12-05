@@ -1,0 +1,12 @@
+{
+  "max_difference_0.1_0.05": 0.00011936520338823309,
+  "max_difference_0.05_0.025": 6.281289967657866e-06,
+  "tr8_tr6_max_difference_by_step": {},
+  "omega_selection": {
+    "group": "A16",
+    "alpha": 0.01,
+    "variant": "central",
+    "source": "group"
+  },
+  "omega": 0.10302999672324445
+}

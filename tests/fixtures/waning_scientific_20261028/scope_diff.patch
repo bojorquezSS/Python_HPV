@@ -1,0 +1,329 @@
+--- before/python/parameters\waning.py
++++ after/python/parameters\waning.py
+@@ -5,7 +5,7 @@
+ 
+     Se distinguen cuatro componentes:
+     1. Mediciones/intervalos de BD_param.m (incluyen 61 meses y C16=17861).
+-    2. Datos de ajuste de Decaimiento_D_Anticuerpos.m (61 meses y C16=17891).
++    2. Datos de ajuste de Decaimiento_D_Anticuerpos.m (61 meses y C16=17861).
+     3. Ajuste log-lineal: A(t)=A0*exp(-K*t), K en mes^-1, A0=exp(intercepto).
+     4. Hipótesis original de protección: 
+             Ac=alpha*A0,
+@@ -88,7 +88,7 @@
+     "A18": (3397, 439, 370, 245),
+     "B16": (5115, 807, 199),
+     "B18": (3291, 403, 160),
+-    "C16": (17891, 2330, 1304, 1206),
++    "C16": (17861, 2330, 1304, 1206),
+     "C18": (8912, 1009, 585, 555),
+     "D16": (10189, 1418, 777),
+     "D18": (5749, 613, 363),
+@@ -178,8 +178,8 @@
+ class LegacyAntibodyCurves:
+     """
+ 
+-    A/B se desplazan por t_peak=7; C/D no. t_cross del original sólo existe
+-    para HPV16 y añade t_peak también a C/D: se conserva esa discrepancia.
++    Todas las curvas usan meses desde el inicio del estudio y P medido en 7.
++    C/D no tienen medición basal. Los cruces disponibles siguen siendo HPV16.
+     """
+     t_months: NDArray[np.float64]
+     t_years: NDArray[np.float64]
+@@ -302,9 +302,9 @@
+         "Omega_Ninnas_HPV16": matrix("C16", "D16"),
+         "Omega_Ninnas_HPV18": matrix("C18", "D18"),
+     }
+-    # Preservar literalmente dos referencias de genotipo cruzadas en MATLAB.
+-    matrices["Omega_Mujeres_HPV18"][2,1] = omega["B16"][0]
+-    matrices["Omega_Ninnas_HPV18"][2,1] = omega["D16"][0]
++    # Corrige únicamente las celdas centrales B18/D18: cada genotipo usa su propia omega.
++    matrices["Omega_Mujeres_HPV18"][2,1] = omega["B18"][0]
++    matrices["Omega_Ninnas_HPV18"][2,1] = omega["D18"][0]
+     # Convierte las matrices completas a años^-1.
+     annual_matrices = {name: monthly_to_annual_rate(value) for name,value in matrices.items()}
+     # Reproduce la selección guardada originalmente como omegas en BD_omegas.mat.
+@@ -344,7 +344,8 @@
+     """Curvas de visualización originales; por defecto usan K del ajuste Python.
+ 
+     K_monthly permite un escenario explícito o comparar las K antiguas almacenadas.
+-    No se introduce una continuidad o corrección de origen temporal para C/D.
++    P corresponde al mes 7 para todos los grupos; las curvas usan t-t_peak.
++    Esto no cambia los tiempos experimentales ni el ajuste log-lineal de K.
+     """
+     if measurements is None:
+         measurements = original_measurements()
+@@ -359,15 +360,16 @@
+         # A/B tienen medición basal; su pico seleccionado está en la segunda posición.
+         with_baseline = g[0] in ("A", "B")
+         peak = measurements.GTM[g][1 if with_baseline else 0]
+-        # Reproduce el desplazamiento temporal aplicado solo a A/B.
+-        time = t - measurements.t_peak_months if with_baseline else t
++        # C/D empiezan a medirse en 7 meses, no en 0; su P también corresponde al mes 7.
++        # El calendario del estudio es común y no se añade ninguna medición basal.
++        time = t - measurements.t_peak_months
+         model[g] = exponential_curve(peak, rates[g], time)
+     protect = measured_protection_thresholds(measurements, relative=relative, natural=natural)
+     # El original calcula cruces únicamente para HPV16 y el umbral relativo de 1 %.
+     crossing = {}
+     for g in ("A16","B16","C16","D16"):
+         peak = measurements.GTM[g][1 if g[0] in ("A","B") else 0]
+-        # Conserva la suma de t_peak incluso para C/D.
++        # Resuelve P*exp(-K*(t-7))=U en el calendario del estudio; no es omega.
+         crossing[g] = float(
+             measurements.t_peak_months + (1 / rates[g]) * np.log(peak / protect.alpha1[g])
+         )
+--- before/python/data\provenance.py
++++ after/python/data\provenance.py
+@@ -24,9 +24,9 @@
+ # No se agregan automáticamente a cada metadato ni corrigen los cálculos.
+ DISCREPANCIES = (
+     "Las K del snapshot antiguo se conservan solo para comparaciones explícitas; las curvas centrales usan el ajuste actual.",
+-    "C16 mantiene 17861 en mediciones y 17891 en ajuste; la medición final es 61 y el booster B/D es 60.",
+-    "Original cross-genotype omega matrix cells are preserved.",
+-    "Original time shifts and 2023–2024 logistic jumps are preserved.",
++    "C16 corregido a 17861 en mediciones y ajuste; la medición final es 61 y el booster B/D es 60.",
++    "Las dos asignaciones centrales HPV18 usan B18/D18 tras corregir la transcripción.",
++    "Curvas y cruces HPV16 comparten el origen del estudio; se preservan los saltos logísticos 2023–2024.",
+     "NumPy vectors are 1-D; MATLAB row/column storage is not reproduced.",
+     "Demographic future input values are original supplied projections, not observations.",
+ )
+--- before/python/visualization\antibodies.py
++++ after/python/visualization\antibodies.py
+@@ -119,7 +119,7 @@
+                                linewidth=style.line_width)
+                 h.set_gid("relative_"+text)
+                 _horizontal_label(ax, threshold, text, color)
+-            # El original no proporciona t_cross para HPV18; no se inventa ese dato.
++            # No se añaden cruces HPV18: su umbral y representación siguen pendientes.
+             if group in c.t_cross_months:
+                 cross = c.t_cross_months[group]
+                 v = ax.axvline(cross, color="blue", linestyle="--",
+@@ -306,7 +306,10 @@
+                     "K_source": data.k_source, "K_monthly": data.curves.K_monthly[group],
+                     "workflow": workflow}, ensure_ascii=False)})
+             fig.clear()
++        # Los archivos de resultados identifican el calendario del estudio, no tiempo desde el pico.
+         records.append({"k_source": data.k_source, "K_monthly": data.curves.K_monthly,
++                        "time_reference": "months_since_study_start",
++                        "P_reference_month": data.measurements.t_peak_months,
+                         "t_months": data.curves.t_months.tolist(),
+                         "crossing_months": data.curves.t_cross_months,
+                         "measurements": {g: {"times_months": data.measurements.td["m" if g[0] in ("A","B") else "n"].tolist(),
+@@ -352,7 +355,8 @@
+         json.dump({"workflow": workflow, "groups": list(dict.fromkeys(groups)), "dpi": dpi,
+                    "datasets": records, "comparison": comparison_info, "notes": [
+                        "Recalculated K with month-61 measurements are the default; historical K are an archived comparison only.",
+-                       "HPV18 has no crossing line: the source provides no active t_cross for HPV18.",
++                       "HPV18 crossings are not implemented: the activated MATLAB lines reference undefined protect.alpha; threshold selection is pending.",
++                       "All curves use study months: P is measured at month 7; C/D have no fictitious baseline measurement.",
+                        "auto-compat uses the nine-argument VS helper; the current Auto call is incompatible.",
+                        "Rendering, automatic limits and tick locations are approximations; no exact visual equivalence claim."
+                    ]}, handle, indent=2, ensure_ascii=False)
+--- before/python/models\tr6\parameters.py
++++ after/python/models\tr6\parameters.py
+@@ -53,11 +53,13 @@
+     metadata: dict
+     omega_selection: 'OmegaSelection | None' = None
+ 
++    # Selecciona los parámetros para el tiempo solicitado mediante la interpolación ya definida.
+     def at_time(self, t: float) -> Tr6Parameters:
+         """MATLAB interp1(...,2016+t,'linear'/'previous','extrap')."""
+         if not np.isscalar(t) or not np.isfinite(t):
+             raise ValueError("t must be a finite elapsed time in years.")
+         year = 2016.0 + float(t)
++        # Obtiene un escalar o interpola una serie según el tipo de parámetro.
+         def select(name):
+             value = self.values[name]
+             if value is None:
+@@ -74,6 +76,7 @@
+             return float(y0+(year-x0)*(y1-y0)/(x1-x0))
+         return Tr6Parameters(**{name: select(name) for name in self.values})
+ 
++# Selecciona parámetros centrales y entradas explícitas del modelo, conservando sus unidades.
+ def adapt_parameters(general: CalculatedDataset, *, beta_f=None, beta_m=None,
+                      beta_source: str | None = None, k_f=None,
+                      vaccination_source: str | None = None,
+@@ -89,13 +92,16 @@
+     if not np.array_equal(years, np.arange(2016, 2041)):
+         raise ValueError("Tr6 MATLAB calendar requires 2016-2040.")
+     selected = [general.at_year(int(y)) for y in years]
++    # Reúne los valores anuales de un parámetro central sin recalcularlo.
+     def series(group, key):
+         return np.array([getattr(y, group)[key] for y in selected], dtype=float)
++    # Comprueba que un parámetro central sea constante y devuelve su valor.
+     def fixed(group, key):
+         values = series(group, key)
+         if not np.all(values == values[0]):
+             raise ValueError(f"{group}.{key} must be fixed as in MATLAB.")
+         return float(values[0])
++    # Valida valores externos explícitos y su procedencia, sin estimar coeficientes.
+     def supplied(value, source, name):
+         if value is None:
+             return None
+@@ -146,7 +152,7 @@
+     group: A16/A18/B16/B18/C16/C18/D16/D18.
+     alpha: one of the current central thresholds (originally 0.01 or 0.05).
+     variant: low, central, high (original +/-10%, not fitted confidence limits).
+-    source: group or matlab_matrix. The latter preserves cross-genotype cells.
++    source: group o matlab_matrix; ambas ramas usan el genotipo seleccionado.
+     """
+     group: str
+     alpha: float
+@@ -154,6 +160,7 @@
+     source: str
+ 
+ 
++# Selecciona omega anual por grupo o matriz corregida, sin recalcular K ni cambiar ecuaciones.
+ def select_omega(general: CalculatedDataset,
+                  selection: OmegaSelection | None) -> tuple[float | None, Metadata]:
+     """Read current central results, never refit, recompute omega or load .mat.
+@@ -195,8 +202,9 @@
+         column = {"low": 0, "central": 1, "high": 2}[selection.variant]
+         path = f"waning.matrices_annual.{matrix}[{row},{column}]"
+         value = waning.matrices_annual[matrix][row, column]
+-        note = ("Original MATLAB matrix cell; B18/D18 central first-threshold cells "
+-                "retain their HPV16 substitutions. Indices in this path are zero-based.")
++        # Las celdas B18/D18 ya corresponden a HPV18; no cambia la selección ni la unidad anual.
++        note = ("Celda de la matriz corregida: genotipo consistente con el grupo seleccionado. "
++                "Los índices de esta ruta comienzan en cero.")
+     if not np.isscalar(value) or not np.isfinite(value):
+         raise ValueError("Selected central omega must be a finite scalar.")
+     return float(value), Metadata(
+--- before/python/models\tr8\parameters.py
++++ after/python/models\tr8\parameters.py
+@@ -56,11 +56,13 @@
+     metadata: dict
+     omega_selection: 'OmegaSelection | None' = None
+ 
++    # Selecciona los parámetros para el tiempo solicitado mediante la interpolación ya definida.
+     def at_time(self, t: float) -> Tr8Parameters:
+         """MATLAB interp1(...,2016+t,'linear'/'previous','extrap')."""
+         if not np.isscalar(t) or not np.isfinite(t):
+             raise ValueError("t must be a finite elapsed time in years.")
+         year = 2016.0 + float(t)
++        # Obtiene un escalar o interpola una serie según el tipo de parámetro.
+         def select(name):
+             value = self.values[name]
+             if value is None:
+@@ -77,6 +79,7 @@
+             return float(y0+(year-x0)*(y1-y0)/(x1-x0))
+         return Tr8Parameters(**{name: select(name) for name in self.values})
+ 
++# Selecciona parámetros centrales y entradas explícitas del modelo, conservando sus unidades.
+ def adapt_parameters(general: CalculatedDataset, *, beta_f=None, beta_m=None,
+                      beta_source: str | None = None, k_f=None, k_m=None,
+                      vaccination_source: str | None = None,
+@@ -92,13 +95,16 @@
+     if not np.array_equal(years, np.arange(2016, 2041)):
+         raise ValueError("Tr8 MATLAB calendar requires 2016-2040.")
+     selected = [general.at_year(int(y)) for y in years]
++    # Reúne los valores anuales de un parámetro central sin recalcularlo.
+     def series(group, key):
+         return np.array([getattr(y, group)[key] for y in selected], dtype=float)
++    # Comprueba que un parámetro central sea constante y devuelve su valor.
+     def fixed(group, key):
+         values = series(group, key)
+         if not np.all(values == values[0]):
+             raise ValueError(f"{group}.{key} must be fixed as in MATLAB.")
+         return float(values[0])
++    # Valida valores externos explícitos y su procedencia, sin estimar coeficientes.
+     def supplied(value, source, name):
+         if value is None:
+             return None
+@@ -150,7 +156,7 @@
+     group: A16/A18/B16/B18/C16/C18/D16/D18.
+     alpha: one of the current central thresholds (originally 0.01 or 0.05).
+     variant: low, central, high (original +/-10%, not fitted confidence limits).
+-    source: group or matlab_matrix. The latter preserves cross-genotype cells.
++    source: group o matlab_matrix; ambas ramas usan el genotipo seleccionado.
+     """
+     group: str
+     alpha: float
+@@ -158,6 +164,7 @@
+     source: str
+ 
+ 
++# Selecciona omega anual por grupo o matriz corregida, sin recalcular K ni cambiar ecuaciones.
+ def select_omega(general: CalculatedDataset,
+                  selection: OmegaSelection | None) -> tuple[float | None, Metadata]:
+     """Read current central results, never refit, recompute omega or load .mat.
+@@ -199,8 +206,9 @@
+         column = {"low": 0, "central": 1, "high": 2}[selection.variant]
+         path = f"waning.matrices_annual.{matrix}[{row},{column}]"
+         value = waning.matrices_annual[matrix][row, column]
+-        note = ("Original MATLAB matrix cell; B18/D18 central first-threshold cells "
+-                "retain their HPV16 substitutions. Indices in this path are zero-based.")
++        # Las celdas B18/D18 ya corresponden a HPV18; no cambia la selección ni la unidad anual.
++        note = ("Celda de la matriz corregida: genotipo consistente con el grupo seleccionado. "
++                "Los índices de esta ruta comienzan en cero.")
+     if not np.isscalar(value) or not np.isfinite(value):
+         raise ValueError("Selected central omega must be a finite scalar.")
+     return float(value), Metadata(
+--- before/matlab/Decaimiento_D_Anticuerpos.m
++++ after/matlab/Decaimiento_D_Anticuerpos.m
+@@ -9,8 +9,8 @@
+ 
+ %% === Paso 1: Parametros === %%
+ 
+- t1  = [7 21 48 61]; % Mes de toma de muestra desde el pico.
+- t2  = [7 21 48]   ; % Mes de toma de muestra desde el pico, sin mes 60 por boost de anticuerpos se asume K1=K2.
++ t1  = [7 21 48 61]; % Meses desde el inicio del estudio; A/C incluyen la medición final.
++ t2  = [7 21 48]   ; % B/D excluyen la medición de 61 meses posterior al booster del mes 60.
+ 
+ lnA.A16 = log([6619 1034 693 569]); % mean(Ln(A)) - Grupo A - HPV 16
+ lnA.A18 = log([3397 439 370 245]);  % mean(Ln(A)) - Grupo A - HPV 18
+@@ -18,7 +18,7 @@
+ lnA.B16 = log([5115 807 199]); % mean(Ln(A)) - Grupo B - HPV 16.
+ lnA.B18 = log([3291 403 160]); % mean(Ln(A)) - Grupo B - HPV 18.
+ 
+-lnA.C16 = log([17891 2330 1304 1206]); % mean(Ln(A)) - Grupo C - HPV 16.
++lnA.C16 = log([17861 2330 1304 1206]); % mean(Ln(A)) - Grupo C - HPV 16.
+ lnA.C18 = log([ 8912 1009  585  555]); % mean(Ln(A)) - Grupo C - HPV 18.
+ 
+ lnA.D16 = log([10189 1418 777]); % mean(Ln(A)) - Grupo D - HPV 16.
+@@ -198,7 +198,7 @@
+     omega_low.C18(1) omega.C18(1) omega_high.C18(1); % alpha1 =  0.01
+     omega_low.C18(2) omega.C18(2) omega_high.C18(2); % alpha2 =  0.05
+ 
+-    omega_low.D18(1) omega.D16(1) omega_high.D18(1); % alpha1 =  0.01
++    omega_low.D18(1) omega.D18(1) omega_high.D18(1); % alpha1 =  0.01
+     omega_low.D18(2) omega.D18(2) omega_high.D18(2)  % alpha2 =  0.05
+ ];
+ 
+--- before/matlab/BD_param.m
++++ after/matlab/BD_param.m
+@@ -48,7 +48,7 @@
+ ICH.B18 = [4 4080 490 485 1010];
+ 
+ % Grupo C - Sin mes 0
+-GTM.C16 = [17891 2330 1304 1206];  
++GTM.C16 = [17861 2330 1304 1206];  
+ ICL.C16 = [16351 2159 1170 1107];
+ ICH.C16 = [19511 2514 1453 1314];
+ 
+--- before/matlab/CaidaDeAnticuerpos.m
++++ after/matlab/CaidaDeAnticuerpos.m
+@@ -72,17 +72,19 @@
+   % El modelo no es de ajuste fino, es de representación estructural.
+   % Solo representa la tendencia global de pérdida de anticuerpos.
+ 
++% C/D comienzan sus mediciones en 7 meses, sin medición basal ficticia.
++% P es el GTM del mes 7; todas las curvas usan el calendario del estudio.
+ % HPV 16
+ model.A16 = GTM.A16(2)*exp(-K.A16*(t-t_peak)); % Con medición en tiempo 0
+ model.B16 = GTM.B16(2)*exp(-K.B16*(t-t_peak)); % Con medición en tiempo 0 y con booster
+-model.C16 = GTM.C16(1)*exp(-K.C16*t); % Sin tiempo 0
+-model.D16 = GTM.D16(1)*exp(-K.D16*t); % Sin tiempo 0 y con booster
++model.C16 = GTM.C16(1)*exp(-K.C16*(t-t_peak)); % Sin tiempo 0
++model.D16 = GTM.D16(1)*exp(-K.D16*(t-t_peak)); % Sin tiempo 0 y con booster
+ 
+ % HPV 18
+ model.A18 = GTM.A18(2)*exp(-K.A18*(t-t_peak)); % Con medición en tiempo 0
+ model.B18 = GTM.B18(2)*exp(-K.B18*(t-t_peak)); % Con medición en tiempo 0 Y booster
+-model.C18 = GTM.C18(1)*exp(-K.C18*t);
+-model.D18 = GTM.D18(1)*exp(-K.D18*t); % Booster
++model.C18 = GTM.C18(1)*exp(-K.C18*(t-t_peak));
++model.D18 = GTM.D18(1)*exp(-K.D18*(t-t_peak)); % Booster
+ 
+ 
+ %% Paso 3: Cruce caida anticuerpos y inmunidad natural %%

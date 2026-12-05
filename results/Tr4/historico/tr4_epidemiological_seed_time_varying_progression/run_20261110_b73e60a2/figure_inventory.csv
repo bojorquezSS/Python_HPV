@@ -1,0 +1,14 @@
+filename,description
+annual_incidence_A_B_C_D_SICAM.png,"Incidencias anuales de A, B, C y D frente a SICAM."
+interannual_changes_A_B_C_D.png,Cambios interanuales de los cuatro candidatos y de los registros.
+HPV_f_annual_accumulation_A_B_C_D.png,HPV femenino: acumulación intranual en ocho paneles; totales SICAM sin trayectoria mensual inventada.
+LSIL_annual_accumulation_A_B_C_D.png,LSIL: acumulación intranual en ocho paneles; totales SICAM sin trayectoria mensual inventada.
+HSIL_annual_accumulation_A_B_C_D.png,HSIL: acumulación intranual en ocho paneles; totales SICAM sin trayectoria mensual inventada.
+CC_annual_accumulation_A_B_C_D.png,CC: acumulación intranual en ocho paneles; totales SICAM sin trayectoria mensual inventada.
+eight_compartments_A_B_C_D.png,Evolución de los ocho compartimentos de los cuatro candidatos.
+forces_of_infection_A_B_C_D.png,Fuerzas de infección femenina y masculina.
+vaccination_effective_susceptibility_A_B_C_D.png,Evolución de Vf y susceptibilidad efectiva femenina.
+transmission_by_period_A_B_C_D.png,Coeficientes de transmisión de ambos sexos por periodo.
+progression_rates_by_period_A_B_C_D.png,"PL, PH y PrC por periodo; escalones sin reinicialización de estados."
+competitive_progression_probabilities_A_B_C_D.png,Probabilidades anuales de progresión con recuperación/regresión y salida demográfica.
+epidemiological_seeds_vs_estimated_CI_D.png,"Comparación de If0, L0 y H0 centrales con los valores finales libres de D."

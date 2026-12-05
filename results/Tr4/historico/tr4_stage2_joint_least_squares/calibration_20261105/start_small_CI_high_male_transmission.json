@@ -1,0 +1,46 @@
+{
+  "label": "small_CI_high_male_transmission",
+  "theta_initial": [
+    0.001,
+    0.0005,
+    0.0001,
+    0.1,
+    50.0,
+    1.0
+  ],
+  "theta": [
+    1.0458852880337115e-15,
+    0.0007668104662634669,
+    0.0001342362063142143,
+    0.07843379113438215,
+    57.74926206090901,
+    1.0409273656086082
+  ],
+  "J": 4.088670929945192,
+  "success": true,
+  "status": 2,
+  "message": "`ftol` termination condition is satisfied.",
+  "nfev": 11,
+  "njev": 11,
+  "optimality_coordinate_units": 0.007403694355696391,
+  "active_coordinate_mask": [
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "coordinates": [
+    1.0761172922123229e-15,
+    0.0007889756286244979,
+    0.00013822544891834609,
+    0.5790474284098347,
+    6.36042579047474,
+    3.0827604022112016
+  ],
+  "budget_exhausted": false,
+  "elapsed_seconds": 4.402042100002291,
+  "actual_simulations": 77,
+  "final_is_budget_checkpoint": false
+}

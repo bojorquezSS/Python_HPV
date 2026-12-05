@@ -1,0 +1,32 @@
+{
+  "actual_simulations": 27,
+  "elapsed_seconds": 7.619622000027448,
+  "preflight": {
+    "tests_passed": true,
+    "tests": 11,
+    "actual_simulations": 6,
+    "elapsed_seconds": 4.570902299950831,
+    "E_reproduction": {
+      "reference_E1": {
+        "max_difference_cases": 0.0,
+        "archived_J_bal": 0.09488761374340161,
+        "reproduced_J_bal": 0.09488761374340161,
+        "absolute_J_difference": 0.0,
+        "passed": true
+      },
+      "reference_E2": {
+        "max_difference_cases": 0.0,
+        "archived_J_bal": 0.46667902466074135,
+        "reproduced_J_bal": 0.46667902466074135,
+        "absolute_J_difference": 0.0,
+        "passed": true
+      }
+    },
+    "analytic_mock_calls": 30,
+    "scope": "Six real fixed trajectories including both E archives; analytic mock Jacobians add no ODE integrations; charged to F1"
+  },
+  "post_search_simulations": 21,
+  "max_simulations": 180,
+  "max_seconds": 90.0,
+  "scope": "Focused fixed trajectories, strict candidates and one local 14-parameter Jacobian; counters persisted in finally"
+}

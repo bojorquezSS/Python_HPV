@@ -1,0 +1,43 @@
+{
+  "strength": 0.01,
+  "start_label": "neutral_ratio_0.0625",
+  "initial_theta": [
+    0.023999999999999997,
+    0.05000000000000001,
+    0.00031799999999999987,
+    0.27471819951490695,
+    4.395491192238511,
+    0.06269027024487048
+  ],
+  "theta": [
+    2.4772540404843924e-05,
+    2.340795406616041e-05,
+    2.3219957085926404e-05,
+    0.8852957902353816,
+    54.77677871302288,
+    0.016347403906647223
+  ],
+  "prediction": [
+    0.0021214712556012205,
+    0.00016463508600617232
+  ],
+  "residual": [
+    5.947784899120507e-07,
+    6.704487082501615e-07
+  ],
+  "data_objective": 8.032629224563696e-13,
+  "regularization_objective": 6.803109914981458e-11,
+  "total_objective": 6.883436207227095e-11,
+  "success": false,
+  "message": "The maximum number of function evaluations is exceeded.",
+  "nfev": 150,
+  "simulations_evaluations": 997,
+  "optimality": 6.395774788650003e-07,
+  "experiment": "Tr0_eA",
+  "mode": "regularized_lambda_0p01",
+  "methodology_version": "constraints_only_multistart_v2",
+  "nonfit_relative_rmse_q_I": 11.221274536201594,
+  "nonfit_count_q_I": 7,
+  "nonfit_relative_rmse_q_C": 3.3575824752995413,
+  "nonfit_count_q_C": 6
+}

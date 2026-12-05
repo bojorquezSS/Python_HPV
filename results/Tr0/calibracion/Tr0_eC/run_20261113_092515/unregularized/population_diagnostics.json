@@ -1,0 +1,12 @@
+{
+  "Nf_min": 0.9999960166801666,
+  "Nf_max": 1.0000038014520056,
+  "max_abs_Nf_minus_1": 3.983319833422705e-06,
+  "Nf_ensemble_mean_final": 1.0000003637797736,
+  "max_abs_Nm_minus_1": 2.4424906541753444e-15,
+  "max_female_stochastic_balance_roundoff": 4.4214788974429456e-16,
+  "min_state": 0.0,
+  "all_finite": true,
+  "trajectory_count": 16,
+  "interpretation": "Nf closeness is reported descriptively; no scientific acceptance threshold imposed. dNf=sigma*Cf*dW; dNm=0. No clipping or renormalization."
+}

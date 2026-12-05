@@ -1,0 +1,16 @@
+scenario,candidate,group,model,origin,omega,indicator,n_observations,n_MAPE,MAE,RMSE,MAPE_percent,source_csv
+G_A16,G,A16,Tr4,original_Tr4_calibration,,HPV,8,8,3247.6115792419887,4247.352384967409,27.744368510271695,results\Tr4\calibracion\F1_G_vs_SICAM\G_predictions.csv
+G_A16,G,A16,Tr4,original_Tr4_calibration,,LSIL,8,8,14515.26650884499,16593.79759204991,71.21657073831781,results\Tr4\calibracion\F1_G_vs_SICAM\G_predictions.csv
+G_A16,G,A16,Tr4,original_Tr4_calibration,,HSIL,8,8,876.0035186408477,1006.3446545072394,23.448917657379113,results\Tr4\calibracion\F1_G_vs_SICAM\G_predictions.csv
+G_A16,G,A16,Tr4,original_Tr4_calibration,,CC,7,7,544.941354045138,664.9655903433056,17.815832521855373,results\Tr4\calibracion\F1_G_vs_SICAM\G_predictions.csv
+G_A16,G,A16,Tr4,original_Tr4_calibration,,ALL,31,31,4933.085236520597,8722.144708187954,35.61257041615279,results\Tr4\calibracion\F1_G_vs_SICAM\G_predictions.csv
+G_A16,G,A16,Tr6,Tr6_calibration_with_fixed_omega,0.10302999672324445,HPV,8,8,2914.4857157805286,3665.3323210557255,25.969928626001508,results\Tr6\calibracion\F1_G_calibration_HPV16\run_20261112_184442\G_A16_predictions.csv
+G_A16,G,A16,Tr6,Tr6_calibration_with_fixed_omega,0.10302999672324445,LSIL,8,8,14457.083992016478,16539.35080777418,70.97899023347571,results\Tr6\calibracion\F1_G_calibration_HPV16\run_20261112_184442\G_A16_predictions.csv
+G_A16,G,A16,Tr6,Tr6_calibration_with_fixed_omega,0.10302999672324445,HSIL,8,8,872.8467356983787,1002.5220847917693,23.379123101611814,results\Tr6\calibracion\F1_G_calibration_HPV16\run_20261112_184442\G_A16_predictions.csv
+G_A16,G,A16,Tr6,Tr6_calibration_with_fixed_omega,0.10302999672324445,CC,7,7,541.520301662657,661.3291930302629,17.69850261822575,results\Tr6\calibracion\F1_G_calibration_HPV16\run_20261112_184442\G_A16_predictions.csv
+G_A16,G,A16,Tr6,Tr6_calibration_with_fixed_omega,0.10302999672324445,ALL,31,31,4830.515279341988,8626.628294519636,35.04883400052557,results\Tr6\calibracion\F1_G_calibration_HPV16\run_20261112_184442\G_A16_predictions.csv
+G_A16,G,A16,Tr8,calibrated_in_Tr6_transferred_to_Tr8,0.10302999672324445,HPV,8,8,2914.4857157805286,3665.3323210557255,25.969928626001508,results\Tr8\calibracion\F1_G_calibration_HPV16\run_20261112_191450\G_A16_predictions.csv
+G_A16,G,A16,Tr8,calibrated_in_Tr6_transferred_to_Tr8,0.10302999672324445,LSIL,8,8,14457.083992016478,16539.35080777418,70.97899023347571,results\Tr8\calibracion\F1_G_calibration_HPV16\run_20261112_191450\G_A16_predictions.csv
+G_A16,G,A16,Tr8,calibrated_in_Tr6_transferred_to_Tr8,0.10302999672324445,HSIL,8,8,872.8467356983787,1002.5220847917693,23.379123101611814,results\Tr8\calibracion\F1_G_calibration_HPV16\run_20261112_191450\G_A16_predictions.csv
+G_A16,G,A16,Tr8,calibrated_in_Tr6_transferred_to_Tr8,0.10302999672324445,CC,7,7,541.520301662657,661.3291930302629,17.69850261822575,results\Tr8\calibracion\F1_G_calibration_HPV16\run_20261112_191450\G_A16_predictions.csv
+G_A16,G,A16,Tr8,calibrated_in_Tr6_transferred_to_Tr8,0.10302999672324445,ALL,31,31,4830.515279341988,8626.628294519636,35.04883400052557,results\Tr8\calibracion\F1_G_calibration_HPV16\run_20261112_191450\G_A16_predictions.csv

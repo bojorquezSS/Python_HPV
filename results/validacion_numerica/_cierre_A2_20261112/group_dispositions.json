@@ -1,0 +1,1183 @@
+{
+  "status": "organizacion_logica_terminada",
+  "supersedes_move_proposal_only": true,
+  "A1_evidence_unchanged": true,
+  "groups": [
+    {
+      "group": "A2-1",
+      "title": "Logs LSODA y RK4",
+      "status": "conservados por compatibilidad histórica",
+      "physical_move": false,
+      "files": [
+        {
+          "original_path": "results/lsoda_differentiated_tests.txt",
+          "current_path": "results/lsoda_differentiated_tests.txt",
+          "size_bytes": 916,
+          "sha256": "a0c0a7947c5ca9c98638b91b022c081ab960a075247706e7d2d81ef857f53752",
+          "previously_proposed_path": "results/validacion_numerica/compartida/lsoda_20261105/lsoda_differentiated_tests.txt",
+          "actual_consumers": [
+            {
+              "source": "docs/lsoda_migration.md",
+              "role": "referencia_documental_explicita_y_patron_results_lsoda"
+            },
+            {
+              "source": "docs/code_reorganization_stage6_20261111/finalize.py",
+              "role": "lector_dinamico_de_before_json_ROOT_p_hash; exige_ruta_fisica"
+            },
+            {
+              "source": "docs/remaining_organization_A0_20261112/close_audit.py",
+              "role": "lector_dinamico_de_stage6_before_json_ROOT_p_hash"
+            }
+          ],
+          "manifest_references": [
+            "docs/code_reorganization_proposal_20261111/estado_inicial.json",
+            "docs/code_reorganization_stage0_20261111/protected_files.json",
+            "docs/code_reorganization_stage1_20261111/before.json",
+            "docs/code_reorganization_stage1_20261111/protected_files.json",
+            "docs/code_reorganization_stage2_20261111/before.json",
+            "docs/code_reorganization_stage2_20261111/general_verified/protected_files.json",
+            "docs/code_reorganization_stage2_20261111/general_verified/suite_start_identity.json",
+            "docs/code_reorganization_stage2_20261111/protected_files.json",
+            "docs/code_reorganization_stage2_20261111/suite_start_identity.json",
+            "docs/code_reorganization_stage3_20261111/before.json",
+            "docs/code_reorganization_stage3_20261111/protected_files.json",
+            "docs/code_reorganization_stage3_20261111/suite_start_identity.json",
+            "docs/code_reorganization_stage4_20261111/before.json",
+            "docs/code_reorganization_stage4_20261111/protected_files.json",
+            "docs/code_reorganization_stage4_20261111/suite_start_identity.json",
+            "docs/code_reorganization_stage5_20261111/before.json",
+            "docs/code_reorganization_stage5_20261111/protected_files.json",
+            "docs/code_reorganization_stage5_20261111/suite_start_identity.json",
+            "docs/code_reorganization_stage6_20261111/before.json",
+            "docs/code_reorganization_stage6_20261111/protected_files.json",
+            "docs/code_reorganization_stage6_20261111/suite_start_identity.json",
+            "docs/results_reorganization_tr0_tr6_tr8_20261111/before_files.json",
+            "results/Tr4/calibracion/F1/run_20261110_9d6a31f4/preservation_before.json",
+            "results/Tr4/calibracion/G/run_20261110_G01/preservation_before.json",
+            "results/Tr4/historico/tr4_E2_F2_trajectory_comparison/preservation_before.json",
+            "results/Tr4/historico/tr4_epidemiological_seed_time_varying_progression/run_20261110_b73e60a2/preservation_before.json",
+            "results/Tr4/historico/tr4_fixed_epidemiological_initial_conditions/run_20261110_8dc32f71/preservation_before.json",
+            "results/Tr4/historico/tr4_four_transmission_blocks_experiment_E/run_20261110_4f29c8d6/preservation_before.json",
+            "results/Tr4/historico/tr4_joint_calibration/run_20261109_1c0e0fe1/preservation_before.json",
+            "results/Tr4/historico/tr4_temporal_weighted_calibration/run_20261109_76b69df2/preservation_before.json",
+            "results/Tr4/historico/tr4_time_varying_beta/run_20261109_96a35f13/preservation_before.json",
+            "results/Tr4/historico/tr4_time_varying_progression/run_20261109_5a73c9e1/preservation_before.json",
+            "results/Tr4/historico/tr4_zero_initial_vaccination/run_20261110_72e9b4a6/preservation_before.json",
+            "results/Tr4/pruebas/organizacion_resultados_20261111/before_files.json",
+            "results/Tr4/pruebas/organizacion_resultados_20261111/migration_artifacts_unchanged.json",
+            "results/Tr4/pruebas/tr4_initial_conditions_progression_compatibility/audit_20261110_bb813266/source_sha256.json",
+            "results/Tr4/pruebas/tr4_vaccination_population_selector/validation_20261109/preservation_before.json",
+            "results/Tr4/pruebas/tr4_vaccination_quinquennial_study/study_20261109/preservation_manifest.json",
+            "results/Tr4/pruebas/tr4_vaccination_scientific_audit/audit_20261106/preservation_manifest.json"
+          ]
+        },
+        {
+          "original_path": "results/lsoda_final_focused.txt",
+          "current_path": "results/lsoda_final_focused.txt",
+          "size_bytes": 894,
+          "sha256": "3e3afd1ff02ce7b0f2786db9d64c35c44cdfe5e2d582b7383bcba617dfb7aab5",
+          "previously_proposed_path": "results/validacion_numerica/compartida/lsoda_20261105/lsoda_final_focused.txt",
+          "actual_consumers": [
+            {
+              "source": "docs/lsoda_migration.md",
+              "role": "referencia_documental_explicita_y_patron_results_lsoda"
+            },
+            {
+              "source": "docs/code_reorganization_stage6_20261111/finalize.py",
+              "role": "lector_dinamico_de_before_json_ROOT_p_hash; exige_ruta_fisica"
+            },
+            {
+              "source": "docs/remaining_organization_A0_20261112/close_audit.py",
+              "role": "lector_dinamico_de_stage6_before_json_ROOT_p_hash"
+            }
+          ],
+          "manifest_references": [
+            "docs/code_reorganization_proposal_20261111/estado_inicial.json",
+            "docs/code_reorganization_stage0_20261111/protected_files.json",
+            "docs/code_reorganization_stage1_20261111/before.json",
+            "docs/code_reorganization_stage1_20261111/protected_files.json",
+            "docs/code_reorganization_stage2_20261111/before.json",
+            "docs/code_reorganization_stage2_20261111/general_verified/protected_files.json",
+            "docs/code_reorganization_stage2_20261111/general_verified/suite_start_identity.json",
+            "docs/code_reorganization_stage2_20261111/protected_files.json",
+            "docs/code_reorganization_stage2_20261111/suite_start_identity.json",
+            "docs/code_reorganization_stage3_20261111/before.json",
+            "docs/code_reorganization_stage3_20261111/protected_files.json",
+            "docs/code_reorganization_stage3_20261111/suite_start_identity.json",
+            "docs/code_reorganization_stage4_20261111/before.json",
+            "docs/code_reorganization_stage4_20261111/protected_files.json",
+            "docs/code_reorganization_stage4_20261111/suite_start_identity.json",
+            "docs/code_reorganization_stage5_20261111/before.json",
+            "docs/code_reorganization_stage5_20261111/protected_files.json",
+            "docs/code_reorganization_stage5_20261111/suite_start_identity.json",
+            "docs/code_reorganization_stage6_20261111/before.json",
+            "docs/code_reorganization_stage6_20261111/protected_files.json",
+            "docs/code_reorganization_stage6_20261111/suite_start_identity.json",
+            "docs/results_reorganization_tr0_tr6_tr8_20261111/before_files.json",
+            "results/Tr4/calibracion/F1/run_20261110_9d6a31f4/preservation_before.json",
+            "results/Tr4/calibracion/G/run_20261110_G01/preservation_before.json",
+            "results/Tr4/historico/tr4_E2_F2_trajectory_comparison/preservation_before.json",
+            "results/Tr4/historico/tr4_epidemiological_seed_time_varying_progression/run_20261110_b73e60a2/preservation_before.json",
+            "results/Tr4/historico/tr4_fixed_epidemiological_initial_conditions/run_20261110_8dc32f71/preservation_before.json",
+            "results/Tr4/historico/tr4_four_transmission_blocks_experiment_E/run_20261110_4f29c8d6/preservation_before.json",
+            "results/Tr4/historico/tr4_joint_calibration/run_20261109_1c0e0fe1/preservation_before.json",
+            "results/Tr4/historico/tr4_temporal_weighted_calibration/run_20261109_76b69df2/preservation_before.json",
+            "results/Tr4/historico/tr4_time_varying_beta/run_20261109_96a35f13/preservation_before.json",
+            "results/Tr4/historico/tr4_time_varying_progression/run_20261109_5a73c9e1/preservation_before.json",
+            "results/Tr4/historico/tr4_zero_initial_vaccination/run_20261110_72e9b4a6/preservation_before.json",
+            "results/Tr4/pruebas/organizacion_resultados_20261111/before_files.json",
+            "results/Tr4/pruebas/organizacion_resultados_20261111/migration_artifacts_unchanged.json",
+            "results/Tr4/pruebas/tr4_initial_conditions_progression_compatibility/audit_20261110_bb813266/source_sha256.json",
+            "results/Tr4/pruebas/tr4_vaccination_population_selector/validation_20261109/preservation_before.json",
+            "results/Tr4/pruebas/tr4_vaccination_quinquennial_study/study_20261109/preservation_manifest.json",
+            "results/Tr4/pruebas/tr4_vaccination_scientific_audit/audit_20261106/preservation_manifest.json"
+          ]
+        },
+        {
+          "original_path": "results/lsoda_full_tests.txt",
+          "current_path": "results/lsoda_full_tests.txt",
+          "size_bytes": 283786,
+          "sha256": "74d27ef1999bbc302ac60720ab1cc4f582f6f26b48a19f7f43f06d9456dace93",
+          "previously_proposed_path": "results/validacion_numerica/compartida/lsoda_20261105/lsoda_full_tests.txt",
+          "actual_consumers": [
+            {
+              "source": "docs/lsoda_migration.md",
+              "role": "referencia_documental_explicita_y_patron_results_lsoda"
+            },
+            {
+              "source": "docs/code_reorganization_stage6_20261111/finalize.py",
+              "role": "lector_dinamico_de_before_json_ROOT_p_hash; exige_ruta_fisica"
+            },
+            {
+              "source": "docs/remaining_organization_A0_20261112/close_audit.py",
+              "role": "lector_dinamico_de_stage6_before_json_ROOT_p_hash"
+            }
+          ],
+          "manifest_references": [
+            "docs/code_reorganization_proposal_20261111/estado_inicial.json",
+            "docs/code_reorganization_stage0_20261111/protected_files.json",
+            "docs/code_reorganization_stage1_20261111/before.json",
+            "docs/code_reorganization_stage1_20261111/protected_files.json",
+            "docs/code_reorganization_stage2_20261111/before.json",
+            "docs/code_reorganization_stage2_20261111/general_verified/protected_files.json",
+            "docs/code_reorganization_stage2_20261111/general_verified/suite_start_identity.json",
+            "docs/code_reorganization_stage2_20261111/protected_files.json",
+            "docs/code_reorganization_stage2_20261111/suite_start_identity.json",
+            "docs/code_reorganization_stage3_20261111/before.json",
+            "docs/code_reorganization_stage3_20261111/protected_files.json",
+            "docs/code_reorganization_stage3_20261111/suite_start_identity.json",
+            "docs/code_reorganization_stage4_20261111/before.json",
+            "docs/code_reorganization_stage4_20261111/protected_files.json",
+            "docs/code_reorganization_stage4_20261111/suite_start_identity.json",
+            "docs/code_reorganization_stage5_20261111/before.json",
+            "docs/code_reorganization_stage5_20261111/protected_files.json",
+            "docs/code_reorganization_stage5_20261111/suite_start_identity.json",
+            "docs/code_reorganization_stage6_20261111/before.json",
+            "docs/code_reorganization_stage6_20261111/protected_files.json",
+            "docs/code_reorganization_stage6_20261111/suite_start_identity.json",
+            "docs/results_reorganization_tr0_tr6_tr8_20261111/before_files.json",
+            "results/Tr4/calibracion/F1/run_20261110_9d6a31f4/preservation_before.json",
+            "results/Tr4/calibracion/G/run_20261110_G01/preservation_before.json",
+            "results/Tr4/historico/tr4_E2_F2_trajectory_comparison/preservation_before.json",
+            "results/Tr4/historico/tr4_epidemiological_seed_time_varying_progression/run_20261110_b73e60a2/preservation_before.json",
+            "results/Tr4/historico/tr4_fixed_epidemiological_initial_conditions/run_20261110_8dc32f71/preservation_before.json",
+            "results/Tr4/historico/tr4_four_transmission_blocks_experiment_E/run_20261110_4f29c8d6/preservation_before.json",
+            "results/Tr4/historico/tr4_joint_calibration/run_20261109_1c0e0fe1/preservation_before.json",
+            "results/Tr4/historico/tr4_temporal_weighted_calibration/run_20261109_76b69df2/preservation_before.json",
+            "results/Tr4/historico/tr4_time_varying_beta/run_20261109_96a35f13/preservation_before.json",
+            "results/Tr4/historico/tr4_time_varying_progression/run_20261109_5a73c9e1/preservation_before.json",
+            "results/Tr4/historico/tr4_zero_initial_vaccination/run_20261110_72e9b4a6/preservation_before.json",
+            "results/Tr4/pruebas/organizacion_resultados_20261111/before_files.json",
+            "results/Tr4/pruebas/organizacion_resultados_20261111/migration_artifacts_unchanged.json",
+            "results/Tr4/pruebas/tr4_initial_conditions_progression_compatibility/audit_20261110_bb813266/source_sha256.json",
+            "results/Tr4/pruebas/tr4_vaccination_population_selector/validation_20261109/preservation_before.json",
+            "results/Tr4/pruebas/tr4_vaccination_quinquennial_study/study_20261109/preservation_manifest.json",
+            "results/Tr4/pruebas/tr4_vaccination_scientific_audit/audit_20261106/preservation_manifest.json"
+          ]
+        },
+        {
+          "original_path": "results/lsoda_initial_tests.txt",
+          "current_path": "results/lsoda_initial_tests.txt",
+          "size_bytes": 180184,
+          "sha256": "d3603d25511d178d861f3fe7ef9ba9788217a311be98b820158ed38428c5411a",
+          "previously_proposed_path": "results/validacion_numerica/compartida/lsoda_20261105/lsoda_initial_tests.txt",
+          "actual_consumers": [
+            {
+              "source": "docs/code_reorganization_stage6_20261111/finalize.py",
+              "role": "lector_dinamico_de_before_json_ROOT_p_hash; exige_ruta_fisica"
+            },
+            {
+              "source": "docs/remaining_organization_A0_20261112/close_audit.py",
+              "role": "lector_dinamico_de_stage6_before_json_ROOT_p_hash"
+            }
+          ],
+          "manifest_references": [
+            "docs/code_reorganization_proposal_20261111/estado_inicial.json",
+            "docs/code_reorganization_stage0_20261111/protected_files.json",
+            "docs/code_reorganization_stage1_20261111/before.json",
+            "docs/code_reorganization_stage1_20261111/protected_files.json",
+            "docs/code_reorganization_stage2_20261111/before.json",
+            "docs/code_reorganization_stage2_20261111/general_verified/protected_files.json",
+            "docs/code_reorganization_stage2_20261111/general_verified/suite_start_identity.json",
+            "docs/code_reorganization_stage2_20261111/protected_files.json",
+            "docs/code_reorganization_stage2_20261111/suite_start_identity.json",
+            "docs/code_reorganization_stage3_20261111/before.json",
+            "docs/code_reorganization_stage3_20261111/protected_files.json",
+            "docs/code_reorganization_stage3_20261111/suite_start_identity.json",
+            "docs/code_reorganization_stage4_20261111/before.json",
+            "docs/code_reorganization_stage4_20261111/protected_files.json",
+            "docs/code_reorganization_stage4_20261111/suite_start_identity.json",
+            "docs/code_reorganization_stage5_20261111/before.json",
+            "docs/code_reorganization_stage5_20261111/protected_files.json",
+            "docs/code_reorganization_stage5_20261111/suite_start_identity.json",
+            "docs/code_reorganization_stage6_20261111/before.json",
+            "docs/code_reorganization_stage6_20261111/protected_files.json",
+            "docs/code_reorganization_stage6_20261111/suite_start_identity.json",
+            "docs/results_reorganization_tr0_tr6_tr8_20261111/before_files.json",
+            "results/Tr4/calibracion/F1/run_20261110_9d6a31f4/preservation_before.json",
+            "results/Tr4/calibracion/G/run_20261110_G01/preservation_before.json",
+            "results/Tr4/historico/tr4_E2_F2_trajectory_comparison/preservation_before.json",
+            "results/Tr4/historico/tr4_epidemiological_seed_time_varying_progression/run_20261110_b73e60a2/preservation_before.json",
+            "results/Tr4/historico/tr4_fixed_epidemiological_initial_conditions/run_20261110_8dc32f71/preservation_before.json",
+            "results/Tr4/historico/tr4_four_transmission_blocks_experiment_E/run_20261110_4f29c8d6/preservation_before.json",
+            "results/Tr4/historico/tr4_joint_calibration/run_20261109_1c0e0fe1/preservation_before.json",
+            "results/Tr4/historico/tr4_temporal_weighted_calibration/run_20261109_76b69df2/preservation_before.json",
+            "results/Tr4/historico/tr4_time_varying_beta/run_20261109_96a35f13/preservation_before.json",
+            "results/Tr4/historico/tr4_time_varying_progression/run_20261109_5a73c9e1/preservation_before.json",
+            "results/Tr4/historico/tr4_zero_initial_vaccination/run_20261110_72e9b4a6/preservation_before.json",
+            "results/Tr4/pruebas/organizacion_resultados_20261111/before_files.json",
+            "results/Tr4/pruebas/organizacion_resultados_20261111/migration_artifacts_unchanged.json",
+            "results/Tr4/pruebas/tr4_initial_conditions_progression_compatibility/audit_20261110_bb813266/source_sha256.json",
+            "results/Tr4/pruebas/tr4_vaccination_population_selector/validation_20261109/preservation_before.json",
+            "results/Tr4/pruebas/tr4_vaccination_quinquennial_study/study_20261109/preservation_manifest.json",
+            "results/Tr4/pruebas/tr4_vaccination_scientific_audit/audit_20261106/preservation_manifest.json"
+          ]
+        },
+        {
+          "original_path": "results/lsoda_scientific_tests.txt",
+          "current_path": "results/lsoda_scientific_tests.txt",
+          "size_bytes": 5094,
+          "sha256": "42f08215eddc5f82b0bfeaad147c9d19b26abfb83ffc1497ae4d80a79cd2add2",
+          "previously_proposed_path": "results/validacion_numerica/compartida/lsoda_20261105/lsoda_scientific_tests.txt",
+          "actual_consumers": [
+            {
+              "source": "docs/lsoda_migration.md",
+              "role": "referencia_documental_explicita_y_patron_results_lsoda"
+            },
+            {
+              "source": "docs/code_reorganization_stage6_20261111/finalize.py",
+              "role": "lector_dinamico_de_before_json_ROOT_p_hash; exige_ruta_fisica"
+            },
+            {
+              "source": "docs/remaining_organization_A0_20261112/close_audit.py",
+              "role": "lector_dinamico_de_stage6_before_json_ROOT_p_hash"
+            }
+          ],
+          "manifest_references": [
+            "docs/code_reorganization_proposal_20261111/estado_inicial.json",
+            "docs/code_reorganization_stage0_20261111/protected_files.json",
+            "docs/code_reorganization_stage1_20261111/before.json",
+            "docs/code_reorganization_stage1_20261111/protected_files.json",
+            "docs/code_reorganization_stage2_20261111/before.json",
+            "docs/code_reorganization_stage2_20261111/general_verified/protected_files.json",
+            "docs/code_reorganization_stage2_20261111/general_verified/suite_start_identity.json",
+            "docs/code_reorganization_stage2_20261111/protected_files.json",
+            "docs/code_reorganization_stage2_20261111/suite_start_identity.json",
+            "docs/code_reorganization_stage3_20261111/before.json",
+            "docs/code_reorganization_stage3_20261111/protected_files.json",
+            "docs/code_reorganization_stage3_20261111/suite_start_identity.json",
+            "docs/code_reorganization_stage4_20261111/before.json",
+            "docs/code_reorganization_stage4_20261111/protected_files.json",
+            "docs/code_reorganization_stage4_20261111/suite_start_identity.json",
+            "docs/code_reorganization_stage5_20261111/before.json",
+            "docs/code_reorganization_stage5_20261111/protected_files.json",
+            "docs/code_reorganization_stage5_20261111/suite_start_identity.json",
+            "docs/code_reorganization_stage6_20261111/before.json",
+            "docs/code_reorganization_stage6_20261111/protected_files.json",
+            "docs/code_reorganization_stage6_20261111/suite_start_identity.json",
+            "docs/results_reorganization_tr0_tr6_tr8_20261111/before_files.json",
+            "results/Tr4/calibracion/F1/run_20261110_9d6a31f4/preservation_before.json",
+            "results/Tr4/calibracion/G/run_20261110_G01/preservation_before.json",
+            "results/Tr4/historico/tr4_E2_F2_trajectory_comparison/preservation_before.json",
+            "results/Tr4/historico/tr4_epidemiological_seed_time_varying_progression/run_20261110_b73e60a2/preservation_before.json",
+            "results/Tr4/historico/tr4_fixed_epidemiological_initial_conditions/run_20261110_8dc32f71/preservation_before.json",
+            "results/Tr4/historico/tr4_four_transmission_blocks_experiment_E/run_20261110_4f29c8d6/preservation_before.json",
+            "results/Tr4/historico/tr4_joint_calibration/run_20261109_1c0e0fe1/preservation_before.json",
+            "results/Tr4/historico/tr4_temporal_weighted_calibration/run_20261109_76b69df2/preservation_before.json",
+            "results/Tr4/historico/tr4_time_varying_beta/run_20261109_96a35f13/preservation_before.json",
+            "results/Tr4/historico/tr4_time_varying_progression/run_20261109_5a73c9e1/preservation_before.json",
+            "results/Tr4/historico/tr4_zero_initial_vaccination/run_20261110_72e9b4a6/preservation_before.json",
+            "results/Tr4/pruebas/organizacion_resultados_20261111/before_files.json",
+            "results/Tr4/pruebas/organizacion_resultados_20261111/migration_artifacts_unchanged.json",
+            "results/Tr4/pruebas/tr4_initial_conditions_progression_compatibility/audit_20261110_bb813266/source_sha256.json",
+            "results/Tr4/pruebas/tr4_vaccination_population_selector/validation_20261109/preservation_before.json",
+            "results/Tr4/pruebas/tr4_vaccination_quinquennial_study/study_20261109/preservation_manifest.json",
+            "results/Tr4/pruebas/tr4_vaccination_scientific_audit/audit_20261106/preservation_manifest.json"
+          ]
+        },
+        {
+          "original_path": "results/lsoda_tests.txt",
+          "current_path": "results/lsoda_tests.txt",
+          "size_bytes": 4314,
+          "sha256": "65dced65e10bd4c3266e5c28de9bdf6cdbd96346088c50379245c7ed3b023bae",
+          "previously_proposed_path": "results/validacion_numerica/compartida/lsoda_20261105/lsoda_tests.txt",
+          "actual_consumers": [
+            {
+              "source": "docs/code_reorganization_stage6_20261111/finalize.py",
+              "role": "lector_dinamico_de_before_json_ROOT_p_hash; exige_ruta_fisica"
+            },
+            {
+              "source": "docs/remaining_organization_A0_20261112/close_audit.py",
+              "role": "lector_dinamico_de_stage6_before_json_ROOT_p_hash"
+            }
+          ],
+          "manifest_references": [
+            "docs/code_reorganization_proposal_20261111/estado_inicial.json",
+            "docs/code_reorganization_stage0_20261111/protected_files.json",
+            "docs/code_reorganization_stage1_20261111/before.json",
+            "docs/code_reorganization_stage1_20261111/protected_files.json",
+            "docs/code_reorganization_stage2_20261111/before.json",
+            "docs/code_reorganization_stage2_20261111/general_verified/protected_files.json",
+            "docs/code_reorganization_stage2_20261111/general_verified/suite_start_identity.json",
+            "docs/code_reorganization_stage2_20261111/protected_files.json",
+            "docs/code_reorganization_stage2_20261111/suite_start_identity.json",
+            "docs/code_reorganization_stage3_20261111/before.json",
+            "docs/code_reorganization_stage3_20261111/protected_files.json",
+            "docs/code_reorganization_stage3_20261111/suite_start_identity.json",
+            "docs/code_reorganization_stage4_20261111/before.json",
+            "docs/code_reorganization_stage4_20261111/protected_files.json",
+            "docs/code_reorganization_stage4_20261111/suite_start_identity.json",
+            "docs/code_reorganization_stage5_20261111/before.json",
+            "docs/code_reorganization_stage5_20261111/protected_files.json",
+            "docs/code_reorganization_stage5_20261111/suite_start_identity.json",
+            "docs/code_reorganization_stage6_20261111/before.json",
+            "docs/code_reorganization_stage6_20261111/protected_files.json",
+            "docs/code_reorganization_stage6_20261111/suite_start_identity.json",
+            "docs/results_reorganization_tr0_tr6_tr8_20261111/before_files.json",
+            "results/Tr4/calibracion/F1/run_20261110_9d6a31f4/preservation_before.json",
+            "results/Tr4/calibracion/G/run_20261110_G01/preservation_before.json",
+            "results/Tr4/historico/tr4_E2_F2_trajectory_comparison/preservation_before.json",
+            "results/Tr4/historico/tr4_epidemiological_seed_time_varying_progression/run_20261110_b73e60a2/preservation_before.json",
+            "results/Tr4/historico/tr4_fixed_epidemiological_initial_conditions/run_20261110_8dc32f71/preservation_before.json",
+            "results/Tr4/historico/tr4_four_transmission_blocks_experiment_E/run_20261110_4f29c8d6/preservation_before.json",
+            "results/Tr4/historico/tr4_joint_calibration/run_20261109_1c0e0fe1/preservation_before.json",
+            "results/Tr4/historico/tr4_temporal_weighted_calibration/run_20261109_76b69df2/preservation_before.json",
+            "results/Tr4/historico/tr4_time_varying_beta/run_20261109_96a35f13/preservation_before.json",
+            "results/Tr4/historico/tr4_time_varying_progression/run_20261109_5a73c9e1/preservation_before.json",
+            "results/Tr4/historico/tr4_zero_initial_vaccination/run_20261110_72e9b4a6/preservation_before.json",
+            "results/Tr4/pruebas/organizacion_resultados_20261111/before_files.json",
+            "results/Tr4/pruebas/organizacion_resultados_20261111/migration_artifacts_unchanged.json",
+            "results/Tr4/pruebas/tr4_initial_conditions_progression_compatibility/audit_20261110_bb813266/source_sha256.json",
+            "results/Tr4/pruebas/tr4_vaccination_population_selector/validation_20261109/preservation_before.json",
+            "results/Tr4/pruebas/tr4_vaccination_quinquennial_study/study_20261109/preservation_manifest.json",
+            "results/Tr4/pruebas/tr4_vaccination_scientific_audit/audit_20261106/preservation_manifest.json"
+          ]
+        },
+        {
+          "original_path": "results/lsoda_tr0_tests.txt",
+          "current_path": "results/lsoda_tr0_tests.txt",
+          "size_bytes": 3438,
+          "sha256": "37d28c468350731598aee84b5f2d4b4a5e43f405a5aad081e76c74f66e4657aa",
+          "previously_proposed_path": "results/validacion_numerica/compartida/lsoda_20261105/lsoda_tr0_tests.txt",
+          "actual_consumers": [
+            {
+              "source": "docs/lsoda_migration.md",
+              "role": "referencia_documental_explicita_y_patron_results_lsoda"
+            },
+            {
+              "source": "docs/code_reorganization_stage6_20261111/finalize.py",
+              "role": "lector_dinamico_de_before_json_ROOT_p_hash; exige_ruta_fisica"
+            },
+            {
+              "source": "docs/remaining_organization_A0_20261112/close_audit.py",
+              "role": "lector_dinamico_de_stage6_before_json_ROOT_p_hash"
+            }
+          ],
+          "manifest_references": [
+            "docs/code_reorganization_proposal_20261111/estado_inicial.json",
+            "docs/code_reorganization_stage0_20261111/protected_files.json",
+            "docs/code_reorganization_stage1_20261111/before.json",
+            "docs/code_reorganization_stage1_20261111/protected_files.json",
+            "docs/code_reorganization_stage2_20261111/before.json",
+            "docs/code_reorganization_stage2_20261111/general_verified/protected_files.json",
+            "docs/code_reorganization_stage2_20261111/general_verified/suite_start_identity.json",
+            "docs/code_reorganization_stage2_20261111/protected_files.json",
+            "docs/code_reorganization_stage2_20261111/suite_start_identity.json",
+            "docs/code_reorganization_stage3_20261111/before.json",
+            "docs/code_reorganization_stage3_20261111/protected_files.json",
+            "docs/code_reorganization_stage3_20261111/suite_start_identity.json",
+            "docs/code_reorganization_stage4_20261111/before.json",
+            "docs/code_reorganization_stage4_20261111/protected_files.json",
+            "docs/code_reorganization_stage4_20261111/suite_start_identity.json",
+            "docs/code_reorganization_stage5_20261111/before.json",
+            "docs/code_reorganization_stage5_20261111/protected_files.json",
+            "docs/code_reorganization_stage5_20261111/suite_start_identity.json",
+            "docs/code_reorganization_stage6_20261111/before.json",
+            "docs/code_reorganization_stage6_20261111/protected_files.json",
+            "docs/code_reorganization_stage6_20261111/suite_start_identity.json",
+            "docs/results_reorganization_tr0_tr6_tr8_20261111/before_files.json",
+            "docs/results_reorganization_tr0_tr6_tr8_20261111/before_move_0.json",
+            "results/Tr4/calibracion/F1/run_20261110_9d6a31f4/preservation_before.json",
+            "results/Tr4/calibracion/G/run_20261110_G01/preservation_before.json",
+            "results/Tr4/historico/tr4_E2_F2_trajectory_comparison/preservation_before.json",
+            "results/Tr4/historico/tr4_epidemiological_seed_time_varying_progression/run_20261110_b73e60a2/preservation_before.json",
+            "results/Tr4/historico/tr4_fixed_epidemiological_initial_conditions/run_20261110_8dc32f71/preservation_before.json",
+            "results/Tr4/historico/tr4_four_transmission_blocks_experiment_E/run_20261110_4f29c8d6/preservation_before.json",
+            "results/Tr4/historico/tr4_joint_calibration/run_20261109_1c0e0fe1/preservation_before.json",
+            "results/Tr4/historico/tr4_temporal_weighted_calibration/run_20261109_76b69df2/preservation_before.json",
+            "results/Tr4/historico/tr4_time_varying_beta/run_20261109_96a35f13/preservation_before.json",
+            "results/Tr4/historico/tr4_time_varying_progression/run_20261109_5a73c9e1/preservation_before.json",
+            "results/Tr4/historico/tr4_zero_initial_vaccination/run_20261110_72e9b4a6/preservation_before.json",
+            "results/Tr4/pruebas/organizacion_resultados_20261111/before_files.json",
+            "results/Tr4/pruebas/organizacion_resultados_20261111/migration_artifacts_unchanged.json",
+            "results/Tr4/pruebas/tr4_initial_conditions_progression_compatibility/audit_20261110_bb813266/source_sha256.json",
+            "results/Tr4/pruebas/tr4_vaccination_population_selector/validation_20261109/preservation_before.json",
+            "results/Tr4/pruebas/tr4_vaccination_quinquennial_study/study_20261109/preservation_manifest.json",
+            "results/Tr4/pruebas/tr4_vaccination_scientific_audit/audit_20261106/preservation_manifest.json"
+          ]
+        },
+        {
+          "original_path": "results/rk4_regression_tests.txt",
+          "current_path": "results/rk4_regression_tests.txt",
+          "size_bytes": 976,
+          "sha256": "0621d24541d57847cb495fabc9373c16b28655b8f80ecd6120f6d3558252173e",
+          "previously_proposed_path": "results/validacion_numerica/compartida/rk4_20261105/rk4_regression_tests.txt",
+          "actual_consumers": [
+            {
+              "source": "docs/lsoda_migration.md",
+              "role": "referencia_documental_explicita_y_patron_results_lsoda"
+            },
+            {
+              "source": "docs/code_reorganization_stage6_20261111/finalize.py",
+              "role": "lector_dinamico_de_before_json_ROOT_p_hash; exige_ruta_fisica"
+            },
+            {
+              "source": "docs/remaining_organization_A0_20261112/close_audit.py",
+              "role": "lector_dinamico_de_stage6_before_json_ROOT_p_hash"
+            }
+          ],
+          "manifest_references": [
+            "docs/code_reorganization_proposal_20261111/estado_inicial.json",
+            "docs/code_reorganization_stage0_20261111/protected_files.json",
+            "docs/code_reorganization_stage1_20261111/before.json",
+            "docs/code_reorganization_stage1_20261111/protected_files.json",
+            "docs/code_reorganization_stage2_20261111/before.json",
+            "docs/code_reorganization_stage2_20261111/general_verified/protected_files.json",
+            "docs/code_reorganization_stage2_20261111/general_verified/suite_start_identity.json",
+            "docs/code_reorganization_stage2_20261111/protected_files.json",
+            "docs/code_reorganization_stage2_20261111/suite_start_identity.json",
+            "docs/code_reorganization_stage3_20261111/before.json",
+            "docs/code_reorganization_stage3_20261111/protected_files.json",
+            "docs/code_reorganization_stage3_20261111/suite_start_identity.json",
+            "docs/code_reorganization_stage4_20261111/before.json",
+            "docs/code_reorganization_stage4_20261111/protected_files.json",
+            "docs/code_reorganization_stage4_20261111/suite_start_identity.json",
+            "docs/code_reorganization_stage5_20261111/before.json",
+            "docs/code_reorganization_stage5_20261111/protected_files.json",
+            "docs/code_reorganization_stage5_20261111/suite_start_identity.json",
+            "docs/code_reorganization_stage6_20261111/before.json",
+            "docs/code_reorganization_stage6_20261111/protected_files.json",
+            "docs/code_reorganization_stage6_20261111/suite_start_identity.json",
+            "docs/results_reorganization_tr0_tr6_tr8_20261111/before_files.json",
+            "results/Tr4/calibracion/F1/run_20261110_9d6a31f4/preservation_before.json",
+            "results/Tr4/calibracion/G/run_20261110_G01/preservation_before.json",
+            "results/Tr4/historico/tr4_E2_F2_trajectory_comparison/preservation_before.json",
+            "results/Tr4/historico/tr4_epidemiological_seed_time_varying_progression/run_20261110_b73e60a2/preservation_before.json",
+            "results/Tr4/historico/tr4_fixed_epidemiological_initial_conditions/run_20261110_8dc32f71/preservation_before.json",
+            "results/Tr4/historico/tr4_four_transmission_blocks_experiment_E/run_20261110_4f29c8d6/preservation_before.json",
+            "results/Tr4/historico/tr4_joint_calibration/run_20261109_1c0e0fe1/preservation_before.json",
+            "results/Tr4/historico/tr4_temporal_weighted_calibration/run_20261109_76b69df2/preservation_before.json",
+            "results/Tr4/historico/tr4_time_varying_beta/run_20261109_96a35f13/preservation_before.json",
+            "results/Tr4/historico/tr4_time_varying_progression/run_20261109_5a73c9e1/preservation_before.json",
+            "results/Tr4/historico/tr4_zero_initial_vaccination/run_20261110_72e9b4a6/preservation_before.json",
+            "results/Tr4/pruebas/organizacion_resultados_20261111/before_files.json",
+            "results/Tr4/pruebas/organizacion_resultados_20261111/migration_artifacts_unchanged.json",
+            "results/Tr4/pruebas/organizacion_resultados_20261111/planned_moves.json",
+            "results/Tr4/pruebas/tr4_initial_conditions_progression_compatibility/audit_20261110_bb813266/source_sha256.json",
+            "results/Tr4/pruebas/tr4_vaccination_population_selector/validation_20261109/preservation_before.json",
+            "results/Tr4/pruebas/tr4_vaccination_quinquennial_study/study_20261109/preservation_manifest.json",
+            "results/Tr4/pruebas/tr4_vaccination_scientific_audit/audit_20261106/preservation_manifest.json"
+          ]
+        }
+      ],
+      "dependencies": "Resolver consultas de docs/lsoda_migration.md, su patrón results/lsoda_*, y verificadores congelados que leen hashes por ruta antigua.",
+      "reason": "Inventarios congelados y verificadores construyen ROOT / ruta y verifican SHA-256; conservar la ubicación mantiene reproducibilidad y enlaces históricos sin fachadas, copias ni cambios de expectativas.",
+      "previous_destinations_are_not_pending_moves": true
+    },
+    {
+      "group": "A2-2",
+      "title": "Logs solve_ivp",
+      "status": "conservados por compatibilidad histórica",
+      "physical_move": false,
+      "files": [
+        {
+          "original_path": "results/solve_ivp_focused_tests.txt",
+          "current_path": "results/solve_ivp_focused_tests.txt",
+          "size_bytes": 4080,
+          "sha256": "b01dc7e474ef23f8b63287e12af32d7b59fc24c392455c3a07854f0b22cd2b91",
+          "previously_proposed_path": "results/validacion_numerica/compartida/solve_ivp_lsoda_20261105/solve_ivp_focused_tests.txt",
+          "actual_consumers": [
+            {
+              "source": "docs/solve_ivp_lsoda_validation.md",
+              "role": "referencia_documental_explicita"
+            },
+            {
+              "source": "docs/code_reorganization_stage6_20261111/finalize.py",
+              "role": "lector_dinamico_de_before_json_ROOT_p_hash; exige_ruta_fisica"
+            },
+            {
+              "source": "docs/remaining_organization_A0_20261112/close_audit.py",
+              "role": "lector_dinamico_de_stage6_before_json_ROOT_p_hash"
+            }
+          ],
+          "manifest_references": [
+            "docs/code_reorganization_proposal_20261111/estado_inicial.json",
+            "docs/code_reorganization_stage0_20261111/protected_files.json",
+            "docs/code_reorganization_stage1_20261111/before.json",
+            "docs/code_reorganization_stage1_20261111/protected_files.json",
+            "docs/code_reorganization_stage2_20261111/before.json",
+            "docs/code_reorganization_stage2_20261111/general_verified/protected_files.json",
+            "docs/code_reorganization_stage2_20261111/general_verified/suite_start_identity.json",
+            "docs/code_reorganization_stage2_20261111/protected_files.json",
+            "docs/code_reorganization_stage2_20261111/suite_start_identity.json",
+            "docs/code_reorganization_stage3_20261111/before.json",
+            "docs/code_reorganization_stage3_20261111/protected_files.json",
+            "docs/code_reorganization_stage3_20261111/suite_start_identity.json",
+            "docs/code_reorganization_stage4_20261111/before.json",
+            "docs/code_reorganization_stage4_20261111/protected_files.json",
+            "docs/code_reorganization_stage4_20261111/suite_start_identity.json",
+            "docs/code_reorganization_stage5_20261111/before.json",
+            "docs/code_reorganization_stage5_20261111/protected_files.json",
+            "docs/code_reorganization_stage5_20261111/suite_start_identity.json",
+            "docs/code_reorganization_stage6_20261111/before.json",
+            "docs/code_reorganization_stage6_20261111/protected_files.json",
+            "docs/code_reorganization_stage6_20261111/suite_start_identity.json",
+            "docs/results_reorganization_tr0_tr6_tr8_20261111/before_files.json",
+            "results/Tr4/calibracion/F1/run_20261110_9d6a31f4/preservation_before.json",
+            "results/Tr4/calibracion/G/run_20261110_G01/preservation_before.json",
+            "results/Tr4/historico/tr4_E2_F2_trajectory_comparison/preservation_before.json",
+            "results/Tr4/historico/tr4_epidemiological_seed_time_varying_progression/run_20261110_b73e60a2/preservation_before.json",
+            "results/Tr4/historico/tr4_fixed_epidemiological_initial_conditions/run_20261110_8dc32f71/preservation_before.json",
+            "results/Tr4/historico/tr4_four_transmission_blocks_experiment_E/run_20261110_4f29c8d6/preservation_before.json",
+            "results/Tr4/historico/tr4_joint_calibration/run_20261109_1c0e0fe1/preservation_before.json",
+            "results/Tr4/historico/tr4_temporal_weighted_calibration/run_20261109_76b69df2/preservation_before.json",
+            "results/Tr4/historico/tr4_time_varying_beta/run_20261109_96a35f13/preservation_before.json",
+            "results/Tr4/historico/tr4_time_varying_progression/run_20261109_5a73c9e1/preservation_before.json",
+            "results/Tr4/historico/tr4_zero_initial_vaccination/run_20261110_72e9b4a6/preservation_before.json",
+            "results/Tr4/pruebas/organizacion_resultados_20261111/before_files.json",
+            "results/Tr4/pruebas/organizacion_resultados_20261111/migration_artifacts_unchanged.json",
+            "results/Tr4/pruebas/tr4_initial_conditions_progression_compatibility/audit_20261110_bb813266/source_sha256.json",
+            "results/Tr4/pruebas/tr4_vaccination_population_selector/validation_20261109/preservation_before.json",
+            "results/Tr4/pruebas/tr4_vaccination_quinquennial_study/study_20261109/preservation_manifest.json",
+            "results/Tr4/pruebas/tr4_vaccination_scientific_audit/audit_20261106/preservation_manifest.json"
+          ]
+        },
+        {
+          "original_path": "results/solve_ivp_full_tests.txt",
+          "current_path": "results/solve_ivp_full_tests.txt",
+          "size_bytes": 170940,
+          "sha256": "ca65bddd3c3beba8dc958c75f60736fa36087c4583c66c206e3d763c13198ead",
+          "previously_proposed_path": "results/validacion_numerica/compartida/solve_ivp_lsoda_20261105/solve_ivp_full_tests.txt",
+          "actual_consumers": [
+            {
+              "source": "docs/solve_ivp_lsoda_validation.md",
+              "role": "referencia_documental_explicita"
+            },
+            {
+              "source": "docs/code_reorganization_stage6_20261111/finalize.py",
+              "role": "lector_dinamico_de_before_json_ROOT_p_hash; exige_ruta_fisica"
+            },
+            {
+              "source": "docs/remaining_organization_A0_20261112/close_audit.py",
+              "role": "lector_dinamico_de_stage6_before_json_ROOT_p_hash"
+            }
+          ],
+          "manifest_references": [
+            "docs/code_reorganization_proposal_20261111/estado_inicial.json",
+            "docs/code_reorganization_stage0_20261111/protected_files.json",
+            "docs/code_reorganization_stage1_20261111/before.json",
+            "docs/code_reorganization_stage1_20261111/protected_files.json",
+            "docs/code_reorganization_stage2_20261111/before.json",
+            "docs/code_reorganization_stage2_20261111/general_verified/protected_files.json",
+            "docs/code_reorganization_stage2_20261111/general_verified/suite_start_identity.json",
+            "docs/code_reorganization_stage2_20261111/protected_files.json",
+            "docs/code_reorganization_stage2_20261111/suite_start_identity.json",
+            "docs/code_reorganization_stage3_20261111/before.json",
+            "docs/code_reorganization_stage3_20261111/protected_files.json",
+            "docs/code_reorganization_stage3_20261111/suite_start_identity.json",
+            "docs/code_reorganization_stage4_20261111/before.json",
+            "docs/code_reorganization_stage4_20261111/protected_files.json",
+            "docs/code_reorganization_stage4_20261111/suite_start_identity.json",
+            "docs/code_reorganization_stage5_20261111/before.json",
+            "docs/code_reorganization_stage5_20261111/protected_files.json",
+            "docs/code_reorganization_stage5_20261111/suite_start_identity.json",
+            "docs/code_reorganization_stage6_20261111/before.json",
+            "docs/code_reorganization_stage6_20261111/protected_files.json",
+            "docs/code_reorganization_stage6_20261111/suite_start_identity.json",
+            "docs/results_reorganization_tr0_tr6_tr8_20261111/before_files.json",
+            "results/Tr4/calibracion/F1/run_20261110_9d6a31f4/preservation_before.json",
+            "results/Tr4/calibracion/G/run_20261110_G01/preservation_before.json",
+            "results/Tr4/historico/tr4_E2_F2_trajectory_comparison/preservation_before.json",
+            "results/Tr4/historico/tr4_epidemiological_seed_time_varying_progression/run_20261110_b73e60a2/preservation_before.json",
+            "results/Tr4/historico/tr4_fixed_epidemiological_initial_conditions/run_20261110_8dc32f71/preservation_before.json",
+            "results/Tr4/historico/tr4_four_transmission_blocks_experiment_E/run_20261110_4f29c8d6/preservation_before.json",
+            "results/Tr4/historico/tr4_joint_calibration/run_20261109_1c0e0fe1/preservation_before.json",
+            "results/Tr4/historico/tr4_temporal_weighted_calibration/run_20261109_76b69df2/preservation_before.json",
+            "results/Tr4/historico/tr4_time_varying_beta/run_20261109_96a35f13/preservation_before.json",
+            "results/Tr4/historico/tr4_time_varying_progression/run_20261109_5a73c9e1/preservation_before.json",
+            "results/Tr4/historico/tr4_zero_initial_vaccination/run_20261110_72e9b4a6/preservation_before.json",
+            "results/Tr4/pruebas/organizacion_resultados_20261111/before_files.json",
+            "results/Tr4/pruebas/organizacion_resultados_20261111/migration_artifacts_unchanged.json",
+            "results/Tr4/pruebas/tr4_initial_conditions_progression_compatibility/audit_20261110_bb813266/source_sha256.json",
+            "results/Tr4/pruebas/tr4_vaccination_population_selector/validation_20261109/preservation_before.json",
+            "results/Tr4/pruebas/tr4_vaccination_quinquennial_study/study_20261109/preservation_manifest.json",
+            "results/Tr4/pruebas/tr4_vaccination_scientific_audit/audit_20261106/preservation_manifest.json"
+          ]
+        },
+        {
+          "original_path": "results/solve_ivp_initial_focused.txt",
+          "current_path": "results/solve_ivp_initial_focused.txt",
+          "size_bytes": 900,
+          "sha256": "e5d7f0ce4f2f557493bec0d3e58e68559aa7df059695deb3eb59c5f710c805e1",
+          "previously_proposed_path": "results/validacion_numerica/compartida/solve_ivp_lsoda_20261105/solve_ivp_initial_focused.txt",
+          "actual_consumers": [
+            {
+              "source": "docs/code_reorganization_stage6_20261111/finalize.py",
+              "role": "lector_dinamico_de_before_json_ROOT_p_hash; exige_ruta_fisica"
+            },
+            {
+              "source": "docs/remaining_organization_A0_20261112/close_audit.py",
+              "role": "lector_dinamico_de_stage6_before_json_ROOT_p_hash"
+            }
+          ],
+          "manifest_references": [
+            "docs/code_reorganization_proposal_20261111/estado_inicial.json",
+            "docs/code_reorganization_stage0_20261111/protected_files.json",
+            "docs/code_reorganization_stage1_20261111/before.json",
+            "docs/code_reorganization_stage1_20261111/protected_files.json",
+            "docs/code_reorganization_stage2_20261111/before.json",
+            "docs/code_reorganization_stage2_20261111/general_verified/protected_files.json",
+            "docs/code_reorganization_stage2_20261111/general_verified/suite_start_identity.json",
+            "docs/code_reorganization_stage2_20261111/protected_files.json",
+            "docs/code_reorganization_stage2_20261111/suite_start_identity.json",
+            "docs/code_reorganization_stage3_20261111/before.json",
+            "docs/code_reorganization_stage3_20261111/protected_files.json",
+            "docs/code_reorganization_stage3_20261111/suite_start_identity.json",
+            "docs/code_reorganization_stage4_20261111/before.json",
+            "docs/code_reorganization_stage4_20261111/protected_files.json",
+            "docs/code_reorganization_stage4_20261111/suite_start_identity.json",
+            "docs/code_reorganization_stage5_20261111/before.json",
+            "docs/code_reorganization_stage5_20261111/protected_files.json",
+            "docs/code_reorganization_stage5_20261111/suite_start_identity.json",
+            "docs/code_reorganization_stage6_20261111/before.json",
+            "docs/code_reorganization_stage6_20261111/protected_files.json",
+            "docs/code_reorganization_stage6_20261111/suite_start_identity.json",
+            "docs/results_reorganization_tr0_tr6_tr8_20261111/before_files.json",
+            "results/Tr4/calibracion/F1/run_20261110_9d6a31f4/preservation_before.json",
+            "results/Tr4/calibracion/G/run_20261110_G01/preservation_before.json",
+            "results/Tr4/historico/tr4_E2_F2_trajectory_comparison/preservation_before.json",
+            "results/Tr4/historico/tr4_epidemiological_seed_time_varying_progression/run_20261110_b73e60a2/preservation_before.json",
+            "results/Tr4/historico/tr4_fixed_epidemiological_initial_conditions/run_20261110_8dc32f71/preservation_before.json",
+            "results/Tr4/historico/tr4_four_transmission_blocks_experiment_E/run_20261110_4f29c8d6/preservation_before.json",
+            "results/Tr4/historico/tr4_joint_calibration/run_20261109_1c0e0fe1/preservation_before.json",
+            "results/Tr4/historico/tr4_temporal_weighted_calibration/run_20261109_76b69df2/preservation_before.json",
+            "results/Tr4/historico/tr4_time_varying_beta/run_20261109_96a35f13/preservation_before.json",
+            "results/Tr4/historico/tr4_time_varying_progression/run_20261109_5a73c9e1/preservation_before.json",
+            "results/Tr4/historico/tr4_zero_initial_vaccination/run_20261110_72e9b4a6/preservation_before.json",
+            "results/Tr4/pruebas/organizacion_resultados_20261111/before_files.json",
+            "results/Tr4/pruebas/organizacion_resultados_20261111/migration_artifacts_unchanged.json",
+            "results/Tr4/pruebas/tr4_initial_conditions_progression_compatibility/audit_20261110_bb813266/source_sha256.json",
+            "results/Tr4/pruebas/tr4_vaccination_population_selector/validation_20261109/preservation_before.json",
+            "results/Tr4/pruebas/tr4_vaccination_quinquennial_study/study_20261109/preservation_manifest.json",
+            "results/Tr4/pruebas/tr4_vaccination_scientific_audit/audit_20261106/preservation_manifest.json"
+          ]
+        }
+      ],
+      "dependencies": "Conservar referencias de docs/solve_ivp_lsoda_validation.md y docs/lsoda_closure_2026-11-05/classification_77.md; probar lectura de revisión histórica.",
+      "reason": "Inventarios congelados y verificadores construyen ROOT / ruta y verifican SHA-256; conservar la ubicación mantiene reproducibilidad y enlaces históricos sin fachadas, copias ni cambios de expectativas.",
+      "previous_destinations_are_not_pending_moves": true
+    },
+    {
+      "group": "A2-3",
+      "title": "Logs retrospectivos",
+      "status": "conservados por compatibilidad histórica",
+      "physical_move": false,
+      "files": [
+        {
+          "original_path": "results/retrospective_lsoda_comparison_run.txt",
+          "current_path": "results/retrospective_lsoda_comparison_run.txt",
+          "size_bytes": 278,
+          "sha256": "35b91b5b3c33b2e4c0c3eaf34f837dd12c1d08074f8b1b90a406b3e881c4dacf",
+          "previously_proposed_path": "results/validacion_numerica/retrospectivo_tr4/lsoda_20261105/retrospective_lsoda_comparison_run.txt",
+          "actual_consumers": [
+            {
+              "source": "docs/code_reorganization_stage6_20261111/finalize.py",
+              "role": "lector_dinamico_de_before_json_ROOT_p_hash; exige_ruta_fisica"
+            },
+            {
+              "source": "docs/remaining_organization_A0_20261112/close_audit.py",
+              "role": "lector_dinamico_de_stage6_before_json_ROOT_p_hash"
+            }
+          ],
+          "manifest_references": [
+            "docs/code_reorganization_proposal_20261111/estado_inicial.json",
+            "docs/code_reorganization_stage0_20261111/protected_files.json",
+            "docs/code_reorganization_stage1_20261111/before.json",
+            "docs/code_reorganization_stage1_20261111/protected_files.json",
+            "docs/code_reorganization_stage2_20261111/before.json",
+            "docs/code_reorganization_stage2_20261111/general_verified/protected_files.json",
+            "docs/code_reorganization_stage2_20261111/general_verified/suite_start_identity.json",
+            "docs/code_reorganization_stage2_20261111/protected_files.json",
+            "docs/code_reorganization_stage2_20261111/suite_start_identity.json",
+            "docs/code_reorganization_stage3_20261111/before.json",
+            "docs/code_reorganization_stage3_20261111/protected_files.json",
+            "docs/code_reorganization_stage3_20261111/suite_start_identity.json",
+            "docs/code_reorganization_stage4_20261111/before.json",
+            "docs/code_reorganization_stage4_20261111/protected_files.json",
+            "docs/code_reorganization_stage4_20261111/suite_start_identity.json",
+            "docs/code_reorganization_stage5_20261111/before.json",
+            "docs/code_reorganization_stage5_20261111/protected_files.json",
+            "docs/code_reorganization_stage5_20261111/suite_start_identity.json",
+            "docs/code_reorganization_stage6_20261111/before.json",
+            "docs/code_reorganization_stage6_20261111/protected_files.json",
+            "docs/code_reorganization_stage6_20261111/suite_start_identity.json",
+            "docs/results_reorganization_tr0_tr6_tr8_20261111/before_files.json",
+            "results/Tr4/calibracion/F1/run_20261110_9d6a31f4/preservation_before.json",
+            "results/Tr4/calibracion/G/run_20261110_G01/preservation_before.json",
+            "results/Tr4/historico/tr4_E2_F2_trajectory_comparison/preservation_before.json",
+            "results/Tr4/historico/tr4_epidemiological_seed_time_varying_progression/run_20261110_b73e60a2/preservation_before.json",
+            "results/Tr4/historico/tr4_fixed_epidemiological_initial_conditions/run_20261110_8dc32f71/preservation_before.json",
+            "results/Tr4/historico/tr4_four_transmission_blocks_experiment_E/run_20261110_4f29c8d6/preservation_before.json",
+            "results/Tr4/historico/tr4_joint_calibration/run_20261109_1c0e0fe1/preservation_before.json",
+            "results/Tr4/historico/tr4_temporal_weighted_calibration/run_20261109_76b69df2/preservation_before.json",
+            "results/Tr4/historico/tr4_time_varying_beta/run_20261109_96a35f13/preservation_before.json",
+            "results/Tr4/historico/tr4_time_varying_progression/run_20261109_5a73c9e1/preservation_before.json",
+            "results/Tr4/historico/tr4_zero_initial_vaccination/run_20261110_72e9b4a6/preservation_before.json",
+            "results/Tr4/pruebas/organizacion_resultados_20261111/before_files.json",
+            "results/Tr4/pruebas/organizacion_resultados_20261111/migration_artifacts_unchanged.json",
+            "results/Tr4/pruebas/tr4_initial_conditions_progression_compatibility/audit_20261110_bb813266/source_sha256.json",
+            "results/Tr4/pruebas/tr4_vaccination_population_selector/validation_20261109/preservation_before.json",
+            "results/Tr4/pruebas/tr4_vaccination_quinquennial_study/study_20261109/preservation_manifest.json",
+            "results/Tr4/pruebas/tr4_vaccination_scientific_audit/audit_20261106/preservation_manifest.json"
+          ]
+        },
+        {
+          "original_path": "results/retrospective_lsoda_final_tests.txt",
+          "current_path": "results/retrospective_lsoda_final_tests.txt",
+          "size_bytes": 1026,
+          "sha256": "1480ee5f362b06b0af37bc48a501ae4188dee2b5747e9ac9d18614ecbe0e1fab",
+          "previously_proposed_path": "results/validacion_numerica/retrospectivo_tr4/lsoda_20261105/retrospective_lsoda_final_tests.txt",
+          "actual_consumers": [
+            {
+              "source": "docs/retrospective_lsoda_migration.md",
+              "role": "enlace_relativo_al_log_final"
+            },
+            {
+              "source": "docs/code_reorganization_stage6_20261111/finalize.py",
+              "role": "lector_dinamico_de_before_json_ROOT_p_hash; exige_ruta_fisica"
+            },
+            {
+              "source": "docs/remaining_organization_A0_20261112/close_audit.py",
+              "role": "lector_dinamico_de_stage6_before_json_ROOT_p_hash"
+            }
+          ],
+          "manifest_references": [
+            "docs/code_reorganization_proposal_20261111/estado_inicial.json",
+            "docs/code_reorganization_stage0_20261111/protected_files.json",
+            "docs/code_reorganization_stage1_20261111/before.json",
+            "docs/code_reorganization_stage1_20261111/protected_files.json",
+            "docs/code_reorganization_stage2_20261111/before.json",
+            "docs/code_reorganization_stage2_20261111/general_verified/protected_files.json",
+            "docs/code_reorganization_stage2_20261111/general_verified/suite_start_identity.json",
+            "docs/code_reorganization_stage2_20261111/protected_files.json",
+            "docs/code_reorganization_stage2_20261111/suite_start_identity.json",
+            "docs/code_reorganization_stage3_20261111/before.json",
+            "docs/code_reorganization_stage3_20261111/protected_files.json",
+            "docs/code_reorganization_stage3_20261111/suite_start_identity.json",
+            "docs/code_reorganization_stage4_20261111/before.json",
+            "docs/code_reorganization_stage4_20261111/protected_files.json",
+            "docs/code_reorganization_stage4_20261111/suite_start_identity.json",
+            "docs/code_reorganization_stage5_20261111/before.json",
+            "docs/code_reorganization_stage5_20261111/protected_files.json",
+            "docs/code_reorganization_stage5_20261111/suite_start_identity.json",
+            "docs/code_reorganization_stage6_20261111/before.json",
+            "docs/code_reorganization_stage6_20261111/protected_files.json",
+            "docs/code_reorganization_stage6_20261111/suite_start_identity.json",
+            "docs/results_reorganization_tr0_tr6_tr8_20261111/before_files.json",
+            "results/Tr4/calibracion/F1/run_20261110_9d6a31f4/preservation_before.json",
+            "results/Tr4/calibracion/G/run_20261110_G01/preservation_before.json",
+            "results/Tr4/historico/tr4_E2_F2_trajectory_comparison/preservation_before.json",
+            "results/Tr4/historico/tr4_epidemiological_seed_time_varying_progression/run_20261110_b73e60a2/preservation_before.json",
+            "results/Tr4/historico/tr4_fixed_epidemiological_initial_conditions/run_20261110_8dc32f71/preservation_before.json",
+            "results/Tr4/historico/tr4_four_transmission_blocks_experiment_E/run_20261110_4f29c8d6/preservation_before.json",
+            "results/Tr4/historico/tr4_joint_calibration/run_20261109_1c0e0fe1/preservation_before.json",
+            "results/Tr4/historico/tr4_temporal_weighted_calibration/run_20261109_76b69df2/preservation_before.json",
+            "results/Tr4/historico/tr4_time_varying_beta/run_20261109_96a35f13/preservation_before.json",
+            "results/Tr4/historico/tr4_time_varying_progression/run_20261109_5a73c9e1/preservation_before.json",
+            "results/Tr4/historico/tr4_zero_initial_vaccination/run_20261110_72e9b4a6/preservation_before.json",
+            "results/Tr4/pruebas/organizacion_resultados_20261111/before_files.json",
+            "results/Tr4/pruebas/organizacion_resultados_20261111/migration_artifacts_unchanged.json",
+            "results/Tr4/pruebas/tr4_initial_conditions_progression_compatibility/audit_20261110_bb813266/source_sha256.json",
+            "results/Tr4/pruebas/tr4_vaccination_population_selector/validation_20261109/preservation_before.json",
+            "results/Tr4/pruebas/tr4_vaccination_quinquennial_study/study_20261109/preservation_manifest.json",
+            "results/Tr4/pruebas/tr4_vaccination_scientific_audit/audit_20261106/preservation_manifest.json"
+          ]
+        },
+        {
+          "original_path": "results/retrospective_lsoda_focused_tests.txt",
+          "current_path": "results/retrospective_lsoda_focused_tests.txt",
+          "size_bytes": 968,
+          "sha256": "41ba694a1205de9d0beddb937153d88734ee02bd0665121266f09585f0926637",
+          "previously_proposed_path": "results/validacion_numerica/retrospectivo_tr4/lsoda_20261105/retrospective_lsoda_focused_tests.txt",
+          "actual_consumers": [
+            {
+              "source": "docs/code_reorganization_stage6_20261111/finalize.py",
+              "role": "lector_dinamico_de_before_json_ROOT_p_hash; exige_ruta_fisica"
+            },
+            {
+              "source": "docs/remaining_organization_A0_20261112/close_audit.py",
+              "role": "lector_dinamico_de_stage6_before_json_ROOT_p_hash"
+            }
+          ],
+          "manifest_references": [
+            "docs/code_reorganization_proposal_20261111/estado_inicial.json",
+            "docs/code_reorganization_stage0_20261111/protected_files.json",
+            "docs/code_reorganization_stage1_20261111/before.json",
+            "docs/code_reorganization_stage1_20261111/protected_files.json",
+            "docs/code_reorganization_stage2_20261111/before.json",
+            "docs/code_reorganization_stage2_20261111/general_verified/protected_files.json",
+            "docs/code_reorganization_stage2_20261111/general_verified/suite_start_identity.json",
+            "docs/code_reorganization_stage2_20261111/protected_files.json",
+            "docs/code_reorganization_stage2_20261111/suite_start_identity.json",
+            "docs/code_reorganization_stage3_20261111/before.json",
+            "docs/code_reorganization_stage3_20261111/protected_files.json",
+            "docs/code_reorganization_stage3_20261111/suite_start_identity.json",
+            "docs/code_reorganization_stage4_20261111/before.json",
+            "docs/code_reorganization_stage4_20261111/protected_files.json",
+            "docs/code_reorganization_stage4_20261111/suite_start_identity.json",
+            "docs/code_reorganization_stage5_20261111/before.json",
+            "docs/code_reorganization_stage5_20261111/protected_files.json",
+            "docs/code_reorganization_stage5_20261111/suite_start_identity.json",
+            "docs/code_reorganization_stage6_20261111/before.json",
+            "docs/code_reorganization_stage6_20261111/protected_files.json",
+            "docs/code_reorganization_stage6_20261111/suite_start_identity.json",
+            "docs/results_reorganization_tr0_tr6_tr8_20261111/before_files.json",
+            "results/Tr4/calibracion/F1/run_20261110_9d6a31f4/preservation_before.json",
+            "results/Tr4/calibracion/G/run_20261110_G01/preservation_before.json",
+            "results/Tr4/historico/tr4_E2_F2_trajectory_comparison/preservation_before.json",
+            "results/Tr4/historico/tr4_epidemiological_seed_time_varying_progression/run_20261110_b73e60a2/preservation_before.json",
+            "results/Tr4/historico/tr4_fixed_epidemiological_initial_conditions/run_20261110_8dc32f71/preservation_before.json",
+            "results/Tr4/historico/tr4_four_transmission_blocks_experiment_E/run_20261110_4f29c8d6/preservation_before.json",
+            "results/Tr4/historico/tr4_joint_calibration/run_20261109_1c0e0fe1/preservation_before.json",
+            "results/Tr4/historico/tr4_temporal_weighted_calibration/run_20261109_76b69df2/preservation_before.json",
+            "results/Tr4/historico/tr4_time_varying_beta/run_20261109_96a35f13/preservation_before.json",
+            "results/Tr4/historico/tr4_time_varying_progression/run_20261109_5a73c9e1/preservation_before.json",
+            "results/Tr4/historico/tr4_zero_initial_vaccination/run_20261110_72e9b4a6/preservation_before.json",
+            "results/Tr4/pruebas/organizacion_resultados_20261111/before_files.json",
+            "results/Tr4/pruebas/organizacion_resultados_20261111/migration_artifacts_unchanged.json",
+            "results/Tr4/pruebas/tr4_initial_conditions_progression_compatibility/audit_20261110_bb813266/source_sha256.json",
+            "results/Tr4/pruebas/tr4_vaccination_population_selector/validation_20261109/preservation_before.json",
+            "results/Tr4/pruebas/tr4_vaccination_quinquennial_study/study_20261109/preservation_manifest.json",
+            "results/Tr4/pruebas/tr4_vaccination_scientific_audit/audit_20261106/preservation_manifest.json"
+          ]
+        },
+        {
+          "original_path": "results/retrospective_lsoda_initial_tests.txt",
+          "current_path": "results/retrospective_lsoda_initial_tests.txt",
+          "size_bytes": 6720,
+          "sha256": "7048f2c25bd9243314aade18d658a842f00c73c2ba3d9ac3bff2b7a68e6f5b1a",
+          "previously_proposed_path": "results/validacion_numerica/retrospectivo_tr4/lsoda_20261105/retrospective_lsoda_initial_tests.txt",
+          "actual_consumers": [
+            {
+              "source": "docs/code_reorganization_stage6_20261111/finalize.py",
+              "role": "lector_dinamico_de_before_json_ROOT_p_hash; exige_ruta_fisica"
+            },
+            {
+              "source": "docs/remaining_organization_A0_20261112/close_audit.py",
+              "role": "lector_dinamico_de_stage6_before_json_ROOT_p_hash"
+            }
+          ],
+          "manifest_references": [
+            "docs/code_reorganization_proposal_20261111/estado_inicial.json",
+            "docs/code_reorganization_stage0_20261111/protected_files.json",
+            "docs/code_reorganization_stage1_20261111/before.json",
+            "docs/code_reorganization_stage1_20261111/protected_files.json",
+            "docs/code_reorganization_stage2_20261111/before.json",
+            "docs/code_reorganization_stage2_20261111/general_verified/protected_files.json",
+            "docs/code_reorganization_stage2_20261111/general_verified/suite_start_identity.json",
+            "docs/code_reorganization_stage2_20261111/protected_files.json",
+            "docs/code_reorganization_stage2_20261111/suite_start_identity.json",
+            "docs/code_reorganization_stage3_20261111/before.json",
+            "docs/code_reorganization_stage3_20261111/protected_files.json",
+            "docs/code_reorganization_stage3_20261111/suite_start_identity.json",
+            "docs/code_reorganization_stage4_20261111/before.json",
+            "docs/code_reorganization_stage4_20261111/protected_files.json",
+            "docs/code_reorganization_stage4_20261111/suite_start_identity.json",
+            "docs/code_reorganization_stage5_20261111/before.json",
+            "docs/code_reorganization_stage5_20261111/protected_files.json",
+            "docs/code_reorganization_stage5_20261111/suite_start_identity.json",
+            "docs/code_reorganization_stage6_20261111/before.json",
+            "docs/code_reorganization_stage6_20261111/protected_files.json",
+            "docs/code_reorganization_stage6_20261111/suite_start_identity.json",
+            "docs/results_reorganization_tr0_tr6_tr8_20261111/before_files.json",
+            "results/Tr4/calibracion/F1/run_20261110_9d6a31f4/preservation_before.json",
+            "results/Tr4/calibracion/G/run_20261110_G01/preservation_before.json",
+            "results/Tr4/historico/tr4_E2_F2_trajectory_comparison/preservation_before.json",
+            "results/Tr4/historico/tr4_epidemiological_seed_time_varying_progression/run_20261110_b73e60a2/preservation_before.json",
+            "results/Tr4/historico/tr4_fixed_epidemiological_initial_conditions/run_20261110_8dc32f71/preservation_before.json",
+            "results/Tr4/historico/tr4_four_transmission_blocks_experiment_E/run_20261110_4f29c8d6/preservation_before.json",
+            "results/Tr4/historico/tr4_joint_calibration/run_20261109_1c0e0fe1/preservation_before.json",
+            "results/Tr4/historico/tr4_temporal_weighted_calibration/run_20261109_76b69df2/preservation_before.json",
+            "results/Tr4/historico/tr4_time_varying_beta/run_20261109_96a35f13/preservation_before.json",
+            "results/Tr4/historico/tr4_time_varying_progression/run_20261109_5a73c9e1/preservation_before.json",
+            "results/Tr4/historico/tr4_zero_initial_vaccination/run_20261110_72e9b4a6/preservation_before.json",
+            "results/Tr4/pruebas/organizacion_resultados_20261111/before_files.json",
+            "results/Tr4/pruebas/organizacion_resultados_20261111/migration_artifacts_unchanged.json",
+            "results/Tr4/pruebas/tr4_initial_conditions_progression_compatibility/audit_20261110_bb813266/source_sha256.json",
+            "results/Tr4/pruebas/tr4_vaccination_population_selector/validation_20261109/preservation_before.json",
+            "results/Tr4/pruebas/tr4_vaccination_quinquennial_study/study_20261109/preservation_manifest.json",
+            "results/Tr4/pruebas/tr4_vaccination_scientific_audit/audit_20261106/preservation_manifest.json"
+          ]
+        }
+      ],
+      "dependencies": "Mantener enlace de docs/retrospective_lsoda_migration.md al log final; nunca trasladar ni dividir el directorio de nueve NPZ y summary.",
+      "reason": "Inventarios congelados y verificadores construyen ROOT / ruta y verifican SHA-256; conservar la ubicación mantiene reproducibilidad y enlaces históricos sin fachadas, copias ni cambios de expectativas.",
+      "previous_destinations_are_not_pending_moves": true
+    },
+    {
+      "group": "A2-4",
+      "title": "JSON de comparación solve_ivp",
+      "status": "conservados por compatibilidad histórica",
+      "physical_move": false,
+      "files": [
+        {
+          "original_path": "results/solve_ivp_lsoda_validation.json",
+          "current_path": "results/solve_ivp_lsoda_validation.json",
+          "size_bytes": 42571,
+          "sha256": "2c6a1bceaf7bad802b2748d8bbebde8cd3e4958a5ba3bf73578f27a2557511e2",
+          "previously_proposed_path": "results/validacion_numerica/compartida/solve_ivp_lsoda_20261105/solve_ivp_lsoda_validation.json",
+          "actual_consumers": [
+            {
+              "source": "docs/validate_solve_ivp_lsoda.py",
+              "role": "escritor_directo_ROOT_ruta; main genera simulaciones y sobrescribe JSON, no ejecutar"
+            },
+            {
+              "source": "docs/solve_ivp_lsoda_validation.md",
+              "role": "lector_documental_enlace_relativo"
+            },
+            {
+              "source": "docs/code_reorganization_stage6_20261111/finalize.py",
+              "role": "lector_dinamico_de_before_json_ROOT_p_hash; exige_ruta_fisica"
+            },
+            {
+              "source": "docs/remaining_organization_A0_20261112/close_audit.py",
+              "role": "lector_dinamico_de_stage6_before_json_ROOT_p_hash"
+            }
+          ],
+          "manifest_references": [
+            "docs/code_reorganization_proposal_20261111/estado_inicial.json",
+            "docs/code_reorganization_stage0_20261111/protected_files.json",
+            "docs/code_reorganization_stage1_20261111/before.json",
+            "docs/code_reorganization_stage1_20261111/protected_files.json",
+            "docs/code_reorganization_stage2_20261111/before.json",
+            "docs/code_reorganization_stage2_20261111/general_verified/protected_files.json",
+            "docs/code_reorganization_stage2_20261111/general_verified/suite_start_identity.json",
+            "docs/code_reorganization_stage2_20261111/protected_files.json",
+            "docs/code_reorganization_stage2_20261111/suite_start_identity.json",
+            "docs/code_reorganization_stage3_20261111/before.json",
+            "docs/code_reorganization_stage3_20261111/protected_files.json",
+            "docs/code_reorganization_stage3_20261111/suite_start_identity.json",
+            "docs/code_reorganization_stage4_20261111/before.json",
+            "docs/code_reorganization_stage4_20261111/protected_files.json",
+            "docs/code_reorganization_stage4_20261111/suite_start_identity.json",
+            "docs/code_reorganization_stage5_20261111/before.json",
+            "docs/code_reorganization_stage5_20261111/protected_files.json",
+            "docs/code_reorganization_stage5_20261111/suite_start_identity.json",
+            "docs/code_reorganization_stage6_20261111/before.json",
+            "docs/code_reorganization_stage6_20261111/protected_files.json",
+            "docs/code_reorganization_stage6_20261111/suite_start_identity.json",
+            "docs/results_reorganization_tr0_tr6_tr8_20261111/before_files.json",
+            "docs/results_reorganization_tr0_tr6_tr8_20261111/before_move_0.json",
+            "results/Tr4/calibracion/F1/run_20261110_9d6a31f4/preservation_before.json",
+            "results/Tr4/calibracion/G/run_20261110_G01/preservation_before.json",
+            "results/Tr4/historico/tr4_E2_F2_trajectory_comparison/preservation_before.json",
+            "results/Tr4/historico/tr4_epidemiological_seed_time_varying_progression/run_20261110_b73e60a2/preservation_before.json",
+            "results/Tr4/historico/tr4_fixed_epidemiological_initial_conditions/run_20261110_8dc32f71/preservation_before.json",
+            "results/Tr4/historico/tr4_four_transmission_blocks_experiment_E/run_20261110_4f29c8d6/preservation_before.json",
+            "results/Tr4/historico/tr4_joint_calibration/run_20261109_1c0e0fe1/preservation_before.json",
+            "results/Tr4/historico/tr4_temporal_weighted_calibration/run_20261109_76b69df2/preservation_before.json",
+            "results/Tr4/historico/tr4_time_varying_beta/run_20261109_96a35f13/preservation_before.json",
+            "results/Tr4/historico/tr4_time_varying_progression/run_20261109_5a73c9e1/preservation_before.json",
+            "results/Tr4/historico/tr4_zero_initial_vaccination/run_20261110_72e9b4a6/preservation_before.json",
+            "results/Tr4/pruebas/organizacion_resultados_20261111/before_files.json",
+            "results/Tr4/pruebas/organizacion_resultados_20261111/migration_artifacts_unchanged.json",
+            "results/Tr4/pruebas/tr4_initial_conditions_progression_compatibility/audit_20261110_bb813266/source_sha256.json",
+            "results/Tr4/pruebas/tr4_vaccination_population_selector/validation_20261109/preservation_before.json",
+            "results/Tr4/pruebas/tr4_vaccination_quinquennial_study/study_20261109/preservation_manifest.json",
+            "results/Tr4/pruebas/tr4_vaccination_scientific_audit/audit_20261106/preservation_manifest.json"
+          ]
+        }
+      ],
+      "dependencies": "docs/validate_solve_ivp_lsoda.py escribe esta ruta directamente; docs/solve_ivp_lsoda_validation.md la enlaza. Compatibilidad de lectura y protección contra regeneración, sin ejecutar el validador.",
+      "reason": "Inventarios congelados y verificadores construyen ROOT / ruta y verifican SHA-256; conservar la ubicación mantiene reproducibilidad y enlaces históricos sin fachadas, copias ni cambios de expectativas.",
+      "previous_destinations_are_not_pending_moves": true
+    },
+    {
+      "group": "A2-5",
+      "title": "Clasificación histórica de pruebas solve_ivp",
+      "status": "conservados por compatibilidad histórica",
+      "physical_move": false,
+      "files": [
+        {
+          "original_path": "results/solve_ivp_test_classification.json",
+          "current_path": "results/solve_ivp_test_classification.json",
+          "size_bytes": 15411,
+          "sha256": "84e1c74e64c2554402f49c4a9a795a5fb7ee362a19d16ddfe2c86a7a879eb1ce",
+          "previously_proposed_path": "results/validacion_numerica/compartida/solve_ivp_lsoda_20261105/solve_ivp_test_classification.json",
+          "actual_consumers": [
+            {
+              "source": "docs/solve_ivp_lsoda_validation.md",
+              "role": "lector_documental_enlace_relativo"
+            },
+            {
+              "source": "docs/lsoda_closure_2026-11-05/classification_77.md",
+              "role": "fuente_de_clasificacion_historica"
+            },
+            {
+              "source": "docs/code_reorganization_stage6_20261111/finalize.py",
+              "role": "lector_dinamico_de_before_json_ROOT_p_hash; exige_ruta_fisica"
+            },
+            {
+              "source": "docs/remaining_organization_A0_20261112/close_audit.py",
+              "role": "lector_dinamico_de_stage6_before_json_ROOT_p_hash"
+            }
+          ],
+          "manifest_references": [
+            "docs/code_reorganization_proposal_20261111/estado_inicial.json",
+            "docs/code_reorganization_stage0_20261111/protected_files.json",
+            "docs/code_reorganization_stage1_20261111/before.json",
+            "docs/code_reorganization_stage1_20261111/protected_files.json",
+            "docs/code_reorganization_stage2_20261111/before.json",
+            "docs/code_reorganization_stage2_20261111/general_verified/protected_files.json",
+            "docs/code_reorganization_stage2_20261111/general_verified/suite_start_identity.json",
+            "docs/code_reorganization_stage2_20261111/protected_files.json",
+            "docs/code_reorganization_stage2_20261111/suite_start_identity.json",
+            "docs/code_reorganization_stage3_20261111/before.json",
+            "docs/code_reorganization_stage3_20261111/protected_files.json",
+            "docs/code_reorganization_stage3_20261111/suite_start_identity.json",
+            "docs/code_reorganization_stage4_20261111/before.json",
+            "docs/code_reorganization_stage4_20261111/protected_files.json",
+            "docs/code_reorganization_stage4_20261111/suite_start_identity.json",
+            "docs/code_reorganization_stage5_20261111/before.json",
+            "docs/code_reorganization_stage5_20261111/protected_files.json",
+            "docs/code_reorganization_stage5_20261111/suite_start_identity.json",
+            "docs/code_reorganization_stage6_20261111/before.json",
+            "docs/code_reorganization_stage6_20261111/protected_files.json",
+            "docs/code_reorganization_stage6_20261111/suite_start_identity.json",
+            "docs/results_reorganization_tr0_tr6_tr8_20261111/before_files.json",
+            "docs/results_reorganization_tr0_tr6_tr8_20261111/before_move_0.json",
+            "results/Tr4/calibracion/F1/run_20261110_9d6a31f4/preservation_before.json",
+            "results/Tr4/calibracion/G/run_20261110_G01/preservation_before.json",
+            "results/Tr4/historico/tr4_E2_F2_trajectory_comparison/preservation_before.json",
+            "results/Tr4/historico/tr4_epidemiological_seed_time_varying_progression/run_20261110_b73e60a2/preservation_before.json",
+            "results/Tr4/historico/tr4_fixed_epidemiological_initial_conditions/run_20261110_8dc32f71/preservation_before.json",
+            "results/Tr4/historico/tr4_four_transmission_blocks_experiment_E/run_20261110_4f29c8d6/preservation_before.json",
+            "results/Tr4/historico/tr4_joint_calibration/run_20261109_1c0e0fe1/preservation_before.json",
+            "results/Tr4/historico/tr4_temporal_weighted_calibration/run_20261109_76b69df2/preservation_before.json",
+            "results/Tr4/historico/tr4_time_varying_beta/run_20261109_96a35f13/preservation_before.json",
+            "results/Tr4/historico/tr4_time_varying_progression/run_20261109_5a73c9e1/preservation_before.json",
+            "results/Tr4/historico/tr4_zero_initial_vaccination/run_20261110_72e9b4a6/preservation_before.json",
+            "results/Tr4/pruebas/organizacion_resultados_20261111/before_files.json",
+            "results/Tr4/pruebas/organizacion_resultados_20261111/migration_artifacts_unchanged.json",
+            "results/Tr4/pruebas/tr4_initial_conditions_progression_compatibility/audit_20261110_bb813266/source_sha256.json",
+            "results/Tr4/pruebas/tr4_vaccination_population_selector/validation_20261109/preservation_before.json",
+            "results/Tr4/pruebas/tr4_vaccination_quinquennial_study/study_20261109/preservation_manifest.json",
+            "results/Tr4/pruebas/tr4_vaccination_scientific_audit/audit_20261106/preservation_manifest.json"
+          ]
+        }
+      ],
+      "dependencies": "Preservar concordancia con solve_ivp_full_tests.txt y classification_77.md, multiconjunto de fallos y referencias de inventarios; no sustituir la línea base actual de 91 eventos.",
+      "reason": "Inventarios congelados y verificadores construyen ROOT / ruta y verifican SHA-256; conservar la ubicación mantiene reproducibilidad y enlaces históricos sin fachadas, copias ni cambios de expectativas.",
+      "previous_destinations_are_not_pending_moves": true
+    },
+    {
+      "group": "A2-6",
+      "title": "Identidad de fuentes de migración",
+      "status": "conservados por compatibilidad histórica",
+      "physical_move": false,
+      "files": [
+        {
+          "original_path": "results/lsoda_current_sources.json",
+          "current_path": "results/lsoda_current_sources.json",
+          "size_bytes": 1956,
+          "sha256": "68074a7f9b3f5e50023bc14a758e8cbc41e841c2c75a533b97add376084e13d0",
+          "previously_proposed_path": "results/validacion_numerica/compartida/lsoda_20261105/lsoda_current_sources.json",
+          "actual_consumers": [
+            {
+              "source": "docs/solve_ivp_lsoda_validation.md",
+              "role": "referencia_explicita_a_identidad_no_actualizada"
+            },
+            {
+              "source": "docs/code_reorganization_stage6_20261111/finalize.py",
+              "role": "lector_dinamico_de_before_json_ROOT_p_hash; exige_ruta_fisica"
+            },
+            {
+              "source": "docs/remaining_organization_A0_20261112/close_audit.py",
+              "role": "lector_dinamico_de_stage6_before_json_ROOT_p_hash"
+            }
+          ],
+          "manifest_references": [
+            "docs/code_reorganization_proposal_20261111/estado_inicial.json",
+            "docs/code_reorganization_stage0_20261111/protected_files.json",
+            "docs/code_reorganization_stage1_20261111/before.json",
+            "docs/code_reorganization_stage1_20261111/protected_files.json",
+            "docs/code_reorganization_stage2_20261111/before.json",
+            "docs/code_reorganization_stage2_20261111/general_verified/protected_files.json",
+            "docs/code_reorganization_stage2_20261111/general_verified/suite_start_identity.json",
+            "docs/code_reorganization_stage2_20261111/protected_files.json",
+            "docs/code_reorganization_stage2_20261111/suite_start_identity.json",
+            "docs/code_reorganization_stage3_20261111/before.json",
+            "docs/code_reorganization_stage3_20261111/protected_files.json",
+            "docs/code_reorganization_stage3_20261111/suite_start_identity.json",
+            "docs/code_reorganization_stage4_20261111/before.json",
+            "docs/code_reorganization_stage4_20261111/protected_files.json",
+            "docs/code_reorganization_stage4_20261111/suite_start_identity.json",
+            "docs/code_reorganization_stage5_20261111/before.json",
+            "docs/code_reorganization_stage5_20261111/protected_files.json",
+            "docs/code_reorganization_stage5_20261111/suite_start_identity.json",
+            "docs/code_reorganization_stage6_20261111/before.json",
+            "docs/code_reorganization_stage6_20261111/protected_files.json",
+            "docs/code_reorganization_stage6_20261111/suite_start_identity.json",
+            "docs/results_reorganization_tr0_tr6_tr8_20261111/before_files.json",
+            "docs/results_reorganization_tr0_tr6_tr8_20261111/before_move_0.json",
+            "results/Tr4/calibracion/F1/run_20261110_9d6a31f4/preservation_before.json",
+            "results/Tr4/calibracion/G/run_20261110_G01/preservation_before.json",
+            "results/Tr4/historico/tr4_E2_F2_trajectory_comparison/preservation_before.json",
+            "results/Tr4/historico/tr4_epidemiological_seed_time_varying_progression/run_20261110_b73e60a2/preservation_before.json",
+            "results/Tr4/historico/tr4_fixed_epidemiological_initial_conditions/run_20261110_8dc32f71/preservation_before.json",
+            "results/Tr4/historico/tr4_four_transmission_blocks_experiment_E/run_20261110_4f29c8d6/preservation_before.json",
+            "results/Tr4/historico/tr4_joint_calibration/run_20261109_1c0e0fe1/preservation_before.json",
+            "results/Tr4/historico/tr4_temporal_weighted_calibration/run_20261109_76b69df2/preservation_before.json",
+            "results/Tr4/historico/tr4_time_varying_beta/run_20261109_96a35f13/preservation_before.json",
+            "results/Tr4/historico/tr4_time_varying_progression/run_20261109_5a73c9e1/preservation_before.json",
+            "results/Tr4/historico/tr4_zero_initial_vaccination/run_20261110_72e9b4a6/preservation_before.json",
+            "results/Tr4/pruebas/organizacion_resultados_20261111/before_files.json",
+            "results/Tr4/pruebas/organizacion_resultados_20261111/migration_artifacts_unchanged.json",
+            "results/Tr4/pruebas/tr4_initial_conditions_progression_compatibility/audit_20261110_bb813266/source_sha256.json",
+            "results/Tr4/pruebas/tr4_vaccination_population_selector/validation_20261109/preservation_before.json",
+            "results/Tr4/pruebas/tr4_vaccination_quinquennial_study/study_20261109/preservation_manifest.json",
+            "results/Tr4/pruebas/tr4_vaccination_scientific_audit/audit_20261106/preservation_manifest.json"
+          ]
+        }
+      ],
+      "dependencies": "Conservar bytes y hashes internos de la revisión anterior; no regenerar contra fuentes activas. Mantener las referencias y el verificador histórico de rutas originales.",
+      "reason": "Inventarios congelados y verificadores construyen ROOT / ruta y verifican SHA-256; conservar la ubicación mantiene reproducibilidad y enlaces históricos sin fachadas, copias ni cambios de expectativas.",
+      "previous_destinations_are_not_pending_moves": true
+    }
+  ],
+  "other_protected_paths": [
+    "results/lsoda_validation.json",
+    "results/odeint_interface_baseline.npz",
+    "results/retrospective_lsoda_validation/"
+  ]
+}

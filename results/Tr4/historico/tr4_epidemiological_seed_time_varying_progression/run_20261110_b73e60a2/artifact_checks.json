@@ -1,0 +1,35 @@
+{
+  "passed": true,
+  "scope": "Saved artifacts only; no optimization, simulation or altered parameters",
+  "observations": 31,
+  "free_parameters": 10,
+  "focused_tests": 8,
+  "endpoint_checks": 128,
+  "existing_state_Simpson_error_cases": 3.7202735256869346e-05,
+  "risks_checked": 96,
+  "png_files": 13,
+  "parameter_sources_unchanged": true,
+  "selection_frozen": true,
+  "preservation": {
+    "historical_files": 2374,
+    "all_unchanged": true,
+    "references_refitted": false,
+    "historical_M3_refitted": false
+  },
+  "report_sha256": "503f1e472e194e17da4844635a37ac38d1359bf9f324907fb51d347955645dac",
+  "png_sha256": {
+    "annual_incidence_A_B_C_D_SICAM.png": "805343ceb22643da3ce612d22a9307b23b57493826fdc4c5dcb13ab4f24562df",
+    "interannual_changes_A_B_C_D.png": "863737f153efd043c1480e9a59441dd64f08d67c351c54f73d6989f90ee48835",
+    "HPV_f_annual_accumulation_A_B_C_D.png": "1756dacd4ff92ccfa39ee1f58bc71b902d9866d94417b2a286a6b0f5e4f2f0d7",
+    "LSIL_annual_accumulation_A_B_C_D.png": "e59a185a05badb25b66c1b2037e936dab0e219f376143cd1b92c18f438458ad7",
+    "HSIL_annual_accumulation_A_B_C_D.png": "02eb1334144f3b4ec6af42278bb6c603e735b30a6c27ab0e94a74160de08bae6",
+    "CC_annual_accumulation_A_B_C_D.png": "4efe0ea781d7dd95fc48f5433d23c7fcf20a03c42457663ed39e8e5fffa25261",
+    "eight_compartments_A_B_C_D.png": "6a8d602ccfc62aaa7aafce9923a7f18491c5467a164480b23ac4345dbc2adc3e",
+    "forces_of_infection_A_B_C_D.png": "e19ee9988166c4e0c51db6659828748f6d6bcc58c9230ee89176b243d699b56c",
+    "vaccination_effective_susceptibility_A_B_C_D.png": "da7ce18db6ab592aff683abdcdf7243810ed6481492d9bfe29ab7704c796efbf",
+    "transmission_by_period_A_B_C_D.png": "1b8d796159bb8cf32251c7154f3a9e30ff7fdea68106839eb305d0102155811c",
+    "progression_rates_by_period_A_B_C_D.png": "c6bff708b43a037e700798f7acba3308bd86d261cf6b90d0f6a0941b05c2d7ae",
+    "competitive_progression_probabilities_A_B_C_D.png": "f109d99fc906452fbbcc34cedc862aabb786b49c55644f20793defbda2bfeb8d",
+    "epidemiological_seeds_vs_estimated_CI_D.png": "41a95a415ddff86134dcfd5958af8b7adc93ec55c4b388db50bd4422f4d513e3"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "all_passed": true,
+  "focused_tests": 26,
+  "same_training_observations_scales_external_inputs_as_M0": true,
+  "training_observations": 23,
+  "validation_observations": 8,
+  "J_recomputed": 0.17418393297777035,
+  "freeze_matches": true,
+  "source_hashes_match": true,
+  "states": 801,
+  "annual_curve_points": 808,
+  "annual_endpoints_checked": 32,
+  "endpoint_max_difference_cases": 0.0,
+  "state_continuity_2019_and_2022": true,
+  "figures_png_and_pdf": 7,
+  "historical_outputs_preserved": true,
+  "scope": "Saved artifacts and arithmetic only; no new simulation or optimization"
+}

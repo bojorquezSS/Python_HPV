@@ -1,0 +1,13 @@
+parameter,value,unit,source
+beta_f,0.12368387736771283,year^-1,eA block 4 constant 2016–2040
+beta_m,31.908541382633743,year^-1,eA block 4 constant 2016–2040
+prC,0.06892497055705349,year^-1,eA block 4 constant 2016–2040
+gamma_f,0.72,year^-1,central reference 2022
+gamma_m,1.36,year^-1,central reference 2022
+bF,0.03154112430050455,year^-1,central reference 2022
+bM,0.03391681917536824,year^-1,central reference 2022
+dF,0.025130344549108972,year^-1,central reference 2022
+dM,0.025516850844651016,year^-1,central reference 2022
+dc,0.12924154928481277,year^-1,central reference 2022
+eV,0.93,1,central reference 2022
+sigma,0.0003,year^-0.5,central reference 2022

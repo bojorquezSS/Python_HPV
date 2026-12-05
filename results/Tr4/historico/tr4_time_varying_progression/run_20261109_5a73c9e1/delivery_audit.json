@@ -1,0 +1,31 @@
+{
+  "all_passed": true,
+  "focused_tests": 48,
+  "design": "descriptive, 31 observations in 2016-2023; no independent validation",
+  "exact_M1_equivalence_and_archived_reference_test_passed": true,
+  "same_inputs_and_objective": true,
+  "six_archived_base_seeds_with_b2_one": true,
+  "sources_and_selection_frozen": true,
+  "all_historical_files_unchanged": true,
+  "reference_original_and_copies_identical": true,
+  "reference_refitted": false,
+  "annual_endpoints_checked": 64,
+  "endpoint_max_difference_cases": 0.0,
+  "figures_png_and_pdf": 9,
+  "interannual_pairs_per_candidate": 27,
+  "models": {
+    "M1_B_reference": {
+      "J_bal": 0.1350525060009041,
+      "J_raw": 0.12818742676815845,
+      "J_uniform": 0.22005237105167635,
+      "converged": true
+    },
+    "M3": {
+      "J_bal": 0.1324911530027202,
+      "J_raw": 0.12573584267134594,
+      "J_uniform": 0.22764563669639531,
+      "converged": true
+    }
+  },
+  "scope": "Saved files and arithmetic only; no new integration or optimization"
+}

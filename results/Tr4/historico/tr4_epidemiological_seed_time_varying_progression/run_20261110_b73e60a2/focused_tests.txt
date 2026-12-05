@@ -1,0 +1,13 @@
+test_b2_one_equals_M1_without_refitting (__main__.SeedProgressionTests.test_b2_one_equals_M1_without_refitting) ... ok
+test_central_primary_seed_and_no_global_default_change (__main__.SeedProgressionTests.test_central_primary_seed_and_no_global_default_change) ... ok
+test_continuity_population_and_vaccination (__main__.SeedProgressionTests.test_continuity_population_and_vaccination) ... ok
+test_exact_2019_switch_in_both_derivatives_and_flows (__main__.SeedProgressionTests.test_exact_2019_switch_in_both_derivatives_and_flows) ... ok
+test_reset_and_independent_integrals (__main__.SeedProgressionTests.test_reset_and_independent_integrals) ... ok
+test_same_31_data_scales_objective_and_no_prevalence_residual (__main__.SeedProgressionTests.test_same_31_data_scales_objective_and_no_prevalence_residual) ... ok
+test_seeds_reproducible_and_cache_separate (__main__.SeedProgressionTests.test_seeds_reproducible_and_cache_separate) ... ok
+test_ten_parameters_and_CI_are_free (__main__.SeedProgressionTests.test_ten_parameters_and_CI_are_free) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.506s
+
+OK

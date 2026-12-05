@@ -1,0 +1,7 @@
+{
+  "actual_simulations": 16,
+  "elapsed_seconds": 1.439426299999468,
+  "max_simulations": 120,
+  "max_seconds": 60.0,
+  "scope": "Strict reevaluation and local Jacobian only; no profiles, refitting or broad sensitivity"
+}

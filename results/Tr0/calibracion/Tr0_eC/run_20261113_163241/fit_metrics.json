@@ -1,0 +1,50 @@
+{
+  "experiment": "Tr0_eC",
+  "J_bal": 0.042326040910964875,
+  "J_raw": 0.04001166740904532,
+  "J_uniform": 0.062272144759076505,
+  "lambda_regularization": 0,
+  "regularization_objective": 0,
+  "success": false,
+  "termination": "The maximum number of function evaluations is exceeded.",
+  "nfev": 200,
+  "njev": 174,
+  "optimality": 0.00012241986032561492,
+  "selected_start": "neutral_ratio_1_16",
+  "converged_starts": 2,
+  "total_starts": 6,
+  "theta": [
+    0.026976702785897855,
+    6.993775340586067e-10,
+    0.4730232972141013,
+    48.267494709074036,
+    0.013526528630152346,
+    1.643694277985836,
+    1.3661086143023735,
+    2.034025466428746,
+    0.012466300591273047,
+    2.296912030981438,
+    2.591950463030174,
+    5.306563088778865
+  ],
+  "indicators": [
+    {
+      "indicator": "q_I",
+      "n": 8,
+      "weighted_objective": 0.014596037018981827,
+      "rmse_per_100000": 33.85569846117165,
+      "mae_per_100000": 24.66822508360932,
+      "relative_rmse": 0.2716563469195109,
+      "mape_percent": 16.339521482480464
+    },
+    {
+      "indicator": "q_C",
+      "n": 7,
+      "weighted_objective": 0.02773000389198305,
+      "rmse_per_100000": 2.5522900168782217,
+      "mae_per_100000": 1.9337187670268061,
+      "relative_rmse": 0.21501164761662064,
+      "mape_percent": 16.463476206501245
+    }
+  ]
+}

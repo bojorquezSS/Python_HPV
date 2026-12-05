@@ -1,0 +1,10 @@
+{
+  "execution_contract.json": "19b387610214e84315f67d0cebbc6b2ea7f5484d8001abdd9796a897fbf5272c",
+  "observations_all_fit.csv": "7b5bbd5d2a9b88779f3915dc8cb748c1fbdabab3e90377c5a1a6dacee8dcf90e",
+  "scales.csv": "cf4dd323fe97c734e2967ec4740df47c227b9b63d43e340afd29642b577ecc59",
+  "external_input_nodes.csv": "e4536cd83178a61a82b3d35b08532a948cadd638483c67558ea719604212190a",
+  "source_hashes.json": "2b9bae8a31e974fb3b0e69b9903ffa0fa6dcf4e8551379d8c0f68627402335f5",
+  "reference_manifest.json": "910e63c7a3baab914b5dcaf24dfba33606e99b2e7082ba57c5340f1372557792",
+  "protocol_frozen.md": "8ef63cc306dcab4172bbcbd0c346da47555f7a00efef6d496c6fc2cb4a6dd150",
+  "input_provenance.json": "5f36262c9d8acbc20fc7e8fc1529c42710c518a17ac2669a53be7c40bff17e88"
+}

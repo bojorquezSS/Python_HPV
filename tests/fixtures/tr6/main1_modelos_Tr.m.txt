@@ -1,0 +1,169 @@
+%% => Simular MIS modelos Tr-B - BOSS: 05/05/2026 - 22/05/2026
+
+% Tr4, Tr6 y Tr8 - HPV
+% Modelos de transmisión de HPV con progresión a CC con estadiso intermedios LSIL y HSIL (Beteshda).
+
+% Graficar - Resultados
+%   1) Validar 
+%   2) CI 2023 - vac 0%
+%   3-4) Dos casos maximo para ver que esquema proponer segun mis modelos.
+
+% Graficar - Discucion
+%   1) Comp arar K&K [¿R247?]
+%   2) Muertes evitadas.
+%   3) Casos de lesiones se evitaron.
+
+close all
+clear
+clc
+
+%% ===== Seleccionar ===== %%   
+% Selecionar modelo a simular:
+mod.Tr4 = 'Tr4-HPV'; mod.Tr6 = 'Tr6-HPV'; mod.Tr8 = 'Tr8-HPV';
+% Seleccionar Cobertura de vacunación a simular
+casoEsqVac = 'C42';                      
+
+%% ===== PASO 1: Parámetros ===== %%   
+
+load('BD_2016a2040.mat'); % Carga pf, pm y pV
+pV.t_dem = 2016:2040;     % Años disponibles en CONAPO 
+fprintf('\n =========> Paso 1: Parametros cargados. \n');
+
+%% Tasa de perdida de inmunidad %%
+
+% La protección se pierde cuando los anticuerpos bajan al n% del nivel máximo.
+        %  1%: 0.01 → aún más conservador.
+        %  5%: 0.05 → más conservador.
+        % 10%: 0.1  → agresivo (protección dura más) - No recomendable para HPV.
+% alpha = [0.01 0.05];
+
+% Matris 4x3 - Estimada con 4) Decaimiento_D_Anticuerpos.m
+% Grupo   CIL   omega  CIH  alpha
+% 3 dosis:
+%   A     0.9    w1    1.1    1      -      AL1 Aw1 AH1
+%   A     0.9    w2    1.1    2      -      AL2 Aw1 AH1 
+% 2 dosis:
+%   B     0.9    w3    1.1    1      -      BL1 Bw1 BH1   
+%   B     0.9    w4    1.1    2      -      BL2 Bw2 BH2
+
+ 
+% omegas = pf.omegas;
+
+omegas = [pf.omegas(1,2); pf.omegas(3,2)];
+
+
+%% Tasas de vacunación
+% Resolver cobertura → tasa (formula articulo)
+ [kV, pV]  = Set_EsqVac(casoEsqVac, pV); % Seleccionar esquema de vacunación
+
+pV.kV = kV; % Guardar en estructura
+
+f_Graf_Cobertura(2016, pV)
+
+%% ===== PASO 2: Cálculos previos ===== %%  Revizar - modifique la nomeclatura
+% f
+pf.df = pf.Of + pf.mf - pf.mC;  % Egreso de la población f.        → Definición del modelo.  
+pf.d  = pf.mfAs - pf.mCAs;      % Egreso de la población f con CC. → Definición del modelo.     
+
+% M
+pm.dm = pm.Om + pm.mm;          % Egreso de la población m.        → Definición del modelo.
+
+fprintf('\n =========> Paso 2: Calculos previos realizados. \n');
+
+%% ===== PASO 3: Condiciones iniciales (CIs) ===== %% 
+
+fprintf('\n =========> Paso 3: Condiciones iniciales: \n');
+% 1) Modelo Tr4
+[X0.Tr4, pob]  = Set_X0(mod.Tr4, pf, pm); %  Vector de CIs  →  Tr4
+CW_Imprime_CI(mod.Tr4, X0.Tr4, pob);      %  Imprime Vector de CIs.
+% 2) Modelo Tr6
+[X0.Tr6, pob]  = Set_X0(mod.Tr6, pf, pm); %  Vector de CIs  →  Tr6
+CW_Imprime_CI(mod.Tr6, X0.Tr6, pob);      %  Imprime Vector de CIs.
+% 3) Modelo Tr8
+[X0.Tr8, pob]  = Set_X0(mod.Tr8, pf, pm); %  Vector de CIs  →  Tr8
+CW_Imprime_CI(mod.Tr8, X0.Tr8, pob);      %  Imprime Vector de CIs.
+
+%% ===== PASO 4: Para simulación ===== %% 
+ % Elementos necesarios por simulación %
+fprintf('\n =========> Paso 4: Preparando simulación. \n');
+% Definir intervalo de tiempo 
+%              t0  tf
+    tspan = [0   24];   % Años
+    
+% Opciones del solver:
+ % 1:n, donde n son las variables(Compartimentos)
+op1 = odeset('NonNegative', 1:8); % Tr4
+op2 = odeset('NonNegative', 1:9); % Tr6 & Tr8
+
+% Nombres de escenarios → omegas
+% esc = {'AL1','Aw1','AH1';
+%        'AL2','Aw2','AH2';
+%        'BL1','Bw1','BH1';
+%        'BL2','Bw2','BH2'};
+
+esc = {'Aw1';
+       'Bw1';};
+
+%% ===== PASO 5: Llamar al solver ===== %%
+fprintf('\n =========> Paso 5: Modelos simulados: \n');
+
+% ========================================================================
+%  1) Modelo Tr4 - Vf - Sin perdida de la respuesta inmue post-vacunación.  
+% ========================================================================
+[M.Tr4, nM.Tr4, fluj.Tr4] = Set_mod(mod.Tr4,@mod_Tr4HPV, tspan, X0.Tr4, op1, pf, pm, pV);
+fprintf(' ===> %s \n', mod.Tr4);
+
+% =========================================================================
+%  Tr6 & Tr8 → Variar omega (Tasa de perdida de inmunidad post-vacunación.
+% =========================================================================
+for i = 1:size(omegas,1)
+
+    for j = 1:size(omegas,2)
+
+        % ==============
+        %  Seleccionar:
+        % ==============
+        pf.omega = omegas(i,j); % Omega
+        nom      = esc{i,j};    % Nombre escenario
+
+        % =========================================================================
+        %  2) Modelo Tr6 - Vf - Con perdida de la respuesta inmue post-vacunación.
+        % =========================================================================
+        [M.Tr6.(nom), nM.Tr6.(nom), fluj.Tr6.(nom)] = ...
+            Set_mod(mod.Tr6, @mod_Tr6HPV, tspan, X0.Tr6, op1, pf, pm, pV);
+        
+        fprintf(' ===> %s - Omega -> %s\n', mod.Tr6, nom);
+        % =========================================================================
+        %  3) Modelo Tr8 - Vz - Con perdida de la respuesta inmue post-vacunación.
+        % =========================================================================
+        [M.Tr8.(nom), nM.Tr8.(nom), fluj.Tr8.(nom)] = ...
+            Set_mod(mod.Tr8, @mod_Tr8HPV, tspan, X0.Tr8, op2, pf, pm, pV);
+        fprintf(' ===> %s - Omega -> %s\n', mod.Tr8, nom);
+    end
+end
+
+clear i; clear j; clear nom;
+
+%% Por simplicidad los pasos 6 al 9 se generan en main2
+% ===== PASO 6: Para analisar          ====== %
+% ===== PASO 7: Analisis de resultados ====== %
+% ===== PASO 8: Para graficar          ====== %
+% ===== PASO 9: Graficar resultados    ====== %
+
+%% Paso G: Guardatos para simulación - Para realizar pasos 6 y 7 en main2
+
+% Estructura: BD.Caso#
+% BD.(casoEsqVac).M    = M;
+% BD.(casoEsqVac).nM   = nM;
+% BD.(casoEsqVac).kV   = kV;
+% BD.(casoEsqVac).fluj = fluj;
+% 
+% nomBD = ['BD_' casoEsqVac '.mat']; % Nombre archivo
+% 
+% save(nomBD,'BD'); % Guardar
+% 
+% fprintf('\n ===> %s generado \n', nomBD);
+
+%% END %%
+
+

@@ -1,0 +1,10 @@
+PNG,Windows_full_path,description
+annual_incidence_M1B_M3_SICAM.png,G:\Mi unidad\4 - Simulación\Python_HPV\results\tr4_time_varying_progression\run_20261109_5a73c9e1\figures\annual_incidence_M1B_M3_SICAM.png,Incidencias anuales de los dos modelos frente a SICAM.
+interannual_changes_M1B_M3_SICAM.png,G:\Mi unidad\4 - Simulación\Python_HPV\results\tr4_time_varying_progression\run_20261109_5a73c9e1\figures\interannual_changes_M1B_M3_SICAM.png,Cambios en casos entre años consecutivos.
+HPV_f_annual_accumulation_M1B_M3.png,G:\Mi unidad\4 - Simulación\Python_HPV\results\tr4_time_varying_progression\run_20261109_5a73c9e1\figures\HPV_f_annual_accumulation_M1B_M3.png,HPV femenino: acumulación intranual en ocho paneles.
+LSIL_annual_accumulation_M1B_M3.png,G:\Mi unidad\4 - Simulación\Python_HPV\results\tr4_time_varying_progression\run_20261109_5a73c9e1\figures\LSIL_annual_accumulation_M1B_M3.png,LSIL: acumulación intranual en ocho paneles.
+HSIL_annual_accumulation_M1B_M3.png,G:\Mi unidad\4 - Simulación\Python_HPV\results\tr4_time_varying_progression\run_20261109_5a73c9e1\figures\HSIL_annual_accumulation_M1B_M3.png,HSIL: acumulación intranual en ocho paneles.
+CC_annual_accumulation_M1B_M3.png,G:\Mi unidad\4 - Simulación\Python_HPV\results\tr4_time_varying_progression\run_20261109_5a73c9e1\figures\CC_annual_accumulation_M1B_M3.png,CC: acumulación anual; 2016 sin observación SICAM.
+eight_compartments_M1B_M3.png,G:\Mi unidad\4 - Simulación\Python_HPV\results\tr4_time_varying_progression\run_20261109_5a73c9e1\figures\eight_compartments_M1B_M3.png,Los ocho estados continuos de 2016 a cierre de 2023.
+transmission_coefficients_M1B_M3.png,G:\Mi unidad\4 - Simulación\Python_HPV\results\tr4_time_varying_progression\run_20261109_5a73c9e1\figures\transmission_coefficients_M1B_M3.png,beta_f y beta_m por periodo y modelo.
+progression_rates_M1B_M3.png,G:\Mi unidad\4 - Simulación\Python_HPV\results\tr4_time_varying_progression\run_20261109_5a73c9e1\figures\progression_rates_M1B_M3.png,"PL, PH y PrC antes y después del cambio de 2019."

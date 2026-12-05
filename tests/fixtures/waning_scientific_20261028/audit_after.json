@@ -1,0 +1,18 @@
+{
+  "git_available": false,
+  "unmodified_waning_algorithms": [
+    "antibody_rise_rate",
+    "original_measurements",
+    "original_fit_inputs",
+    "fit_exponential_decay",
+    "exponential_curve",
+    "months_to_years",
+    "monthly_to_annual_rate",
+    "measured_protection_thresholds",
+    "linear_decline_curve"
+  ],
+  "models": "equations unchanged; adapter executable operations unchanged except descriptive metadata",
+  "matlab": "only C16 fit/measurement, D18 cell and four C/D curve expressions changed",
+  "historical_snapshots": "all original file hashes preserved",
+  "scope_diff": "scope_diff.patch"
+}

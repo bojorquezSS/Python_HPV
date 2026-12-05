@@ -1,0 +1,77 @@
+{
+  "authorization": "Shared utilities extraction; formulas and old imports preserved.",
+  "python": {
+    "src/hpv/models/tr0/vaccination.py": {
+      "before_sha256": "d5d68bf2beccf177dd04d2ef17fdd57b875ac87c7db433194e0cc9757e96baf0",
+      "before_snapshot": "tests/fixtures/utils/python_before/src/hpv/models/tr0/vaccination.py",
+      "after_sha256": "440e1106bda854ba51cf598a3e67cdd8f268451d4b7c7421152efc9b981a057f"
+    },
+    "src/hpv/parameters/progression.py": {
+      "before_sha256": "90a3fde93cf0583cb935e1ec663c10afce71ed795ba6b5431b4500ae7357d8d9",
+      "before_snapshot": "tests/fixtures/utils/python_before/src/hpv/parameters/progression.py",
+      "after_sha256": "9a40639c584b3ed66a3ac8aa5449b630c15a9dade3070b00bbee040e64037f81"
+    },
+    "src/hpv/parameters/demography.py": {
+      "before_sha256": "cdcaa0cb4866bea4d9fcddd11680eb027ccfb632d4ad3b86ce4ea1b5e404b6ae",
+      "before_snapshot": "tests/fixtures/utils/python_before/src/hpv/parameters/demography.py",
+      "after_sha256": "93e0d27fbdf0801e74a1c256a54d62a8129868da4b8cb22b1f70c4e6040b6947"
+    },
+    "pyproject.toml": {
+      "before_sha256": "2a7847e7d644ba85fa621c5d9b440e3563b7c1d0fbdea02111ebf1e61aba9500",
+      "before_snapshot": "tests/fixtures/utils/python_before/pyproject.toml",
+      "after_sha256": "a89eced04b8e05872b73333c2f435c1377779edf1d0b53aa533a6e4df6aa1282"
+    },
+    "src/hpv/utils/vaccination.py": {
+      "before_sha256": null,
+      "after_sha256": "5a7b0f382799f62364ae43c115188e2acfafb80c79d38cf10eb418cf7258e27e"
+    },
+    "src/hpv/utils/numerics.py": {
+      "before_sha256": null,
+      "after_sha256": "2535668afc4615052df172f33004e8a209075274a42f1faecce6bd5da1f43a13"
+    },
+    "src/hpv/utils/colors.py": {
+      "before_sha256": null,
+      "after_sha256": "62a466e73920894f743e9501c586263f987cbb00a1ab0bdc8c5cc3345f9f0623"
+    },
+    "src/hpv/utils/plotting.py": {
+      "before_sha256": null,
+      "after_sha256": "7c4331d0d95baf468bbb8563678cc2a91d6dfca1bb2fa6fb927a7a839a1d4757"
+    },
+    "src/hpv/utils/__init__.py": {
+      "before_sha256": null,
+      "after_sha256": "b89983f82199b06170a9f1cab8607d89f1d3c2ced2d03562f9035409a881fff1"
+    }
+  },
+  "matlab": {
+    "2 - A2_267-Mex/B2 - Parametrizaci\u00f3n revisada/F_Cobertura_a_Tasa.m": {
+      "source": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Matlab\\2 - A2_267-Mex\\B2 - Parametrizaci\u00f3n revisada\\F_Cobertura_a_Tasa.m",
+      "snapshot": "tests/fixtures/utils/matlab/2 - A2_267-Mex/B2 - Parametrizaci\u00f3n revisada/F_Cobertura_a_Tasa.m",
+      "sha256": "9b7e2d5e7d79335c6eb534730a4de2a803089c2cea2538df016c709f1eead29a"
+    },
+    "2 - A2_267-Mex/B2 - Parametrizaci\u00f3n revisada/F_hex2rgb.m": {
+      "source": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Matlab\\2 - A2_267-Mex\\B2 - Parametrizaci\u00f3n revisada\\F_hex2rgb.m",
+      "snapshot": "tests/fixtures/utils/matlab/2 - A2_267-Mex/B2 - Parametrizaci\u00f3n revisada/F_hex2rgb.m",
+      "sha256": "e13d62cee90697b60916ec5159ed3af5d78cbd9e7feae453ebab97b15062ab31"
+    },
+    "10 - Trs/z_modulo_color.m": {
+      "source": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Matlab\\10 - Trs\\z_modulo_color.m",
+      "snapshot": "tests/fixtures/utils/matlab/10 - Trs/z_modulo_color.m",
+      "sha256": "7abef4ed2be5b89a24863f2cc84aa3cf02ffa39dd457226c4e22cdafa58e41f3"
+    },
+    "10 - Trs/z_hex2rgb.m": {
+      "source": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Matlab\\10 - Trs\\z_hex2rgb.m",
+      "snapshot": "tests/fixtures/utils/matlab/10 - Trs/z_hex2rgb.m",
+      "sha256": "0816ae36c8113cda985a207d934f7fb02e3a4e33db0a95beb090a8bfd0819a3a"
+    },
+    "1 - Funciones/Figuras.m": {
+      "source": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Matlab\\1 - Funciones\\Figuras.m",
+      "snapshot": "tests/fixtures/utils/matlab/1 - Funciones/Figuras.m",
+      "sha256": "387c22c26e7fa5ebb3ba4e9b2e5e76ec852a2b1a3a8fd4118d9b7b96e41f1ee7"
+    },
+    "9 - Parametrizaci\u00f3n Revisada/main_BD_ParamRev2016_2040.m": {
+      "source": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Matlab\\9 - Parametrizaci\u00f3n Revisada\\main_BD_ParamRev2016_2040.m",
+      "snapshot": "tests/fixtures/utils/matlab/9 - Parametrizaci\u00f3n Revisada/main_BD_ParamRev2016_2040.m",
+      "sha256": "9fbf82174343751089e2e53b5fab78d06ff39f02e4dc3f7f24f4e3dbc8e86209"
+    }
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "raw_counts_equal_matlab": {
+    "P15_19_m": true,
+    "Nm_datos": true,
+    "P15_19_f": true,
+    "Nf_datos": true,
+    "P45_49_m": true,
+    "P45_49_f": true,
+    "Def_m_15_49": true,
+    "Def_f_15_49": true,
+    "Nf_15mas": true,
+    "Def_f_15mas": true,
+    "Def_CC_15_49": true,
+    "Def_CC_15mas": true
+  },
+  "scenarios": [
+    {
+      "name": "TR4_case_0",
+      "integrated_f": {
+        "Af": 0.7200437328289886,
+        "-Of_U": -0.6298700969446605,
+        "-mf_U": -0.030336199587142808,
+        "+mC_U": 0.0009869859983926634,
+        "-mfAs_C": -0.0005676839087959826,
+        "+mCAs_C": 6.727681490250478e-06,
+        "-muC_C": -0.009653375396312686
+      },
+      "integrated_m": {
+        "Am": 0.769148064897969,
+        "-Om_Nm": -0.5887487818743851,
+        "-mm_Nm": -0.10324867525002496
+      },
+      "net_integral_f": 0.05061009067195958,
+      "net_integral_m": 0.07715060777355903,
+      "final_change_f": 0.05061007073273083,
+      "final_change_m": 0.0771505851945744,
+      "decomposition_f": {
+        "unit_population_imbalance": 0.09179080005343299,
+        "population_feedback": -0.03300474646360403,
+        "CC_excess_exit": -0.008175962917869846
+      },
+      "decomposition_m": {
+        "unit_population_imbalance": 0.12317446800509368,
+        "population_feedback": -0.04602386023153295
+      },
+      "quadrature_component_change_max": 5.0427508502259855e-08,
+      "max_balance_difference": 8.673617379884035e-18
+    },
+    {
+      "name": "TR6_case_0",
+      "integrated_f": {
+        "Af": 0.7200437328289886,
+        "-Of_U": -0.6298681544164424,
+        "-mf_U": -0.03033611829777334,
+        "+mC_U": 0.0009869830676409743,
+        "-mfAs_C": -0.000567988098301111,
+        "+mCAs_C": 6.7312529667898465e-06,
+        "-muC_C": -0.009658500015217964
+      },
+      "integrated_m": {
+        "Am": 0.769148064897969,
+        "-Om_Nm": -0.5887487818743853,
+        "-mm_Nm": -0.10324867525002498
+      },
+      "net_integral_f": 0.05060668632186154,
+      "net_integral_m": 0.07715060777355878,
+      "final_change_f": 0.050606666381553866,
+      "final_change_m": 0.07715058519457485,
+      "decomposition_f": {
+        "unit_population_imbalance": 0.09179080005343299,
+        "population_feedback": -0.03300384178250088,
+        "CC_excess_exit": -0.008180271949071328
+      },
+      "decomposition_m": {
+        "unit_population_imbalance": 0.12317446800509368,
+        "population_feedback": -0.04602386023153322
+      },
+      "quadrature_component_change_max": 5.042745543359928e-08,
+      "max_balance_difference": 8.673617379884035e-18
+    },
+    {
+      "name": "TR8_case_0",
+      "integrated_f": {
+        "Af": 0.7200437328289886,
+        "-Of_U": -0.6298681544164424,
+        "-mf_U": -0.03033611829777334,
+        "+mC_U": 0.0009869830676409743,
+        "-mfAs_C": -0.000567988098301111,
+        "+mCAs_C": 6.7312529667898465e-06,
+        "-muC_C": -0.009658500015217964
+      },
+      "integrated_m": {
+        "Am": 0.769148064897969,
+        "-Om_Nm": -0.5887487818743853,
+        "-mm_Nm": -0.10324867525002498
+      },
+      "net_integral_f": 0.05060668632186154,
+      "net_integral_m": 0.07715060777355878,
+      "final_change_f": 0.050606666381553866,
+      "final_change_m": 0.07715058519457485,
+      "decomposition_f": {
+        "unit_population_imbalance": 0.09179080005343299,
+        "population_feedback": -0.03300384178250088,
+        "CC_excess_exit": -0.008180271949071328
+      },
+      "decomposition_m": {
+        "unit_population_imbalance": 0.12317446800509368,
+        "population_feedback": -0.04602386023153322
+      },
+      "quadrature_component_change_max": 5.042745543359928e-08,
+      "max_balance_difference": 8.673617379884035e-18
+    },
+    {
+      "name": "TR8_case_4",
+      "integrated_f": {
+        "Af": 0.7200437328289886,
+        "-Of_U": -0.6298688107703105,
+        "-mf_U": -0.03033614261735548,
+        "+mC_U": 0.0009869840184358867,
+        "-mfAs_C": -0.0005678612143613336,
+        "+mCAs_C": 6.729807171208182e-06,
+        "-muC_C": -0.009656425480697216
+      },
+      "integrated_m": {
+        "Am": 0.769148064897969,
+        "-Om_Nm": -0.5887487818743854,
+        "-mm_Nm": -0.10324867525002503
+      },
+      "net_integral_f": 0.050608206571871116,
+      "net_integral_m": 0.07715060777355863,
+      "final_change_f": 0.05060818663234268,
+      "final_change_m": 0.07715058519457507,
+      "decomposition_f": {
+        "unit_population_imbalance": 0.09179080005343299,
+        "population_feedback": -0.03300405042071894,
+        "CC_excess_exit": -0.008178543060842787
+      },
+      "decomposition_m": {
+        "unit_population_imbalance": 0.12317446800509368,
+        "population_feedback": -0.0460238602315333
+      },
+      "quadrature_component_change_max": 5.042704565028089e-08,
+      "max_balance_difference": 7.806255641895632e-18
+    }
+  ]
+}

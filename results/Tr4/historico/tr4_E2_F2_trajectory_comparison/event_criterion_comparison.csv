@@ -1,0 +1,13 @@
+indicator,event,lower_change_error_cases,lower_growth_error_pp,lower_amplitude_only_error_cases
+HPV femenino,Caída 2019→2020,F2,F2,F2
+HPV femenino,Recuperación 2021→2022,E2,E2,E2
+HPV femenino,Recuperación 2022→2023,E2,E2,E2
+LSIL,Caída 2019→2020,F2,F2,F2
+LSIL,Recuperación 2021→2022,E2,E2,E2
+LSIL,Recuperación 2022→2023,E2,E2,E2
+HSIL,Caída 2019→2020,F2,F2,F2
+HSIL,Recuperación 2021→2022,F2,E2,E2
+HSIL,Recuperación 2022→2023,E2,E2,E2
+CC,Caída 2019→2020,F2,F2,F2
+CC,Recuperación 2021→2022,F2,E2,E2
+CC,Recuperación 2022→2023,E2,F2,E2

@@ -1,0 +1,200 @@
+{
+  "configuration": {
+    "demography_mode": "original",
+    "model": "Tr8",
+    "years": [
+      2016,
+      2040
+    ],
+    "duration_years": 24,
+    "method": "RK4",
+    "steps": [
+      0.1,
+      0.05,
+      0.025
+    ],
+    "beta_mode": "tr8_calculated",
+    "vaccination_scenario": "historical_then_fixed",
+    "case": 4,
+    "negative_tolerance": 1e-12,
+    "annual_boundary_policy": "split at integer years; left-limit k4 before each change"
+  },
+  "dt_0.1": {
+    "demography_mode": "original",
+    "max_total_change_f": 0.06995708607170226,
+    "max_total_change_m": 0.09896179476844691,
+    "finite": true,
+    "negative_tolerance": 1e-12,
+    "nonnegative_within_tolerance": true,
+    "minimum_by_compartment": {
+      "Sf": 0.02780102669425786,
+      "Vf": 0.027775595742206824,
+      "If": 1.2493637111970055e-06,
+      "L": 1.2775424314973788e-05,
+      "H": 5.8393774904006735e-06,
+      "Cf": 0.00031800000000000003,
+      "Sm": 0.39834332517875426,
+      "Vm": 0.0,
+      "Im": 7.642773247223744e-07
+    },
+    "max_balance_residual_f": 6.886852199627924e-16,
+    "max_balance_residual_m": 4.683753385137379e-17,
+    "max_protection_transfer_residual": 3.400058012914542e-16,
+    "max_infection_transfer_residual": 3.272630376329605e-16,
+    "max_absolute_Vm": 0.6818333707125007,
+    "final_state": {
+      "Sf": 0.17274543009881232,
+      "Vf": 0.8764893351113535,
+      "If": 1.2493637111970055e-06,
+      "L": 1.2775424314973788e-05,
+      "H": 5.8393774904006735e-06,
+      "Cf": 0.0013535574864689643,
+      "Sm": 0.39834332517875426,
+      "Vm": 0.6788064957381799,
+      "Im": 7.642773247223744e-07
+    },
+    "final_Nf": 1.0506081868621513,
+    "final_Nm": 1.0771505851942589
+  },
+  "dt_0.05": {
+    "demography_mode": "original",
+    "max_total_change_f": 0.06995708557106406,
+    "max_total_change_m": 0.09896179476868361,
+    "finite": true,
+    "negative_tolerance": 1e-12,
+    "nonnegative_within_tolerance": true,
+    "minimum_by_compartment": {
+      "Sf": 0.02780042548508343,
+      "Vf": 0.027775595742206824,
+      "If": 1.2493632017960141e-06,
+      "L": 1.2775419887144457e-05,
+      "H": 5.839375639314689e-06,
+      "Cf": 0.00031800000000000003,
+      "Sm": 0.3983433250090838,
+      "Vm": 0.0,
+      "Im": 7.642770777014612e-07
+    },
+    "max_balance_residual_f": 2.3071822230491534e-16,
+    "max_balance_residual_m": 4.6458063091003865e-17,
+    "max_protection_transfer_residual": 3.196228004487267e-16,
+    "max_infection_transfer_residual": 4.178515172759134e-16,
+    "max_absolute_Vm": 0.6818343681227891,
+    "final_state": {
+      "Sf": 0.17274543009163118,
+      "Vf": 0.8764893350831552,
+      "If": 1.2493632017960141e-06,
+      "L": 1.2775419887144457e-05,
+      "H": 5.839375639314689e-06,
+      "Cf": 0.0013535573232551828,
+      "Sm": 0.3983433250090838,
+      "Vm": 0.6788064959083937,
+      "Im": 7.642770777014612e-07
+    },
+    "final_Nf": 1.0506081866567698,
+    "final_Nm": 1.077150585194555
+  },
+  "dt_0.025": {
+    "demography_mode": "original",
+    "max_total_change_f": 0.06995708552993074,
+    "max_total_change_m": 0.09896206574976696,
+    "finite": true,
+    "negative_tolerance": 1e-12,
+    "nonnegative_within_tolerance": true,
+    "minimum_by_compartment": {
+      "Sf": 0.027800394954702254,
+      "Vf": 0.027775595742206824,
+      "If": 1.2493631737167087e-06,
+      "L": 1.2775419643623223e-05,
+      "H": 5.8393755383954445e-06,
+      "Cf": 0.00031800000000000003,
+      "Sm": 0.39834332499864755,
+      "Vm": 0.0,
+      "Im": 7.642770642252386e-07
+    },
+    "max_balance_residual_f": 5.030698080332741e-16,
+    "max_balance_residual_m": 5.2909066017292616e-17,
+    "max_protection_transfer_residual": 3.7816971776294395e-16,
+    "max_infection_transfer_residual": 4.042989901198446e-16,
+    "max_absolute_Vm": 0.6818343681441792,
+    "final_state": {
+      "Sf": 0.17274543008919388,
+      "Vf": 0.8764893350687114,
+      "If": 1.2493631737167087e-06,
+      "L": 1.2775419643623223e-05,
+      "H": 5.8393755383954445e-06,
+      "Cf": 0.001353557316081424,
+      "Sm": 0.39834332499864755,
+      "Vm": 0.6788064959188632,
+      "Im": 7.642770642252386e-07
+    },
+    "final_Nf": 1.0506081866323427,
+    "final_Nm": 1.077150585194575
+  },
+  "initial_state": {
+    "Sf": 0.9409056042577931,
+    "Vf": 0.027775595742206824,
+    "If": 0.024,
+    "L": 0.0062832,
+    "H": 0.0007176,
+    "Cf": 0.00031800000000000003,
+    "Sm": 0.95,
+    "Vm": 0.0,
+    "Im": 0.05
+  },
+  "male_initial_policy": "matlab_original",
+  "beta_reference_male_policy": "matlab_original",
+  "max_difference_0.05_0.025": 6.281289967657866e-06,
+  "tr8_tr6_max_difference_by_step": {},
+  "max_absolute_step_difference": 0.00011936520338823309,
+  "step_difference_by_compartment": {
+    "Sf": 0.00011936520338823309,
+    "Vf": 0.00011935110053473696,
+    "If": 9.843042694107629e-08,
+    "L": 7.00120904723045e-08,
+    "H": 1.4900550962364256e-09,
+    "Cf": 1.710527356476449e-09,
+    "Sm": 5.7078236803675964e-08,
+    "Vm": 2.987241121132911e-09,
+    "Im": 5.707821788825118e-08
+  },
+  "max_difference_at": {
+    "year": 2016.2,
+    "compartment": "Sf"
+  },
+  "omega_selection": {
+    "group": "A16",
+    "alpha": 0.01,
+    "variant": "central",
+    "source": "group"
+  },
+  "omega": 0.10302999672324445,
+  "omega_provenance": {
+    "matlab_name": "pf.omega",
+    "source": "Matlab/4 - Perdida de inmunidad/Decaimiento_D_Anticuerpos.m",
+    "units": "year^-1",
+    "years": [],
+    "classification": "model_specific",
+    "notes": "waning.omega_annual.A16; requested group=A16, alpha=0.01, variant=central, source=group. Direct group result, distinct from MATLAB matrix assembly. Annual result already converted by central waning; do not multiply by 12 again.",
+    "times": [],
+    "time_unit": "",
+    "references": "Identifiers/comments preserved in source module and MATLAB snapshot."
+  },
+  "vaccination_2018_OFFICIAL": 0.9884,
+  "k_f_2023": 0.8615658321849086,
+  "k_f_2024": 0.6539264674066639,
+  "balance_residual_scope": "algebraic derivative identities at stored states; not finite-difference trajectory errors",
+  "figures": [
+    "docs\\constant_population_differentiated_2026-11-03\\simulations\\tr8_case_4\\original\\female_compartments.png",
+    "docs\\constant_population_differentiated_2026-11-03\\simulations\\tr8_case_4\\original\\female_compartments.svg",
+    "docs\\constant_population_differentiated_2026-11-03\\simulations\\tr8_case_4\\original\\male_compartments.png",
+    "docs\\constant_population_differentiated_2026-11-03\\simulations\\tr8_case_4\\original\\male_compartments.svg",
+    "docs\\constant_population_differentiated_2026-11-03\\simulations\\tr8_case_4\\original\\population_totals.png",
+    "docs\\constant_population_differentiated_2026-11-03\\simulations\\tr8_case_4\\original\\population_totals.svg",
+    "docs\\constant_population_differentiated_2026-11-03\\simulations\\tr8_case_4\\original\\transmission_beta.png",
+    "docs\\constant_population_differentiated_2026-11-03\\simulations\\tr8_case_4\\original\\transmission_beta.svg",
+    "docs\\constant_population_differentiated_2026-11-03\\simulations\\tr8_case_4\\original\\vaccination_rates.png",
+    "docs\\constant_population_differentiated_2026-11-03\\simulations\\tr8_case_4\\original\\vaccination_rates.svg",
+    "docs\\constant_population_differentiated_2026-11-03\\simulations\\tr8_case_4\\original\\protection_loss.png",
+    "docs\\constant_population_differentiated_2026-11-03\\simulations\\tr8_case_4\\original\\protection_loss.svg"
+  ]
+}

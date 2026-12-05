@@ -1,0 +1,111 @@
+% SBS 10/04/2026
+% Grafica ambas poblaciónes con los datos de 2022
+% Estructura base: Se debe clonar y ajustar a caso especifico.
+
+function f_fig_Esenarios(t,kV,Nf,Sf,Vf,If,Rf,Cf,Nm,Sm,Vm,Im,Rm,n,e)
+
+% =========================
+% Previos
+% =========================
+fprintf('\n ===> Grafica ambas poblaciones \n');
+
+NoEsVac = size(kV,2); % número de escenarios
+
+% =========================
+% FIGURA
+% =========================
+figure;
+set(gcf, 'Units', 'inches', 'Position', [1, 1, 14, 6]);
+set(gcf, 'Color', 'w');
+set(gcf, 'InvertHardcopy', 'off');
+
+ax = gobjects(2,NoEsVac);
+
+% =========================
+% LIMITES GLOBALES
+% =========================
+xmin = min(t(1:n));
+xmax = max(t(1:n));
+ymax = max([Nf(1:n,:); Nm(1:n,:)], [], 'all');
+ymin = 0;
+
+for i = 1:NoEsVac
+    
+    % =========================
+    % FEMENINO (fila 1)
+    % =========================
+    ax(1,i) = subplot(2,NoEsVac,i);
+    hold on; grid on;
+    
+    plot(t(1:n,i),Nf(1:n,i),'k','LineWidth',e.GroLin)
+    plot(t(1:n,i),Sf(1:n,i),'Color',e.Color_S,'LineWidth',e.GroLin)
+    plot(t(1:n,i),Vf(1:n,i),'Color',e.Color_V,'LineWidth',e.GroLin)
+    plot(t(1:n,i),If(1:n,i),'Color',e.Color_I,'LineWidth',e.GroLin)
+    plot(t(1:n,i),Rf(1:n,i),'Color',e.Color_R,'LineWidth',e.GroLin)
+    plot(t(1:n,i),Cf(1:n,i),'Color',e.Color_C,'LineWidth',e.GroLin)
+        
+    % Configuración de ejes
+    ax_temp = gca;
+    ax_temp.YRuler.Exponent = 0;
+    ax_temp.FontSize = e.ejesXY;
+    ax_temp.Box = 'on';
+    ax_temp.LineWidth = 2;
+    
+    if i == 1
+        ylabel('Female population','fontsize', e.tituxy)
+        legend({'N','S','V','I','R','C'}, 'FontSize', e.Leyend);
+    else
+        yticklabels([])
+    end
+    title(sprintf('kF=%.0f%%, kM=%.0f%%', 100*kV(1,i), 100*kV(2,i)), ...
+                  'fontsize', e.tisubf)    
+    axis([xmin xmax ymin ymax])
+    xticks(0:5:25)
+    xticklabels([])
+    yticks(0:50000:ymax)
+    
+    % =========================
+    % MASCULINO (fila 2)
+    % =========================
+    ax(2,i) = subplot(2,NoEsVac,i + NoEsVac);
+    hold on; grid on;
+    
+    plot(t(1:n,i),Nm(1:n,i),'k','LineWidth',e.GroLin)
+    plot(t(1:n,i),Sm(1:n,i),'Color',e.Color_S,'LineWidth',e.GroLin)
+    plot(t(1:n,i),Vm(1:n,i),'Color',e.Color_V,'LineWidth',e.GroLin)
+    plot(t(1:n,i),Im(1:n,i),'Color',e.Color_I,'LineWidth',e.GroLin)
+    plot(t(1:n,i),Rm(1:n,i),'Color',e.Color_R,'LineWidth',e.GroLin)
+    
+    % Configuración de ejes
+    ax_temp = gca;
+    ax_temp.YRuler.Exponent = 0;
+    ax_temp.FontSize = e.ejesXY;
+    ax_temp.Box = 'on';
+    ax_temp.LineWidth = 2;
+    
+    xlabel('Year','fontsize', e.tituxy)
+    if i == 1
+        ylabel('Male population','fontsize', e.tituxy)
+    else
+        yticklabels([])
+    end
+    title(sprintf('kF=%.0f%%, kM=%.0f%%', 100*kV(1,i), 100*kV(2,i)), ...
+                  'fontsize', e.tisubf)
+    axis([xmin xmax ymin ymax])
+    xticks(0:5:25)
+    xticklabels(string(2022:5:2047))
+    yticks(0:50000:ymax)
+end
+
+% =========================
+% Sincronizar ejes
+% =========================
+linkaxes(ax,'xy')
+
+end
+
+ %% FIN %%
+
+
+
+

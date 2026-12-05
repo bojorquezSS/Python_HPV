@@ -1,0 +1,23 @@
+{
+  "reason": "New audit record for the authorized selector; no historical manifests or integrity assertions are altered.",
+  "python": {
+    "src/hpv/models/tr4/equations.py": {
+      "date": "2026-11-03",
+      "before_sha256": "10341357fce439152e9e9f7230003aaa43e54722929065ca2bdab7c6e4828e9b",
+      "after_sha256": "538660ca373bd5126d32f0ce73e938da8f4babf0d2ed736584abed8df3ea432c",
+      "reason": "User-authorized selectable demography; original regression verified against saved trajectories."
+    },
+    "src/hpv/models/tr6/equations.py": {
+      "date": "2026-11-03",
+      "before_sha256": "cc212e652780160e98aee49aa5be75530ca8a6eec31f7c441cdd1de81a0a45e4",
+      "after_sha256": "d5193e49faf13a8523786d33c11bb5ad8920adcc8aea8d2a684419c94414ee99",
+      "reason": "User-authorized selectable demography; original regression verified against saved trajectories."
+    },
+    "src/hpv/models/tr8/equations.py": {
+      "date": "2026-11-03",
+      "before_sha256": "ead80f6c618abf2951c3b23c3ea1377c2ada874e84bb569c8c0d9576dab1c0f2",
+      "after_sha256": "3f16943bd48f27e6293dd3a447c534536a8833e613cb8ad67e66cdf5fa770185",
+      "reason": "User-authorized selectable demography; original regression verified against saved trajectories."
+    }
+  }
+}

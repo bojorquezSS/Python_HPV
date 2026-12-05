@@ -1,0 +1,46 @@
+{
+  "label": "small_reservoir",
+  "theta_initial": [
+    0.0024,
+    0.00062832,
+    7.176e-05,
+    0.1,
+    1.0,
+    0.3
+  ],
+  "theta": [
+    2.217051997083806e-15,
+    0.0007668104034116202,
+    0.00013423640829224065,
+    0.07843410897408953,
+    57.74899104386905,
+    1.0409243386822744
+  ],
+  "J": 4.088670930148468,
+  "success": true,
+  "status": 2,
+  "message": "`ftol` termination condition is satisfied.",
+  "nfev": 11,
+  "njev": 11,
+  "optimality_coordinate_units": 0.007280436923494029,
+  "active_coordinate_mask": [
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "coordinates": [
+    2.2811373475585665e-15,
+    0.000788975563955878,
+    0.00013822565688982626,
+    0.5790492096835625,
+    6.360421105580497,
+    3.0827576275713597
+  ],
+  "budget_exhausted": false,
+  "elapsed_seconds": 4.210730400023749,
+  "actual_simulations": 77,
+  "final_is_budget_checkpoint": false
+}

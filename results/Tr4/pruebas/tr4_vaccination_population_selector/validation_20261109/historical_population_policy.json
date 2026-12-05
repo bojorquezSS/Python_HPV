@@ -1,0 +1,12 @@
+{
+  "selection": "poblacion_total",
+  "scope": "Direct/frozen Tr4ParameterSeries retain the explicit historical field; only adapt_parameters defaults to quinquenio_15_19.",
+  "archived_configurations_not_rewritten": [
+    "results\\tr4_constant_progression_calibration\\run_20261105\\configuration.json",
+    "results\\tr4_stage2_constrained_calibration\\analysis_20261105\\configuration.json",
+    "results\\tr4_stage2_joint_least_squares\\calibration_20261105\\configuration.json",
+    "results\\tr4_stage2_pl_calibration\\calibration_20261105\\configuration.json",
+    "results\\tr4_stage2_discrepancy\\diagnostic_20261105\\configuration.json",
+    "results\\tr4_stage2_initial_conditions\\diagnostic_20261105\\configuration.json"
+  ]
+}

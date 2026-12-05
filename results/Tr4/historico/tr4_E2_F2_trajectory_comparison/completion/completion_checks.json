@@ -1,0 +1,101 @@
+{
+  "passed": true,
+  "completed_utc": "2026-11-11T00:08:20.175766+00:00",
+  "independent_audit": "G:\\Mi unidad\\4 - Simulación\\Python_HPV\\results\\tr4_E2_F2_trajectory_comparison\\artifact_checks.json",
+  "historical_files_verified_by_independent_audit": 3075,
+  "previous_diagnostic_files_preserved": 29,
+  "numeric_tables_verified": [
+    {
+      "filename": "annual_level_errors.csv",
+      "rows": 64,
+      "columns": 10,
+      "passed": true
+    },
+    {
+      "filename": "level_metrics.csv",
+      "rows": 8,
+      "columns": 8,
+      "passed": true
+    },
+    {
+      "filename": "interannual_changes_long.csv",
+      "rows": 54,
+      "columns": 14,
+      "passed": true
+    },
+    {
+      "filename": "shape_metrics.csv",
+      "rows": 8,
+      "columns": 9,
+      "passed": true
+    },
+    {
+      "filename": "event_comparison.csv",
+      "rows": 24,
+      "columns": 15,
+      "passed": true
+    },
+    {
+      "filename": "normalized_series.csv",
+      "rows": 62,
+      "columns": 9,
+      "passed": true
+    },
+    {
+      "filename": "descriptive_criterion_comparison.csv",
+      "rows": 28,
+      "columns": 6,
+      "passed": true
+    },
+    {
+      "filename": "normalized_shape_metrics.csv",
+      "rows": 8,
+      "columns": 7,
+      "passed": true
+    },
+    {
+      "filename": "interannual_changes_comparison.csv",
+      "rows": 27,
+      "columns": 19,
+      "passed": true
+    },
+    {
+      "filename": "event_criterion_comparison.csv",
+      "rows": 12,
+      "columns": 5,
+      "passed": true
+    },
+    {
+      "filename": "pointwise_level_comparison.csv",
+      "rows": 32,
+      "columns": 8,
+      "passed": true
+    },
+    {
+      "filename": "pointwise_level_summary.csv",
+      "rows": 4,
+      "columns": 5,
+      "passed": true
+    },
+    {
+      "filename": "objective_difference_decomposition.csv",
+      "rows": 4,
+      "columns": 5,
+      "passed": true
+    }
+  ],
+  "figures_preserved": 6,
+  "source_hashes_verified_before_and_after": true,
+  "simulations": 0,
+  "optimizations": 0,
+  "archived_J_bal_reproduced": {
+    "E2": 0.46667902466074135,
+    "F2": 0.15308835184301733
+  },
+  "new_artifact_sha256": {
+    "docs/tr4_E2_F2_trajectory_comparison_completed.md": "23b53e304379bbb78217a2f2a48087a1b799686f065186c13812369983d1459e",
+    "results/tr4_E2_F2_trajectory_comparison/completion/delivery_inventory.csv": "f5f158e85fbef8ebdbc2e82a662b5d81eb59a30460e605cc6afdd7e4833c823f",
+    "results/tr4_E2_F2_trajectory_comparison/completion/preservation_before.json": "1f5cab86ae4dcbb08a790ad4abc7b02a57d888c449910de432f0b77436a11b3c",
+    "examples/complete_tr4_E2_F2_trajectory_comparison.py": "443784bf6b6e4761c98f7f71e82066bbb807acbb7be4e49af64fcf78ae564d34"
+  }
+}

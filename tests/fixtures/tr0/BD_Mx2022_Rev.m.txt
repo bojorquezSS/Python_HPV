@@ -1,0 +1,49 @@
+%% Parametros Mod Tr0 - Mx 2022
+% SBS: 29/09/2026
+% Para simplificar la simulación
+% Paso 1: Parametros Fijos  
+
+close all
+clear
+clc
+
+%% Referidos - [Ref]
+  % Neutras
+  
+load('BD_Rev_A2.mat'); % ParamRev/Carga Datos de main_BD_ParamRev2016_2040
+
+param.eV = 0.93;    % Eficacia de la vacuna [95].
+
+  % Mujeres (BD_Rev_A2.mat)
+param.beta_f  = A2_2022_pf.beta_f; % Calculada datos SICAM.
+param.gamma_f = A2_2022_pf.gammaf; % Tasa de recuperación por año. 
+
+  
+param.bF = A2_2022_pf.Af; % Tasa de ingreso por año (15 años).
+param.dF = A2_2022_pf.df; % Tasa de egreso por año (muerte no asociada a CC y 50+).
+
+param.prC = A2_2022_pf.PrC; % Tasa de incidencia de CC por año.
+param.dc  = A2_2022_pf.dC;  % Tasa de mortalidad de CC por año.
+   
+ % Hombres (BD_Rev_A2.mat)
+param.beta_m  = A2_2022_pm.beta_m; % Calculada datos SICAM.
+param.gamma_m = A2_2022_pm.gammam; % Tasa de recuperación por año. 
+
+param.bM = A2_2022_pm.Am; % Tasa de ingreso por año (15 años).
+param.dM = A2_2022_pm.dm; % Tasa de egreso por año (muerte no asociada a CC y 50+).
+
+
+  
+%% Asumidos - Supuestos
+  
+% Factor estocástico
+param.sigma = 0.3/1e3; % Kim & Kim (2024) consideran sigma <= 0.3 como baja estocasticidad. 
+                   % Se asume una influencia limitada de factores no asociados 
+                   % directamente con HPV, debido a la alta asociación entre HPV y CC.
+                   % El valor no representa una proporción de casos no asociados.
+                   
+%% === Guardar Datos ===  %% 
+
+save('BD_Caso2022Mx.mat','param','A2_2022_pf','A2_2022_pm'); fprintf('Datos guardados: A2. \n');
+
+%% END

@@ -1,0 +1,24 @@
+{
+  "model": "D_M3_zero_Vf0_epidemiological_seeds",
+  "theta": {
+    "If0": 2.223231202438587e-21,
+    "L0": 0.0028578251594692634,
+    "H0": 0.0001098612801504754,
+    "beta_f1": 0.009826668065168662,
+    "beta_m1": 158.60322257909425,
+    "a2": 1.0968956613099596,
+    "PL": 1.9966110299781445,
+    "PH": 0.05756105958300384,
+    "PrC": 0.7160990180475848,
+    "b2": 1.123172509231233
+  },
+  "label": "alternative_large_CI_M3_rates",
+  "converged": true,
+  "provisional": false,
+  "selection_rule": "Numerically admissible and strictly verified candidates; joint solver convergence preferred, then lowest J_bal in that category; otherwise lowest J_bal provisional. Seed order breaks ties. J_raw is descriptive only. No clinical acceptance is implied.",
+  "status": "Numerical descriptive candidate; epidemiological acceptance not established",
+  "J_bal": 0.1325026657375361,
+  "J_raw": 0.12574738945018887,
+  "J_uniform": 0.22771496698475435,
+  "frozen_utc": "2026-11-10T19:07:49.789920+00:00"
+}

@@ -1,0 +1,16 @@
+test_F2_If0_interval_without_lesion_bounds (__main__.ExperimentFTests.test_F2_If0_interval_without_lesion_bounds) ... ok
+test_accumulators_quadrature_and_precision (__main__.ExperimentFTests.test_accumulators_quadrature_and_precision) ... ok
+test_annual_state_continuity_population_and_vaccination (__main__.ExperimentFTests.test_annual_state_continuity_population_and_vaccination) ... ok
+test_beta_unchanged_and_progressions_independent_by_year (__main__.ExperimentFTests.test_beta_unchanged_and_progressions_independent_by_year) ... ok
+test_fourteen_parameters_and_inherited_domains (__main__.ExperimentFTests.test_fourteen_parameters_and_inherited_domains) ... ok
+test_local_jacobian_14_columns_against_analytic_mock (__main__.ExperimentFTests.test_local_jacobian_14_columns_against_analytic_mock) ... ok
+test_nested_E1_E2_archived_counts_and_objectives (__main__.ExperimentFTests.test_nested_E1_E2_archived_counts_and_objectives) ... ok
+test_primary_E_seeds_and_central_alternatives (__main__.ExperimentFTests.test_primary_E_seeds_and_central_alternatives) ... ok
+test_progression_applies_to_original_derivatives_and_flows (__main__.ExperimentFTests.test_progression_applies_to_original_derivatives_and_flows) ... ok
+test_same_31_residuals_and_exact_objective (__main__.ExperimentFTests.test_same_31_residuals_and_exact_objective) ... ok
+test_seed_reproducibility_and_separate_caches (__main__.ExperimentFTests.test_seed_reproducibility_and_separate_caches) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 4.556s
+
+OK

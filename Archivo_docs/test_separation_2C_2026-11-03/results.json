@@ -1,0 +1,1320 @@
+{
+  "tests": 86,
+  "failures": [],
+  "errors": [],
+  "skipped": [],
+  "seconds": 91.72244699999283,
+  "test_results": [
+    {
+      "test": "test_baseline_package_integrity.BaselinePackageIntegrityTests.test_all_archived_artifacts_and_49_references",
+      "seconds": 2.7445427000056952,
+      "status": "passed"
+    },
+    {
+      "test": "test_baseline_package_integrity.BaselinePackageIntegrityTests.test_coverage_and_reference_formats",
+      "seconds": 0.0004391999973449856,
+      "status": "passed"
+    },
+    {
+      "test": "test_baseline_package_integrity.BaselinePackageIntegrityTests.test_paths_cannot_escape_package",
+      "seconds": 0.002704400001675822,
+      "status": "passed"
+    },
+    {
+      "test": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_certified_environment",
+      "seconds": 0.05223659999319352,
+      "status": "passed"
+    },
+    {
+      "test": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_immutable_in_memory_cache",
+      "seconds": 1.5161728999955812,
+      "status": "passed"
+    },
+    {
+      "test": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_imports_are_current_and_foreign_modules_are_rejected",
+      "seconds": 0.3472462999925483,
+      "status": "passed"
+    },
+    {
+      "test": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_reduction_and_active_male_vaccination",
+      "seconds": 35.048128700000234,
+      "status": "passed"
+    },
+    {
+      "test": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case0__constant_population__h0p025",
+      "seconds": 0.2971574999974109,
+      "status": "passed"
+    },
+    {
+      "test": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case0__constant_population__h0p05",
+      "seconds": 0.29763819999061525,
+      "status": "passed"
+    },
+    {
+      "test": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case0__constant_population__h0p1",
+      "seconds": 0.2901856999960728,
+      "status": "passed"
+    },
+    {
+      "test": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case0__constant_population_differentiated__h0p025",
+      "seconds": 0.2885393999895314,
+      "status": "passed"
+    },
+    {
+      "test": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case0__constant_population_differentiated__h0p05",
+      "seconds": 0.2847768000065116,
+      "status": "passed"
+    },
+    {
+      "test": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case0__constant_population_differentiated__h0p1",
+      "seconds": 0.2985198000096716,
+      "status": "passed"
+    },
+    {
+      "test": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case0__original__h0p025",
+      "seconds": 0.3031212000059895,
+      "status": "passed"
+    },
+    {
+      "test": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case0__original__h0p05",
+      "seconds": 0.28032760000496637,
+      "status": "passed"
+    },
+    {
+      "test": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case0__original__h0p1",
+      "seconds": 0.2866467999992892,
+      "status": "passed"
+    },
+    {
+      "test": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case1__constant_population__h0p025",
+      "seconds": 0.2845223999902373,
+      "status": "passed"
+    },
+    {
+      "test": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case1__constant_population__h0p05",
+      "seconds": 0.282267899994622,
+      "status": "passed"
+    },
+    {
+      "test": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case1__constant_population__h0p1",
+      "seconds": 0.28667799998947885,
+      "status": "passed"
+    },
+    {
+      "test": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case1__constant_population_differentiated__h0p025",
+      "seconds": 0.28828529999009334,
+      "status": "passed"
+    },
+    {
+      "test": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case1__constant_population_differentiated__h0p05",
+      "seconds": 0.2921887999982573,
+      "status": "passed"
+    },
+    {
+      "test": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case1__constant_population_differentiated__h0p1",
+      "seconds": 0.2876360999944154,
+      "status": "passed"
+    },
+    {
+      "test": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case1__original__h0p025",
+      "seconds": 0.30808970000362024,
+      "status": "passed"
+    },
+    {
+      "test": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case1__original__h0p05",
+      "seconds": 0.2869231999939075,
+      "status": "passed"
+    },
+    {
+      "test": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case1__original__h0p1",
+      "seconds": 0.3219167999923229,
+      "status": "passed"
+    },
+    {
+      "test": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case1_diagnostic__constant_population__h0p05",
+      "seconds": 0.7306778000056511,
+      "status": "passed"
+    },
+    {
+      "test": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr6_case1_diagnostic__constant_population_differentiated__h0p05",
+      "seconds": 0.5716607000067597,
+      "status": "passed"
+    },
+    {
+      "test": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case0__constant_population__h0p025",
+      "seconds": 0.3109439999971073,
+      "status": "passed"
+    },
+    {
+      "test": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case0__constant_population__h0p05",
+      "seconds": 0.29063759998825844,
+      "status": "passed"
+    },
+    {
+      "test": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case0__constant_population__h0p1",
+      "seconds": 0.28282320000289474,
+      "status": "passed"
+    },
+    {
+      "test": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case0__constant_population_differentiated__h0p025",
+      "seconds": 0.28937220000079833,
+      "status": "passed"
+    },
+    {
+      "test": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case0__constant_population_differentiated__h0p05",
+      "seconds": 0.2832328999938909,
+      "status": "passed"
+    },
+    {
+      "test": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case0__constant_population_differentiated__h0p1",
+      "seconds": 0.2877308000024641,
+      "status": "passed"
+    },
+    {
+      "test": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case0__original__h0p025",
+      "seconds": 0.2789735000114888,
+      "status": "passed"
+    },
+    {
+      "test": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case0__original__h0p05",
+      "seconds": 0.27812919999996666,
+      "status": "passed"
+    },
+    {
+      "test": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case0__original__h0p1",
+      "seconds": 0.29002780000155326,
+      "status": "passed"
+    },
+    {
+      "test": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case1__constant_population__h0p025",
+      "seconds": 0.28718970000045374,
+      "status": "passed"
+    },
+    {
+      "test": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case1__constant_population__h0p05",
+      "seconds": 0.2791986999945948,
+      "status": "passed"
+    },
+    {
+      "test": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case1__constant_population__h0p1",
+      "seconds": 0.2863249000074575,
+      "status": "passed"
+    },
+    {
+      "test": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case1__constant_population_differentiated__h0p025",
+      "seconds": 0.2912184000015259,
+      "status": "passed"
+    },
+    {
+      "test": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case1__constant_population_differentiated__h0p05",
+      "seconds": 0.2789432999998098,
+      "status": "passed"
+    },
+    {
+      "test": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case1__constant_population_differentiated__h0p1",
+      "seconds": 0.284733899999992,
+      "status": "passed"
+    },
+    {
+      "test": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case1__original__h0p025",
+      "seconds": 0.28610480000497773,
+      "status": "passed"
+    },
+    {
+      "test": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case1__original__h0p05",
+      "seconds": 0.2921675999969011,
+      "status": "passed"
+    },
+    {
+      "test": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case1__original__h0p1",
+      "seconds": 0.2870305999967968,
+      "status": "passed"
+    },
+    {
+      "test": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case4__constant_population__h0p025",
+      "seconds": 0.3011065999889979,
+      "status": "passed"
+    },
+    {
+      "test": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case4__constant_population__h0p05",
+      "seconds": 0.2844889999978477,
+      "status": "passed"
+    },
+    {
+      "test": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case4__constant_population__h0p1",
+      "seconds": 0.28836419999424834,
+      "status": "passed"
+    },
+    {
+      "test": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case4__constant_population_differentiated__h0p025",
+      "seconds": 0.2935581999918213,
+      "status": "passed"
+    },
+    {
+      "test": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case4__constant_population_differentiated__h0p05",
+      "seconds": 0.2900993999937782,
+      "status": "passed"
+    },
+    {
+      "test": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case4__constant_population_differentiated__h0p1",
+      "seconds": 0.2873658000025898,
+      "status": "passed"
+    },
+    {
+      "test": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case4__original__h0p025",
+      "seconds": 0.2903009000001475,
+      "status": "passed"
+    },
+    {
+      "test": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case4__original__h0p05",
+      "seconds": 0.2876588999934029,
+      "status": "passed"
+    },
+    {
+      "test": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case4__original__h0p1",
+      "seconds": 0.288885299989488,
+      "status": "passed"
+    },
+    {
+      "test": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case4_diagnostic__constant_population__h0p05",
+      "seconds": 0.8310328999941703,
+      "status": "passed"
+    },
+    {
+      "test": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_regression_tr8_case4_diagnostic__constant_population_differentiated__h0p05",
+      "seconds": 0.5908900000067661,
+      "status": "passed"
+    },
+    {
+      "test": "test_tr6_tr8_current_baseline.CurrentBaselineTests.test_shared_parameters_ci_and_zero_male_vaccination",
+      "seconds": 0.002098400000249967,
+      "status": "passed"
+    },
+    {
+      "test": "test_tr6_tr8_scientific_contracts.ScientificContractsTests.test_all_49_population_balances",
+      "seconds": 19.884359299991047,
+      "status": "passed"
+    },
+    {
+      "test": "test_tr6_tr8_scientific_contracts.ScientificContractsTests.test_balances_recruitment_and_cancer_outflow",
+      "seconds": 0.0029159999976400286,
+      "status": "passed"
+    },
+    {
+      "test": "test_tr6_tr8_scientific_contracts.ScientificContractsTests.test_initial_policies_with_positive_vm",
+      "seconds": 0.13692999999329913,
+      "status": "passed"
+    },
+    {
+      "test": "test_tr6_tr8_scientific_contracts.ScientificContractsTests.test_nonunit_totals_and_rk4_current_states",
+      "seconds": 0.011141300012241118,
+      "status": "passed"
+    },
+    {
+      "test": "test_tr6_tr8_scientific_contracts.ScientificContractsTests.test_original_default_at_all_public_interfaces",
+      "seconds": 0.007282200007466599,
+      "status": "passed"
+    },
+    {
+      "test": "test_tr6_tr8_scientific_contracts.ScientificContractsTests.test_vm_in_male_denominator",
+      "seconds": 0.00022950000129640102,
+      "status": "passed"
+    },
+    {
+      "test": "test_integrity_catalog.IntegrityCatalogTests.test_all_entries_continue_after_two_bad_hashes_and_missing_file",
+      "seconds": 0.03218790001119487,
+      "status": "passed"
+    },
+    {
+      "test": "test_integrity_catalog.IntegrityCatalogTests.test_audit_prose_and_unknown_digest_coverage",
+      "seconds": 0.0048097999970195815,
+      "status": "passed"
+    },
+    {
+      "test": "test_integrity_catalog.IntegrityCatalogTests.test_invalid_digest_and_missing_manifest_are_not_passes",
+      "seconds": 0.007663800002774224,
+      "status": "passed"
+    },
+    {
+      "test": "test_integrity_catalog.IntegrityCatalogTests.test_invalid_json_continues_to_other_manifests",
+      "seconds": 0.02509779999672901,
+      "status": "passed"
+    },
+    {
+      "test": "test_integrity_catalog.IntegrityCatalogTests.test_lineage_sections_are_current_sources_not_archive_corruption",
+      "seconds": 0.008412800001678988,
+      "status": "passed"
+    },
+    {
+      "test": "test_integrity_catalog.IntegrityCatalogTests.test_missing_known_before_copy_is_not_dropped",
+      "seconds": 0.008175099996151403,
+      "status": "passed"
+    },
+    {
+      "test": "test_integrity_catalog.IntegrityCatalogTests.test_reference_without_digest_or_size_is_unverified",
+      "seconds": 0.00725389999570325,
+      "status": "passed"
+    },
+    {
+      "test": "test_integrity_catalog.IntegrityCatalogTests.test_result_is_deterministic",
+      "seconds": 0.012157299992395565,
+      "status": "passed"
+    },
+    {
+      "test": "test_integrity_catalog.IntegrityCatalogTests.test_size_and_hash_discrepancies_both_reported",
+      "seconds": 0.006150500004878268,
+      "status": "passed"
+    },
+    {
+      "test": "test_integrity_catalog.IntegrityCatalogTests.test_two_historical_expectations_for_same_file_remain_distinct",
+      "seconds": 0.009424300005775876,
+      "status": "passed"
+    },
+    {
+      "test": "test_historical_snapshot_integrity.HistoricalSnapshotIntegrityTests.test_all_documented_lineage_conflicts_are_reported",
+      "seconds": 0.0139093000034336,
+      "status": "passed"
+    },
+    {
+      "test": "test_historical_snapshot_integrity.HistoricalSnapshotIntegrityTests.test_archived_references_and_manifest_coverage",
+      "seconds": 0.00027359998784959316,
+      "status": "passed"
+    },
+    {
+      "test": "test_source_revision_traceability.KnownRevisionTraceabilityTests.test_current_baseline_has_no_historical_continuity_edge",
+      "seconds": 9.049999061971903e-05,
+      "status": "passed"
+    },
+    {
+      "test": "test_source_revision_traceability.KnownRevisionTraceabilityTests.test_known_33_and_extra_are_assessed_without_approval",
+      "seconds": 0.0030955999973230064,
+      "status": "passed"
+    },
+    {
+      "test": "test_source_revision_traceability.KnownRevisionTraceabilityTests.test_original_ids_and_every_collector_expectation_are_preserved",
+      "seconds": 5.172942200006219,
+      "status": "passed"
+    },
+    {
+      "test": "test_source_revision_traceability.RevisionEvidenceTests.test_classification_is_deterministic",
+      "seconds": 0.010965800000121817,
+      "status": "passed"
+    },
+    {
+      "test": "test_source_revision_traceability.RevisionEvidenceTests.test_distinct_stages_remain_distinct_and_errors_do_not_abort",
+      "seconds": 0.009414500003913417,
+      "status": "passed"
+    },
+    {
+      "test": "test_source_revision_traceability.RevisionEvidenceTests.test_documentary_change_is_demonstrated",
+      "seconds": 0.02269799998612143,
+      "status": "passed"
+    },
+    {
+      "test": "test_source_revision_traceability.RevisionEvidenceTests.test_missing_historical_version_remains_e",
+      "seconds": 0.008275700005469844,
+      "status": "passed"
+    },
+    {
+      "test": "test_source_revision_traceability.RevisionEvidenceTests.test_non_docstring_change_is_not_classified_as_a",
+      "seconds": 0.018952999991597608,
+      "status": "passed"
+    },
+    {
+      "test": "test_source_revision_traceability.RevisionEvidenceTests.test_scientific_documentation_does_not_grant_approval",
+      "seconds": 0.011298099998384714,
+      "status": "passed"
+    },
+    {
+      "test": "test_source_revision_traceability.RevisionEvidenceTests.test_wrong_candidate_cannot_support_documentary_classification",
+      "seconds": 0.009305699990363792,
+      "status": "passed"
+    },
+    {
+      "test": "test_source_revision_traceability.RevisionEvidenceTests.test_wrong_pair_or_changed_document_cannot_support_c",
+      "seconds": 0.013447999997879378,
+      "status": "passed"
+    }
+  ],
+  "long_simulations": 49,
+  "expected_references": [
+    "tr6_case0__constant_population__h0p025",
+    "tr6_case0__constant_population__h0p05",
+    "tr6_case0__constant_population__h0p1",
+    "tr6_case0__constant_population_differentiated__h0p025",
+    "tr6_case0__constant_population_differentiated__h0p05",
+    "tr6_case0__constant_population_differentiated__h0p1",
+    "tr6_case0__original__h0p025",
+    "tr6_case0__original__h0p05",
+    "tr6_case0__original__h0p1",
+    "tr6_case1__constant_population__h0p025",
+    "tr6_case1__constant_population__h0p05",
+    "tr6_case1__constant_population__h0p1",
+    "tr6_case1__constant_population_differentiated__h0p025",
+    "tr6_case1__constant_population_differentiated__h0p05",
+    "tr6_case1__constant_population_differentiated__h0p1",
+    "tr6_case1__original__h0p025",
+    "tr6_case1__original__h0p05",
+    "tr6_case1__original__h0p1",
+    "tr6_case1_diagnostic__constant_population__h0p05",
+    "tr6_case1_diagnostic__constant_population_differentiated__h0p05",
+    "tr8_case0__constant_population__h0p025",
+    "tr8_case0__constant_population__h0p05",
+    "tr8_case0__constant_population__h0p1",
+    "tr8_case0__constant_population_differentiated__h0p025",
+    "tr8_case0__constant_population_differentiated__h0p05",
+    "tr8_case0__constant_population_differentiated__h0p1",
+    "tr8_case0__original__h0p025",
+    "tr8_case0__original__h0p05",
+    "tr8_case0__original__h0p1",
+    "tr8_case1__constant_population__h0p025",
+    "tr8_case1__constant_population__h0p05",
+    "tr8_case1__constant_population__h0p1",
+    "tr8_case1__constant_population_differentiated__h0p025",
+    "tr8_case1__constant_population_differentiated__h0p05",
+    "tr8_case1__constant_population_differentiated__h0p1",
+    "tr8_case1__original__h0p025",
+    "tr8_case1__original__h0p05",
+    "tr8_case1__original__h0p1",
+    "tr8_case4__constant_population__h0p025",
+    "tr8_case4__constant_population__h0p05",
+    "tr8_case4__constant_population__h0p1",
+    "tr8_case4__constant_population_differentiated__h0p025",
+    "tr8_case4__constant_population_differentiated__h0p05",
+    "tr8_case4__constant_population_differentiated__h0p1",
+    "tr8_case4__original__h0p025",
+    "tr8_case4__original__h0p05",
+    "tr8_case4__original__h0p1",
+    "tr8_case4_diagnostic__constant_population__h0p05",
+    "tr8_case4_diagnostic__constant_population_differentiated__h0p05"
+  ],
+  "runs": {
+    "tr6_case0__original__h0p1": {
+      "seconds": 0.14790830000129063,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr8_case0__original__h0p1": {
+      "seconds": 0.16261160001158714,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr6_case1__original__h0p1": {
+      "seconds": 0.1586823999969056,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr8_case1__original__h0p1": {
+      "seconds": 0.16242929999134503,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr8_case4__original__h0p1": {
+      "seconds": 0.1618748000037158,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr6_case0__original__h0p05": {
+      "seconds": 0.3083556000055978,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr8_case0__original__h0p05": {
+      "seconds": 0.30203910000273027,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr6_case1__original__h0p05": {
+      "seconds": 0.30847789999097586,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr8_case1__original__h0p05": {
+      "seconds": 0.32022179999330547,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr8_case4__original__h0p05": {
+      "seconds": 0.3278289000008954,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr6_case0__original__h0p025": {
+      "seconds": 0.611670399986906,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr8_case0__original__h0p025": {
+      "seconds": 0.7257853000046453,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr6_case1__original__h0p025": {
+      "seconds": 0.6475448999990476,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr8_case1__original__h0p025": {
+      "seconds": 0.6371721000032267,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr8_case4__original__h0p025": {
+      "seconds": 0.6230006000114372,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr6_case0__constant_population__h0p1": {
+      "seconds": 0.1681084000010742,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr8_case0__constant_population__h0p1": {
+      "seconds": 0.16955230000894517,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr6_case1__constant_population__h0p1": {
+      "seconds": 0.16033110000716988,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr8_case1__constant_population__h0p1": {
+      "seconds": 0.1776434000057634,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr8_case4__constant_population__h0p1": {
+      "seconds": 0.16010759999335278,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr6_case0__constant_population__h0p05": {
+      "seconds": 0.30033139999432024,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr8_case0__constant_population__h0p05": {
+      "seconds": 0.314074800000526,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr6_case1__constant_population__h0p05": {
+      "seconds": 0.3244916999974521,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr8_case1__constant_population__h0p05": {
+      "seconds": 0.32894920000398997,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr8_case4__constant_population__h0p05": {
+      "seconds": 0.32635239999217447,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr6_case0__constant_population__h0p025": {
+      "seconds": 0.6081062000012025,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr8_case0__constant_population__h0p025": {
+      "seconds": 0.6629986999905668,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr6_case1__constant_population__h0p025": {
+      "seconds": 0.6278279999969527,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr8_case1__constant_population__h0p025": {
+      "seconds": 0.6738893000001553,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr8_case4__constant_population__h0p025": {
+      "seconds": 0.6683655999950133,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr6_case0__constant_population_differentiated__h0p1": {
+      "seconds": 0.1538689000008162,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr8_case0__constant_population_differentiated__h0p1": {
+      "seconds": 0.1656061999965459,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr6_case1__constant_population_differentiated__h0p1": {
+      "seconds": 0.1520264999999199,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr8_case1__constant_population_differentiated__h0p1": {
+      "seconds": 0.16458830000192393,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr8_case4__constant_population_differentiated__h0p1": {
+      "seconds": 0.17262189999746624,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr6_case0__constant_population_differentiated__h0p05": {
+      "seconds": 0.30115239998849574,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr8_case0__constant_population_differentiated__h0p05": {
+      "seconds": 0.30741529999068007,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr6_case1__constant_population_differentiated__h0p05": {
+      "seconds": 0.3173568000056548,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr8_case1__constant_population_differentiated__h0p05": {
+      "seconds": 0.3150097000034293,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr8_case4__constant_population_differentiated__h0p05": {
+      "seconds": 0.3126609000028111,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr6_case0__constant_population_differentiated__h0p025": {
+      "seconds": 0.6177123999950709,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr8_case0__constant_population_differentiated__h0p025": {
+      "seconds": 0.7228995000041323,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr6_case1__constant_population_differentiated__h0p025": {
+      "seconds": 0.5911406000086572,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr8_case1__constant_population_differentiated__h0p025": {
+      "seconds": 0.6246922999998787,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr8_case4__constant_population_differentiated__h0p025": {
+      "seconds": 0.658395999998902,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr6_case1_diagnostic__constant_population__h0p05": {
+      "seconds": 0.26277079999272246,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr6_case1_diagnostic__constant_population_differentiated__h0p05": {
+      "seconds": 0.26914469999610446,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr8_case4_diagnostic__constant_population__h0p05": {
+      "seconds": 0.3128651000006357,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    },
+    "tr8_case4_diagnostic__constant_population_differentiated__h0p05": {
+      "seconds": 0.2863275999989128,
+      "origin": "current_src",
+      "status": "passed",
+      "max_differences": {
+        "t": 0.0,
+        "states": 0.0,
+        "totals": 0.0,
+        "deviations": 0.0
+      },
+      "exact": true,
+      "finite": true,
+      "nonnegative": true
+    }
+  },
+  "environment": {
+    "certified": true,
+    "actual": {
+      "python": "3.13.16 (tags/v3.13.16:cbc944f, Sep 30 2026, 19:17:50) [MSC v.1944 64 bit (AMD64)]",
+      "python_version": "3.13.16",
+      "platform": "Windows-11-10.0.26200-SP0",
+      "numpy": "2.5.4",
+      "numpy_configuration": "{\n  \"Compilers\": {\n    \"c\": {\n      \"name\": \"msvc\",\n      \"linker\": \"link\",\n      \"version\": \"19.44.35229\",\n      \"commands\": \"cl\"\n    },\n    \"cython\": {\n      \"name\": \"cython\",\n      \"linker\": \"cython\",\n      \"version\": \"3.3.0\",\n      \"commands\": \"cython\"\n    },\n    \"c++\": {\n      \"name\": \"msvc\",\n      \"linker\": \"link\",\n      \"version\": \"19.44.35229\",\n      \"commands\": \"cl\"\n    }\n  },\n  \"Machine Information\": {\n    \"host\": {\n      \"cpu\": \"x86_64\",\n      \"family\": \"x86_64\",\n      \"endian\": \"little\",\n      \"system\": \"windows\"\n    },\n    \"build\": {\n      \"cpu\": \"x86_64\",\n      \"family\": \"x86_64\",\n      \"endian\": \"little\",\n      \"system\": \"windows\"\n    }\n  },\n  \"Build Dependencies\": {\n    \"blas\": {\n      \"name\": \"scipy-openblas\",\n      \"found\": true,\n      \"version\": \"0.3.34.106.0\",\n      \"detection method\": \"pkgconfig\",\n      \"include directory\": \"C:/Users/runneradmin/AppData/Local/Temp/cibw-run-_ivn3drs/cp313-win_amd64/build/venv/Lib/site-packages/scipy_openblas64/include\",\n      \"lib directory\": \"C:/Users/runneradmin/AppData/Local/Temp/cibw-run-_ivn3drs/cp313-win_amd64/build/venv/Lib/site-packages/scipy_openblas64/lib\",\n      \"openblas configuration\": \"OpenBLAS 0.3.34.106.0  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=24\",\n      \"pc file directory\": \"D:/a/numpy-release/numpy-release/.openblas\"\n    },\n    \"lapack\": {\n      \"name\": \"scipy-openblas\",\n      \"found\": true,\n      \"version\": \"0.3.34.106.0\",\n      \"detection method\": \"pkgconfig\",\n      \"include directory\": \"C:/Users/runneradmin/AppData/Local/Temp/cibw-run-_ivn3drs/cp313-win_amd64/build/venv/Lib/site-packages/scipy_openblas64/include\",\n      \"lib directory\": \"C:/Users/runneradmin/AppData/Local/Temp/cibw-run-_ivn3drs/cp313-win_amd64/build/venv/Lib/site-packages/scipy_openblas64/lib\",\n      \"openblas configuration\": \"OpenBLAS 0.3.34.106.0  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=24\",\n      \"pc file directory\": \"D:/a/numpy-release/numpy-release/.openblas\"\n    }\n  },\n  \"Python Information\": {\n    \"path\": \"C:\\\\Users\\\\runneradmin\\\\AppData\\\\Local\\\\Temp\\\\build-env-ynnkfyrr\\\\Scripts\\\\python.exe\",\n    \"version\": \"3.13\"\n  },\n  \"SIMD Extensions\": {\n    \"baseline\": [\n      \"X86_V2\"\n    ],\n    \"found\": [\n      \"X86_V3\"\n    ]\n  }\n}\n"
+    },
+    "differences": {}
+  },
+  "loaded_hpv_modules": [
+    {
+      "module": "hpv",
+      "path": "G:\\Mi unidad\\4 - Simulación\\Python_HPV\\src\\hpv\\__init__.py"
+    },
+    {
+      "module": "hpv.data",
+      "path": "G:\\Mi unidad\\4 - Simulación\\Python_HPV\\src\\hpv\\data\\__init__.py"
+    },
+    {
+      "module": "hpv.data.calculated",
+      "path": "G:\\Mi unidad\\4 - Simulación\\Python_HPV\\src\\hpv\\data\\calculated.py"
+    },
+    {
+      "module": "hpv.data.inputs",
+      "path": "G:\\Mi unidad\\4 - Simulación\\Python_HPV\\src\\hpv\\data\\inputs.py"
+    },
+    {
+      "module": "hpv.data.model_parameters",
+      "path": "G:\\Mi unidad\\4 - Simulación\\Python_HPV\\src\\hpv\\data\\model_parameters.py"
+    },
+    {
+      "module": "hpv.data.provenance",
+      "path": "G:\\Mi unidad\\4 - Simulación\\Python_HPV\\src\\hpv\\data\\provenance.py"
+    },
+    {
+      "module": "hpv.data.recalculate",
+      "path": "G:\\Mi unidad\\4 - Simulación\\Python_HPV\\src\\hpv\\data\\recalculate.py"
+    },
+    {
+      "module": "hpv.data.schema",
+      "path": "G:\\Mi unidad\\4 - Simulación\\Python_HPV\\src\\hpv\\data\\schema.py"
+    },
+    {
+      "module": "hpv.models",
+      "path": "G:\\Mi unidad\\4 - Simulación\\Python_HPV\\src\\hpv\\models\\__init__.py"
+    },
+    {
+      "module": "hpv.models.demography",
+      "path": "G:\\Mi unidad\\4 - Simulación\\Python_HPV\\src\\hpv\\models\\demography.py"
+    },
+    {
+      "module": "hpv.models.tr6",
+      "path": "G:\\Mi unidad\\4 - Simulación\\Python_HPV\\src\\hpv\\models\\tr6\\__init__.py"
+    },
+    {
+      "module": "hpv.models.tr6.equations",
+      "path": "G:\\Mi unidad\\4 - Simulación\\Python_HPV\\src\\hpv\\models\\tr6\\equations.py"
+    },
+    {
+      "module": "hpv.models.tr6.initial_conditions",
+      "path": "G:\\Mi unidad\\4 - Simulación\\Python_HPV\\src\\hpv\\models\\tr6\\initial_conditions.py"
+    },
+    {
+      "module": "hpv.models.tr6.parameters",
+      "path": "G:\\Mi unidad\\4 - Simulación\\Python_HPV\\src\\hpv\\models\\tr6\\parameters.py"
+    },
+    {
+      "module": "hpv.models.tr6.simulation",
+      "path": "G:\\Mi unidad\\4 - Simulación\\Python_HPV\\src\\hpv\\models\\tr6\\simulation.py"
+    },
+    {
+      "module": "hpv.models.tr8",
+      "path": "G:\\Mi unidad\\4 - Simulación\\Python_HPV\\src\\hpv\\models\\tr8\\__init__.py"
+    },
+    {
+      "module": "hpv.models.tr8.equations",
+      "path": "G:\\Mi unidad\\4 - Simulación\\Python_HPV\\src\\hpv\\models\\tr8\\equations.py"
+    },
+    {
+      "module": "hpv.models.tr8.initial_conditions",
+      "path": "G:\\Mi unidad\\4 - Simulación\\Python_HPV\\src\\hpv\\models\\tr8\\initial_conditions.py"
+    },
+    {
+      "module": "hpv.models.tr8.parameters",
+      "path": "G:\\Mi unidad\\4 - Simulación\\Python_HPV\\src\\hpv\\models\\tr8\\parameters.py"
+    },
+    {
+      "module": "hpv.models.tr8.simulation",
+      "path": "G:\\Mi unidad\\4 - Simulación\\Python_HPV\\src\\hpv\\models\\tr8\\simulation.py"
+    },
+    {
+      "module": "hpv.parameters",
+      "path": "G:\\Mi unidad\\4 - Simulación\\Python_HPV\\src\\hpv\\parameters\\__init__.py"
+    },
+    {
+      "module": "hpv.parameters.demography",
+      "path": "G:\\Mi unidad\\4 - Simulación\\Python_HPV\\src\\hpv\\parameters\\demography.py"
+    },
+    {
+      "module": "hpv.parameters.initial_conditions",
+      "path": "G:\\Mi unidad\\4 - Simulación\\Python_HPV\\src\\hpv\\parameters\\initial_conditions.py"
+    },
+    {
+      "module": "hpv.parameters.progression",
+      "path": "G:\\Mi unidad\\4 - Simulación\\Python_HPV\\src\\hpv\\parameters\\progression.py"
+    },
+    {
+      "module": "hpv.parameters.projections",
+      "path": "G:\\Mi unidad\\4 - Simulación\\Python_HPV\\src\\hpv\\parameters\\projections.py"
+    },
+    {
+      "module": "hpv.parameters.transmission",
+      "path": "G:\\Mi unidad\\4 - Simulación\\Python_HPV\\src\\hpv\\parameters\\transmission.py"
+    },
+    {
+      "module": "hpv.parameters.waning",
+      "path": "G:\\Mi unidad\\4 - Simulación\\Python_HPV\\src\\hpv\\parameters\\waning.py"
+    },
+    {
+      "module": "hpv.utils",
+      "path": "G:\\Mi unidad\\4 - Simulación\\Python_HPV\\src\\hpv\\utils\\__init__.py"
+    },
+    {
+      "module": "hpv.utils.colors",
+      "path": "G:\\Mi unidad\\4 - Simulación\\Python_HPV\\src\\hpv\\utils\\colors.py"
+    },
+    {
+      "module": "hpv.utils.integration",
+      "path": "G:\\Mi unidad\\4 - Simulación\\Python_HPV\\src\\hpv\\utils\\integration.py"
+    },
+    {
+      "module": "hpv.utils.numerics",
+      "path": "G:\\Mi unidad\\4 - Simulación\\Python_HPV\\src\\hpv\\utils\\numerics.py"
+    },
+    {
+      "module": "hpv.utils.vaccination",
+      "path": "G:\\Mi unidad\\4 - Simulación\\Python_HPV\\src\\hpv\\utils\\vaccination.py"
+    }
+  ]
+}

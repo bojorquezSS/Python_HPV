@@ -1,0 +1,477 @@
+{
+  "experiment": "Tr0_eC",
+  "methodology_version": "constraints_only_multistart_v2",
+  "result_layout": "run_root",
+  "vaccination_formulation": "weighted_coverage",
+  "observation_operator": "annual_incidence",
+  "model_flows": [
+    "q_I",
+    "q_C"
+  ],
+  "config": {
+    "step": 0.01,
+    "seeds": [
+      202200,
+      202201,
+      202202,
+      202203,
+      202204,
+      202205,
+      202206,
+      202207,
+      202208,
+      202209,
+      202210,
+      202211,
+      202212,
+      202213,
+      202214,
+      202215
+    ],
+    "regularizations": [
+      0.0
+    ],
+    "selected_regularization": 0.0,
+    "max_nfev": 150,
+    "vaccination_formulation": "weighted_coverage"
+  },
+  "start": "2016-01-01T00:00:00",
+  "end": "2024-01-01T00:00:00",
+  "comparison_interval": [
+    6.0,
+    7.0
+  ],
+  "observations": {
+    "year": 2022,
+    "components": {
+      "HPV_f": 14118,
+      "LSIL": 32140,
+      "HSIL": 5015,
+      "CC": 3979
+    },
+    "denominator": 24168619.0,
+    "counts": [
+      51273.0,
+      3979.0
+    ],
+    "normalized": [
+      0.002121469993796501,
+      0.00016463497562686557
+    ],
+    "source": "hpv.parameters.transmission.original_observations; hpv.parameters.progression.original_observations; R442",
+    "units": "registros durante 2022; normalizados por población femenina SICAM de referencia, no prevalencias puntuales",
+    "interpretation": "Se integra qI y qC por trayectoria durante cada año y después se promedia. Solo 2022, intervalo [6,7] (01/01/2022–01/01/2023), entra al objetivo. HPV+LSIL+HSIL como incidencia de infección de Tr0 es una hipótesis operativa, no equivalencia epidemiológica demostrada."
+  },
+  "annual_observations": {
+    "years": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023
+    ],
+    "counts": [
+      [
+        42434.0,
+        null
+      ],
+      [
+        61733.0,
+        2544.0
+      ],
+      [
+        54773.0,
+        3043.0
+      ],
+      [
+        61021.0,
+        3203.0
+      ],
+      [
+        24846.0,
+        2246.0
+      ],
+      [
+        40138.0,
+        2950.0
+      ],
+      [
+        51273.0,
+        3979.0
+      ],
+      [
+        54930.0,
+        4133.0
+      ]
+    ],
+    "denominators": [
+      22604760.0,
+      22906326.0,
+      23203138.0,
+      23485575.0,
+      23738279.0,
+      23957350.0,
+      24168619.0,
+      24380849.0
+    ],
+    "normalized": [
+      [
+        0.001877215241391636,
+        null
+      ],
+      [
+        0.002695019707656304,
+        0.0001110610230553778
+      ],
+      [
+        0.002360585882823263,
+        0.0001311460544690119
+      ],
+      [
+        0.002598233170786749,
+        0.00013638158742121495
+      ],
+      [
+        0.001046663913588681,
+        9.461511510585919e-05
+      ],
+      [
+        0.0016753939813877578,
+        0.00012313548869136195
+      ],
+      [
+        0.002121469993796501,
+        0.00016463497562686557
+      ],
+      [
+        0.002252997834488865,
+        0.0001695182969223098
+      ]
+    ],
+    "observed": [
+      [
+        true,
+        false
+      ],
+      [
+        true,
+        true
+      ],
+      [
+        true,
+        true
+      ],
+      [
+        true,
+        true
+      ],
+      [
+        true,
+        true
+      ],
+      [
+        true,
+        true
+      ],
+      [
+        true,
+        true
+      ],
+      [
+        true,
+        true
+      ]
+    ],
+    "used_in_objective": [
+      [
+        false,
+        false
+      ],
+      [
+        false,
+        false
+      ],
+      [
+        false,
+        false
+      ],
+      [
+        false,
+        false
+      ],
+      [
+        false,
+        false
+      ],
+      [
+        false,
+        false
+      ],
+      [
+        true,
+        true
+      ],
+      [
+        false,
+        false
+      ]
+    ],
+    "components": [
+      {
+        "HPV_f": 27319,
+        "LSIL": 10798,
+        "HSIL": 4317,
+        "CC": null
+      },
+      {
+        "HPV_f": 22360,
+        "LSIL": 35321,
+        "HSIL": 4052,
+        "CC": 2544
+      },
+      {
+        "HPV_f": 18316,
+        "LSIL": 32592,
+        "HSIL": 3865,
+        "CC": 3043
+      },
+      {
+        "HPV_f": 22393,
+        "LSIL": 34019,
+        "HSIL": 4609,
+        "CC": 3203
+      },
+      {
+        "HPV_f": 6686,
+        "LSIL": 15929,
+        "HSIL": 2231,
+        "CC": 2246
+      },
+      {
+        "HPV_f": 10349,
+        "LSIL": 26044,
+        "HSIL": 3745,
+        "CC": 2950
+      },
+      {
+        "HPV_f": 14118,
+        "LSIL": 32140,
+        "HSIL": 5015,
+        "CC": 3979
+      },
+      {
+        "HPV_f": 15900,
+        "LSIL": 33705,
+        "HSIL": 5325,
+        "CC": 4133
+      }
+    ],
+    "interpretation": "Se integra qI y qC por trayectoria durante cada año y después se promedia. Solo 2022, intervalo [6,7] (01/01/2022–01/01/2023), entra al objetivo. HPV+LSIL+HSIL como incidencia de infección de Tr0 es una hipótesis operativa, no equivalencia epidemiológica demostrada.",
+    "source": "SICAM providers; R344/R341 (2016), R442 (2017–2023); CC 2016 absent"
+  },
+  "demography_mode": "constant_population_differentiated",
+  "sigma": 0.0003,
+  "temporal_convention": "Se integra qI y qC por trayectoria durante cada año y después se promedia. Solo 2022, intervalo [6,7] (01/01/2022–01/01/2023), entra al objetivo. HPV+LSIL+HSIL como incidencia de infección de Tr0 es una hipótesis operativa, no equivalencia epidemiológica demostrada.",
+  "vaccine": {
+    "years": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023
+    ],
+    "coverage_f": [
+      0.9836,
+      0.9921,
+      0.9884,
+      0.97,
+      0.1122,
+      0.0045,
+      0.4801,
+      0.5775
+    ],
+    "population_weight": [
+      0.1673228659169086,
+      0.1660245177324428,
+      0.16455526273866042,
+      0.16279152025972296,
+      0.1608910095793607,
+      0.15914779500167564,
+      0.1577056215025227,
+      0.15661396223500773
+    ],
+    "original_kF": [
+      4.110473944151986,
+      4.8408925195091586,
+      4.456750180869814,
+      3.506557897319981,
+      0.11900878658220215,
+      0.004510155477886019,
+      0.6541187935924669,
+      0.8615658321849086
+    ],
+    "kM": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "source": {
+      "coverage_units": "dimensionless",
+      "rate_units": "year^-1",
+      "formula": "-ln(1-coverage)/target_years",
+      "selection_source": "F_Set_EsqVac.m cases 0..6",
+      "historical_source": "Serie 2016-2023 indicada por la investigadora para vacunacion HPV; 2018: OFFICIAL confirmado.",
+      "historical_discrepancy": "2018: seleccionado OFFICIAL=0.9884, confirmado por la investigadora; ADMIN=0.98 no seleccionado (valor usado anteriormente en esta utilidad). OFFICIAL coincide con MATLAB/10 - Trs/Set_EsqVac.m, linea 21. Se conserva la clave historical_discrepancy como trazabilidad de la seleccion.",
+      "historical_years_used": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "calendar_policy": "unique increasing integer years within 2016-2040; no extrapolation"
+    },
+    "kF": [
+      0.17981921536244508,
+      0.17997980967608884,
+      0.17750886243751016,
+      0.1718657394456812,
+      0.018216895933286462,
+      0.0007164216462209604,
+      0.07873423871617574,
+      0.09479932982018868
+    ],
+    "effective_coverage_f": [
+      0.1645787709158713,
+      0.16471292404235652,
+      0.16264642169089194,
+      0.15790777465193126,
+      0.01805197127480427,
+      0.0007161650775075404,
+      0.07571446888336116,
+      0.09044456319071696
+    ],
+    "vaccination_formulation": "weighted_coverage"
+  },
+  "scientific_restrictions": {
+    "common": "Vf0=Vm0=Rf0=Rm0=0; If0+Cf0<0.5; Im0<0.5; susceptibles by balance; nonnegative states and rates",
+    "aggregate_If0_domain": [
+      0.026976700000000003,
+      0.0360892
+    ],
+    "transferred_policy": {
+      "candidate": "G",
+      "experiment": "Tr0_eC",
+      "source": "src\\hpv\\calibrations\\tr4\\selected\\scientific_configuration.json",
+      "source_sha256": "edb6f5a18b7a1e354d5e459ac99dbf26afae208a59cfb099a6f7a8d1c4adfe8d",
+      "original_initial_policy": {
+        "estimated_initial_coordinates": [
+          "If0",
+          "L0",
+          "H0"
+        ],
+        "joint_domain": "nonnegative coordinates with the existing female population-balance constraint",
+        "initial_vaccination": "Vf0 exactly zero",
+        "interpretation": "selected descriptive Tr4 candidate; epidemiological acceptance not established",
+        "conditional_domains": {
+          "If0": [
+            0.021,
+            0.028
+          ],
+          "L0": [
+            0.0053856,
+            0.0072336
+          ],
+          "H0": [
+            0.0005911,
+            0.0008556
+          ]
+        },
+        "domain_interpretation": {
+          "If0": "Conditional R521 interpretation for If outside lesions; not independently verified",
+          "L0": "Sensitivity conditional on general LSIL prevalence fixed at 0.0528; not a complete confidence interval",
+          "H0": "Sensitivity conditional on general HSIL prevalence fixed at 0.0023; not a complete confidence interval",
+          "joint_95_percent_region": false
+        }
+      },
+      "original_conditioning": {
+        "vf0": 0.0,
+        "cf0": 0.00031800000000000003,
+        "im0": 0.05,
+        "gamma_f": 0.72,
+        "gamma_m": 1.36,
+        "r_I": 0.32,
+        "r_L": 0.22,
+        "eV": 0.93
+      },
+      "aggregate_domain": [
+        0.026976700000000003,
+        0.0360892
+      ],
+      "aggregation": "Projection of nonnegative Tr4 If0+L0+H0 onto Tr0 If0; sum of G box endpoints, no selected-state transfer.",
+      "transferred_restrictions": {
+        "common": "Vf0=Vm0=Rf0=Rm0=0; If0+Cf0<0.5; Im0<0.5; nonnegative states; susceptible states by balance",
+        "If0": "G: aggregate conditional domain [0.0269767,0.0360892], not joint 95% confidence interval",
+        "incompatible_fixed_coordinates": "Tr4 fixed Im0/Cf0 are NOT transferred: all six Tr0 coordinates remain free",
+        "rates": "Only nonnegative rates are compatible; no Tr4 rates or temporal multipliers transferred"
+      },
+      "initialization": "Common Tr0 central starting point only; G If0 starts at aggregate interval midpoint, not at selected calibrated state",
+      "selected_parameters_used": false,
+      "selected_initial_state_used": false,
+      "regularization_centers_used": false
+    }
+  },
+  "fixed_parameters": {
+    "bF": 0.03154112430050455,
+    "bM": 0.03391681917536824,
+    "dF": 0.025130344549108972,
+    "dM": 0.025516850844651016,
+    "dc": 0.12924154928481277,
+    "gamma_f": 0.72,
+    "gamma_m": 1.36,
+    "eV": 0.93,
+    "sigma": 0.0003,
+    "kM": 0.0
+  },
+  "initialization_only": {
+    "If0": 0.031532950000000004,
+    "Im0": 0.05,
+    "Cf0": 0.00031800000000000003,
+    "beta_f": 0.0005841459125157296,
+    "beta_m": 0.0008465516389037722,
+    "prC": 0.793419740777667
+  },
+  "initialization_design": "Six deterministic numerical starts, never scientific bounds or priors.\n\nOne legacy Tr0 central start; three neutral frozen-susceptible infectious\nblocks with beta_f/beta_m ratios 1/16,1,16; two perturbed initial burdens\nand growth scales. Neutrality only supplies a rate scale, not a validated R0.\nprC seed derives from qC/qI assuming temporary If balance using ONLY 2022;\nthis is a starting heuristic, never an observation or enforced equation.\n",
+  "data_objective": "sum(((mean_pathwise_annual_incidence_2022-y)/y)**2)",
+  "data_weights": [
+    222190.87185163097,
+    36894004.1758034
+  ],
+  "optional_regularization": null,
+  "regularization_justification": "Exclusively lambda=0; only the two 2022 data residuals enter the objective.",
+  "primary_mode": "unregularized",
+  "computational_rate_ceilings": {
+    "beta_f": 99.7948898457748,
+    "beta_m": 99.97448314915535,
+    "prC": 99.25486965545089
+  },
+  "computational_ceiling_origin": "Euler positivity: beta_f<1/h-max(kF)-dF; beta_m<1/h-kM-dM; prC<1/h-gamma_f-dF. Not epidemiological intervals. No clinical upper bound imported from Tr4.",
+  "numerical_transform_guard": "8 machine eps guard only at floating point endpoints, before integration; no trajectory correction",
+  "direct_prC_interpretation": "Effective direct HPV-to-CC progression in Tr0, independently fitted; never HSIL-to-CC rate from Tr4",
+  "selection": "Minimize each mode objective among starts using only 2022; outside years never influence selection",
+  "unique_data_estimate": false
+}

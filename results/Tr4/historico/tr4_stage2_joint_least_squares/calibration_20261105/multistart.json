@@ -1,0 +1,278 @@
+[
+  {
+    "label": "central_a1",
+    "theta_initial": [
+      0.024,
+      0.0062832,
+      0.0007176,
+      0.025636122368848543,
+      0.06014420963108964,
+      1.0
+    ],
+    "theta": [
+      2.311850884585919e-16,
+      0.0007668036614575771,
+      0.00013424010199322126,
+      0.07842928811846216,
+      57.7530499383148,
+      1.0409779514820365
+    ],
+    "J": 4.088670929676215,
+    "success": true,
+    "status": 2,
+    "message": "`ftol` termination condition is satisfied.",
+    "nfev": 23,
+    "njev": 21,
+    "optimality_coordinate_units": 0.00018933084474678867,
+    "active_coordinate_mask": [
+      -1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "coordinates": [
+      2.378676459438899e-16,
+      0.0007889686271212043,
+      0.0001382294594008834,
+      0.5790221917508356,
+      6.360491266736047,
+      3.0828067707433657
+    ],
+    "budget_exhausted": false,
+    "elapsed_seconds": 8.417136200005189,
+    "actual_simulations": 149,
+    "final_is_budget_checkpoint": false
+  },
+  {
+    "label": "central_prior_PL",
+    "theta_initial": [
+      0.024,
+      0.0062832,
+      0.0007176,
+      0.025636122368848543,
+      0.06014420963108964,
+      0.046451243475563404
+    ],
+    "theta": [
+      1.1808454483972548e-18,
+      0.0007668060705986359,
+      0.00013423902659760446,
+      0.0784311473744464,
+      57.7514998139949,
+      1.040956703319367
+    ],
+    "J": 4.088670929142995,
+    "success": true,
+    "status": 2,
+    "message": "`ftol` termination condition is satisfied.",
+    "nfev": 22,
+    "njev": 18,
+    "optimality_coordinate_units": 4.0909630360809534e-05,
+    "active_coordinate_mask": [
+      -1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "coordinates": [
+      1.2149785650389044e-18,
+      0.0007889711059000744,
+      0.00013822835238948714,
+      0.5790326118243396,
+      6.360464472209413,
+      3.082787294300638
+    ],
+    "budget_exhausted": false,
+    "elapsed_seconds": 7.150761500000954,
+    "actual_simulations": 130,
+    "final_is_budget_checkpoint": false
+  },
+  {
+    "label": "small_reservoir",
+    "theta_initial": [
+      0.0024,
+      0.00062832,
+      7.176e-05,
+      0.1,
+      1.0,
+      0.3
+    ],
+    "theta": [
+      2.217051997083806e-15,
+      0.0007668104034116202,
+      0.00013423640829224065,
+      0.07843410897408953,
+      57.74899104386905,
+      1.0409243386822744
+    ],
+    "J": 4.088670930148468,
+    "success": true,
+    "status": 2,
+    "message": "`ftol` termination condition is satisfied.",
+    "nfev": 11,
+    "njev": 11,
+    "optimality_coordinate_units": 0.007280436923494029,
+    "active_coordinate_mask": [
+      -1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "coordinates": [
+      2.2811373475585665e-15,
+      0.000788975563955878,
+      0.00013822565688982626,
+      0.5790492096835625,
+      6.360421105580497,
+      3.0827576275713597
+    ],
+    "budget_exhausted": false,
+    "elapsed_seconds": 4.210730400023749,
+    "actual_simulations": 77,
+    "final_is_budget_checkpoint": false
+  },
+  {
+    "label": "small_CI_high_male_transmission",
+    "theta_initial": [
+      0.001,
+      0.0005,
+      0.0001,
+      0.1,
+      50.0,
+      1.0
+    ],
+    "theta": [
+      1.0458852880337115e-15,
+      0.0007668104662634669,
+      0.0001342362063142143,
+      0.07843379113438215,
+      57.74926206090901,
+      1.0409273656086082
+    ],
+    "J": 4.088670929945192,
+    "success": true,
+    "status": 2,
+    "message": "`ftol` termination condition is satisfied.",
+    "nfev": 11,
+    "njev": 11,
+    "optimality_coordinate_units": 0.007403694355696391,
+    "active_coordinate_mask": [
+      -1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "coordinates": [
+      1.0761172922123229e-15,
+      0.0007889756286244979,
+      0.00013822544891834609,
+      0.5790474284098347,
+      6.36042579047474,
+      3.0827604022112016
+    ],
+    "budget_exhausted": false,
+    "elapsed_seconds": 4.402042100002291,
+    "actual_simulations": 77,
+    "final_is_budget_checkpoint": false
+  },
+  {
+    "label": "moderate_reservoir",
+    "theta_initial": [
+      0.005,
+      0.001,
+      0.0003,
+      0.2,
+      5.0,
+      0.1
+    ],
+    "theta": [
+      1.92157278941688e-13,
+      0.0007668183828041846,
+      0.00013423223568119458,
+      0.07843867214508396,
+      57.74513292370682,
+      1.0408721132862186
+    ],
+    "J": 4.088670935978414,
+    "success": true,
+    "status": 2,
+    "message": "`ftol` termination condition is satisfied.",
+    "nfev": 14,
+    "njev": 13,
+    "optimality_coordinate_units": 0.019768975127707405,
+    "active_coordinate_mask": [
+      -1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "coordinates": [
+      1.9771171184784094e-13,
+      0.0007889837739982024,
+      0.00013822136141250897,
+      0.5790747827798371,
+      6.360354410401324,
+      3.0827097538148336
+    ],
+    "budget_exhausted": false,
+    "elapsed_seconds": 5.713384999980917,
+    "actual_simulations": 92,
+    "final_is_budget_checkpoint": false
+  },
+  {
+    "label": "tight_selected_refinement",
+    "theta_initial": [
+      1.1808454483972548e-18,
+      0.0007668060705986359,
+      0.00013423902659760446,
+      0.0784311473744464,
+      57.7514998139949,
+      1.040956703319367
+    ],
+    "theta": [
+      8.252765484363609e-16,
+      0.0007668062984375962,
+      0.0001342387924150029,
+      0.07843142813269566,
+      57.751249979863104,
+      1.0409543314398153
+    ],
+    "J": 4.08867092917794,
+    "success": true,
+    "status": 2,
+    "message": "`ftol` termination condition is satisfied.",
+    "nfev": 2,
+    "njev": 2,
+    "optimality_coordinate_units": 3.227734847077997e-06,
+    "active_coordinate_mask": [
+      -1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "coordinates": [
+      8.491317114702957e-16,
+      0.0007889713403248709,
+      0.00013822811127985868,
+      0.5790341853053855,
+      6.360460153658087,
+      3.082785120170241
+    ],
+    "budget_exhausted": false,
+    "elapsed_seconds": 0.9709162999934051,
+    "actual_simulations": 15,
+    "final_is_budget_checkpoint": false
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "authorized_existing_files_changed": [
+    "src\\hpv\\models\\tr4\\__init__.py",
+    "src\\hpv\\models\\tr4\\parameters.py",
+    "tests\\test_tr4.py",
+    "tests\\test_tr4_simulation.py",
+    "examples\\tr4_deterministic.py"
+  ],
+  "previous_files_unchanged": 1657,
+  "new_definitions_with_Spanish_comments": 22,
+  "report_links_checked": 10,
+  "syntax_valid": true,
+  "frozen_runtime_population": "poblacion_total",
+  "tests_passed": 57,
+  "aggregate_cases_difference_percent": {
+    "HPV_f": 126.69746670420223,
+    "LSIL": 1.425578522365134,
+    "HSIL": 1.072310268316512,
+    "CC": 0.9873555354983576
+  },
+  "baseline_rates_states_and_incidence_exact": true,
+  "least_squares_calls": 0
+}

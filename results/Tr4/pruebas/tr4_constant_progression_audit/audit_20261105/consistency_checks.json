@@ -1,0 +1,30 @@
+{
+  "purpose": "Preimplementation algebraic audit only; no trajectory simulation or optimization",
+  "random_seed": 20261105,
+  "synthetic_states": 10,
+  "times": [
+    0.0,
+    0.5,
+    3.25,
+    7.5,
+    8.0
+  ],
+  "synthetic_constant_rates": {
+    "PL": 0.2,
+    "PH": 0.15,
+    "PrC": 0.3
+  },
+  "synthetic_betas": [
+    0.1,
+    0.2
+  ],
+  "rate_transfer_checks": 150,
+  "max_population_derivative_balance_error": 3.37403716077489e-16,
+  "max_derivative_transfer_error": 9.367506770274758e-17,
+  "max_observation_flow_transfer_error": 1.214306433183765e-17,
+  "same_parameter_object_used_for_derivatives_and_flows": true,
+  "historical_files_preserved": 429,
+  "no_optimization": true,
+  "no_trajectory_integration": true,
+  "model_observation_rows": 31
+}

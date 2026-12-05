@@ -1,0 +1,36 @@
+%% SBS - 09/04/2026 - 10/05/2026
+% =========================
+% Inputs: 
+%     X    = Compartimento (tiempo x escenarios)
+%   nombre = nombre del compartimento.
+% =========================
+% Uotputs
+%   If_abs_change = Cambio absoluto.
+%   If_rel_change = Cambio relativo.
+%   If_fold = Factor multiplicativo epidemiológico
+%   If_0 = Valor inicial.
+%   If_fin = Valor final.
+% =========================
+% Ejemplo:
+% =========================
+%  [If_abs_change, If_rel_change, If_Fold, If_0, If_fin] = f_P6_metricas(If, 'If');
+%%
+function [abs_change, rel_change, fold, x0, xfin] = f_P6_metricas(X, nombre)
+
+    fprintf('\n ===> Calculo de metricas de %s. \n', nombre);    
+    
+    % Valores iniciales y finales por columna
+    x0   = X(1,:);    % Fila 1      → todos los escenarios.
+    xfin = X(end,:);  % Última fila → todos los escenarios.
+
+    % Cambio absoluto (Impacto en salud pública => número de casos):
+    abs_change = xfin - x0;
+    % Cambio relativo (%) (Dinámica del sistema => qué tan rápido crece):
+    rel_change = (xfin - x0) ./ max(x0, eps);
+    
+    % Factor multiplicativo epidemiológico
+    fold = xfin ./ max(x0, eps);
+    
+end
+
+%% FIN %%

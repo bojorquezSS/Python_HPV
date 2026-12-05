@@ -1,0 +1,50 @@
+{
+  "experiment": "Tr0_eA",
+  "J_bal": 0.010880347823334559,
+  "J_raw": 0.01030578974579525,
+  "J_uniform": 0.029544812179232237,
+  "lambda_regularization": 0,
+  "regularization_objective": 0,
+  "success": true,
+  "termination": "`ftol` termination condition is satisfied.",
+  "nfev": 200,
+  "njev": 171,
+  "optimality": 5.0559492946120055e-06,
+  "selected_start": "neutral_ratio_16",
+  "converged_starts": 1,
+  "total_starts": 6,
+  "theta": [
+    0.0029912371868767375,
+    0.007022172445090459,
+    2.922000739631298e-07,
+    0.08782972616874932,
+    22.658720859381088,
+    1.1382556213179031,
+    0.9461751038681061,
+    1.408223420053435,
+    0.040563397649205184,
+    1.0731355514816125,
+    0.9779520660301163,
+    1.699191254961455
+  ],
+  "indicators": [
+    {
+      "indicator": "q_I",
+      "n": 8,
+      "weighted_objective": 0.0066046517311729065,
+      "rmse_per_100000": 28.523964934798453,
+      "mae_per_100000": 16.20886558115838,
+      "relative_rmse": 0.2613539534873842,
+      "mape_percent": 12.324728353409592
+    },
+    {
+      "indicator": "q_C",
+      "n": 7,
+      "weighted_objective": 0.004275696092161654,
+      "rmse_per_100000": 1.3491707296195676,
+      "mae_per_100000": 1.0016848842273132,
+      "relative_rmse": 0.1214105013988363,
+      "mape_percent": 8.61322809108517
+    }
+  ]
+}

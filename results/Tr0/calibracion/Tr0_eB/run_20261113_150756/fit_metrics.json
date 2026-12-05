@@ -1,0 +1,43 @@
+{
+  "strength": 0.0,
+  "start_label": "higher_initial_burden",
+  "initial_theta": [
+    0.11999999999999998,
+    0.012500000000000002,
+    0.0012720000000000001,
+    0.5044011978636087,
+    2.017604791454434,
+    0.25076108097948197
+  ],
+  "theta": [
+    0.004898319380920086,
+    0.03859194266285151,
+    0.0016793315876912603,
+    1.4788936690994081,
+    0.6579090169939522,
+    0.03352662417689024
+  ],
+  "prediction": [
+    0.00212146999370652,
+    0.00016463497563537615
+  ],
+  "residual": [
+    -4.2414650221140625e-11,
+    5.169363584980389e-11
+  ],
+  "data_objective": 4.471234540753834e-21,
+  "regularization_objective": 0.0,
+  "total_objective": 4.471234540753834e-21,
+  "success": true,
+  "message": "`gtol` termination condition is satisfied.",
+  "nfev": 41,
+  "simulations_evaluations": 156,
+  "optimality": 4.917532253682827e-11,
+  "experiment": "Tr0_eB",
+  "mode": "unregularized",
+  "methodology_version": "constraints_only_multistart_v2",
+  "nonfit_relative_rmse_q_I": 6.645593517627997,
+  "nonfit_count_q_I": 7,
+  "nonfit_relative_rmse_q_C": 3.184281449123475,
+  "nonfit_count_q_C": 6
+}

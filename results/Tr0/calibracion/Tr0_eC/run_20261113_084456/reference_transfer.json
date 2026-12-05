@@ -1,0 +1,113 @@
+{
+  "candidate": "G",
+  "experiment": "Tr0_eC",
+  "source": "src\\hpv\\calibrations\\tr4\\selected\\scientific_configuration.json",
+  "source_sha256": "edb6f5a18b7a1e354d5e459ac99dbf26afae208a59cfb099a6f7a8d1c4adfe8d",
+  "selected_tr4_parameters": {
+    "If0": 0.021000000005588076,
+    "L0": 0.007233599999999998,
+    "H0": 0.0008555999999987742,
+    "beta_f1": 0.007603002949283847,
+    "beta_m1": 37.432806544548,
+    "a2": 2.45789308517256,
+    "a3": 1.7090823578715209,
+    "a4": 2.2209356289653885,
+    "PL1": 0.1231935733599253,
+    "PH1": 0.019444164354859638,
+    "PrC1": 0.1526180242942624,
+    "b2": 2.39729045694773,
+    "b3": 1.817149130284749,
+    "b4": 4.615652207738548
+  },
+  "selected_tr4_initial": {
+    "Sf": 0.9705927999944132,
+    "Vf": 0.0,
+    "If": 0.021000000005588076,
+    "L": 0.007233599999999998,
+    "H": 0.0008555999999987742,
+    "Cf": 0.00031800000000000003,
+    "Sm": 0.95,
+    "Im": 0.05
+  },
+  "original_initial_policy": {
+    "estimated_initial_coordinates": [
+      "If0",
+      "L0",
+      "H0"
+    ],
+    "joint_domain": "nonnegative coordinates with the existing female population-balance constraint",
+    "initial_vaccination": "Vf0 exactly zero",
+    "interpretation": "selected descriptive Tr4 candidate; epidemiological acceptance not established",
+    "conditional_domains": {
+      "If0": [
+        0.021,
+        0.028
+      ],
+      "L0": [
+        0.0053856,
+        0.0072336
+      ],
+      "H0": [
+        0.0005911,
+        0.0008556
+      ]
+    },
+    "domain_interpretation": {
+      "If0": "Conditional R521 interpretation for If outside lesions; not independently verified",
+      "L0": "Sensitivity conditional on general LSIL prevalence fixed at 0.0528; not a complete confidence interval",
+      "H0": "Sensitivity conditional on general HSIL prevalence fixed at 0.0023; not a complete confidence interval",
+      "joint_95_percent_region": false
+    }
+  },
+  "original_conditioning": {
+    "vf0": 0.0,
+    "cf0": 0.00031800000000000003,
+    "im0": 0.05,
+    "gamma_f": 0.72,
+    "gamma_m": 1.36,
+    "r_I": 0.32,
+    "r_L": 0.22,
+    "eV": 0.93
+  },
+  "original_restrictions": {
+    "nonnegative_states_and_rates": true,
+    "female_population_constraint": "If0+L0+H0 <= 1-Vf0-Cf0; Sf by balance",
+    "fixed_vf0": 0.0,
+    "fixed_im0": 0.05,
+    "fixed_cf0": 0.00031800000000000003,
+    "conditional_domains": {
+      "If0": [
+        0.021,
+        0.028
+      ],
+      "L0": [
+        0.0053856,
+        0.0072336
+      ],
+      "H0": [
+        0.0005911,
+        0.0008556
+      ]
+    },
+    "rate_structure": "Tr4 has separate LSIL/HSIL progression and four transmission/progression blocks; not transferred"
+  },
+  "mapped_If0": 0.02908920000558685,
+  "mapped_Im0": 0.05,
+  "mapped_Cf0": 0.00031800000000000003,
+  "aggregate_domain": [
+    0.026976700000000003,
+    0.0360892
+  ],
+  "vaccination_transfer": {
+    "original_vf0": 0.0,
+    "transferred_vf0": 0.0,
+    "susceptible_increment_from_dropping_vaccination": 0.0,
+    "interpretation": "Vf0 is never transferred. With the currently selected F1/G it is already zero."
+  },
+  "transferred_restrictions": {
+    "common": "Vf0=Vm0=Rf0=Rm0=0; If0+Cf0<0.5; Im0<0.5; susceptible states determined by balance",
+    "If0": "G: sum of component lower/upper bounds, [0.0269767,0.0360892]; conditional sensitivity domain, not joint 95% confidence region",
+    "freed_coordinates": "Im0 and Cf0 fixed in Tr4, explicitly estimated in Tr0 with selected values as regularization anchors",
+    "rates": "beta_f, beta_m and direct HPV-to-CC prC references from Tr0; no Tr4 rate transfer"
+  }
+}

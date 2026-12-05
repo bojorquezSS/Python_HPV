@@ -1,0 +1,186 @@
+{
+  "A_If0_0024_necessary_Jbal_lower_bound": 26.116920740610958,
+  "B_Bf0_0024_necessary_Jbal_lower_bound": 3.2905394303772346,
+  "B_inequality_coefficients_fraction_per_case": [
+    6.012031308631046e-08,
+    8.156087793087174e-07,
+    2.5181429668061326e-07
+  ],
+  "B_Cauchy_coefficients_for_weighted_residuals": [
+    0.004569210504323516,
+    0.009319661225642008,
+    0.0020422423616924187
+  ],
+  "bound_scope": "Current fitted progression/recovery/regression/demography and unchanged observation operator. Mathematical lower bounds, not optimized objectives or alternative predictions.",
+  "If0_one_sided_probe_step_archived": 1e-05,
+  "If0_local_objective_derivative_from_archived_jacobian": 64.788719551124,
+  "If0_gradient_terms": [
+    {
+      "year": 2016,
+      "indicator": "HPV_f",
+      "contribution": -9.30816542297195
+    },
+    {
+      "year": 2016,
+      "indicator": "LSIL",
+      "contribution": 83.23773437816793
+    },
+    {
+      "year": 2016,
+      "indicator": "HSIL",
+      "contribution": -11.617435028631151
+    },
+    {
+      "year": 2017,
+      "indicator": "HPV_f",
+      "contribution": 12.678952261780132
+    },
+    {
+      "year": 2017,
+      "indicator": "LSIL",
+      "contribution": -4.3620927960376426
+    },
+    {
+      "year": 2017,
+      "indicator": "HSIL",
+      "contribution": -1.325852316741427
+    },
+    {
+      "year": 2017,
+      "indicator": "CC",
+      "contribution": -1.7260187310752078
+    },
+    {
+      "year": 2018,
+      "indicator": "HPV_f",
+      "contribution": -4.3990997389072275
+    },
+    {
+      "year": 2018,
+      "indicator": "LSIL",
+      "contribution": -4.5822815230057445
+    },
+    {
+      "year": 2018,
+      "indicator": "HSIL",
+      "contribution": 12.816928353358897
+    },
+    {
+      "year": 2018,
+      "indicator": "CC",
+      "contribution": 0.7387203743797497
+    },
+    {
+      "year": 2019,
+      "indicator": "HPV_f",
+      "contribution": -20.45347090940615
+    },
+    {
+      "year": 2019,
+      "indicator": "LSIL",
+      "contribution": -13.877691639409795
+    },
+    {
+      "year": 2019,
+      "indicator": "HSIL",
+      "contribution": 1.1734421209138002
+    },
+    {
+      "year": 2019,
+      "indicator": "CC",
+      "contribution": 6.854642683318224
+    },
+    {
+      "year": 2020,
+      "indicator": "HPV_f",
+      "contribution": 4.473265647977439
+    },
+    {
+      "year": 2020,
+      "indicator": "LSIL",
+      "contribution": 8.155650078468069
+    },
+    {
+      "year": 2020,
+      "indicator": "HSIL",
+      "contribution": 14.336967724923293
+    },
+    {
+      "year": 2020,
+      "indicator": "CC",
+      "contribution": 12.240095094480822
+    },
+    {
+      "year": 2021,
+      "indicator": "HPV_f",
+      "contribution": 3.552499316641389
+    },
+    {
+      "year": 2021,
+      "indicator": "LSIL",
+      "contribution": 1.94565145597119
+    },
+    {
+      "year": 2021,
+      "indicator": "HSIL",
+      "contribution": 5.5043072950411185
+    },
+    {
+      "year": 2021,
+      "indicator": "CC",
+      "contribution": 6.211919539847549
+    },
+    {
+      "year": 2022,
+      "indicator": "HPV_f",
+      "contribution": 9.890583550071163
+    },
+    {
+      "year": 2022,
+      "indicator": "LSIL",
+      "contribution": -5.797358854193114
+    },
+    {
+      "year": 2022,
+      "indicator": "HSIL",
+      "contribution": -5.081476706899623
+    },
+    {
+      "year": 2022,
+      "indicator": "CC",
+      "contribution": -11.946186450145095
+    },
+    {
+      "year": 2023,
+      "indicator": "HPV_f",
+      "contribution": 6.072541083425254
+    },
+    {
+      "year": 2023,
+      "indicator": "LSIL",
+      "contribution": -6.849274053913878
+    },
+    {
+      "year": 2023,
+      "indicator": "HSIL",
+      "contribution": -9.343027963310513
+    },
+    {
+      "year": 2023,
+      "indicator": "CC",
+      "contribution": -14.425749272993508
+    }
+  ],
+  "If0_PL_column_cosine": 0.8369919748823597,
+  "If0_L0_column_cosine": 0.93860613447605,
+  "H0_PrC_column_cosine": 0.6598547405584002,
+  "beta_column_cosine": 0.9995717346421406,
+  "local_diagnostic_condition": 1244.8860615233198,
+  "local_diagnostic_scope": "Archived finite differences only. No newly evaluated trajectory, gradient, profile or parameter probe. The derivative is approximate and one-sided at If0.",
+  "source_sha256": {
+    "results\\tr4_initial_conditions_progression_compatibility\\audit_20261110_bb813266\\conditional_bounds.json": "9693e2bdaddfbf7480f3df5eb597cc846a8869585b48d0b14a989aa3be30e509",
+    "results\\tr4_zero_initial_vaccination\\run_20261110_72e9b4a6\\M1_Vf0_zero\\identifiability.json": "0d1d40aac932d1d0dda60f09ad09e721c675e347178719a819015d5145a37e71",
+    "results\\tr4_zero_initial_vaccination\\run_20261110_72e9b4a6\\M1_Vf0_zero\\annual_predictions_2016_2023.csv": "933d0851406a3a59c33aeb14db12cdce3df3cff31a3636c84609aab780705fe6",
+    "results\\tr4_zero_initial_vaccination\\run_20261110_72e9b4a6\\scales.csv": "cf4dd323fe97c734e2967ec4740df47c227b9b63d43e340afd29642b577ecc59"
+  }
+}

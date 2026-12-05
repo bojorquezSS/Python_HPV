@@ -1,0 +1,16 @@
+{
+  "actual_simulations": 22,
+  "elapsed_seconds": 2.4091689001070336,
+  "preflight": {
+    "tests_passed": true,
+    "tests": 8,
+    "actual_simulations": 5,
+    "elapsed_seconds": 0.5184746000450104,
+    "reference_C_reproduction_error_cases": 0.0,
+    "scope": "Five fixed full trajectories incl M1 equivalence and C reproduction; no optimization"
+  },
+  "post_search_simulations": 17,
+  "max_simulations": 120,
+  "max_seconds": 60.0,
+  "scope": "Focused fixed-trajectory checks, strict candidates and one local 10-parameter Jacobian; no broad sensitivity"
+}

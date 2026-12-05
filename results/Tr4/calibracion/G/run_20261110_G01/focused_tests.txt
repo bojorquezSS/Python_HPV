@@ -1,0 +1,13 @@
+test_F_provider_and_same_observation_contract (__main__.ExperimentGTests.test_F_provider_and_same_observation_contract) ... ok
+test_archived_F2_reproduction_without_refitting (__main__.ExperimentGTests.test_archived_F2_reproduction_without_refitting) ... ok
+test_continuity_balance_and_annual_accumulators (__main__.ExperimentGTests.test_continuity_balance_and_annual_accumulators) ... ok
+test_fourteen_coordinates_domains_and_all_vertices (__main__.ExperimentGTests.test_fourteen_coordinates_domains_and_all_vertices) ... ok
+test_local_14_column_jacobian_at_both_CI_boundaries_with_analytic_map (__main__.ExperimentGTests.test_local_14_column_jacobian_at_both_CI_boundaries_with_analytic_map) ... ok
+test_original_flows_and_independent_four_blocks (__main__.ExperimentGTests.test_original_flows_and_independent_four_blocks) ... ok
+test_six_reproducible_feasible_seeds_and_fixed_conditions (__main__.ExperimentGTests.test_six_reproducible_feasible_seeds_and_fixed_conditions) ... ok
+test_strict_precision_and_quadrature (__main__.ExperimentGTests.test_strict_precision_and_quadrature) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.538s
+
+OK

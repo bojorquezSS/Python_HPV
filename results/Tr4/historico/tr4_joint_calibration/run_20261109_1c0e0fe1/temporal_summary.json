@@ -1,0 +1,14 @@
+{
+  "training": {
+    "comparisons": 19,
+    "same_direction": 13
+  },
+  "validation_crossing": {
+    "comparisons": 4,
+    "same_direction": 1
+  },
+  "validation_internal": {
+    "comparisons": 4,
+    "same_direction": 0
+  }
+}

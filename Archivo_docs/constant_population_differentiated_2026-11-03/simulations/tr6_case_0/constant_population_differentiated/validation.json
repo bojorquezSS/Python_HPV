@@ -1,0 +1,173 @@
+{
+  "configuration": {
+    "demography_mode": "constant_population_differentiated",
+    "model": "Tr6",
+    "years": [
+      2016,
+      2040
+    ],
+    "duration_years": 24,
+    "method": "RK4",
+    "steps": [
+      0.1,
+      0.05,
+      0.025
+    ],
+    "beta_mode": "tr6_calculated",
+    "vaccination_scenario": "historical_then_fixed",
+    "case": 0,
+    "negative_tolerance": 1e-12,
+    "annual_boundary_policy": "split at integer years; left-limit k4 before each change"
+  },
+  "dt_0.1": {
+    "demography_mode": "constant_population_differentiated",
+    "max_total_change_f": 5.551115123125783e-16,
+    "max_total_change_m": 6.661338147750939e-16,
+    "finite": true,
+    "negative_tolerance": 1e-12,
+    "nonnegative_within_tolerance": true,
+    "minimum_by_compartment": {
+      "Sf": 0.025729208069932542,
+      "Vf": 0.027775595742206824,
+      "If": 1.2969533246623045e-06,
+      "L": 1.31006168418422e-05,
+      "H": 5.969293667362105e-06,
+      "Cf": 0.00031800000000000003,
+      "Sm": 0.95,
+      "Im": 1.8337438924138962e-06
+    },
+    "max_balance_residual_f": 2.318159770045569e-16,
+    "max_balance_residual_m": 6.938893903907228e-18,
+    "max_protection_transfer_residual": 2.706168622523819e-16,
+    "final_state": {
+      "Sf": 0.8941386056223719,
+      "Vf": 0.10448565952687719,
+      "If": 1.2969533246623045e-06,
+      "L": 1.31006168418422e-05,
+      "H": 5.969293667362105e-06,
+      "Cf": 0.0013553679869170747,
+      "Sm": 0.9999981662561078,
+      "Im": 1.8337438924138962e-06
+    },
+    "final_Nf": 0.9999999999999999,
+    "final_Nm": 1.0000000000000002
+  },
+  "dt_0.05": {
+    "demography_mode": "constant_population_differentiated",
+    "max_total_change_f": 5.551115123125783e-16,
+    "max_total_change_m": 7.771561172376096e-16,
+    "finite": true,
+    "negative_tolerance": 1e-12,
+    "nonnegative_within_tolerance": true,
+    "minimum_by_compartment": {
+      "Sf": 0.02572861454147142,
+      "Vf": 0.027775595742206824,
+      "If": 1.2969528062284549e-06,
+      "L": 1.3100612340242648e-05,
+      "H": 5.969291791078146e-06,
+      "Cf": 0.00031800000000000003,
+      "Sm": 0.95,
+      "Im": 1.8337433291711992e-06
+    },
+    "max_balance_residual_f": 4.2617276894973966e-16,
+    "max_balance_residual_m": 1.3877787807814457e-17,
+    "max_protection_transfer_residual": 2.636779683484747e-16,
+    "final_state": {
+      "Sf": 0.894138604561076,
+      "Vf": 0.10448566075744542,
+      "If": 1.2969528062284549e-06,
+      "L": 1.3100612340242648e-05,
+      "H": 5.969291791078146e-06,
+      "Cf": 0.001355367824540971,
+      "Sm": 0.99999816625667,
+      "Im": 1.8337433291711992e-06
+    },
+    "final_Nf": 0.9999999999999999,
+    "final_Nm": 0.9999999999999992
+  },
+  "dt_0.025": {
+    "demography_mode": "constant_population_differentiated",
+    "max_total_change_f": 1.1102230246251565e-15,
+    "max_total_change_m": 1.4432899320127035e-15,
+    "finite": true,
+    "negative_tolerance": 1e-12,
+    "nonnegative_within_tolerance": true,
+    "minimum_by_compartment": {
+      "Sf": 0.025728584397635316,
+      "Vf": 0.027775595742206824,
+      "If": 1.2969527776861775e-06,
+      "L": 1.310061209294635e-05,
+      "H": 5.969291688903756e-06,
+      "Cf": 0.00031800000000000003,
+      "Sm": 0.95,
+      "Im": 1.8337432985808353e-06
+    },
+    "max_balance_residual_f": 1.0223010047001602e-15,
+    "max_balance_residual_m": 1.3877787807814457e-17,
+    "max_protection_transfer_residual": 3.5214886562329184e-16,
+    "final_state": {
+      "Sf": 0.8941386044846565,
+      "Vf": 0.10448566084135855,
+      "If": 1.2969527776861775e-06,
+      "L": 1.310061209294635e-05,
+      "H": 5.969291688903756e-06,
+      "Cf": 0.0013553678174254254,
+      "Sm": 0.9999981662567,
+      "Im": 1.8337432985808353e-06
+    },
+    "final_Nf": 1.0000000000000002,
+    "final_Nm": 0.9999999999999986
+  },
+  "max_difference_0.05_0.025": 6.297521733478195e-06,
+  "max_absolute_step_difference": 0.00011967363315862345,
+  "step_difference_by_compartment": {
+    "Sf": 0.00011967363315862345,
+    "Vf": 0.0001196593915598898,
+    "If": 9.842708979714704e-08,
+    "L": 7.002887832292803e-08,
+    "H": 1.489227703611526e-09,
+    "Cf": 1.7119529747804119e-09,
+    "Sm": 5.7078482162964406e-08,
+    "Im": 5.7078482072758785e-08
+  },
+  "max_difference_at": {
+    "year": 2016.2,
+    "compartment": "Sf"
+  },
+  "omega_selection": {
+    "group": "A16",
+    "alpha": 0.01,
+    "variant": "central",
+    "source": "group"
+  },
+  "omega": 0.10302999672324445,
+  "omega_provenance": {
+    "matlab_name": "pf.omega",
+    "source": "Matlab/4 - Perdida de inmunidad/Decaimiento_D_Anticuerpos.m",
+    "units": "year^-1",
+    "years": [],
+    "classification": "model_specific",
+    "notes": "waning.omega_annual.A16; requested group=A16, alpha=0.01, variant=central, source=group. Direct group result, distinct from MATLAB matrix assembly. Annual result already converted by central waning; do not multiply by 12 again.",
+    "times": [],
+    "time_unit": "",
+    "references": "Identifiers/comments preserved in source module and MATLAB snapshot."
+  },
+  "vaccination_2018_OFFICIAL": 0.9884,
+  "k_f_2023": 0.8615658321849086,
+  "k_f_2024": 0.0,
+  "balance_residual_scope": "algebraic derivative identities at stored states; not finite-difference trajectory errors",
+  "figures": [
+    "docs\\constant_population_differentiated_2026-11-03\\simulations\\tr6_case_0\\constant_population_differentiated\\female_compartments.png",
+    "docs\\constant_population_differentiated_2026-11-03\\simulations\\tr6_case_0\\constant_population_differentiated\\female_compartments.svg",
+    "docs\\constant_population_differentiated_2026-11-03\\simulations\\tr6_case_0\\constant_population_differentiated\\male_compartments.png",
+    "docs\\constant_population_differentiated_2026-11-03\\simulations\\tr6_case_0\\constant_population_differentiated\\male_compartments.svg",
+    "docs\\constant_population_differentiated_2026-11-03\\simulations\\tr6_case_0\\constant_population_differentiated\\population_totals.png",
+    "docs\\constant_population_differentiated_2026-11-03\\simulations\\tr6_case_0\\constant_population_differentiated\\population_totals.svg",
+    "docs\\constant_population_differentiated_2026-11-03\\simulations\\tr6_case_0\\constant_population_differentiated\\transmission_beta.png",
+    "docs\\constant_population_differentiated_2026-11-03\\simulations\\tr6_case_0\\constant_population_differentiated\\transmission_beta.svg",
+    "docs\\constant_population_differentiated_2026-11-03\\simulations\\tr6_case_0\\constant_population_differentiated\\vaccination_kf.png",
+    "docs\\constant_population_differentiated_2026-11-03\\simulations\\tr6_case_0\\constant_population_differentiated\\vaccination_kf.svg",
+    "docs\\constant_population_differentiated_2026-11-03\\simulations\\tr6_case_0\\constant_population_differentiated\\protection_loss.png",
+    "docs\\constant_population_differentiated_2026-11-03\\simulations\\tr6_case_0\\constant_population_differentiated\\protection_loss.svg"
+  ]
+}

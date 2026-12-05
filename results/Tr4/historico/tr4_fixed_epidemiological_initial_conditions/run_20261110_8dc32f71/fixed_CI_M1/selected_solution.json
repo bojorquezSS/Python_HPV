@@ -1,0 +1,20 @@
+{
+  "model": "M1_fixed_epidemiological_CI",
+  "theta": {
+    "beta_f1": 0.007774463232203078,
+    "beta_m1": 35.9645174230277,
+    "a2": 2.2223483999078364,
+    "PL": 0.12607889894902483,
+    "PH": 0.046783940769472177,
+    "PrC": 0.23480447163205953
+  },
+  "label": "reference_B_rates",
+  "converged": true,
+  "provisional": false,
+  "selection_rule": "Numerically admissible and strictly verified candidates; joint solver convergence preferred, then lowest J_bal in that category; otherwise lowest J_bal provisional. Seed order breaks ties. J_raw is descriptive only. No clinical acceptance is implied.",
+  "status": "Numerical candidate conditional on fixed CI; scientific plausibility not established",
+  "J_bal": 1.5559972385322738,
+  "J_raw": 1.4760532176815835,
+  "J_uniform": 1.316115593475627,
+  "frozen_utc": "2026-11-10T18:21:03.776548+00:00"
+}

@@ -1,0 +1,6 @@
+{
+  "error": "Incorrect reference to E.REFERENCE_ROOT before search; corrected to explicit F.REFERENCE_ROOT pointing to frozen E output",
+  "searches_started": 0,
+  "actual_simulations": 0,
+  "objective_or_seed_changes": false
+}

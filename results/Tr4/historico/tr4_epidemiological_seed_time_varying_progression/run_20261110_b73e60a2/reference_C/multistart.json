@@ -1,0 +1,626 @@
+[
+  {
+    "label": "reference_A_rates",
+    "order": 0,
+    "theta_initial": [
+      0.010482947459255418,
+      175.85498595142008,
+      1.0348804526391873,
+      2.449666988281436,
+      0.0660770725249304,
+      0.8432773018628599
+    ],
+    "theta": [
+      0.007774493184974925,
+      35.96430024991168,
+      2.2223495639762705,
+      0.12607883979370457,
+      0.04678395381523373,
+      0.23480406742006443
+    ],
+    "J_bal": 1.555997239770434,
+    "success": true,
+    "message": "`gtol` termination condition is satisfied.",
+    "status": 1,
+    "blocks": [
+      {
+        "label": "rates",
+        "theta_initial": [
+          0.010482947459255418,
+          175.85498595142008,
+          1.0348804526391873,
+          2.449666988281436,
+          0.0660770725249304,
+          0.8432773018628599
+        ],
+        "theta": [
+          0.007773139203418546,
+          35.97340055335477,
+          2.222324834291041,
+          0.12607865939294008,
+          0.04678401302718332,
+          0.23480545700526473
+        ],
+        "J_bal": 1.5559972401399786,
+        "success": true,
+        "status": 2,
+        "message": "`ftol` termination condition is satisfied.",
+        "nfev": 13,
+        "njev": 11,
+        "optimality": 1.3562912588591927e-05,
+        "active_mask": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "actual_simulations": 79,
+        "elapsed_seconds": 2.2600774000165984,
+        "budget_exhausted": false,
+        "numerical_failure": false
+      },
+      {
+        "label": "joint_six_rates",
+        "theta_initial": [
+          0.007773139203418546,
+          35.97340055335477,
+          2.222324834291041,
+          0.12607865939294008,
+          0.04678401302718332,
+          0.23480545700526473
+        ],
+        "theta": [
+          0.007774493184974925,
+          35.96430024991168,
+          2.2223495639762705,
+          0.12607883979370457,
+          0.04678395381523373,
+          0.23480406742006443
+        ],
+        "J_bal": 1.555997239770434,
+        "success": true,
+        "status": 1,
+        "message": "`gtol` termination condition is satisfied.",
+        "nfev": 5,
+        "njev": 3,
+        "optimality": 8.032858823161088e-07,
+        "active_mask": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "actual_simulations": 23,
+        "elapsed_seconds": 0.6328345000511035,
+        "budget_exhausted": false,
+        "numerical_failure": false
+      }
+    ],
+    "actual_simulations": 102,
+    "elapsed_seconds": 2.8930931000504643
+  },
+  {
+    "label": "reference_B_rates",
+    "order": 1,
+    "theta_initial": [
+      0.010098273026854438,
+      179.73059534979762,
+      1.045430834228871,
+      2.451304102902968,
+      0.06610679178100064,
+      0.8437956613180275
+    ],
+    "theta": [
+      0.007774463232203078,
+      35.9645174230277,
+      2.2223483999078364,
+      0.12607889894902483,
+      0.046783940769472177,
+      0.23480447163205953
+    ],
+    "J_bal": 1.5559972397634918,
+    "success": true,
+    "message": "`ftol` termination condition is satisfied.",
+    "status": 2,
+    "blocks": [
+      {
+        "label": "rates",
+        "theta_initial": [
+          0.010098273026854438,
+          179.73059534979762,
+          1.045430834228871,
+          2.451304102902968,
+          0.06610679178100064,
+          0.8437956613180275
+        ],
+        "theta": [
+          0.007775080935934609,
+          35.960356231165946,
+          2.222367217565297,
+          0.12607904712669732,
+          0.04678398314734992,
+          0.23480188455496456
+        ],
+        "J_bal": 1.5559972400622062,
+        "success": true,
+        "status": 2,
+        "message": "`ftol` termination condition is satisfied.",
+        "nfev": 14,
+        "njev": 10,
+        "optimality": 1.5630886955713276e-05,
+        "active_mask": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "actual_simulations": 74,
+        "elapsed_seconds": 2.126146599999629,
+        "budget_exhausted": false,
+        "numerical_failure": false
+      },
+      {
+        "label": "joint_six_rates",
+        "theta_initial": [
+          0.007775080935934609,
+          35.960356231165946,
+          2.222367217565297,
+          0.12607904712669732,
+          0.04678398314734992,
+          0.23480188455496456
+        ],
+        "theta": [
+          0.007774463232203078,
+          35.9645174230277,
+          2.2223483999078364,
+          0.12607889894902483,
+          0.046783940769472177,
+          0.23480447163205953
+        ],
+        "J_bal": 1.5559972397634918,
+        "success": true,
+        "status": 2,
+        "message": "`ftol` termination condition is satisfied.",
+        "nfev": 4,
+        "njev": 2,
+        "optimality": 1.8772229069527838e-06,
+        "active_mask": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "actual_simulations": 9,
+        "elapsed_seconds": 0.25899689993821084,
+        "budget_exhausted": false,
+        "numerical_failure": false
+      }
+    ],
+    "actual_simulations": 83,
+    "elapsed_seconds": 2.3852869999827817
+  },
+  {
+    "label": "numeric_rates_reference",
+    "order": 2,
+    "theta_initial": [
+      0.1,
+      1.0,
+      1.0,
+      0.1,
+      0.1,
+      0.05
+    ],
+    "theta": [
+      0.00776710762423644,
+      36.01284985676146,
+      2.222258273991842,
+      0.12607764491192475,
+      0.046784242637322455,
+      0.23480263895804077
+    ],
+    "J_bal": 1.5559972550734715,
+    "success": true,
+    "message": "`ftol` termination condition is satisfied.",
+    "status": 2,
+    "blocks": [
+      {
+        "label": "rates",
+        "theta_initial": [
+          0.1,
+          1.0,
+          1.0,
+          0.1,
+          0.1,
+          0.05
+        ],
+        "theta": [
+          0.007755719656795103,
+          36.073330880117474,
+          2.221526105383282,
+          0.12613527740005867,
+          0.046752628684126274,
+          0.23480165233834716
+        ],
+        "J_bal": 1.5559982725391268,
+        "success": false,
+        "status": 0,
+        "message": "The maximum number of function evaluations is exceeded.",
+        "nfev": 15,
+        "njev": 12,
+        "optimality": 0.011380616007867356,
+        "active_mask": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "actual_simulations": 87,
+        "elapsed_seconds": 2.4496880000224337,
+        "budget_exhausted": true,
+        "numerical_failure": false
+      },
+      {
+        "label": "joint_six_rates",
+        "theta_initial": [
+          0.007755719656795103,
+          36.073330880117474,
+          2.221526105383282,
+          0.12613527740005867,
+          0.046752628684126274,
+          0.23480165233834716
+        ],
+        "theta": [
+          0.00776710762423644,
+          36.01284985676146,
+          2.222258273991842,
+          0.12607764491192475,
+          0.046784242637322455,
+          0.23480263895804077
+        ],
+        "J_bal": 1.5559972550734715,
+        "success": true,
+        "status": 2,
+        "message": "`ftol` termination condition is satisfied.",
+        "nfev": 7,
+        "njev": 4,
+        "optimality": 5.232654228995907e-05,
+        "active_mask": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "actual_simulations": 31,
+        "elapsed_seconds": 0.8854099999880418,
+        "budget_exhausted": false,
+        "numerical_failure": false
+      }
+    ],
+    "actual_simulations": 118,
+    "elapsed_seconds": 3.3352249999297783
+  },
+  {
+    "label": "independent_1",
+    "order": 3,
+    "theta_initial": [
+      0.18883486579455078,
+      5.668443229540628,
+      1.2265941982562525,
+      0.3153171294522032,
+      0.06199903866934461,
+      0.1241804952376538
+    ],
+    "theta": [
+      0.007777981739870425,
+      35.94151329238782,
+      2.2223866386945317,
+      0.12607898433300577,
+      0.046783962777143445,
+      0.2348029909846861
+    ],
+    "J_bal": 1.5559972439896625,
+    "success": true,
+    "message": "`ftol` termination condition is satisfied.",
+    "status": 2,
+    "blocks": [
+      {
+        "label": "rates",
+        "theta_initial": [
+          0.18883486579455078,
+          5.668443229540628,
+          1.2265941982562525,
+          0.3153171294522032,
+          0.06199903866934461,
+          0.1241804952376538
+        ],
+        "theta": [
+          0.0078032647384571946,
+          35.53177482872778,
+          2.222108848140263,
+          0.12598421195603945,
+          0.04679691303190212,
+          0.2348073304169659
+        ],
+        "J_bal": 1.5560482043570052,
+        "success": false,
+        "status": 0,
+        "message": "The maximum number of function evaluations is exceeded.",
+        "nfev": 15,
+        "njev": 12,
+        "optimality": 0.12556017791044732,
+        "active_mask": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "actual_simulations": 87,
+        "elapsed_seconds": 2.4199888000730425,
+        "budget_exhausted": true,
+        "numerical_failure": false
+      },
+      {
+        "label": "joint_six_rates",
+        "theta_initial": [
+          0.0078032647384571946,
+          35.53177482872778,
+          2.222108848140263,
+          0.12598421195603945,
+          0.04679691303190212,
+          0.2348073304169659
+        ],
+        "theta": [
+          0.007777981739870425,
+          35.94151329238782,
+          2.2223866386945317,
+          0.12607898433300577,
+          0.046783962777143445,
+          0.2348029909846861
+        ],
+        "J_bal": 1.5559972439896625,
+        "success": true,
+        "status": 2,
+        "message": "`ftol` termination condition is satisfied.",
+        "nfev": 9,
+        "njev": 6,
+        "optimality": 2.615821107460059e-05,
+        "active_mask": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "actual_simulations": 39,
+        "elapsed_seconds": 1.0793177000014111,
+        "budget_exhausted": false,
+        "numerical_failure": false
+      }
+    ],
+    "actual_simulations": 126,
+    "elapsed_seconds": 3.4994275000644848
+  },
+  {
+    "label": "independent_2",
+    "order": 4,
+    "theta_initial": [
+      0.07752877689054974,
+      0.6551860691977416,
+      1.2447364055144174,
+      0.0605180734907816,
+      0.37699275264957854,
+      0.010714707366400454
+    ],
+    "theta": [
+      0.00777459792577068,
+      35.96356478031775,
+      2.222359388386552,
+      0.12607715007932221,
+      0.04678393054615862,
+      0.23481090020642867
+    ],
+    "J_bal": 1.5559972400566693,
+    "success": true,
+    "message": "`ftol` termination condition is satisfied.",
+    "status": 2,
+    "blocks": [
+      {
+        "label": "rates",
+        "theta_initial": [
+          0.07752877689054974,
+          0.6551860691977416,
+          1.2447364055144174,
+          0.0605180734907816,
+          0.37699275264957854,
+          0.010714707366400454
+        ],
+        "theta": [
+          0.008125586305648308,
+          33.784257173800626,
+          2.2276703562972595,
+          0.1256784134112389,
+          0.046803517375039794,
+          0.23484184724621737
+        ],
+        "J_bal": 1.5560403567145962,
+        "success": false,
+        "status": 0,
+        "message": "The maximum number of function evaluations is exceeded.",
+        "nfev": 15,
+        "njev": 10,
+        "optimality": 0.004219411863155803,
+        "active_mask": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "actual_simulations": 75,
+        "elapsed_seconds": 2.0259899999946356,
+        "budget_exhausted": true,
+        "numerical_failure": false
+      },
+      {
+        "label": "joint_six_rates",
+        "theta_initial": [
+          0.008125586305648308,
+          33.784257173800626,
+          2.2276703562972595,
+          0.1256784134112389,
+          0.046803517375039794,
+          0.23484184724621737
+        ],
+        "theta": [
+          0.00777459792577068,
+          35.96356478031775,
+          2.222359388386552,
+          0.12607715007932221,
+          0.04678393054615862,
+          0.23481090020642867
+        ],
+        "J_bal": 1.5559972400566693,
+        "success": true,
+        "status": 2,
+        "message": "`ftol` termination condition is satisfied.",
+        "nfev": 11,
+        "njev": 5,
+        "optimality": 1.867614858754446e-05,
+        "active_mask": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "actual_simulations": 41,
+        "elapsed_seconds": 1.1569796999683604,
+        "budget_exhausted": false,
+        "numerical_failure": false
+      }
+    ],
+    "actual_simulations": 116,
+    "elapsed_seconds": 3.1830950001021847
+  },
+  {
+    "label": "independent_3",
+    "order": 5,
+    "theta_initial": [
+      0.14033582372297868,
+      0.15087419900306825,
+      1.9883834644305203,
+      0.2468925480760373,
+      0.1075737972361601,
+      0.20934931505852683
+    ],
+    "theta": [
+      0.007766236483629856,
+      36.01898395211394,
+      2.222193341004647,
+      0.12607760416745492,
+      0.046784017374584985,
+      0.2348038549301856
+    ],
+    "J_bal": 1.5559972601235075,
+    "success": true,
+    "message": "`ftol` termination condition is satisfied.",
+    "status": 2,
+    "blocks": [
+      {
+        "label": "rates",
+        "theta_initial": [
+          0.14033582372297868,
+          0.15087419900306825,
+          1.9883834644305203,
+          0.2468925480760373,
+          0.1075737972361601,
+          0.20934931505852683
+        ],
+        "theta": [
+          0.0071244672502333685,
+          40.306536001237035,
+          2.2197144323112483,
+          0.12497359276143692,
+          0.04683120955722986,
+          0.2344690608682679
+        ],
+        "J_bal": 1.5562396059780483,
+        "success": false,
+        "status": 0,
+        "message": "The maximum number of function evaluations is exceeded.",
+        "nfev": 15,
+        "njev": 11,
+        "optimality": 0.1677019954108727,
+        "active_mask": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "actual_simulations": 81,
+        "elapsed_seconds": 2.2398805000120774,
+        "budget_exhausted": true,
+        "numerical_failure": false
+      },
+      {
+        "label": "joint_six_rates",
+        "theta_initial": [
+          0.0071244672502333685,
+          40.306536001237035,
+          2.2197144323112483,
+          0.12497359276143692,
+          0.04683120955722986,
+          0.2344690608682679
+        ],
+        "theta": [
+          0.007766236483629856,
+          36.01898395211394,
+          2.222193341004647,
+          0.12607760416745492,
+          0.046784017374584985,
+          0.2348038549301856
+        ],
+        "J_bal": 1.5559972601235075,
+        "success": true,
+        "status": 2,
+        "message": "`ftol` termination condition is satisfied.",
+        "nfev": 10,
+        "njev": 5,
+        "optimality": 0.0002814038012146636,
+        "active_mask": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "actual_simulations": 34,
+        "elapsed_seconds": 0.9580251999432221,
+        "budget_exhausted": false,
+        "numerical_failure": false
+      }
+    ],
+    "actual_simulations": 115,
+    "elapsed_seconds": 3.198043000069447
+  }
+]

@@ -1,0 +1,39 @@
+{
+  "authorization": "Reproducible Tr0 coordinator; existing validated code unchanged.",
+  "unchanged_python": {
+    "src/hpv/__init__.py": "ae4857c034a684afdb30622cb42f0410df6e2ecb333b13cc95ff4b085290586e",
+    "src/hpv/parameters/demography.py": "93e0d27fbdf0801e74a1c256a54d62a8129868da4b8cb22b1f70c4e6040b6947",
+    "src/hpv/parameters/__init__.py": "76fdfafc3864124655e6a7a774b524a0cfd18ea34bc7918c2fc3e0d8d5775585",
+    "src/hpv/parameters/transmission.py": "b982e2f78b0108c0794289182e669050c88ab1dab4610bf169c00f2a1540f241",
+    "src/hpv/parameters/progression.py": "9a40639c584b3ed66a3ac8aa5449b630c15a9dade3070b00bbee040e64037f81",
+    "src/hpv/parameters/waning.py": "135f02baff9a7c1d210c4d4218b51d944964970c1804a6488244f47a28bbeba6",
+    "src/hpv/parameters/projections.py": "b791df269166df0bf91e7e5e3fe74d6aebf70b09647b3e29b89b76575a844c48",
+    "src/hpv/data/schema.py": "a56b53596a84102c375d1e653ce738801c8811a1ec64102ab17bf1918c654317",
+    "src/hpv/data/inputs.py": "8b685eb9c4640398149e6eecdc1c0c409110e499c2ddd7a556236bc2ba195faf",
+    "src/hpv/data/provenance.py": "1066862f5676272db4d6a97fd7bccade9669bd3de51a97c34cc9e6a0769c0f99",
+    "src/hpv/data/model_parameters.py": "86bce88d72f43193322a7a2256e032b34ec10d00ce66df2b9ee6964034cc67d7",
+    "src/hpv/data/calculated.py": "6d3850ca421ac686cceb3917a190efa8cdd1569b8c6b3760c61ba9d62bae2797",
+    "src/hpv/data/recalculate.py": "04b5cd729597600a59aef9196a6e8a7941fdb0c8d77828a699f1a9c10fc79314",
+    "src/hpv/data/__init__.py": "e95ddd0b1c6a353b87e86b98df3ffa1a0d0040936ef965caf1743f1a191d9029",
+    "src/hpv/models/__init__.py": "7439474654ff38263491354bbed092c9824c2b90801ac54c5481ecd82aee5b96",
+    "src/hpv/utils/vaccination.py": "5a7b0f382799f62364ae43c115188e2acfafb80c79d38cf10eb418cf7258e27e",
+    "src/hpv/utils/numerics.py": "2535668afc4615052df172f33004e8a209075274a42f1faecce6bd5da1f43a13",
+    "src/hpv/utils/colors.py": "62a466e73920894f743e9501c586263f987cbb00a1ab0bdc8c5cc3345f9f0623",
+    "src/hpv/utils/plotting.py": "7c4331d0d95baf468bbb8563678cc2a91d6dfca1bb2fa6fb927a7a839a1d4757",
+    "src/hpv/utils/__init__.py": "b89983f82199b06170a9f1cab8607d89f1d3c2ced2d03562f9035409a881fff1",
+    "src/hpv/utils/metrics.py": "4a665ab9d86511a369462a7f4f2df7c60014dd48395b8bf533dbce3b226fdec7",
+    "src/hpv/models/tr0/__init__.py": "27a5fd460bb8e56e83c4be521e5e4ceb010ddcecfde60066f41948a5e633e7a5",
+    "src/hpv/models/tr0/initial_conditions.py": "40cf992e68ce723edc97f1e15f21da92fee1a5fe5d7669a0d11b4be8d8fd9990",
+    "src/hpv/models/tr0/vaccination.py": "440e1106bda854ba51cf598a3e67cdd8f268451d4b7c7421152efc9b981a057f",
+    "src/hpv/models/tr0/parameters.py": "61178b40dcbd26d1bf32dc74b1ed96acde80edcde2168a72f1cbd3d7b81f11e6",
+    "src/hpv/models/tr0/equations.py": "a9572af21d6daf3d331148dc6b9764f9b7f7579f6fd88eb6d3543748fbb183fc",
+    "src/hpv/models/tr0/simulation.py": "5f23e5b5e5f8cb957e5c15632abb3dfebbe6b4088eee89e4316ad0ad725c5e6e",
+    "src/hpv/models/tr0/diagnostics.py": "75a7cb6c1763bba936319ba0732441c6f70d6b74633e2b76b54b2606bb605b5d",
+    "src/hpv/models/tr0/plotting.py": "0275a485ae8fcac61bb3ceafb238845211d56081158d6006f99853028d440eb1"
+  },
+  "pyproject_sha256": "a89eced04b8e05872b73333c2f435c1377779edf1d0b53aa533a6e4df6aa1282",
+  "matlab_manifest": "tests/fixtures/tr0/manifest.json",
+  "new_python": {
+    "src/hpv/models/tr0/main.py": "a03aa0644cceffc7bda4cf4ab83b571c3efcd0e2645543b5d70be31bc9ba2966"
+  }
+}

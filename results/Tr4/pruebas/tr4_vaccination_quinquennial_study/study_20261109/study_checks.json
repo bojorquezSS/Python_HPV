@@ -1,0 +1,39 @@
+{
+  "years": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+  ],
+  "positive_populations": true,
+  "weights_in_unit_interval": true,
+  "available_female_age_groups": [
+    "15-19",
+    "45-49"
+  ],
+  "missing_female_age_groups": [
+    "20-24",
+    "25-29",
+    "30-34",
+    "35-39",
+    "40-44"
+  ],
+  "seven_group_sum_verifiable": false,
+  "demographic_denominator_equals_SICAM": false,
+  "weight_min": 0.15661396223500773,
+  "weight_max": 0.1673228659169086,
+  "max_decimal_50_digit_absolute_difference": 6.661338147750939e-16,
+  "original_rate_matches_frozen_calibration": true,
+  "central_Af_equals_weight_over_5": true,
+  "central_Vf0": 0.027775595742206824,
+  "historical_source_record": "Serie 2016-2023 indicada por la investigadora para vacunacion HPV; 2018: OFFICIAL confirmado.",
+  "WHO_attribution": "Provided by the user; primary document not available in inspected Python metadata.",
+  "ODE_integrations": 0,
+  "least_squares_calls": 0,
+  "protected_files_unchanged": 1653,
+  "diagnostic_seconds": 55.247468000045046
+}

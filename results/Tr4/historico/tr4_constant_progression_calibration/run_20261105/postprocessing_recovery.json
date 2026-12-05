@@ -1,0 +1,24 @@
+{
+  "no_optimization_repeated": true,
+  "saved_candidates_reproduced": [
+    "previous_central",
+    "previous_joint",
+    "small_reservoir",
+    "vaccinated_seed",
+    "cancer_stock_seed",
+    "male_reservoir_seed",
+    "fast_progression_seed",
+    "simplex_seed_20261105",
+    "strict_male_reservoir_seed",
+    "strict_simplex_seed_20261105",
+    "strict_vaccinated_seed"
+  ],
+  "missing_internal_iteration_logs": [
+    "strict_male_reservoir_seed",
+    "strict_simplex_seed_20261105",
+    "strict_vaccinated_seed"
+  ],
+  "missing_logs_explanation": "Final parameters, nfev/njev and counts were saved; absent internal traces are not fabricated.",
+  "main_elapsed_source": "sum of saved start durations, excluding logging overhead",
+  "trajectory_verification": "rtol=1e-11, atol=1e-14; original quadrature/budget thresholds unchanged"
+}

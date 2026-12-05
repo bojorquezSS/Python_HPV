@@ -1,0 +1,9 @@
+{
+  "historical_files_checked": 1834,
+  "missing": [],
+  "changed": [
+    "docs/tr4_time_varying_beta_protocol.md"
+  ],
+  "authorized_change": "docs/tr4_time_varying_beta_protocol.md",
+  "historical_outputs_preserved": true
+}

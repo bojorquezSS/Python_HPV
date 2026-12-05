@@ -1,0 +1,14 @@
+{
+  "actual_simulations": 21,
+  "elapsed_seconds": 3.146692999987863,
+  "preflight": {
+    "actual_simulations": 0,
+    "elapsed_seconds": 0.0,
+    "tests_passed": true,
+    "scope": "Shared preflight charged to F1; not repeated"
+  },
+  "post_search_simulations": 21,
+  "max_simulations": 180,
+  "max_seconds": 90.0,
+  "scope": "Focused fixed trajectories, strict candidates and one local 14-parameter Jacobian; counters persisted in finally"
+}

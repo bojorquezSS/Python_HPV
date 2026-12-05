@@ -1,0 +1,221 @@
+{
+  "model": "E1/E2: four beta blocks; shared progression b2 since 2019",
+  "names": [
+    "If0",
+    "L0",
+    "H0",
+    "beta_f1",
+    "beta_m1",
+    "a2",
+    "a3",
+    "a4",
+    "PL1",
+    "PH1",
+    "PrC1",
+    "b2"
+  ],
+  "free_parameters": 12,
+  "conditioning": {
+    "vf0": 0.0,
+    "cf0": 0.00031800000000000003,
+    "im0": 0.05,
+    "gamma_f": 0.72,
+    "gamma_m": 1.36,
+    "r_I": 0.32,
+    "r_L": 0.22,
+    "eV": 0.93
+  },
+  "budget": {
+    "starts": 6,
+    "block_nfev": [
+      10,
+      15,
+      80
+    ],
+    "simulations_per_start": 1300,
+    "max_simulations": 7800,
+    "max_seconds": 1560.0,
+    "diagnostic_max_simulations": 140,
+    "diagnostic_max_seconds": 60.0
+  },
+  "central_epidemiological_seed": [
+    0.024,
+    0.0062832,
+    0.0007176
+  ],
+  "central_full_seed_state": [
+    0.9686811999999999,
+    0.0,
+    0.024,
+    0.0062832,
+    0.0007176,
+    0.00031800000000000003,
+    0.95,
+    0.05
+  ],
+  "seeds": [
+    {
+      "label": "central_D_rates",
+      "theta": [
+        0.024,
+        0.0062832,
+        0.0007176,
+        0.009826668065168662,
+        158.60322257909425,
+        1.0968956613099596,
+        1.0968956613099596,
+        1.0968956613099596,
+        1.9966110299781445,
+        0.05756105958300384,
+        0.7160990180475848,
+        1.123172509231233
+      ]
+    },
+    {
+      "label": "central_numeric_rates",
+      "theta": [
+        0.024,
+        0.0062832,
+        0.0007176,
+        0.1,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.1,
+        0.1,
+        0.05,
+        1.0
+      ]
+    },
+    {
+      "label": "central_B_rates",
+      "theta": [
+        0.024,
+        0.0062832,
+        0.0007176,
+        0.010098273026854438,
+        179.73059534979762,
+        1.045430834228871,
+        1.045430834228871,
+        1.045430834228871,
+        2.451304102902968,
+        0.06610679178100064,
+        0.8437956613180275,
+        1.0
+      ]
+    },
+    {
+      "label": "alternative_small_CI",
+      "theta": [
+        0.0215,
+        0.00062832,
+        7.176e-05,
+        0.18883486579455078,
+        5.668443229540628,
+        1.2265941982562525,
+        0.8,
+        1.2,
+        0.3153171294522032,
+        0.06199903866934461,
+        0.1241804952376538,
+        0.8
+      ]
+    },
+    {
+      "label": "alternative_half_CI",
+      "theta": [
+        0.025,
+        0.0031416,
+        0.0003588,
+        0.07752877689054974,
+        0.6551860691977416,
+        1.2447364055144174,
+        0.5,
+        1.5,
+        0.0605180734907816,
+        0.37699275264957854,
+        0.010714707366400454,
+        1.2
+      ]
+    },
+    {
+      "label": "alternative_large_CI_D_rates",
+      "theta": [
+        0.0275,
+        0.0094248,
+        0.0010764,
+        0.009826668065168662,
+        158.60322257909425,
+        1.0968956613099596,
+        1.0968956613099596,
+        1.0968956613099596,
+        1.9966110299781445,
+        0.05756105958300384,
+        0.7160990180475848,
+        1.123172509231233
+      ]
+    }
+  ],
+  "authorized_scenarios": [
+    "E1",
+    "E2"
+  ],
+  "E2_authorization": "Sí: autorizar E2 como escenario condicionado a esa interpretación.",
+  "E2_If0_interval": [
+    0.021,
+    0.028
+  ],
+  "R521_operational_equivalence_verified": false,
+  "E2_interpretation": "Authorized conditional scenario for If outside lesions; not a deterministic confidence region",
+  "prevalence_residuals": 0,
+  "selection_rule": "Numerically admissible and strictly verified candidates; joint solver convergence preferred, then lowest J_bal in that category; otherwise lowest J_bal provisional. Seed order breaks ties. J_raw is descriptive only. No clinical acceptance is implied.",
+  "rate_encoding_scales": [
+    0.1,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.1,
+    0.1,
+    0.05,
+    1.0
+  ],
+  "coordinate_scales": [
+    0.01,
+    0.005,
+    0.001,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "rtol": 1e-09,
+  "atol": 1e-12,
+  "strict_rtol": 1e-11,
+  "strict_atol": 1e-14,
+  "max_step": 0.2,
+  "optimizer": {
+    "method": "TRF",
+    "loss": "linear",
+    "ftol": 1e-07,
+    "xtol": 1e-07,
+    "gtol": 1e-06
+  },
+  "created_utc": "2026-11-10T20:28:38.516577+00:00",
+  "versions": {
+    "python": "3.13.16",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1"
+  },
+  "scenario": "E2",
+  "If0_interval": [
+    0.021,
+    0.028
+  ]
+}

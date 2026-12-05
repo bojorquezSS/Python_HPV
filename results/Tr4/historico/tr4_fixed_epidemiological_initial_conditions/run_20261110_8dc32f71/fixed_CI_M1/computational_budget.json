@@ -1,0 +1,20 @@
+{
+  "actual_simulations": 660,
+  "elapsed_seconds": 18.62807720003184,
+  "failed_simulations": 0,
+  "cache_hits": 122,
+  "initial_state_verifications": 660,
+  "declared": {
+    "starts": 6,
+    "block_nfev": [
+      15,
+      80
+    ],
+    "CI_block": "absent; all eight states fixed",
+    "simulations_per_start": 1000,
+    "max_simulations": 6000,
+    "max_seconds": 1200.0,
+    "diagnostic_max_simulations": 120,
+    "diagnostic_max_seconds": 60.0
+  }
+}

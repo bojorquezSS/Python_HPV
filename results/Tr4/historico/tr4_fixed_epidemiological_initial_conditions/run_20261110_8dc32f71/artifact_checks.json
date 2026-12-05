@@ -1,0 +1,48 @@
+{
+  "passed": true,
+  "free_parameters": 6,
+  "all_eight_initial_conditions_fixed": true,
+  "initial_state": [
+    0.9686811999999999,
+    0.0,
+    0.024,
+    0.0062832,
+    0.0007176,
+    0.00031800000000000003,
+    0.95,
+    0.05
+  ],
+  "evaluations_with_fixed_initial_check": 660,
+  "observations_31_unchanged": true,
+  "population_continuity_annual_reset_verified": true,
+  "grid_quadrature_error_cases": 0.00015404286023112945,
+  "pointwise_RHS_population_balance_error": 2.2746561578745883e-16,
+  "budget_respected": true,
+  "focused_tests_passed": 7,
+  "strict_candidates_passed": 6,
+  "historical_preservation": {
+    "all_unchanged": true,
+    "historical_files": 2248,
+    "references_refitted": false
+  },
+  "references_refitted": false,
+  "M3_executed": false,
+  "M4_executed": false,
+  "reconstruction_executed": false,
+  "extra_ODE_integrations_in_audit": 0,
+  "report_sha256": "37b8f9a1d663e21e7161b303e764d440ac03787c65aa686dcf4af1f2abeaf990",
+  "audit_source_sha256": "342aa8204fdaedc9cf66ead467d4c0022f94fc05ec8b69577b3ef3ab2624a7a7",
+  "figures": {
+    "annual_incidence_A_B_fixed_CI_SICAM.png": "d8d884a8f1a2e58ee495843f3bb8f26498a05fd7d01c9fe7f9c2bf2bb090e651",
+    "interannual_changes_A_B_fixed_CI.png": "b27155e9df88bfbce599e6b71f54e4bd3324fc57eae308f32a1177a20e9f7461",
+    "HPV_f_annual_accumulation_A_B_fixed_CI.png": "a619b824a9c7245528358ffca6c512a7fa43e3910b8882d17fa3aef3e485e6cd",
+    "LSIL_annual_accumulation_A_B_fixed_CI.png": "0025e26325fcc2e934d1e5ea06370781eb9326065044c310477e67641b6ee004",
+    "HSIL_annual_accumulation_A_B_fixed_CI.png": "11ab5dbed50dd8882b6b9a095ea98efef507eae3cd64af695de0a8a416f45eab",
+    "CC_annual_accumulation_A_B_fixed_CI.png": "88e301214867576cbaff4cacf95d5afe201adcdf7799c3cba012908cd7f3dfbc",
+    "eight_compartments_A_B_fixed_CI.png": "d024fb01db1bc3118162ddf4d4cd4d8b76e6bdd92d75fbb9d48fa85b56848e24",
+    "forces_of_infection_A_B_fixed_CI.png": "e2eec5dda072d8ff9152c58ec70a1098f20cdbf5958f4605aa7d873839c7ce72",
+    "progression_rates_probabilities_A_B_fixed_CI.png": "7f44dd8e855f7ed46479b2eded0c30729027ab47aceb9bb1752dd9af80982bf3",
+    "vaccination_effective_susceptibility_A_B_fixed_CI.png": "a9c3df9eab638c14ab44b9829a69b057d5609139c7dbfbdda25145416869eaad",
+    "transmission_by_period_A_B_fixed_CI.png": "47fbbc2d0781cb20d2b8998b09863f80203df9c3df1c8c538551665670f7c090"
+  }
+}

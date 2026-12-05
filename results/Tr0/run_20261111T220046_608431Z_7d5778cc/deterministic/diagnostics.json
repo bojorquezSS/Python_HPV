@@ -1,0 +1,244 @@
+{
+  "beta_mode": "matlab_reproduction",
+  "metrics": {
+    "Sf": {
+      "abs_change": 0.006919220658953673,
+      "rel_change": 0.0070916760368169894,
+      "fold": 1.007091676036817,
+      "x0": 0.9756819999999999,
+      "xfin": 0.9826012206589536,
+      "minimum": 0.9756819999999999,
+      "maximum": 0.9826012206589536,
+      "value_unit": "normalized persons (dimensionless)"
+    },
+    "Vf": {
+      "abs_change": 0.0,
+      "rel_change": 0.0,
+      "fold": 0.0,
+      "x0": 0.0,
+      "xfin": 0.0,
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "value_unit": "normalized persons (dimensionless)"
+    },
+    "If": {
+      "abs_change": -0.01884078008190828,
+      "rel_change": -0.785032503412845,
+      "fold": 0.21496749658715497,
+      "x0": 0.024,
+      "xfin": 0.0051592199180917194,
+      "minimum": 0.0051592199180917194,
+      "maximum": 0.024,
+      "value_unit": "normalized persons (dimensionless)"
+    },
+    "Rf": {
+      "abs_change": 0.00868724713938209,
+      "rel_change": 39123882979796.586,
+      "fold": 39123882979796.586,
+      "x0": 0.0,
+      "xfin": 0.00868724713938209,
+      "minimum": 0.0,
+      "maximum": 0.00868724713938209,
+      "value_unit": "normalized persons (dimensionless)"
+    },
+    "Cf": {
+      "abs_change": 0.008938420680270275,
+      "rel_change": 28.10824113292539,
+      "fold": 29.108241132925393,
+      "x0": 0.00031800000000000003,
+      "xfin": 0.009256420680270275,
+      "minimum": 0.00031800000000000003,
+      "maximum": 0.009256420680270275,
+      "value_unit": "normalized persons (dimensionless)"
+    },
+    "Sm": {
+      "abs_change": 0.009543689722025905,
+      "rel_change": 0.010045989181079901,
+      "fold": 1.0100459891810798,
+      "x0": 0.95,
+      "xfin": 0.9595436897220259,
+      "minimum": 0.95,
+      "maximum": 0.9595436897220259,
+      "value_unit": "normalized persons (dimensionless)"
+    },
+    "Vm": {
+      "abs_change": 0.0,
+      "rel_change": 0.0,
+      "fold": 0.0,
+      "x0": 0.0,
+      "xfin": 0.0,
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "value_unit": "normalized persons (dimensionless)"
+    },
+    "Im": {
+      "abs_change": -0.03748578792278144,
+      "rel_change": -0.7497157584556288,
+      "fold": 0.2502842415443713,
+      "x0": 0.05,
+      "xfin": 0.012514212077218565,
+      "minimum": 0.012514212077218565,
+      "maximum": 0.05,
+      "value_unit": "normalized persons (dimensionless)"
+    },
+    "Rm": {
+      "abs_change": 0.0362358019266244,
+      "rel_change": 163191544054216.75,
+      "fold": 163191544054216.75,
+      "x0": 0.0,
+      "xfin": 0.0362358019266244,
+      "minimum": 0.0,
+      "maximum": 0.0362358019266244,
+      "value_unit": "normalized persons (dimensionless)"
+    }
+  },
+  "disease_free": {
+    "Sf": 1.2551011482897825,
+    "Vf": 0.0,
+    "Sm": 1.3291929863076373,
+    "Vm": 0.0,
+    "Nf": 1.2551011482897825,
+    "Nm": 1.3291929863076373,
+    "metadata": {
+      "matlab_name": "Sf,Vf,Sm,Vm,Nf,Nm",
+      "source": "Matlab/2 - A2_267-Mex/B2 - Parametrizaci\u00f3n revisada/F_Paso6_calcular_R0.m",
+      "units": "normalized persons (dimensionless)",
+      "years": [],
+      "classification": "original_model_indicator",
+      "notes": "Original DFE formulas; not estimated from trajectory endpoints.",
+      "times": [],
+      "time_unit": "",
+      "references": "Identifiers/comments preserved in source module and MATLAB snapshot."
+    }
+  },
+  "R0": 0.0035490984094627906,
+  "accumulated_deaths": 0.001278480527289386,
+  "cancer_incidence": {
+    "t": [
+      0.0,
+      0.1,
+      0.2,
+      0.30000000000000004,
+      0.4,
+      0.5,
+      0.6000000000000001,
+      0.7000000000000001,
+      0.8,
+      0.9,
+      1.0
+    ],
+    "flow": [
+      0.019042073778664008,
+      0.016328557492516813,
+      0.014001745807567413,
+      0.01200652575910239,
+      0.010295639805262923,
+      0.008828565650596927,
+      0.007570556418006418,
+      0.006491817456026146,
+      0.005566800582580459,
+      0.004773598701425122,
+      0.0040934269300273085
+    ],
+    "flow_100k": [
+      1904.2073778664007,
+      1632.8557492516813,
+      1400.1745807567413,
+      1200.6525759102392,
+      1029.5639805262922,
+      882.8565650596927,
+      757.0556418006418,
+      649.1817456026146,
+      556.6800582580458,
+      477.35987014251225,
+      409.34269300273087
+    ],
+    "years": [
+      0
+    ],
+    "annual_cases_100k": [
+      974.3155802743026
+    ],
+    "metadata": {
+      "t": {
+        "matlab_name": "t",
+        "source": "Matlab/2 - A2_267-Mex/B2 - Parametrizaci\u00f3n revisada/Validacion_Incidencia_Tr0.m",
+        "units": "year",
+        "years": [],
+        "classification": "original_model_indicator",
+        "notes": "",
+        "times": [],
+        "time_unit": "",
+        "references": "Identifiers/comments preserved in source module and MATLAB snapshot."
+      },
+      "flow": {
+        "matlab_name": "IncCC",
+        "source": "Matlab/2 - A2_267-Mex/B2 - Parametrizaci\u00f3n revisada/Validacion_Incidencia_Tr0.m",
+        "units": "normalized persons/year",
+        "years": [],
+        "classification": "original_model_indicator",
+        "notes": "prC*If",
+        "times": [],
+        "time_unit": "",
+        "references": "Identifiers/comments preserved in source module and MATLAB snapshot."
+      },
+      "flow_100k": {
+        "matlab_name": "IncCC_100mil",
+        "source": "Matlab/2 - A2_267-Mex/B2 - Parametrizaci\u00f3n revisada/Validacion_Incidencia_Tr0.m",
+        "units": "cases/100000 initial women/year",
+        "years": [],
+        "classification": "original_model_indicator",
+        "notes": "",
+        "times": [],
+        "time_unit": "",
+        "references": "Identifiers/comments preserved in source module and MATLAB snapshot."
+      },
+      "years": {
+        "matlab_name": "anios",
+        "source": "Matlab/2 - A2_267-Mex/B2 - Parametrizaci\u00f3n revisada/Validacion_Incidencia_Tr0.m",
+        "units": "elapsed year; interval start",
+        "years": [],
+        "classification": "original_model_indicator",
+        "notes": "",
+        "times": [],
+        "time_unit": "",
+        "references": "Identifiers/comments preserved in source module and MATLAB snapshot."
+      },
+      "annual_cases_100k": {
+        "matlab_name": "CasosCC",
+        "source": "Matlab/2 - A2_267-Mex/B2 - Parametrizaci\u00f3n revisada/Validacion_Incidencia_Tr0.m",
+        "units": "cases/100000 initial women",
+        "years": [],
+        "classification": "original_model_indicator",
+        "notes": "Integral on [j,j+1]; not instantaneous prevalence.",
+        "times": [],
+        "time_unit": "",
+        "references": "Identifiers/comments preserved in source module and MATLAB snapshot."
+      }
+    }
+  },
+  "metadata": {
+    "R0": {
+      "matlab_name": "R0",
+      "source": "Matlab/2 - A2_267-Mex/B2 - Parametrizaci\u00f3n revisada/F_Paso6_calcular_R0.m",
+      "units": "1",
+      "years": [],
+      "classification": "original_model_indicator",
+      "notes": "Original denominator dM; gamma_m omitted.",
+      "times": [],
+      "time_unit": "",
+      "references": "Identifiers/comments preserved in source module and MATLAB snapshot."
+    },
+    "accumulated_deaths": {
+      "matlab_name": "deltaD",
+      "source": "Matlab/2 - A2_267-Mex/B2 - Parametrizaci\u00f3n revisada/F_Paso6_muertes_acumuladas.m",
+      "units": "normalized persons (dimensionless)",
+      "years": [],
+      "classification": "original_model_indicator",
+      "notes": "trapz(t,(dc-dF)*If); no corrected mortality meaning.",
+      "times": [],
+      "time_unit": "",
+      "references": "Identifiers/comments preserved in source module and MATLAB snapshot."
+    }
+  }
+}

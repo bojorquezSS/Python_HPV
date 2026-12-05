@@ -1,0 +1,24 @@
+%% SBS 11/05/2026
+% =========================
+% Inputs: 
+% GTM_peak -> Valor de GTM en el punto pico
+%    k     -> Parametro de decaimiento de anticuerpos.
+%    t     -> tiempo de mediciones
+%    e     -> rango de edad: mujer (m) o niña ().
+%    r     -> Qué tan rápido suben los anticuerpos antes del pico.
+% Ejemplo:
+%  mod = f_modeloCaida(GTM.A16(2), K.A16, t, 'm', r);
+%%
+
+function mod = f_modeloCaida(GTM_peak, k, t)
+
+    t_peak = 7;
+
+    t_fin = t(end);
+
+    % valor final observado o supuesto
+    GTM_final = GTM_peak * exp(-k*(t_fin - t_peak));
+
+    mod = GTM_peak + (GTM_final - GTM_peak) * (t - t_peak) / (t_fin - t_peak);
+                
+end

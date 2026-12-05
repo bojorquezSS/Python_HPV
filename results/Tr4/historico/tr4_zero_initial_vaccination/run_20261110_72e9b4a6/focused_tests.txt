@@ -1,0 +1,12 @@
+test_accumulator_reset_and_quadrature_precision (__main__.ZeroVaccinationTests.test_accumulator_reset_and_quadrature_precision) ... ok
+test_cache_isolation (__main__.ZeroVaccinationTests.test_cache_isolation) ... ok
+test_continuity_and_population (__main__.ZeroVaccinationTests.test_continuity_and_population) ... ok
+test_exact_zero_and_defaults_preserved (__main__.ZeroVaccinationTests.test_exact_zero_and_defaults_preserved) ... ok
+test_physical_seeds_and_new_simplex (__main__.ZeroVaccinationTests.test_physical_seeds_and_new_simplex) ... ok
+test_same_data_objective_and_calendar (__main__.ZeroVaccinationTests.test_same_data_objective_and_calendar) ... ok
+test_vaccination_starts_inside_2016 (__main__.ZeroVaccinationTests.test_vaccination_starts_inside_2016) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.252s
+
+OK

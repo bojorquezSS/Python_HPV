@@ -1,0 +1,17 @@
+{
+  "actual_simulations": 1796,
+  "elapsed_seconds": 30.865236400044523,
+  "declared": {
+    "starts": 6,
+    "max_simulations": 3000,
+    "max_seconds": 600.0,
+    "simulations_per_start": 450,
+    "block_nfev": [
+      10,
+      15,
+      35
+    ],
+    "strict_seconds": 60.0,
+    "diagnostic_max_simulations": 120
+  }
+}

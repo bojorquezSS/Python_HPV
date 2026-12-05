@@ -1,0 +1,38 @@
+{
+  "candidate": "F1",
+  "experiment": "Tr0_eB",
+  "source": "src\\hpv\\calibrations\\tr4\\selected\\scientific_configuration.json",
+  "source_sha256": "edb6f5a18b7a1e354d5e459ac99dbf26afae208a59cfb099a6f7a8d1c4adfe8d",
+  "original_initial_policy": {
+    "estimated_initial_coordinates": [
+      "If0",
+      "L0",
+      "H0"
+    ],
+    "joint_domain": "nonnegative coordinates with the existing female population-balance constraint",
+    "initial_vaccination": "Vf0 exactly zero",
+    "interpretation": "selected descriptive Tr4 candidate; epidemiological acceptance not established"
+  },
+  "original_conditioning": {
+    "vf0": 0.0,
+    "cf0": 0.00031800000000000003,
+    "im0": 0.05,
+    "gamma_f": 0.72,
+    "gamma_m": 1.36,
+    "r_I": 0.32,
+    "r_L": 0.22,
+    "eV": 0.93
+  },
+  "aggregate_domain": null,
+  "aggregation": "Projection of nonnegative Tr4 If0+L0+H0 onto Tr0 If0; sum of G box endpoints, no selected-state transfer.",
+  "transferred_restrictions": {
+    "common": "Vf0=Vm0=Rf0=Rm0=0; If0+Cf0<0.5; Im0<0.5; nonnegative states; susceptible states by balance",
+    "If0": "F1: nonnegative aggregate and population balance, already implied by Tr0 majority",
+    "incompatible_fixed_coordinates": "Tr4 fixed Im0/Cf0 are NOT transferred: all six Tr0 coordinates remain free",
+    "rates": "Only nonnegative rates are compatible; no Tr4 rates or temporal multipliers transferred"
+  },
+  "initialization": "Common Tr0 central starting point only; G If0 starts at aggregate interval midpoint, not at selected calibrated state",
+  "selected_parameters_used": false,
+  "selected_initial_state_used": false,
+  "regularization_centers_used": false
+}

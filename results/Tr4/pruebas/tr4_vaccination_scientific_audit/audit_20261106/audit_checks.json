@@ -1,0 +1,22 @@
+{
+  "algebraic_points": 250,
+  "max_vaccination_transfer_error": 4.440892098500626e-16,
+  "max_population_derivative_error": 5.689893001203927e-16,
+  "min_vaccination_flow": 0.0022882905467468007,
+  "max_residual_infection_flow_error": 5.551115123125783e-17,
+  "boundary_checks": 21,
+  "frozen_schedule_matches": true,
+  "old_files_preserved": 1639,
+  "optimization_calls": 0,
+  "ode_integrations": 0,
+  "new_sensitivity_integrations": 0,
+  "vaccination_test_returncode": 0,
+  "reference_Vf0": 0.027775595742206824,
+  "selected_Vf0": 0.9955971684926825,
+  "selected_Sf0": 4.796163466380676e-14,
+  "Vf0_difference_scheme": "backward_boundary",
+  "Vf0_step": 0.0009955971684926825,
+  "tangent_dependent_stock": "Vf0",
+  "tangent_condition": 159524.5806214289,
+  "elapsed_seconds": 53.55631269997684
+}

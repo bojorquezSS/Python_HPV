@@ -1,0 +1,7 @@
+{
+  "src\\hpv\\models\\tr4\\joint_temporal_calibration.py": "1fb85dde2dad739b0665e00b564105b359ac4c4ac1d8564afa45b6bf4ae7689b",
+  "src\\hpv\\models\\tr4\\equations.py": "e6eeb48ab0482372a7bff2b1c6173980c9dba51ae7f9e08e23b343d4577ca0bc",
+  "src\\hpv\\models\\tr4\\joint_temporal_report.py": "616d7a662836399da270c48b24cd4e1890719006c2c0848591de74f9aed41641",
+  "tests\\test_tr4_joint_temporal_calibration.py": "34c492df73080baa23c7db8258536825b6dad69a1667ba94965061e76b3af4fc",
+  "docs\\tr4_joint_calibration_protocol.md": "2dd749097b7eb94f860b8d6cfe81541586bcaf1204067db7f0b407deb6cc4c01"
+}

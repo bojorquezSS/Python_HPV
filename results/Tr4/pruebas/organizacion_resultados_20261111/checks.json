@@ -1,0 +1,192 @@
+{
+  "completed": true,
+  "all_tests_passed": false,
+  "tests": 217,
+  "checks": [
+    {
+      "label": "tr4_tests",
+      "command": [
+        ".venv/Scripts/python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "run_tests.py",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_tr4*.py",
+        "-v"
+      ],
+      "returncode": 0,
+      "tests": 199,
+      "failures": [],
+      "log": "tr4_tests.log"
+    },
+    {
+      "label": "prior_result_paths",
+      "command": [
+        ".venv/Scripts/python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "run_tests.py",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_result_relocation.py",
+        "-v"
+      ],
+      "returncode": 0,
+      "tests": 5,
+      "failures": [],
+      "log": "prior_result_paths.log"
+    },
+    {
+      "label": "shared_demography_modes",
+      "command": [
+        ".venv/Scripts/python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "run_tests.py",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_demography_modes.py",
+        "-v"
+      ],
+      "returncode": 1,
+      "tests": 7,
+      "failures": [
+        "test_original_regression_and_constant_horizon (test_demography_modes.DemographyModesTests.test_original_regression_and_constant_horizon) (model=4, step=0.1)",
+        "test_original_regression_and_constant_horizon (test_demography_modes.DemographyModesTests.test_original_regression_and_constant_horizon) (model=4, step=0.05)",
+        "test_original_regression_and_constant_horizon (test_demography_modes.DemographyModesTests.test_original_regression_and_constant_horizon) (model=4, step=0.025)"
+      ],
+      "log": "shared_demography_modes.log"
+    },
+    {
+      "label": "shared_demography_differentiated",
+      "command": [
+        ".venv/Scripts/python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "run_tests.py",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_demography_differentiated.py",
+        "-v"
+      ],
+      "returncode": 1,
+      "tests": 6,
+      "failures": [
+        "test_regression_and_full_horizon (test_demography_differentiated.DifferentiatedDemographyTests.test_regression_and_full_horizon) (model=4, case=0, step=0.1, mode='original')",
+        "test_regression_and_full_horizon (test_demography_differentiated.DifferentiatedDemographyTests.test_regression_and_full_horizon) (model=4, case=0, step=0.1, mode='constant_population')",
+        "test_regression_and_full_horizon (test_demography_differentiated.DifferentiatedDemographyTests.test_regression_and_full_horizon) (model=4, case=0, step=0.05, mode='original')",
+        "test_regression_and_full_horizon (test_demography_differentiated.DifferentiatedDemographyTests.test_regression_and_full_horizon) (model=4, case=0, step=0.05, mode='constant_population')",
+        "test_regression_and_full_horizon (test_demography_differentiated.DifferentiatedDemographyTests.test_regression_and_full_horizon) (model=4, case=0, step=0.025, mode='original')",
+        "test_regression_and_full_horizon (test_demography_differentiated.DifferentiatedDemographyTests.test_regression_and_full_horizon) (model=4, case=0, step=0.025, mode='constant_population')"
+      ],
+      "log": "shared_demography_differentiated.log"
+    },
+    {
+      "label": "selected_F1",
+      "command": [
+        ".venv/Scripts/python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "-m",
+        "hpv.models.tr4.selected_simulation",
+        "--calibration",
+        "F1"
+      ],
+      "returncode": 0,
+      "output": "results/Tr4/simulaciones/F1/run_20261111T224349_902883Z_3f3e01fb",
+      "verification": {
+        "passed": true,
+        "comparable_observations": 31,
+        "annual_predictions": 32,
+        "trajectory_shape": [
+          801,
+          8
+        ],
+        "limits": {
+          "states": 1e-11,
+          "counts": 1e-08,
+          "accumulations": 1e-08,
+          "objective": 1e-11,
+          "time": 1e-12
+        },
+        "max_state_difference": 0.0,
+        "max_time_difference": 0.0,
+        "max_calendar_difference": 0.0,
+        "max_annual_prediction_difference": 0.0,
+        "max_comparable_prediction_difference": 0.0,
+        "max_observed_data_difference": 0.0,
+        "max_boundary_state_difference": 0.0,
+        "max_accumulation_difference": 0.0,
+        "max_accumulation_calendar_difference": 0.0,
+        "max_objective_difference": 0.0,
+        "objectives": {
+          "J_bal": 0.042540690720440824,
+          "J_raw": 0.04038682720584361,
+          "J_uniform": 0.06529060383878858
+        }
+      },
+      "log": "selected_F1.log"
+    },
+    {
+      "label": "selected_G",
+      "command": [
+        ".venv/Scripts/python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "-m",
+        "hpv.models.tr4.selected_simulation",
+        "--calibration",
+        "G"
+      ],
+      "returncode": 0,
+      "output": "results/Tr4/simulaciones/G/run_20261111T224406_997030Z_9e557ee6",
+      "verification": {
+        "passed": true,
+        "comparable_observations": 31,
+        "annual_predictions": 32,
+        "trajectory_shape": [
+          801,
+          8
+        ],
+        "limits": {
+          "states": 1e-11,
+          "counts": 1e-08,
+          "accumulations": 1e-08,
+          "objective": 1e-11,
+          "time": 1e-12
+        },
+        "max_state_difference": 0.0,
+        "max_time_difference": 0.0,
+        "max_calendar_difference": 0.0,
+        "max_annual_prediction_difference": 0.0,
+        "max_comparable_prediction_difference": 0.0,
+        "max_observed_data_difference": 0.0,
+        "max_boundary_state_difference": 0.0,
+        "max_accumulation_difference": 0.0,
+        "max_accumulation_calendar_difference": 0.0,
+        "max_objective_difference": 0.0,
+        "objectives": {
+          "J_bal": 0.5258325528419844,
+          "J_raw": 0.49925127793266694,
+          "J_uniform": 0.5267356689679984
+        }
+      },
+      "log": "selected_G.log"
+    }
+  ]
+}

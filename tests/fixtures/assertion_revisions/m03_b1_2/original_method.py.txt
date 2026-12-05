@@ -1,0 +1,5 @@
+    def test_all_model_files_unchanged(self):
+        manifest=json.loads((FIXTURE/"manifest.json").read_text(encoding="utf-8"))
+        for name,digest in manifest["before_python_sha256"].items():
+            if name.startswith("src/hpv/models/"):
+                self.assertEqual(hashlib.sha256((ROOT/name).read_bytes()).hexdigest(),digest,name)

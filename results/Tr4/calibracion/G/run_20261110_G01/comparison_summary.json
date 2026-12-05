@@ -1,0 +1,184 @@
+{
+  "objectives": {
+    "F1": {
+      "J_bal": 0.042540690720440824,
+      "J_raw": 0.04038682720584361,
+      "J_uniform": 0.06529060383878858
+    },
+    "F2": {
+      "J_bal": 0.15308835184301736,
+      "J_raw": 0.14518611178876387,
+      "J_uniform": 0.17069380213098478
+    },
+    "E2": {
+      "J_bal": 0.46667902466074135,
+      "J_raw": 0.441469427838628,
+      "J_uniform": 0.5166038420885353
+    },
+    "G": {
+      "J_bal": 0.5258325528419844,
+      "J_raw": 0.49925127793266694,
+      "J_uniform": 0.5267356689679984
+    }
+  },
+  "direction_agreement": {
+    "F1": [
+      22,
+      27
+    ],
+    "F2": [
+      19,
+      27
+    ],
+    "E2": [
+      14,
+      27
+    ],
+    "G": [
+      17,
+      27
+    ]
+  },
+  "scientific_rows": [
+    [
+      "F1",
+      7.45737202745302e-24,
+      0.4015905527088696,
+      0.29401184124170887,
+      0.9047150411743471,
+      0.8511727869474214,
+      0.003914531617457028,
+      75.10779576553935,
+      0.00045850153195761874,
+      0.006124705842531313,
+      0.41522807161860464,
+      0.9726350023034648
+    ],
+    [
+      "F2",
+      0.021000000000006378,
+      0.3092596604685387,
+      0.1491443440790923,
+      0.8130017814008355,
+      0.7790357464663373,
+      0.03232142901299117,
+      4.614410582500722,
+      0.0005075364064888908,
+      0.005675134642687862,
+      0.17174739929655722,
+      0.7399724951838353
+    ],
+    [
+      "E2",
+      0.021000000000000005,
+      0.3149458585851855,
+      0.16274795119739904,
+      0.7556303067580196,
+      0.72937940238371,
+      0.06925317379951218,
+      2.3500432148937187,
+      0.0005758554196060243,
+      0.005979122978713619,
+      0.2112969555493158,
+      0.7305858393648857
+    ],
+    [
+      "G",
+      0.021000000005588076,
+      0.3347128084146388,
+      0.1867692585306522,
+      0.899390014456622,
+      0.8473218234480847,
+      0.0035733843944033713,
+      52.26676951496456,
+      0.0003801501474641924,
+      0.006184537326708909,
+      0.2970763623947717,
+      1.0888903963447971
+    ]
+  ],
+  "active_CI": [
+    [
+      "If0",
+      0.021000000005588076,
+      0.021,
+      0.028,
+      7.982964487864207e-10,
+      0.9999999992017036,
+      "lower"
+    ],
+    [
+      "L0",
+      0.007233599999999998,
+      0.0053856,
+      0.0072336,
+      0.9999999999999991,
+      9.387031796411295e-16,
+      "upper"
+    ],
+    [
+      "H0",
+      0.0008555999999987742,
+      0.0005911,
+      0.0008556,
+      0.9999999999953656,
+      4.634400666208361e-12,
+      "upper"
+    ]
+  ],
+  "domains_interpretation": {
+    "If0": "Conditional R521 interpretation for If outside lesions; not independently verified",
+    "L0": "Sensitivity conditional on general LSIL prevalence fixed at 0.0528; not a complete confidence interval",
+    "H0": "Sensitivity conditional on general HSIL prevalence fixed at 0.0023; not a complete confidence interval",
+    "joint_95_percent_region": false
+  },
+  "free_parameters": 14,
+  "references_refitted": false,
+  "no_independent_validation": true,
+  "endpoint_error_cases": 0.0,
+  "direction_resolution_cases": 9.740168752614409e-05,
+  "search_budget": {
+    "actual_simulations": 2153,
+    "elapsed_seconds": 85.55345239990856,
+    "failed_simulations": 0,
+    "cache_hits": 218,
+    "completed_rhs_calls": 1382171,
+    "completed_annual_intervals": 17224,
+    "declared": {
+      "starts": 6,
+      "block_nfev": [
+        10,
+        15,
+        80
+      ],
+      "simulations_per_start": 1500,
+      "max_simulations": 9000,
+      "max_seconds": 1800.0,
+      "diagnostic_max_simulations": 180,
+      "diagnostic_max_seconds": 90.0
+    }
+  },
+  "diagnostic_budget": {
+    "actual_simulations": 26,
+    "elapsed_seconds": 2.813737800111994,
+    "preflight": {
+      "tests_passed": true,
+      "tests": 8,
+      "actual_simulations": 5,
+      "elapsed_seconds": 0.5508237000321969,
+      "archived_F2_reproduction": {
+        "max_difference_cases": 0.0,
+        "archived_J_bal": 0.15308835184301736,
+        "reproduced_J_bal": 0.15308835184301736
+      },
+      "analytic_mock_calls": 30,
+      "scope": "Five fixed full trajectories; all charged to G diagnostic allowance; no calibration"
+    },
+    "post_search_simulations": 21,
+    "max_simulations": 180,
+    "max_seconds": 90.0,
+    "scope": "Focused fixed trajectories, strict candidates and one local 14-parameter Jacobian; counters persisted in finally"
+  },
+  "identifiability_status": "completed",
+  "G_is_provisional": false
+}

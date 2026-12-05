@@ -1,0 +1,885 @@
+[
+  {
+    "scenario": "A_fixed_00",
+    "available": true,
+    "selected_start": "projected_2B2",
+    "theta": [
+      0.0,
+      0.0007668060705986359,
+      0.00013423902659760446,
+      0.07843114737444641,
+      57.7514998139949,
+      1.040956703319367
+    ],
+    "J": 4.088670929135993,
+    "delta_J": -7.002398660915787e-12,
+    "converged": true,
+    "active_constraints": {
+      "If0_fixed": true,
+      "If0_lower_active": false,
+      "beta_m_cap_active": false,
+      "beta_f_numerical_upper_active": false,
+      "a_L_numerical_upper_active": false,
+      "Sf0": 0.9710053591605969,
+      "Sf0_near_zero": false,
+      "other_near_zero_parameters": []
+    },
+    "checks": {
+      "min_state": 0.0,
+      "min_accumulator": -4.525986881266365e-17,
+      "max_balance_error": 2.7755575615628914e-15,
+      "end_t": 8.0,
+      "method": "LSODA",
+      "demography_mode": "constant_population_differentiated"
+    },
+    "between_start_J_gap": 6.488711790098023e-10
+  },
+  {
+    "scenario": "A_fixed_01",
+    "available": true,
+    "selected_start": "central_prior_PL",
+    "theta": [
+      1e-05,
+      0.0007661979633389198,
+      0.00013408083564778626,
+      0.07805782842631721,
+      58.05706154631298,
+      1.0348667846735435
+    ],
+    "J": 4.090593621284516,
+    "delta_J": 0.0019226921415214093,
+    "converged": true,
+    "active_constraints": {
+      "If0_fixed": true,
+      "If0_lower_active": false,
+      "beta_m_cap_active": false,
+      "beta_f_numerical_upper_active": false,
+      "a_L_numerical_upper_active": false,
+      "Sf0": 0.9709961254588064,
+      "Sf0_near_zero": false,
+      "other_near_zero_parameters": []
+    },
+    "checks": {
+      "min_state": 9.999999999999999e-06,
+      "min_accumulator": -2.0875993870364187e-17,
+      "max_balance_error": 3.552713678800501e-15,
+      "end_t": 8.0,
+      "method": "LSODA",
+      "demography_mode": "constant_population_differentiated"
+    },
+    "between_start_J_gap": 9.532898914699217e-10
+  },
+  {
+    "scenario": "A_fixed_02",
+    "available": true,
+    "selected_start": "central_prior_PL",
+    "theta": [
+      0.0001,
+      0.0007608610816764597,
+      0.00013264687982248737,
+      0.07477972876285602,
+      60.87194123694505,
+      0.9825223550630217
+    ],
+    "J": 4.109175494903797,
+    "delta_J": 0.02050456576080162,
+    "converged": true,
+    "active_constraints": {
+      "If0_fixed": true,
+      "If0_lower_active": false,
+      "beta_m_cap_active": false,
+      "beta_f_numerical_upper_active": false,
+      "a_L_numerical_upper_active": false,
+      "Sf0": 0.9709128962962942,
+      "Sf0_near_zero": false,
+      "other_near_zero_parameters": []
+    },
+    "checks": {
+      "min_state": 9.999999999999999e-05,
+      "min_accumulator": -3.3970547517209334e-17,
+      "max_balance_error": 4.884981308350689e-15,
+      "end_t": 8.0,
+      "method": "LSODA",
+      "demography_mode": "constant_population_differentiated"
+    },
+    "between_start_J_gap": 3.6002738568186032e-09
+  },
+  {
+    "scenario": "A_fixed_03",
+    "available": true,
+    "selected_start": "central_prior_PL",
+    "theta": [
+      0.001,
+      0.0007207782883551078,
+      0.00011749648085100986,
+      0.04920425580644209,
+      96.00837523538212,
+      0.6312841934337379
+    ],
+    "J": 4.374601085287281,
+    "delta_J": 0.2859301561442864,
+    "converged": true,
+    "active_constraints": {
+      "If0_fixed": true,
+      "If0_lower_active": false,
+      "beta_m_cap_active": false,
+      "beta_f_numerical_upper_active": false,
+      "a_L_numerical_upper_active": false,
+      "Sf0": 0.970068129488587,
+      "Sf0_near_zero": false,
+      "other_near_zero_parameters": []
+    },
+    "checks": {
+      "min_state": 0.00011749648085100985,
+      "min_accumulator": -2.862998493243627e-17,
+      "max_balance_error": 2.6645352591003757e-15,
+      "end_t": 8.0,
+      "method": "LSODA",
+      "demography_mode": "constant_population_differentiated"
+    },
+    "between_start_J_gap": 9.938071698911699e-09
+  },
+  {
+    "scenario": "A_fixed_04",
+    "available": true,
+    "selected_start": "central_prior_PL",
+    "theta": [
+      0.003,
+      0.0006746623490264954,
+      8.672017002497618e-05,
+      0.027807297726105257,
+      176.18217031974032,
+      0.33153256253272184
+    ],
+    "J": 5.092676236675614,
+    "delta_J": 1.0040053075326192,
+    "converged": true,
+    "active_constraints": {
+      "If0_fixed": true,
+      "If0_lower_active": false,
+      "beta_m_cap_active": false,
+      "beta_f_numerical_upper_active": false,
+      "a_L_numerical_upper_active": false,
+      "Sf0": 0.9681450217387417,
+      "Sf0_near_zero": false,
+      "other_near_zero_parameters": []
+    },
+    "checks": {
+      "min_state": 8.672017002497616e-05,
+      "min_accumulator": -4.097473574994905e-17,
+      "max_balance_error": 2.4424906541753444e-15,
+      "end_t": 8.0,
+      "method": "LSODA",
+      "demography_mode": "constant_population_differentiated"
+    },
+    "between_start_J_gap": 2.2672361765785354e-09
+  },
+  {
+    "scenario": "A_fixed_05",
+    "available": true,
+    "selected_start": "central_prior_PL",
+    "theta": [
+      0.006,
+      0.0006646790107662686,
+      5.986977744459724e-05,
+      0.025886449125521016,
+      167.66707318448317,
+      0.19289225680348163
+    ],
+    "J": 6.083118657227625,
+    "delta_J": 1.99444772808463,
+    "converged": true,
+    "active_constraints": {
+      "If0_fixed": true,
+      "If0_lower_active": false,
+      "beta_m_cap_active": false,
+      "beta_f_numerical_upper_active": false,
+      "a_L_numerical_upper_active": false,
+      "Sf0": 0.9651818554695824,
+      "Sf0_near_zero": false,
+      "other_near_zero_parameters": []
+    },
+    "checks": {
+      "min_state": 5.986977744459723e-05,
+      "min_accumulator": -9.463549718581555e-17,
+      "max_balance_error": 4.6629367034256575e-15,
+      "end_t": 8.0,
+      "method": "LSODA",
+      "demography_mode": "constant_population_differentiated"
+    },
+    "between_start_J_gap": 1.1882665518214708e-07
+  },
+  {
+    "scenario": "A_fixed_06",
+    "available": true,
+    "selected_start": "central_prior_PL",
+    "theta": [
+      0.01,
+      0.0006824100584123331,
+      4.2649243593437906e-05,
+      0.02179287214138142,
+      176.8203526582489,
+      0.12580854520731974
+    ],
+    "J": 7.0943086799551445,
+    "delta_J": 3.0056377508121495,
+    "converged": true,
+    "active_constraints": {
+      "If0_fixed": true,
+      "If0_lower_active": false,
+      "beta_m_cap_active": false,
+      "beta_f_numerical_upper_active": false,
+      "a_L_numerical_upper_active": false,
+      "Sf0": 0.9611813449557874,
+      "Sf0_near_zero": false,
+      "other_near_zero_parameters": []
+    },
+    "checks": {
+      "min_state": 4.2649243593437906e-05,
+      "min_accumulator": 0.0,
+      "max_balance_error": 2.4424906541753444e-15,
+      "end_t": 8.0,
+      "method": "LSODA",
+      "demography_mode": "constant_population_differentiated"
+    },
+    "between_start_J_gap": 4.781725149172189e-08
+  },
+  {
+    "scenario": "A_fixed_07",
+    "available": true,
+    "selected_start": "central_prior_PL",
+    "theta": [
+      0.015,
+      0.0007147480304565346,
+      3.6627080592762634e-05,
+      0.009048701824791809,
+      725.8047067220762,
+      0.08885400916872653
+    ],
+    "J": 7.927904069481054,
+    "delta_J": 3.8392331403380586,
+    "converged": true,
+    "active_constraints": {
+      "If0_fixed": true,
+      "If0_lower_active": false,
+      "beta_m_cap_active": false,
+      "beta_f_numerical_upper_active": false,
+      "a_L_numerical_upper_active": false,
+      "Sf0": 0.9561550291467439,
+      "Sf0_near_zero": false,
+      "other_near_zero_parameters": []
+    },
+    "checks": {
+      "min_state": 3.6627080592762634e-05,
+      "min_accumulator": -2.675996514849233e-16,
+      "max_balance_error": 1.7763568394002505e-15,
+      "end_t": 8.0,
+      "method": "LSODA",
+      "demography_mode": "constant_population_differentiated"
+    },
+    "between_start_J_gap": 9.314930426995716e-08
+  },
+  {
+    "scenario": "A_fixed_08",
+    "available": true,
+    "selected_start": "projected_2B2",
+    "theta": [
+      0.021,
+      0.0007257608178869613,
+      3.543394009082851e-05,
+      0.007646590469025466,
+      999.9999999999156,
+      0.06518874569743005
+    ],
+    "J": 8.403347950388223,
+    "delta_J": 4.314677021245228,
+    "converged": true,
+    "active_constraints": {
+      "If0_fixed": true,
+      "If0_lower_active": false,
+      "beta_m_cap_active": true,
+      "beta_f_numerical_upper_active": false,
+      "a_L_numerical_upper_active": false,
+      "Sf0": 0.9501452094998154,
+      "Sf0_near_zero": false,
+      "other_near_zero_parameters": []
+    },
+    "checks": {
+      "min_state": 3.543394009082851e-05,
+      "min_accumulator": -3.17682056060665e-16,
+      "max_balance_error": 1.7763568394002505e-15,
+      "end_t": 8.0,
+      "method": "LSODA",
+      "demography_mode": "constant_population_differentiated"
+    },
+    "between_start_J_gap": 4.377831430701917e-11
+  },
+  {
+    "scenario": "A_fixed_09",
+    "available": true,
+    "selected_start": "central_prior_PL",
+    "theta": [
+      0.024,
+      0.0007285176934703328,
+      3.5209588099113036e-05,
+      0.007489212281959106,
+      999.9999997993466,
+      0.05744973268386644
+    ],
+    "J": 8.565910191889778,
+    "delta_J": 4.4772392627467825,
+    "converged": true,
+    "active_constraints": {
+      "If0_fixed": true,
+      "If0_lower_active": false,
+      "beta_m_cap_active": true,
+      "beta_f_numerical_upper_active": false,
+      "a_L_numerical_upper_active": false,
+      "Sf0": 0.9471426769762237,
+      "Sf0_near_zero": false,
+      "other_near_zero_parameters": []
+    },
+    "checks": {
+      "min_state": 3.5209588099113036e-05,
+      "min_accumulator": -1.583287881642029e-16,
+      "max_balance_error": 1.5543122344752192e-15,
+      "end_t": 8.0,
+      "method": "LSODA",
+      "demography_mode": "constant_population_differentiated"
+    },
+    "between_start_J_gap": 8.006928453596629e-11
+  },
+  {
+    "scenario": "A_fixed_10",
+    "available": true,
+    "selected_start": "projected_2B2",
+    "theta": [
+      0.028,
+      0.0007312038589425763,
+      3.516347548593903e-05,
+      0.007311399240471393,
+      999.9999999990096,
+      0.049585174554597405
+    ],
+    "J": 8.735571446691969,
+    "delta_J": 4.646900517548974,
+    "converged": true,
+    "active_constraints": {
+      "If0_fixed": true,
+      "If0_lower_active": false,
+      "beta_m_cap_active": true,
+      "beta_f_numerical_upper_active": false,
+      "a_L_numerical_upper_active": false,
+      "Sf0": 0.9431400369233647,
+      "Sf0_near_zero": false,
+      "other_near_zero_parameters": []
+    },
+    "checks": {
+      "min_state": 3.516347548593903e-05,
+      "min_accumulator": -1.449384082605292e-16,
+      "max_balance_error": 2.220446049250313e-15,
+      "end_t": 8.0,
+      "method": "LSODA",
+      "demography_mode": "constant_population_differentiated"
+    },
+    "between_start_J_gap": 5.440803363399027e-11
+  },
+  {
+    "scenario": "A_lower_00",
+    "available": true,
+    "selected_start": "central_prior_PL",
+    "theta": [
+      0.0010000000000013828,
+      0.000720781362749917,
+      0.00011749451059636064,
+      0.049208748247737105,
+      95.99801734993373,
+      0.6312692525636908
+    ],
+    "J": 4.374601089463242,
+    "delta_J": 0.2859301603202473,
+    "converged": true,
+    "active_constraints": {
+      "If0_fixed": false,
+      "If0_lower_active": true,
+      "beta_m_cap_active": false,
+      "beta_f_numerical_upper_active": false,
+      "a_L_numerical_upper_active": false,
+      "Sf0": 0.9700681283844456,
+      "Sf0_near_zero": false,
+      "other_near_zero_parameters": []
+    },
+    "checks": {
+      "min_state": 0.00011749451059636064,
+      "min_accumulator": -4.838146315598157e-17,
+      "max_balance_error": 5.551115123125783e-15,
+      "end_t": 8.0,
+      "method": "LSODA",
+      "demography_mode": "constant_population_differentiated"
+    },
+    "between_start_J_gap": 5.724077212221346e-09
+  },
+  {
+    "scenario": "A_lower_01",
+    "available": true,
+    "selected_start": "central_prior_PL",
+    "theta": [
+      0.010000000005552111,
+      0.0006824139258150209,
+      4.2644637486400345e-05,
+      0.02180942676257053,
+      176.62758944718135,
+      0.12580750265762353
+    ],
+    "J": 7.094308693256468,
+    "delta_J": 3.005637764113473,
+    "converged": true,
+    "active_constraints": {
+      "If0_fixed": false,
+      "If0_lower_active": true,
+      "beta_m_cap_active": false,
+      "beta_f_numerical_upper_active": false,
+      "a_L_numerical_upper_active": false,
+      "Sf0": 0.9611813456889396,
+      "Sf0_near_zero": false,
+      "other_near_zero_parameters": []
+    },
+    "checks": {
+      "min_state": 4.2644637486400345e-05,
+      "min_accumulator": -7.247352201306213e-17,
+      "max_balance_error": 1.5543122344752192e-15,
+      "end_t": 8.0,
+      "method": "LSODA",
+      "demography_mode": "constant_population_differentiated"
+    },
+    "between_start_J_gap": 3.6657172408638417e-08
+  },
+  {
+    "scenario": "A_lower_02",
+    "available": true,
+    "selected_start": "projected_2B2",
+    "theta": [
+      0.021000000000000005,
+      0.0007257607799669942,
+      3.5434266615747444e-05,
+      0.0076465903353466385,
+      999.9999999999156,
+      0.06518875104761211
+    ],
+    "J": 8.4033479503818,
+    "delta_J": 4.314677021238805,
+    "converged": true,
+    "active_constraints": {
+      "If0_fixed": false,
+      "If0_lower_active": true,
+      "beta_m_cap_active": true,
+      "beta_f_numerical_upper_active": false,
+      "a_L_numerical_upper_active": false,
+      "Sf0": 0.9501452092112105,
+      "Sf0_near_zero": false,
+      "other_near_zero_parameters": []
+    },
+    "checks": {
+      "min_state": 3.5434266615747444e-05,
+      "min_accumulator": -2.305895924109409e-16,
+      "max_balance_error": 1.4432899320127035e-15,
+      "end_t": 8.0,
+      "method": "LSODA",
+      "demography_mode": "constant_population_differentiated"
+    },
+    "between_start_J_gap": 6.719780287767207e-11
+  },
+  {
+    "scenario": "A_lower_03",
+    "available": true,
+    "selected_start": "central_prior_PL",
+    "theta": [
+      0.024000000000000004,
+      0.000728516905379767,
+      3.521017204538874e-05,
+      0.007489212721089076,
+      999.99999999961,
+      0.05744973764129311
+    ],
+    "J": 8.565910191877235,
+    "delta_J": 4.47723926273424,
+    "converged": true,
+    "active_constraints": {
+      "If0_fixed": false,
+      "If0_lower_active": true,
+      "beta_m_cap_active": true,
+      "beta_f_numerical_upper_active": false,
+      "a_L_numerical_upper_active": false,
+      "Sf0": 0.947142677180368,
+      "Sf0_near_zero": false,
+      "other_near_zero_parameters": []
+    },
+    "checks": {
+      "min_state": 3.521017204538874e-05,
+      "min_accumulator": -1.4096420908135083e-16,
+      "max_balance_error": 1.887379141862766e-15,
+      "end_t": 8.0,
+      "method": "LSODA",
+      "demography_mode": "constant_population_differentiated"
+    },
+    "between_start_J_gap": 9.121592370320286e-11
+  },
+  {
+    "scenario": "A_lower_04",
+    "available": true,
+    "selected_start": "central_prior_PL",
+    "theta": [
+      0.028000000000000004,
+      0.0007312040895802243,
+      3.516344280925656e-05,
+      0.007311399474866406,
+      999.9999999998784,
+      0.049585169964033476
+    ],
+    "J": 8.735571446752948,
+    "delta_J": 4.646900517609953,
+    "converged": true,
+    "active_constraints": {
+      "If0_fixed": false,
+      "If0_lower_active": true,
+      "beta_m_cap_active": true,
+      "beta_f_numerical_upper_active": false,
+      "a_L_numerical_upper_active": false,
+      "Sf0": 0.9431400367254037,
+      "Sf0_near_zero": false,
+      "other_near_zero_parameters": []
+    },
+    "checks": {
+      "min_state": 3.516344280925656e-05,
+      "min_accumulator": -1.8913922119132896e-16,
+      "max_balance_error": 1.6653345369377348e-15,
+      "end_t": 8.0,
+      "method": "LSODA",
+      "demography_mode": "constant_population_differentiated"
+    },
+    "between_start_J_gap": 5.1803894507429504e-11
+  },
+  {
+    "scenario": "B_cap_1",
+    "available": true,
+    "selected_start": "central_prior_PL",
+    "theta": [
+      1.6919375950262311e-19,
+      0.001230593140625322,
+      1.1794872811886636e-15,
+      0.12952214762101324,
+      0.06014420963107612,
+      1.2894123135867823
+    ],
+    "J": 13.701406148487106,
+    "delta_J": 9.61273521934411,
+    "converged": true,
+    "active_constraints": {
+      "If0_fixed": false,
+      "If0_lower_active": true,
+      "beta_m_cap_active": true,
+      "beta_f_numerical_upper_active": false,
+      "a_L_numerical_upper_active": false,
+      "Sf0": 0.9706758111171667,
+      "Sf0_near_zero": false,
+      "other_near_zero_parameters": [
+        "H0"
+      ]
+    },
+    "checks": {
+      "min_state": 1.6919375950262311e-19,
+      "min_accumulator": -1.2187430991172544e-19,
+      "max_balance_error": 1.9984014443252818e-15,
+      "end_t": 8.0,
+      "method": "LSODA",
+      "demography_mode": "constant_population_differentiated"
+    },
+    "between_start_J_gap": 8.357586480656209e-07
+  },
+  {
+    "scenario": "B_cap_10",
+    "available": true,
+    "selected_start": "central_prior_PL",
+    "theta": [
+      0.9704033042885115,
+      0.000741652174648605,
+      3.9538105722807936e-05,
+      0.07906733772470559,
+      0.6014420963108963,
+      0.001466905285387925
+    ],
+    "J": 10.965610543522866,
+    "delta_J": 6.876939614379871,
+    "converged": false,
+    "active_constraints": {
+      "If0_fixed": false,
+      "If0_lower_active": false,
+      "beta_m_cap_active": true,
+      "beta_f_numerical_upper_active": false,
+      "a_L_numerical_upper_active": false,
+      "Sf0": 0.0007219096889102827,
+      "Sf0_near_zero": false,
+      "other_near_zero_parameters": []
+    },
+    "checks": {
+      "min_state": 3.9538105722807936e-05,
+      "min_accumulator": -7.96363171651752e-18,
+      "max_balance_error": 1.5543122344752192e-15,
+      "end_t": 8.0,
+      "method": "LSODA",
+      "demography_mode": "constant_population_differentiated"
+    },
+    "between_start_J_gap": 2.4837427384629223
+  },
+  {
+    "scenario": "B_cap_100",
+    "available": true,
+    "selected_start": "projected_2B2",
+    "theta": [
+      6.134330874055437e-16,
+      0.0010520269148224016,
+      6.913875086115087e-13,
+      0.2281479725073326,
+      6.014420963070469,
+      0.6702501943813471
+    ],
+    "J": 10.13468337213279,
+    "delta_J": 6.046012442989794,
+    "converged": true,
+    "active_constraints": {
+      "If0_fixed": false,
+      "If0_lower_active": true,
+      "beta_m_cap_active": true,
+      "beta_f_numerical_upper_active": false,
+      "a_L_numerical_upper_active": false,
+      "Sf0": 0.9708543773422788,
+      "Sf0_near_zero": false,
+      "other_near_zero_parameters": [
+        "H0"
+      ]
+    },
+    "checks": {
+      "min_state": 6.134330874055437e-16,
+      "min_accumulator": -3.052620715120793e-18,
+      "max_balance_error": 3.3306690738754696e-15,
+      "end_t": 8.0,
+      "method": "LSODA",
+      "demography_mode": "constant_population_differentiated"
+    },
+    "between_start_J_gap": 3.830489703204876e-09
+  },
+  {
+    "scenario": "C_lower_0p001_cap_1",
+    "available": true,
+    "selected_start": "projected_2B2",
+    "theta": [
+      0.001000000000000026,
+      0.0011232028400016345,
+      1.881987753772649e-13,
+      0.13837800699469224,
+      0.06014420963108962,
+      0.6591468624540189
+    ],
+    "J": 14.080646406919005,
+    "delta_J": 9.991975477776009,
+    "converged": true,
+    "active_constraints": {
+      "If0_fixed": false,
+      "If0_lower_active": true,
+      "beta_m_cap_active": true,
+      "beta_f_numerical_upper_active": false,
+      "a_L_numerical_upper_active": false,
+      "Sf0": 0.9697832014176033,
+      "Sf0_near_zero": false,
+      "other_near_zero_parameters": [
+        "H0"
+      ]
+    },
+    "checks": {
+      "min_state": 1.8819877537725862e-13,
+      "min_accumulator": -5.453353624378346e-20,
+      "max_balance_error": 7.993605777301127e-15,
+      "end_t": 8.0,
+      "method": "LSODA",
+      "demography_mode": "constant_population_differentiated"
+    },
+    "between_start_J_gap": 9.614442575411886e-09
+  },
+  {
+    "scenario": "C_lower_0p001_cap_10",
+    "available": true,
+    "selected_start": "central_prior_PL",
+    "theta": [
+      0.9703394582096173,
+      0.0007439362775928605,
+      3.9810263358835045e-05,
+      0.07907095200815611,
+      0.6014420963108963,
+      0.001467004922358318
+    ],
+    "J": 10.965617770210658,
+    "delta_J": 6.876946841067663,
+    "converged": false,
+    "active_constraints": {
+      "If0_fixed": false,
+      "If0_lower_active": false,
+      "beta_m_cap_active": true,
+      "beta_f_numerical_upper_active": false,
+      "a_L_numerical_upper_active": false,
+      "Sf0": 0.0007831995072241638,
+      "Sf0_near_zero": false,
+      "other_near_zero_parameters": []
+    },
+    "checks": {
+      "min_state": 3.9810263358835045e-05,
+      "min_accumulator": -7.238591366002541e-18,
+      "max_balance_error": 2.1094237467877974e-15,
+      "end_t": 8.0,
+      "method": "LSODA",
+      "demography_mode": "constant_population_differentiated"
+    },
+    "between_start_J_gap": 2.854032879351907
+  },
+  {
+    "scenario": "C_lower_0p001_cap_100",
+    "available": true,
+    "selected_start": "central_prior_PL",
+    "theta": [
+      0.001000000000099873,
+      0.0010081962238433786,
+      3.603294996679111e-15,
+      0.22732794559777125,
+      6.014420963108962,
+      0.45936482043024623
+    ],
+    "J": 10.501750157740293,
+    "delta_J": 6.413079228597298,
+    "converged": true,
+    "active_constraints": {
+      "If0_fixed": false,
+      "If0_lower_active": true,
+      "beta_m_cap_active": true,
+      "beta_f_numerical_upper_active": false,
+      "a_L_numerical_upper_active": false,
+      "Sf0": 0.9698982080338463,
+      "Sf0_near_zero": false,
+      "other_near_zero_parameters": [
+        "H0"
+      ]
+    },
+    "checks": {
+      "min_state": 3.603294996677695e-15,
+      "min_accumulator": -3.677420010284147e-18,
+      "max_balance_error": 6.439293542825908e-15,
+      "end_t": 8.0,
+      "method": "LSODA",
+      "demography_mode": "constant_population_differentiated"
+    },
+    "between_start_J_gap": 4.282441068426124e-11
+  },
+  {
+    "scenario": "C_lower_0p021_cap_1",
+    "available": true,
+    "selected_start": "central_prior_PL",
+    "theta": [
+      0.021000000001025112,
+      0.0008229125431216115,
+      2.340915908737253e-05,
+      0.13771493371077798,
+      0.06014420963108962,
+      0.06482620377437275
+    ],
+    "J": 15.001438415620141,
+    "delta_J": 10.912767486477147,
+    "converged": true,
+    "active_constraints": {
+      "If0_fixed": false,
+      "If0_lower_active": true,
+      "beta_m_cap_active": true,
+      "beta_f_numerical_upper_active": false,
+      "a_L_numerical_upper_active": false,
+      "Sf0": 0.9500600825545591,
+      "Sf0_near_zero": false,
+      "other_near_zero_parameters": []
+    },
+    "checks": {
+      "min_state": 2.3409159087372527e-05,
+      "min_accumulator": -5.870004498921306e-20,
+      "max_balance_error": 9.325873406851315e-15,
+      "end_t": 8.0,
+      "method": "LSODA",
+      "demography_mode": "constant_population_differentiated"
+    },
+    "between_start_J_gap": 1.7553958286953275e-10
+  },
+  {
+    "scenario": "C_lower_0p021_cap_10",
+    "available": true,
+    "selected_start": "central_prior_PL",
+    "theta": [
+      0.970329091223905,
+      0.0007455040558824326,
+      4.0027966273585595e-05,
+      0.07907165506042434,
+      0.6014420963108963,
+      0.0014670156990256701
+    ],
+    "J": 10.96561241756239,
+    "delta_J": 6.876941488419395,
+    "converged": false,
+    "active_constraints": {
+      "If0_fixed": false,
+      "If0_lower_active": false,
+      "beta_m_cap_active": true,
+      "beta_f_numerical_upper_active": false,
+      "a_L_numerical_upper_active": false,
+      "Sf0": 0.0007917810117321622,
+      "Sf0_near_zero": false,
+      "other_near_zero_parameters": []
+    },
+    "checks": {
+      "min_state": 4.0027966273585595e-05,
+      "min_accumulator": -9.067461230577683e-18,
+      "max_balance_error": 1.9984014443252818e-15,
+      "end_t": 8.0,
+      "method": "LSODA",
+      "demography_mode": "constant_population_differentiated"
+    },
+    "between_start_J_gap": 0.00044000260917265166
+  },
+  {
+    "scenario": "C_lower_0p021_cap_100",
+    "available": true,
+    "selected_start": "central_prior_PL",
+    "theta": [
+      0.9696203997488062,
+      0.0007421858187637763,
+      4.013734405243996e-05,
+      0.01750346048641098,
+      6.014420963108962,
+      0.001468820950994919
+    ],
+    "J": 10.190560813420335,
+    "delta_J": 6.10188988427734,
+    "converged": false,
+    "active_constraints": {
+      "If0_fixed": false,
+      "If0_lower_active": false,
+      "beta_m_cap_active": true,
+      "beta_f_numerical_upper_active": false,
+      "a_L_numerical_upper_active": false,
+      "Sf0": 0.0015036813461708487,
+      "Sf0_near_zero": false,
+      "other_near_zero_parameters": []
+    },
+    "checks": {
+      "min_state": 4.013734405243996e-05,
+      "min_accumulator": -7.018591763309978e-17,
+      "max_balance_error": 1.3322676295501878e-15,
+      "end_t": 8.0,
+      "method": "LSODA",
+      "demography_mode": "constant_population_differentiated"
+    },
+    "between_start_J_gap": 1.3732838322964689
+  }
+]

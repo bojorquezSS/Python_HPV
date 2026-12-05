@@ -1,0 +1,104 @@
+{
+  "label": "reference_B_rates",
+  "order": 1,
+  "theta_initial": [
+    0.010098273026854438,
+    179.73059534979762,
+    1.045430834228871,
+    2.451304102902968,
+    0.06610679178100064,
+    0.8437956613180275
+  ],
+  "theta": [
+    0.007774463232203078,
+    35.9645174230277,
+    2.2223483999078364,
+    0.12607889894902483,
+    0.046783940769472177,
+    0.23480447163205953
+  ],
+  "J_bal": 1.5559972397634918,
+  "success": true,
+  "message": "`ftol` termination condition is satisfied.",
+  "status": 2,
+  "blocks": [
+    {
+      "label": "rates",
+      "theta_initial": [
+        0.010098273026854438,
+        179.73059534979762,
+        1.045430834228871,
+        2.451304102902968,
+        0.06610679178100064,
+        0.8437956613180275
+      ],
+      "theta": [
+        0.007775080935934609,
+        35.960356231165946,
+        2.222367217565297,
+        0.12607904712669732,
+        0.04678398314734992,
+        0.23480188455496456
+      ],
+      "J_bal": 1.5559972400622062,
+      "success": true,
+      "status": 2,
+      "message": "`ftol` termination condition is satisfied.",
+      "nfev": 14,
+      "njev": 10,
+      "optimality": 1.5630886955713276e-05,
+      "active_mask": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "actual_simulations": 74,
+      "elapsed_seconds": 2.126146599999629,
+      "budget_exhausted": false,
+      "numerical_failure": false
+    },
+    {
+      "label": "joint_six_rates",
+      "theta_initial": [
+        0.007775080935934609,
+        35.960356231165946,
+        2.222367217565297,
+        0.12607904712669732,
+        0.04678398314734992,
+        0.23480188455496456
+      ],
+      "theta": [
+        0.007774463232203078,
+        35.9645174230277,
+        2.2223483999078364,
+        0.12607889894902483,
+        0.046783940769472177,
+        0.23480447163205953
+      ],
+      "J_bal": 1.5559972397634918,
+      "success": true,
+      "status": 2,
+      "message": "`ftol` termination condition is satisfied.",
+      "nfev": 4,
+      "njev": 2,
+      "optimality": 1.8772229069527838e-06,
+      "active_mask": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "actual_simulations": 9,
+      "elapsed_seconds": 0.25899689993821084,
+      "budget_exhausted": false,
+      "numerical_failure": false
+    }
+  ],
+  "actual_simulations": 83,
+  "elapsed_seconds": 2.3852869999827817
+}

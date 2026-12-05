@@ -1,0 +1,170 @@
+{
+  "names": [
+    "If0",
+    "L0",
+    "H0",
+    "beta_f",
+    "beta_m",
+    "PL",
+    "PH",
+    "PrC"
+  ],
+  "conditioning": {
+    "vf0": 0.027775595742206824,
+    "cf0": 0.00031800000000000003,
+    "im0": 0.05,
+    "gamma_f": 0.72,
+    "gamma_m": 1.36,
+    "r_I": 0.32,
+    "r_L": 0.22,
+    "eV": 0.93
+  },
+  "budget": {
+    "starts": 6,
+    "max_simulations": 3000,
+    "max_seconds": 600.0,
+    "simulations_per_start": 450,
+    "block_nfev": [
+      10,
+      15,
+      35
+    ],
+    "strict_seconds": 60.0,
+    "diagnostic_max_simulations": 120
+  },
+  "seeds": [
+    {
+      "label": "bibliographic_CI_numeric_rates",
+      "theta": [
+        0.024,
+        0.0062832,
+        0.0007176,
+        0.1,
+        1.0,
+        0.1,
+        0.1,
+        0.1
+      ]
+    },
+    {
+      "label": "numeric_seed_1",
+      "theta": [
+        0.005587975618270032,
+        0.004935477926801468,
+        0.0010601417938070768,
+        0.1160402063619029,
+        9.347092861539549,
+        0.22394959185012633,
+        0.3576016106566574,
+        0.12474559339022442
+      ]
+    },
+    {
+      "label": "numeric_seed_2",
+      "theta": [
+        0.00562688597968589,
+        0.002214724204476384,
+        8.341330571056236e-05,
+        0.16287729440890975,
+        15.201821325326467,
+        0.14811834472885677,
+        0.31369536913172497,
+        0.0393042207952169
+      ]
+    },
+    {
+      "label": "numeric_seed_3",
+      "theta": [
+        0.011710301890918106,
+        0.00556531834192773,
+        0.0010031210272434127,
+        0.17390507901240326,
+        0.33742585644507883,
+        0.09080839624504113,
+        0.06295714588570378,
+        0.0690673899223566
+      ]
+    },
+    {
+      "label": "numeric_seed_4",
+      "theta": [
+        0.0033657032254495066,
+        0.0032961864451482863,
+        0.00023917140567781934,
+        0.09802245201249511,
+        4.225063838223105,
+        0.13958605301324956,
+        0.04231379913628981,
+        0.033626503533586184
+      ]
+    },
+    {
+      "label": "numeric_seed_5",
+      "theta": [
+        0.0141826916678933,
+        0.0008600988613730665,
+        0.00018052867267488596,
+        0.2996860134256662,
+        16.6864864165688,
+        0.039084689528213014,
+        0.05440911830222494,
+        0.010220074628043405
+      ]
+    }
+  ],
+  "rng_seed": 20261109,
+  "method": "least_squares/trf; LSODA",
+  "training_years": [
+    2016,
+    2021
+  ],
+  "validation_years": [
+    2022,
+    2023
+  ],
+  "training_observations": 23,
+  "validation_observations": 8,
+  "selection_rule": "Admissible, numerically verified joint-block converged candidates first; lowest training objective within that category; otherwise lowest admissible training objective explicitly provisional; deterministic seed-order tie break. Clinical problems are reported, not converted to new post-hoc thresholds.",
+  "loss": "linear",
+  "weights_per_indicator": [
+    1,
+    1,
+    1,
+    1
+  ],
+  "metric_units": {
+    "MAPE": "fraction",
+    "relative_error": "fraction",
+    "NRMSE": "RMSE / training mean",
+    "NMAE": "MAE / training mean"
+  },
+  "objective": "sum_j mean_y(((prediction-observed)/training_mean_j)^2), 23 training cells",
+  "rate_upper_bounds": "none; nonnegative mathematical domain",
+  "coordinate_scales": [
+    0.01,
+    0.005,
+    0.001,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "rate_encoding_scales": [
+    0.1,
+    1.0,
+    0.1,
+    0.1,
+    0.05
+  ],
+  "versions": {
+    "python": "3.13.16",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1"
+  },
+  "rtol": 1e-09,
+  "atol": 1e-12,
+  "vaccination_population": "quinquenio_15_19",
+  "demography_mode": "constant_population_differentiated",
+  "created_utc": "2026-11-09T19:42:57.521059+00:00"
+}

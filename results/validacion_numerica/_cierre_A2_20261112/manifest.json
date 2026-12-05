@@ -1,0 +1,58 @@
+{
+  "version": "remaining-organization-A2-logical-closure-20261112",
+  "status": "organizacion_logica_results_cerrada",
+  "new_files": {
+    "results/validacion_numerica/_cierre_A2_20261112/close_logical_organization.py": {
+      "sha256": "894124d0c3d1fb843df93ca485af746db47347aa55ba46fa797cc5bacb648ec6",
+      "size_bytes": 10733
+    },
+    "results/validacion_numerica/_cierre_A2_20261112/group_dispositions.json": {
+      "sha256": "5ccc85e810d163b7fee3e845e5973b0aea233a345dfb193d1907a28f56f09172",
+      "size_bytes": 86936
+    },
+    "results/validacion_numerica/_cierre_A2_20261112/README.md": {
+      "sha256": "ab97cb6cc54818489b7d8002da9628c6dcb7de093a51f6726b9c3dc181cfecb4",
+      "size_bytes": 5729
+    },
+    "results/validacion_numerica/_cierre_A2_20261112/verification.json": {
+      "sha256": "1808247e1412d0ec47cf378a27f9a07e4842dcb52dd3e8765e69774926ef19c8",
+      "size_bytes": 27937
+    }
+  },
+  "self_excluded": true,
+  "A1_manifest_preserved_sha256": "f1cf2c68d462185284da1ddb8b012e6ecd71de3d44b9e6d5db4a53fc7580f57c",
+  "historical_referenced_paths": [
+    "results/lsoda_current_sources.json",
+    "results/lsoda_differentiated_tests.txt",
+    "results/lsoda_final_focused.txt",
+    "results/lsoda_full_tests.txt",
+    "results/lsoda_initial_tests.txt",
+    "results/lsoda_scientific_tests.txt",
+    "results/lsoda_tests.txt",
+    "results/lsoda_tr0_tests.txt",
+    "results/lsoda_validation.json",
+    "results/odeint_interface_baseline.npz",
+    "results/retrospective_lsoda_comparison_run.txt",
+    "results/retrospective_lsoda_final_tests.txt",
+    "results/retrospective_lsoda_focused_tests.txt",
+    "results/retrospective_lsoda_initial_tests.txt",
+    "results/rk4_regression_tests.txt",
+    "results/solve_ivp_focused_tests.txt",
+    "results/solve_ivp_full_tests.txt",
+    "results/solve_ivp_initial_focused.txt",
+    "results/solve_ivp_lsoda_validation.json",
+    "results/solve_ivp_test_classification.json",
+    "results/retrospective_lsoda_validation/h10_beta0.3_0.5.npz",
+    "results/retrospective_lsoda_validation/h10_beta10.0_10.0.npz",
+    "results/retrospective_lsoda_validation/h10_beta1_1.npz",
+    "results/retrospective_lsoda_validation/h10_beta1e-06_1e-06.npz",
+    "results/retrospective_lsoda_validation/h10_beta2.0_3.0.npz",
+    "results/retrospective_lsoda_validation/h15_beta1_1.npz",
+    "results/retrospective_lsoda_validation/h20_beta1_1.npz",
+    "results/retrospective_lsoda_validation/h30_beta1_1.npz",
+    "results/retrospective_lsoda_validation/h5_beta1_1.npz",
+    "results/retrospective_lsoda_validation/summary.json"
+  ],
+  "physical_moves": 0,
+  "B0_started": false
+}

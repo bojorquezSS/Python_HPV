@@ -1,0 +1,160 @@
+{
+  "objectives": {
+    "reference_A": {
+      "J_bal": 0.13505250600090407,
+      "J_raw": 0.12818742676815847,
+      "J_uniform": 0.2200523710516764
+    },
+    "reference_B": {
+      "J_bal": 0.13500658123485576,
+      "J_raw": 0.12814416834031697,
+      "J_uniform": 0.22018281614052357
+    },
+    "reference_C": {
+      "J_bal": 1.5559972385322738,
+      "J_raw": 1.4760532176815835,
+      "J_uniform": 1.316115593475627
+    },
+    "D_epidemiological_seed_M3": {
+      "J_bal": 0.1325026657375361,
+      "J_raw": 0.12574738945018887,
+      "J_uniform": 0.22771496698475435
+    }
+  },
+  "D_to_reference_objective_ratios": {
+    "reference_A": 0.981119637547852,
+    "reference_B": 0.9814533819431819,
+    "reference_C": 0.08515610597260569
+  },
+  "direction_agreement": {
+    "reference_A": [
+      21,
+      27
+    ],
+    "reference_B": [
+      21,
+      27
+    ],
+    "reference_C": [
+      10,
+      27
+    ],
+    "D_epidemiological_seed_M3": [
+      21,
+      27
+    ]
+  },
+  "scientific_rows": [
+    [
+      "reference_A",
+      1.2131896152797265e-21,
+      0.3332255168837515,
+      0.3332255168837515,
+      0.907678916264501,
+      0.8531333303133058,
+      0.0038460652348450536,
+      86.64063049808779,
+      0.0005241473729627709,
+      0.003615029479953156,
+      0.4192516808852943,
+      0.6999411331890482
+    ],
+    [
+      "reference_B",
+      2.0572886562988778e-23,
+      0.3403465535448911,
+      0.3403465535448911,
+      0.9061478684685288,
+      0.8520702961119541,
+      0.0038452781396135704,
+      88.51025626434765,
+      0.000504913651342722,
+      0.0035930542199230707,
+      0.42760341912309807,
+      0.7225120207605997
+    ],
+    [
+      "reference_C",
+      0.024,
+      0.33479566362995056,
+      0.16331179827737574,
+      0.899438970081733,
+      0.8473575311138798,
+      0.0029918141629557134,
+      54.58621070101311,
+      0.0003887231616101539,
+      0.005089587829874347,
+      0.23912280459000748,
+      1.1149288117277971
+    ],
+    [
+      "D_epidemiological_seed_M3",
+      2.223231202438587e-21,
+      0.32929413506690175,
+      0.32929413506690175,
+      0.9058277639319254,
+      0.8518156020013358,
+      0.003932893983092234,
+      83.72820027251143,
+      0.0004913334032584331,
+      0.0035494053589091327,
+      0.4706846329279692,
+      0.6909681855611187
+    ]
+  ],
+  "search_budget": {
+    "actual_simulations": 1859,
+    "elapsed_seconds": 87.3810476999497,
+    "failed_simulations": 0,
+    "cache_hits": 257,
+    "completed_rhs_calls": 1119969,
+    "completed_annual_intervals": 14872,
+    "declared": {
+      "starts": 6,
+      "block_nfev": [
+        10,
+        15,
+        80
+      ],
+      "simulations_per_start": 1100,
+      "max_simulations": 6600,
+      "max_seconds": 1320.0,
+      "diagnostic_max_simulations": 120,
+      "diagnostic_max_seconds": 60.0
+    }
+  },
+  "diagnostic_budget": {
+    "actual_simulations": 22,
+    "elapsed_seconds": 2.4091689001070336,
+    "preflight": {
+      "tests_passed": true,
+      "tests": 8,
+      "actual_simulations": 5,
+      "elapsed_seconds": 0.5184746000450104,
+      "reference_C_reproduction_error_cases": 0.0,
+      "scope": "Five fixed full trajectories incl M1 equivalence and C reproduction; no optimization"
+    },
+    "post_search_simulations": 17,
+    "max_simulations": 120,
+    "max_seconds": 60.0,
+    "scope": "Focused fixed-trajectory checks, strict candidates and one local 10-parameter Jacobian; no broad sensitivity"
+  },
+  "free_initial_conditions": [
+    "If0",
+    "L0",
+    "H0"
+  ],
+  "free_parameters": 10,
+  "initial_prevalences_used_as_seeds_only": true,
+  "initial_prevalence_residuals": 0,
+  "endpoint_error_cases": 0.0,
+  "direction_resolution_cases": 7.189469033619389e-05,
+  "preservation": {
+    "historical_files": 2374,
+    "all_unchanged": true,
+    "references_refitted": false,
+    "historical_M3_refitted": false
+  },
+  "no_independent_validation": true,
+  "references_refitted": false
+}

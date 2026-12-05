@@ -1,0 +1,29 @@
+# Auditorías y análisis técnicos
+
+La carpeta `audits/` contiene las herramientas y evidencias técnicas utilizadas para analizar, verificar y revisar el proyecto Python_HPV.
+
+Su propósito es mantener separadas las auditorías de la documentación científica, el código de los modelos y los resultados de las simulaciones.
+
+## Organización del proyecto
+
+- `docs/`: explicaciones científicas, metodologías, decisiones y conclusiones.
+- `src/`: implementación de los modelos y funciones científicas.
+- `examples/`: ejecución de simulaciones y visualizaciones.
+- `tests/`: pruebas automatizadas.
+- `results/`: resultados numéricos, tablas y figuras.
+- `audits/`: scripts y evidencias técnicas de auditoría.
+
+## Criterios de documentación
+
+1. No generar informes, manifiestos o archivos auxiliares por cada intervención.
+2. Documentar los cambios menores mediante un resumen breve, sin crear archivos innecesarios.
+3. Conservar evidencia reproducible cuando existan modificaciones científicas importantes, nuevas calibraciones o validaciones relevantes.
+4. Mantener los scripts de auditoría separados de la documentación científica.
+5. Reutilizar informes existentes cuando sea apropiado, evitando duplicaciones.
+6. No modificar ni eliminar evidencias históricas protegidas sin revisar sus dependencias.
+
+## Principio general
+
+**Conservar la información necesaria para comprender, reproducir y continuar la investigación, evitando acumular archivos sin una utilidad definida.**
+
+Los paquetes históricos existentes se revisarán progresivamente. Su ubicación actual no se modificará hasta comprobar que pueden trasladarse sin comprometer su integridad.

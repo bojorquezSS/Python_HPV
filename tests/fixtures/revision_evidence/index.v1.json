@@ -1,0 +1,324 @@
+{
+  "schema_version": 1,
+  "created_date": "2026-11-04",
+  "scope": "B0: preservaci?n exacta; no aprobaci?n ni reemplazo de expectativas",
+  "historical_continuity_claim": false,
+  "audit": "docs/integrity_audit_2026-11-03/informe.md",
+  "plan": "docs/test_separation_2D2B_2026-11-03/informe.md",
+  "entries": [
+    {
+      "id": "R2-inputs",
+      "file": "src/hpv/data/inputs.py",
+      "manifest": "tests/fixtures/initial_conditions_reorganization/source_lineage.json",
+      "section": "python/src/hpv/data/inputs.py/after_sha256",
+      "stage": "after",
+      "historical_context": "Versi?n exacta identificada por el after_sha256 postraslado R1; recuperada en otra captura o historial, no inferida por cronolog?a.",
+      "original_location": "tests/fixtures/waning_month61/before_python/data/inputs.py",
+      "backup": "tests/fixtures/waning_month61/before_python/data/inputs.py",
+      "expected_sha256": "eaca031ab49bb9ca33ead432b5834ea728bd28ce87e56aec831d92a44879b261",
+      "verified_sha256": "eaca031ab49bb9ca33ead432b5834ea728bd28ce87e56aec831d92a44879b261",
+      "origin_sha256": "eaca031ab49bb9ca33ead432b5834ea728bd28ce87e56aec831d92a44879b261",
+      "size_bytes": 8660,
+      "category": "A",
+      "audited_current_sha256": "2bcb8232e44c0b1530628a2a3451eba7e174aec53c48666738d037b6692cc15e",
+      "decision": "D-A1",
+      "authorization": "not_established",
+      "preservation": "existing_archive_reference",
+      "provenance": "Snapshot previo archivado en fixture existente; reutilizado sin duplicaci?n.",
+      "limitations": [
+        "No acredita autorizaci?n formal ni continuidad de otros tramos.",
+        "A compara solo AST ejecutable excluyendo docstrings iniciales y comentarios; C no afirma igualdad ejecutable.",
+        "Los 28 tramos E permanecen pendientes."
+      ],
+      "expectation_id": "[\"tests/fixtures/initial_conditions_reorganization/source_lineage.json\", \"python/src/hpv/data/inputs.py/after_sha256\", \"after\", \"src/hpv/data/inputs.py\", \"eaca031ab49bb9ca33ead432b5834ea728bd28ce87e56aec831d92a44879b261\"]",
+      "original_failure_ids": [
+        "test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_historical_manifests_preserved_and_new_source_hashes"
+      ],
+      "original_assertions": [
+        {
+          "method": "test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_historical_manifests_preserved_and_new_source_hashes",
+          "source_file": "tests/test_initial_conditions_reorganization.py",
+          "assertions": [
+            {
+              "line": 175,
+              "expression": "self.assertEqual(hashlib.sha256((ROOT/path).read_bytes()).hexdigest(),digest,path)"
+            },
+            {
+              "line": 177,
+              "expression": "self.assertEqual(hashlib.sha256((ROOT/path).read_bytes()).hexdigest(),record[\"after_sha256\"],path)"
+            },
+            {
+              "line": 180,
+              "expression": "self.assertEqual(hashlib.sha256((ROOT/path).read_bytes()).hexdigest(),digest,path)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R2-provenance",
+      "file": "src/hpv/data/provenance.py",
+      "manifest": "tests/fixtures/initial_conditions_reorganization/source_lineage.json",
+      "section": "python/src/hpv/data/provenance.py/after_sha256",
+      "stage": "after",
+      "historical_context": "Versi?n exacta identificada por el after_sha256 postraslado R1; recuperada en otra captura o historial, no inferida por cronolog?a.",
+      "original_location": "tests/fixtures/waning_month61/before_python/data/provenance.py",
+      "backup": "tests/fixtures/waning_month61/before_python/data/provenance.py",
+      "expected_sha256": "ed7c5ff0116cd728ef45fb45f072c047e6bc608691870a23dd819e2b38a60853",
+      "verified_sha256": "ed7c5ff0116cd728ef45fb45f072c047e6bc608691870a23dd819e2b38a60853",
+      "origin_sha256": "ed7c5ff0116cd728ef45fb45f072c047e6bc608691870a23dd819e2b38a60853",
+      "size_bytes": 21982,
+      "category": "C",
+      "audited_current_sha256": "5ff4f9dc4fe603407ea8177fb604959b2c071910c45992b5c5a1c122a244d240",
+      "decision": "C-R2-provenance",
+      "authorization": "not_established",
+      "preservation": "existing_archive_reference",
+      "provenance": "Snapshot previo archivado en fixture existente; reutilizado sin duplicaci?n.",
+      "limitations": [
+        "No acredita autorizaci?n formal ni continuidad de otros tramos.",
+        "A compara solo AST ejecutable excluyendo docstrings iniciales y comentarios; C no afirma igualdad ejecutable.",
+        "Los 28 tramos E permanecen pendientes."
+      ],
+      "expectation_id": "[\"tests/fixtures/initial_conditions_reorganization/source_lineage.json\", \"python/src/hpv/data/provenance.py/after_sha256\", \"after\", \"src/hpv/data/provenance.py\", \"ed7c5ff0116cd728ef45fb45f072c047e6bc608691870a23dd819e2b38a60853\"]",
+      "original_failure_ids": [
+        "test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_historical_manifests_preserved_and_new_source_hashes"
+      ],
+      "original_assertions": [
+        {
+          "method": "test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_historical_manifests_preserved_and_new_source_hashes",
+          "source_file": "tests/test_initial_conditions_reorganization.py",
+          "assertions": [
+            {
+              "line": 175,
+              "expression": "self.assertEqual(hashlib.sha256((ROOT/path).read_bytes()).hexdigest(),digest,path)"
+            },
+            {
+              "line": 177,
+              "expression": "self.assertEqual(hashlib.sha256((ROOT/path).read_bytes()).hexdigest(),record[\"after_sha256\"],path)"
+            },
+            {
+              "line": 180,
+              "expression": "self.assertEqual(hashlib.sha256((ROOT/path).read_bytes()).hexdigest(),digest,path)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R2-recalculate",
+      "file": "src/hpv/data/recalculate.py",
+      "manifest": "tests/fixtures/initial_conditions_reorganization/source_lineage.json",
+      "section": "python/src/hpv/data/recalculate.py/after_sha256",
+      "stage": "after",
+      "historical_context": "Versi?n exacta identificada por el after_sha256 postraslado R1; recuperada en otra captura o historial, no inferida por cronolog?a.",
+      "original_location": "tests/fixtures/waning_month61/before_python/data/recalculate.py",
+      "backup": "tests/fixtures/waning_month61/before_python/data/recalculate.py",
+      "expected_sha256": "748a155e56b316c4eae97f0aedf79f72df55adc6cc4241bdcc38c37e0d86d34d",
+      "verified_sha256": "748a155e56b316c4eae97f0aedf79f72df55adc6cc4241bdcc38c37e0d86d34d",
+      "origin_sha256": "748a155e56b316c4eae97f0aedf79f72df55adc6cc4241bdcc38c37e0d86d34d",
+      "size_bytes": 6834,
+      "category": "C",
+      "audited_current_sha256": "22db7742d05ae569772af4aa57b9558e1b0711300bdb7c9154ddec90e6bc3334",
+      "decision": "C-R2-recalculate",
+      "authorization": "not_established",
+      "preservation": "existing_archive_reference",
+      "provenance": "Snapshot previo archivado en fixture existente; reutilizado sin duplicaci?n.",
+      "limitations": [
+        "No acredita autorizaci?n formal ni continuidad de otros tramos.",
+        "A compara solo AST ejecutable excluyendo docstrings iniciales y comentarios; C no afirma igualdad ejecutable.",
+        "Los 28 tramos E permanecen pendientes."
+      ],
+      "expectation_id": "[\"tests/fixtures/initial_conditions_reorganization/source_lineage.json\", \"python/src/hpv/data/recalculate.py/after_sha256\", \"after\", \"src/hpv/data/recalculate.py\", \"748a155e56b316c4eae97f0aedf79f72df55adc6cc4241bdcc38c37e0d86d34d\"]",
+      "original_failure_ids": [
+        "test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_historical_manifests_preserved_and_new_source_hashes"
+      ],
+      "original_assertions": [
+        {
+          "method": "test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_historical_manifests_preserved_and_new_source_hashes",
+          "source_file": "tests/test_initial_conditions_reorganization.py",
+          "assertions": [
+            {
+              "line": 175,
+              "expression": "self.assertEqual(hashlib.sha256((ROOT/path).read_bytes()).hexdigest(),digest,path)"
+            },
+            {
+              "line": 177,
+              "expression": "self.assertEqual(hashlib.sha256((ROOT/path).read_bytes()).hexdigest(),record[\"after_sha256\"],path)"
+            },
+            {
+              "line": 180,
+              "expression": "self.assertEqual(hashlib.sha256((ROOT/path).read_bytes()).hexdigest(),digest,path)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R3-tr6-parameters",
+      "file": "src/hpv/models/tr6/parameters.py",
+      "manifest": "tests/fixtures/initial_conditions_reorganization/source_lineage.json",
+      "section": "python/src/hpv/models/tr6/parameters.py/after_sha256",
+      "stage": "after",
+      "historical_context": "Versi?n exacta identificada por el after_sha256 postraslado R1; recuperada en otra captura o historial, no inferida por cronolog?a.",
+      "original_location": "tests/fixtures/waning_scientific_20261028/before/python/models/tr6/parameters.py",
+      "backup": "tests/fixtures/waning_scientific_20261028/before/python/models/tr6/parameters.py",
+      "expected_sha256": "f6bb35286f7452483c5b99d0e743063fa90a2bfcbd780b06501d25558e39ee80",
+      "verified_sha256": "f6bb35286f7452483c5b99d0e743063fa90a2bfcbd780b06501d25558e39ee80",
+      "origin_sha256": "f6bb35286f7452483c5b99d0e743063fa90a2bfcbd780b06501d25558e39ee80",
+      "size_bytes": 10344,
+      "category": "C",
+      "audited_current_sha256": "9223bccb21d9d31b05e84b73727679992380e2bd5cba86531b419856a39c5f30",
+      "decision": "C-R3-tr6-parameters",
+      "authorization": "not_established",
+      "preservation": "existing_archive_reference",
+      "provenance": "Snapshot previo archivado en fixture existente; reutilizado sin duplicaci?n.",
+      "limitations": [
+        "No acredita autorizaci?n formal ni continuidad de otros tramos.",
+        "A compara solo AST ejecutable excluyendo docstrings iniciales y comentarios; C no afirma igualdad ejecutable.",
+        "Los 28 tramos E permanecen pendientes."
+      ],
+      "expectation_id": "[\"tests/fixtures/initial_conditions_reorganization/source_lineage.json\", \"python/src/hpv/models/tr6/parameters.py/after_sha256\", \"after\", \"src/hpv/models/tr6/parameters.py\", \"f6bb35286f7452483c5b99d0e743063fa90a2bfcbd780b06501d25558e39ee80\"]",
+      "original_failure_ids": [
+        "test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_historical_manifests_preserved_and_new_source_hashes"
+      ],
+      "original_assertions": [
+        {
+          "method": "test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_all_model_files_unchanged",
+          "source_file": "tests/test_initial_conditions_reorganization.py",
+          "assertions": [
+            {
+              "line": 163,
+              "expression": "self.assertEqual(hashlib.sha256((ROOT/name).read_bytes()).hexdigest(),digest,name)"
+            }
+          ]
+        },
+        {
+          "method": "test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_historical_manifests_preserved_and_new_source_hashes",
+          "source_file": "tests/test_initial_conditions_reorganization.py",
+          "assertions": [
+            {
+              "line": 175,
+              "expression": "self.assertEqual(hashlib.sha256((ROOT/path).read_bytes()).hexdigest(),digest,path)"
+            },
+            {
+              "line": 177,
+              "expression": "self.assertEqual(hashlib.sha256((ROOT/path).read_bytes()).hexdigest(),record[\"after_sha256\"],path)"
+            },
+            {
+              "line": 180,
+              "expression": "self.assertEqual(hashlib.sha256((ROOT/path).read_bytes()).hexdigest(),digest,path)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "H1",
+      "file": "src/hpv/models/tr0/__init__.py",
+      "manifest": "tests/fixtures/initial_conditions_reorganization/source_lineage.json",
+      "section": "python/src/hpv/models/tr0/__init__.py/after_sha256",
+      "stage": "after",
+      "historical_context": "Versi?n exacta identificada por el after_sha256 postraslado R1; recuperada en otra captura o historial, no inferida por cronolog?a.",
+      "original_location": "C:/Users/bojor/AppData/Roaming/Code/User/History/17d4fb9b/t1Yk.py",
+      "backup": "tests/fixtures/revision_evidence/H1.py.txt",
+      "expected_sha256": "27a5fd460bb8e56e83c4be521e5e4ceb010ddcecfde60066f41948a5e633e7a5",
+      "verified_sha256": "27a5fd460bb8e56e83c4be521e5e4ceb010ddcecfde60066f41948a5e633e7a5",
+      "origin_sha256": "27a5fd460bb8e56e83c4be521e5e4ceb010ddcecfde60066f41948a5e633e7a5",
+      "size_bytes": 85,
+      "category": "A",
+      "audited_current_sha256": "e82c69de50c5a1de637edbebf20faa21aedc781a1010aaa77085e4ff46f206bf",
+      "decision": "D-A3",
+      "authorization": "not_established",
+      "preservation": "copied_from_editor_history",
+      "provenance": "Historial local VS Code; identidad de contenido, no aprobaci?n.",
+      "limitations": [
+        "No acredita autorizaci?n formal ni continuidad de otros tramos.",
+        "A compara solo AST ejecutable excluyendo docstrings iniciales y comentarios; C no afirma igualdad ejecutable.",
+        "Los 28 tramos E permanecen pendientes."
+      ],
+      "expectation_id": "[\"tests/fixtures/initial_conditions_reorganization/source_lineage.json\", \"python/src/hpv/models/tr0/__init__.py/after_sha256\", \"after\", \"src/hpv/models/tr0/__init__.py\", \"27a5fd460bb8e56e83c4be521e5e4ceb010ddcecfde60066f41948a5e633e7a5\"]",
+      "original_failure_ids": [
+        "test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_historical_manifests_preserved_and_new_source_hashes"
+      ],
+      "original_assertions": [
+        {
+          "method": "test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_all_model_files_unchanged",
+          "source_file": "tests/test_initial_conditions_reorganization.py",
+          "assertions": [
+            {
+              "line": 163,
+              "expression": "self.assertEqual(hashlib.sha256((ROOT/name).read_bytes()).hexdigest(),digest,name)"
+            }
+          ]
+        },
+        {
+          "method": "test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_historical_manifests_preserved_and_new_source_hashes",
+          "source_file": "tests/test_initial_conditions_reorganization.py",
+          "assertions": [
+            {
+              "line": 175,
+              "expression": "self.assertEqual(hashlib.sha256((ROOT/path).read_bytes()).hexdigest(),digest,path)"
+            },
+            {
+              "line": 177,
+              "expression": "self.assertEqual(hashlib.sha256((ROOT/path).read_bytes()).hexdigest(),record[\"after_sha256\"],path)"
+            },
+            {
+              "line": 180,
+              "expression": "self.assertEqual(hashlib.sha256((ROOT/path).read_bytes()).hexdigest(),digest,path)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "H2",
+      "file": "src/hpv/data/__init__.py",
+      "manifest": "tests/fixtures/initial_conditions_reorganization/source_lineage.json",
+      "section": "python/src/hpv/data/__init__.py/after_sha256",
+      "stage": "after",
+      "historical_context": "Versi?n exacta identificada por el after_sha256 postraslado R1; recuperada en otra captura o historial, no inferida por cronolog?a.",
+      "original_location": "C:/Users/bojor/AppData/Roaming/Code/User/History/-3874ec08/h1ae.py",
+      "backup": "tests/fixtures/revision_evidence/H2.py.txt",
+      "expected_sha256": "4966dbc10726bae9d3c1fe0ed8de468b34f85ac14db1237f1a7b3e4604e23ccb",
+      "verified_sha256": "4966dbc10726bae9d3c1fe0ed8de468b34f85ac14db1237f1a7b3e4604e23ccb",
+      "origin_sha256": "4966dbc10726bae9d3c1fe0ed8de468b34f85ac14db1237f1a7b3e4604e23ccb",
+      "size_bytes": 1421,
+      "category": "A",
+      "audited_current_sha256": "47246914f0a7689da20c4e1c9610ff783dc40ab2ef3ff98c27284eda02dcf12d",
+      "decision": "D-A2",
+      "authorization": "not_established",
+      "preservation": "copied_from_editor_history",
+      "provenance": "Historial local VS Code; identidad de contenido, no aprobaci?n.",
+      "limitations": [
+        "No acredita autorizaci?n formal ni continuidad de otros tramos.",
+        "A compara solo AST ejecutable excluyendo docstrings iniciales y comentarios; C no afirma igualdad ejecutable.",
+        "Los 28 tramos E permanecen pendientes."
+      ],
+      "expectation_id": "[\"tests/fixtures/initial_conditions_reorganization/source_lineage.json\", \"python/src/hpv/data/__init__.py/after_sha256\", \"after\", \"src/hpv/data/__init__.py\", \"4966dbc10726bae9d3c1fe0ed8de468b34f85ac14db1237f1a7b3e4604e23ccb\"]",
+      "original_failure_ids": [
+        "test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_historical_manifests_preserved_and_new_source_hashes"
+      ],
+      "original_assertions": [
+        {
+          "method": "test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_historical_manifests_preserved_and_new_source_hashes",
+          "source_file": "tests/test_initial_conditions_reorganization.py",
+          "assertions": [
+            {
+              "line": 175,
+              "expression": "self.assertEqual(hashlib.sha256((ROOT/path).read_bytes()).hexdigest(),digest,path)"
+            },
+            {
+              "line": 177,
+              "expression": "self.assertEqual(hashlib.sha256((ROOT/path).read_bytes()).hexdigest(),record[\"after_sha256\"],path)"
+            },
+            {
+              "line": 180,
+              "expression": "self.assertEqual(hashlib.sha256((ROOT/path).read_bytes()).hexdigest(),digest,path)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

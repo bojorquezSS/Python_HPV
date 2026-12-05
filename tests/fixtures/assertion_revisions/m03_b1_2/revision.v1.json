@@ -1,0 +1,598 @@
+{
+  "schema_version": 1,
+  "point": "M03.a",
+  "method": "test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_all_model_files_unchanged",
+  "file": "tests/test_initial_conditions_reorganization.py",
+  "version": "M03-B1.2",
+  "authority": "Instrucci?n del usuario: solo visibilidad M03 mediante subTest, sin aprobar tramos A/C/E.",
+  "original_file": "tests/fixtures/assertion_revisions/m03_b1_2/original_test_file.py.txt",
+  "original_method": "tests/fixtures/assertion_revisions/m03_b1_2/original_method.py.txt",
+  "original_support": "tests/fixtures/assertion_revisions/m03_b1_2/original_assertion_support.py.txt",
+  "original_file_sha256": "4ac77e9ce3b2f65db201c84d9f433f4034bb1c738041ff6e29afeb9acd0c5ab1",
+  "pilot_file_sha256": "852bc447f286391e2b08434242666ed5cd0bb92fbca3d9a879facda2ff781423",
+  "original_method_sha256": "a9c755153135cb72ccf2429f648b736d2283f26f4f4479d19381bd559aad4ccb",
+  "pilot_method_sha256": "edb517b7e58a8c1fe9069dfd86da3f3f3fbab4af8d173901ac0ebb8e064a6f94",
+  "original_method_ast": "FunctionDef(name='test_all_model_files_unchanged', args=arguments(args=[arg(arg='self')]), body=[Assign(targets=[Name(id='manifest', ctx=Store())], value=Call(func=Attribute(value=Name(id='json', ctx=Load()), attr='loads', ctx=Load()), args=[Call(func=Attribute(value=BinOp(left=Name(id='FIXTURE', ctx=Load()), op=Div(), right=Constant(value='manifest.json')), attr='read_text', ctx=Load()), keywords=[keyword(arg='encoding', value=Constant(value='utf-8'))])])), For(target=Tuple(elts=[Name(id='name', ctx=Store()), Name(id='digest', ctx=Store())], ctx=Store()), iter=Call(func=Attribute(value=Subscript(value=Name(id='manifest', ctx=Load()), slice=Constant(value='before_python_sha256'), ctx=Load()), attr='items', ctx=Load())), body=[If(test=Call(func=Attribute(value=Name(id='name', ctx=Load()), attr='startswith', ctx=Load()), args=[Constant(value='src/hpv/models/')]), body=[Expr(value=Call(func=Attribute(value=Name(id='self', ctx=Load()), attr='assertEqual', ctx=Load()), args=[Call(func=Attribute(value=Call(func=Attribute(value=Name(id='hashlib', ctx=Load()), attr='sha256', ctx=Load()), args=[Call(func=Attribute(value=BinOp(left=Name(id='ROOT', ctx=Load()), op=Div(), right=Name(id='name', ctx=Load())), attr='read_bytes', ctx=Load()))]), attr='hexdigest', ctx=Load())), Name(id='digest', ctx=Load()), Name(id='name', ctx=Load())]))])])])",
+  "pilot_method_ast": "FunctionDef(name='test_all_model_files_unchanged', args=arguments(args=[arg(arg='self')]), body=[Assign(targets=[Name(id='manifest', ctx=Store())], value=Call(func=Attribute(value=Name(id='json', ctx=Load()), attr='loads', ctx=Load()), args=[Call(func=Attribute(value=BinOp(left=Name(id='FIXTURE', ctx=Load()), op=Div(), right=Constant(value='manifest.json')), attr='read_text', ctx=Load()), keywords=[keyword(arg='encoding', value=Constant(value='utf-8'))])])), For(target=Tuple(elts=[Name(id='name', ctx=Store()), Name(id='digest', ctx=Store())], ctx=Store()), iter=Call(func=Attribute(value=Subscript(value=Name(id='manifest', ctx=Load()), slice=Constant(value='before_python_sha256'), ctx=Load()), attr='items', ctx=Load())), body=[If(test=Call(func=Attribute(value=Name(id='name', ctx=Load()), attr='startswith', ctx=Load()), args=[Constant(value='src/hpv/models/')]), body=[With(items=[withitem(context_expr=Call(func=Attribute(value=Name(id='self', ctx=Load()), attr='subTest', ctx=Load()), keywords=[keyword(arg='point', value=Constant(value='M03.a')), keyword(arg='path', value=Name(id='name', ctx=Load()))]))], body=[Expr(value=Call(func=Attribute(value=Name(id='self', ctx=Load()), attr='assertEqual', ctx=Load()), args=[Call(func=Attribute(value=Call(func=Attribute(value=Name(id='hashlib', ctx=Load()), attr='sha256', ctx=Load()), args=[Call(func=Attribute(value=BinOp(left=Name(id='ROOT', ctx=Load()), op=Div(), right=Name(id='name', ctx=Load())), attr='read_bytes', ctx=Load()))]), attr='hexdigest', ctx=Load())), Name(id='digest', ctx=Load()), Name(id='name', ctx=Load())]))])])])])",
+  "original_support_sha256": "f3582d58a55e6abab1882dd9633c97aaaf7209cc7b16799e1ce2a969fd87ccae",
+  "manifest": "tests/fixtures/initial_conditions_reorganization/manifest.json",
+  "manifest_sha256": "d86ad151c5275e668c7dbc3a3678ec0bf50928cad5ced3eec6c7736af03b8dce",
+  "instances": [
+    {
+      "dependencies": [],
+      "e_tranche": null,
+      "enabled": true,
+      "expected": "7439474654ff38263491354bbed092c9824c2b90801ac54c5481ecd82aee5b96",
+      "expected_sha256": "7439474654ff38263491354bbed092c9824c2b90801ac54c5481ecd82aee5b96",
+      "guard_paths": [],
+      "id": "[\"test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_all_model_files_unchanged\", \"M03.a\", \"tests/fixtures/initial_conditions_reorganization/manifest.json\", \"before_python_sha256/src/hpv/models/__init__.py\", \"src/hpv/models/__init__.py\", \"src/hpv/models/__init__.py\", \"before\", \"7439474654ff38263491354bbed092c9824c2b90801ac54c5481ecd82aee5b96\"]",
+      "key": "src/hpv/models/__init__.py",
+      "manifest": "tests/fixtures/initial_conditions_reorganization/manifest.json",
+      "method": "test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_all_model_files_unchanged",
+      "operation": "sha256",
+      "original_execution": "no_observado_en_B1.1",
+      "original_expression": "self.assertEqual(hashlib.sha256((ROOT/name).read_bytes()).hexdigest(),digest,name)",
+      "path": "src/hpv/models/__init__.py",
+      "point": "M03.a",
+      "purposes": [
+        "T"
+      ],
+      "section": "before_python_sha256/src/hpv/models/__init__.py",
+      "stage": "before"
+    },
+    {
+      "dependencies": [],
+      "e_tranche": null,
+      "enabled": true,
+      "expected": "27a5fd460bb8e56e83c4be521e5e4ceb010ddcecfde60066f41948a5e633e7a5",
+      "expected_sha256": "27a5fd460bb8e56e83c4be521e5e4ceb010ddcecfde60066f41948a5e633e7a5",
+      "guard_paths": [],
+      "id": "[\"test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_all_model_files_unchanged\", \"M03.a\", \"tests/fixtures/initial_conditions_reorganization/manifest.json\", \"before_python_sha256/src/hpv/models/tr0/__init__.py\", \"src/hpv/models/tr0/__init__.py\", \"src/hpv/models/tr0/__init__.py\", \"before\", \"27a5fd460bb8e56e83c4be521e5e4ceb010ddcecfde60066f41948a5e633e7a5\"]",
+      "key": "src/hpv/models/tr0/__init__.py",
+      "manifest": "tests/fixtures/initial_conditions_reorganization/manifest.json",
+      "method": "test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_all_model_files_unchanged",
+      "operation": "sha256",
+      "original_execution": "no_observado_en_B1.1",
+      "original_expression": "self.assertEqual(hashlib.sha256((ROOT/name).read_bytes()).hexdigest(),digest,name)",
+      "path": "src/hpv/models/tr0/__init__.py",
+      "point": "M03.a",
+      "purposes": [
+        "T"
+      ],
+      "section": "before_python_sha256/src/hpv/models/tr0/__init__.py",
+      "stage": "before"
+    },
+    {
+      "dependencies": [],
+      "e_tranche": "E18",
+      "enabled": true,
+      "expected": "75a7cb6c1763bba936319ba0732441c6f70d6b74633e2b76b54b2606bb605b5d",
+      "expected_sha256": "75a7cb6c1763bba936319ba0732441c6f70d6b74633e2b76b54b2606bb605b5d",
+      "guard_paths": [],
+      "id": "[\"test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_all_model_files_unchanged\", \"M03.a\", \"tests/fixtures/initial_conditions_reorganization/manifest.json\", \"before_python_sha256/src/hpv/models/tr0/diagnostics.py\", \"src/hpv/models/tr0/diagnostics.py\", \"src/hpv/models/tr0/diagnostics.py\", \"before\", \"75a7cb6c1763bba936319ba0732441c6f70d6b74633e2b76b54b2606bb605b5d\"]",
+      "key": "src/hpv/models/tr0/diagnostics.py",
+      "manifest": "tests/fixtures/initial_conditions_reorganization/manifest.json",
+      "method": "test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_all_model_files_unchanged",
+      "operation": "sha256",
+      "original_execution": "no_observado_en_B1.1",
+      "original_expression": "self.assertEqual(hashlib.sha256((ROOT/name).read_bytes()).hexdigest(),digest,name)",
+      "path": "src/hpv/models/tr0/diagnostics.py",
+      "point": "M03.a",
+      "purposes": [
+        "T"
+      ],
+      "section": "before_python_sha256/src/hpv/models/tr0/diagnostics.py",
+      "stage": "before"
+    },
+    {
+      "dependencies": [],
+      "e_tranche": "E16",
+      "enabled": true,
+      "expected": "a9572af21d6daf3d331148dc6b9764f9b7f7579f6fd88eb6d3543748fbb183fc",
+      "expected_sha256": "a9572af21d6daf3d331148dc6b9764f9b7f7579f6fd88eb6d3543748fbb183fc",
+      "guard_paths": [],
+      "id": "[\"test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_all_model_files_unchanged\", \"M03.a\", \"tests/fixtures/initial_conditions_reorganization/manifest.json\", \"before_python_sha256/src/hpv/models/tr0/equations.py\", \"src/hpv/models/tr0/equations.py\", \"src/hpv/models/tr0/equations.py\", \"before\", \"a9572af21d6daf3d331148dc6b9764f9b7f7579f6fd88eb6d3543748fbb183fc\"]",
+      "key": "src/hpv/models/tr0/equations.py",
+      "manifest": "tests/fixtures/initial_conditions_reorganization/manifest.json",
+      "method": "test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_all_model_files_unchanged",
+      "operation": "sha256",
+      "original_execution": "no_observado_en_B1.1",
+      "original_expression": "self.assertEqual(hashlib.sha256((ROOT/name).read_bytes()).hexdigest(),digest,name)",
+      "path": "src/hpv/models/tr0/equations.py",
+      "point": "M03.a",
+      "purposes": [
+        "T"
+      ],
+      "section": "before_python_sha256/src/hpv/models/tr0/equations.py",
+      "stage": "before"
+    },
+    {
+      "dependencies": [],
+      "e_tranche": "E13",
+      "enabled": true,
+      "expected": "40cf992e68ce723edc97f1e15f21da92fee1a5fe5d7669a0d11b4be8d8fd9990",
+      "expected_sha256": "40cf992e68ce723edc97f1e15f21da92fee1a5fe5d7669a0d11b4be8d8fd9990",
+      "guard_paths": [],
+      "id": "[\"test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_all_model_files_unchanged\", \"M03.a\", \"tests/fixtures/initial_conditions_reorganization/manifest.json\", \"before_python_sha256/src/hpv/models/tr0/initial_conditions.py\", \"src/hpv/models/tr0/initial_conditions.py\", \"src/hpv/models/tr0/initial_conditions.py\", \"before\", \"40cf992e68ce723edc97f1e15f21da92fee1a5fe5d7669a0d11b4be8d8fd9990\"]",
+      "key": "src/hpv/models/tr0/initial_conditions.py",
+      "manifest": "tests/fixtures/initial_conditions_reorganization/manifest.json",
+      "method": "test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_all_model_files_unchanged",
+      "operation": "sha256",
+      "original_execution": "no_observado_en_B1.1",
+      "original_expression": "self.assertEqual(hashlib.sha256((ROOT/name).read_bytes()).hexdigest(),digest,name)",
+      "path": "src/hpv/models/tr0/initial_conditions.py",
+      "point": "M03.a",
+      "purposes": [
+        "T"
+      ],
+      "section": "before_python_sha256/src/hpv/models/tr0/initial_conditions.py",
+      "stage": "before"
+    },
+    {
+      "dependencies": [],
+      "e_tranche": "E20",
+      "enabled": true,
+      "expected": "a03aa0644cceffc7bda4cf4ab83b571c3efcd0e2645543b5d70be31bc9ba2966",
+      "expected_sha256": "a03aa0644cceffc7bda4cf4ab83b571c3efcd0e2645543b5d70be31bc9ba2966",
+      "guard_paths": [],
+      "id": "[\"test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_all_model_files_unchanged\", \"M03.a\", \"tests/fixtures/initial_conditions_reorganization/manifest.json\", \"before_python_sha256/src/hpv/models/tr0/main.py\", \"src/hpv/models/tr0/main.py\", \"src/hpv/models/tr0/main.py\", \"before\", \"a03aa0644cceffc7bda4cf4ab83b571c3efcd0e2645543b5d70be31bc9ba2966\"]",
+      "key": "src/hpv/models/tr0/main.py",
+      "manifest": "tests/fixtures/initial_conditions_reorganization/manifest.json",
+      "method": "test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_all_model_files_unchanged",
+      "operation": "sha256",
+      "original_execution": "no_observado_en_B1.1",
+      "original_expression": "self.assertEqual(hashlib.sha256((ROOT/name).read_bytes()).hexdigest(),digest,name)",
+      "path": "src/hpv/models/tr0/main.py",
+      "point": "M03.a",
+      "purposes": [
+        "T"
+      ],
+      "section": "before_python_sha256/src/hpv/models/tr0/main.py",
+      "stage": "before"
+    },
+    {
+      "dependencies": [],
+      "e_tranche": "E15",
+      "enabled": true,
+      "expected": "61178b40dcbd26d1bf32dc74b1ed96acde80edcde2168a72f1cbd3d7b81f11e6",
+      "expected_sha256": "61178b40dcbd26d1bf32dc74b1ed96acde80edcde2168a72f1cbd3d7b81f11e6",
+      "guard_paths": [],
+      "id": "[\"test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_all_model_files_unchanged\", \"M03.a\", \"tests/fixtures/initial_conditions_reorganization/manifest.json\", \"before_python_sha256/src/hpv/models/tr0/parameters.py\", \"src/hpv/models/tr0/parameters.py\", \"src/hpv/models/tr0/parameters.py\", \"before\", \"61178b40dcbd26d1bf32dc74b1ed96acde80edcde2168a72f1cbd3d7b81f11e6\"]",
+      "key": "src/hpv/models/tr0/parameters.py",
+      "manifest": "tests/fixtures/initial_conditions_reorganization/manifest.json",
+      "method": "test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_all_model_files_unchanged",
+      "operation": "sha256",
+      "original_execution": "no_observado_en_B1.1",
+      "original_expression": "self.assertEqual(hashlib.sha256((ROOT/name).read_bytes()).hexdigest(),digest,name)",
+      "path": "src/hpv/models/tr0/parameters.py",
+      "point": "M03.a",
+      "purposes": [
+        "T"
+      ],
+      "section": "before_python_sha256/src/hpv/models/tr0/parameters.py",
+      "stage": "before"
+    },
+    {
+      "dependencies": [],
+      "e_tranche": "E19",
+      "enabled": true,
+      "expected": "0275a485ae8fcac61bb3ceafb238845211d56081158d6006f99853028d440eb1",
+      "expected_sha256": "0275a485ae8fcac61bb3ceafb238845211d56081158d6006f99853028d440eb1",
+      "guard_paths": [],
+      "id": "[\"test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_all_model_files_unchanged\", \"M03.a\", \"tests/fixtures/initial_conditions_reorganization/manifest.json\", \"before_python_sha256/src/hpv/models/tr0/plotting.py\", \"src/hpv/models/tr0/plotting.py\", \"src/hpv/models/tr0/plotting.py\", \"before\", \"0275a485ae8fcac61bb3ceafb238845211d56081158d6006f99853028d440eb1\"]",
+      "key": "src/hpv/models/tr0/plotting.py",
+      "manifest": "tests/fixtures/initial_conditions_reorganization/manifest.json",
+      "method": "test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_all_model_files_unchanged",
+      "operation": "sha256",
+      "original_execution": "no_observado_en_B1.1",
+      "original_expression": "self.assertEqual(hashlib.sha256((ROOT/name).read_bytes()).hexdigest(),digest,name)",
+      "path": "src/hpv/models/tr0/plotting.py",
+      "point": "M03.a",
+      "purposes": [
+        "T"
+      ],
+      "section": "before_python_sha256/src/hpv/models/tr0/plotting.py",
+      "stage": "before"
+    },
+    {
+      "dependencies": [],
+      "e_tranche": "E17",
+      "enabled": true,
+      "expected": "5f23e5b5e5f8cb957e5c15632abb3dfebbe6b4088eee89e4316ad0ad725c5e6e",
+      "expected_sha256": "5f23e5b5e5f8cb957e5c15632abb3dfebbe6b4088eee89e4316ad0ad725c5e6e",
+      "guard_paths": [],
+      "id": "[\"test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_all_model_files_unchanged\", \"M03.a\", \"tests/fixtures/initial_conditions_reorganization/manifest.json\", \"before_python_sha256/src/hpv/models/tr0/simulation.py\", \"src/hpv/models/tr0/simulation.py\", \"src/hpv/models/tr0/simulation.py\", \"before\", \"5f23e5b5e5f8cb957e5c15632abb3dfebbe6b4088eee89e4316ad0ad725c5e6e\"]",
+      "key": "src/hpv/models/tr0/simulation.py",
+      "manifest": "tests/fixtures/initial_conditions_reorganization/manifest.json",
+      "method": "test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_all_model_files_unchanged",
+      "operation": "sha256",
+      "original_execution": "no_observado_en_B1.1",
+      "original_expression": "self.assertEqual(hashlib.sha256((ROOT/name).read_bytes()).hexdigest(),digest,name)",
+      "path": "src/hpv/models/tr0/simulation.py",
+      "point": "M03.a",
+      "purposes": [
+        "T"
+      ],
+      "section": "before_python_sha256/src/hpv/models/tr0/simulation.py",
+      "stage": "before"
+    },
+    {
+      "dependencies": [],
+      "e_tranche": "E14",
+      "enabled": true,
+      "expected": "440e1106bda854ba51cf598a3e67cdd8f268451d4b7c7421152efc9b981a057f",
+      "expected_sha256": "440e1106bda854ba51cf598a3e67cdd8f268451d4b7c7421152efc9b981a057f",
+      "guard_paths": [],
+      "id": "[\"test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_all_model_files_unchanged\", \"M03.a\", \"tests/fixtures/initial_conditions_reorganization/manifest.json\", \"before_python_sha256/src/hpv/models/tr0/vaccination.py\", \"src/hpv/models/tr0/vaccination.py\", \"src/hpv/models/tr0/vaccination.py\", \"before\", \"440e1106bda854ba51cf598a3e67cdd8f268451d4b7c7421152efc9b981a057f\"]",
+      "key": "src/hpv/models/tr0/vaccination.py",
+      "manifest": "tests/fixtures/initial_conditions_reorganization/manifest.json",
+      "method": "test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_all_model_files_unchanged",
+      "operation": "sha256",
+      "original_execution": "no_observado_en_B1.1",
+      "original_expression": "self.assertEqual(hashlib.sha256((ROOT/name).read_bytes()).hexdigest(),digest,name)",
+      "path": "src/hpv/models/tr0/vaccination.py",
+      "point": "M03.a",
+      "purposes": [
+        "T"
+      ],
+      "section": "before_python_sha256/src/hpv/models/tr0/vaccination.py",
+      "stage": "before"
+    },
+    {
+      "dependencies": [],
+      "e_tranche": "E21",
+      "enabled": true,
+      "expected": "5e62e7b8271adc19f105485488d15ebdca1e82107cd8cc0f51ddac2ab16cf8d8",
+      "expected_sha256": "5e62e7b8271adc19f105485488d15ebdca1e82107cd8cc0f51ddac2ab16cf8d8",
+      "guard_paths": [],
+      "id": "[\"test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_all_model_files_unchanged\", \"M03.a\", \"tests/fixtures/initial_conditions_reorganization/manifest.json\", \"before_python_sha256/src/hpv/models/tr4/__init__.py\", \"src/hpv/models/tr4/__init__.py\", \"src/hpv/models/tr4/__init__.py\", \"before\", \"5e62e7b8271adc19f105485488d15ebdca1e82107cd8cc0f51ddac2ab16cf8d8\"]",
+      "key": "src/hpv/models/tr4/__init__.py",
+      "manifest": "tests/fixtures/initial_conditions_reorganization/manifest.json",
+      "method": "test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_all_model_files_unchanged",
+      "operation": "sha256",
+      "original_execution": "no_observado_en_B1.1",
+      "original_expression": "self.assertEqual(hashlib.sha256((ROOT/name).read_bytes()).hexdigest(),digest,name)",
+      "path": "src/hpv/models/tr4/__init__.py",
+      "point": "M03.a",
+      "purposes": [
+        "T"
+      ],
+      "section": "before_python_sha256/src/hpv/models/tr4/__init__.py",
+      "stage": "before"
+    },
+    {
+      "dependencies": [],
+      "e_tranche": "E24",
+      "enabled": true,
+      "expected": "62f286f7aaee83d902e88ca0331b5f2aba5562e3260e764396bfe7524a534586",
+      "expected_sha256": "62f286f7aaee83d902e88ca0331b5f2aba5562e3260e764396bfe7524a534586",
+      "guard_paths": [],
+      "id": "[\"test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_all_model_files_unchanged\", \"M03.a\", \"tests/fixtures/initial_conditions_reorganization/manifest.json\", \"before_python_sha256/src/hpv/models/tr4/equations.py\", \"src/hpv/models/tr4/equations.py\", \"src/hpv/models/tr4/equations.py\", \"before\", \"62f286f7aaee83d902e88ca0331b5f2aba5562e3260e764396bfe7524a534586\"]",
+      "key": "src/hpv/models/tr4/equations.py",
+      "manifest": "tests/fixtures/initial_conditions_reorganization/manifest.json",
+      "method": "test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_all_model_files_unchanged",
+      "operation": "sha256",
+      "original_execution": "no_observado_en_B1.1",
+      "original_expression": "self.assertEqual(hashlib.sha256((ROOT/name).read_bytes()).hexdigest(),digest,name)",
+      "path": "src/hpv/models/tr4/equations.py",
+      "point": "M03.a",
+      "purposes": [
+        "T"
+      ],
+      "section": "before_python_sha256/src/hpv/models/tr4/equations.py",
+      "stage": "before"
+    },
+    {
+      "dependencies": [],
+      "e_tranche": "E23",
+      "enabled": true,
+      "expected": "8ed2721a0dc54447b5035e88aee6b99c6300f08ae307b6c344856e046c861a5f",
+      "expected_sha256": "8ed2721a0dc54447b5035e88aee6b99c6300f08ae307b6c344856e046c861a5f",
+      "guard_paths": [],
+      "id": "[\"test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_all_model_files_unchanged\", \"M03.a\", \"tests/fixtures/initial_conditions_reorganization/manifest.json\", \"before_python_sha256/src/hpv/models/tr4/initial_conditions.py\", \"src/hpv/models/tr4/initial_conditions.py\", \"src/hpv/models/tr4/initial_conditions.py\", \"before\", \"8ed2721a0dc54447b5035e88aee6b99c6300f08ae307b6c344856e046c861a5f\"]",
+      "key": "src/hpv/models/tr4/initial_conditions.py",
+      "manifest": "tests/fixtures/initial_conditions_reorganization/manifest.json",
+      "method": "test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_all_model_files_unchanged",
+      "operation": "sha256",
+      "original_execution": "no_observado_en_B1.1",
+      "original_expression": "self.assertEqual(hashlib.sha256((ROOT/name).read_bytes()).hexdigest(),digest,name)",
+      "path": "src/hpv/models/tr4/initial_conditions.py",
+      "point": "M03.a",
+      "purposes": [
+        "T"
+      ],
+      "section": "before_python_sha256/src/hpv/models/tr4/initial_conditions.py",
+      "stage": "before"
+    },
+    {
+      "dependencies": [],
+      "e_tranche": "E22",
+      "enabled": true,
+      "expected": "2513cd0714e27d06d57c72101bb3ab2094609bdf139337a3411d4035bd81f24a",
+      "expected_sha256": "2513cd0714e27d06d57c72101bb3ab2094609bdf139337a3411d4035bd81f24a",
+      "guard_paths": [],
+      "id": "[\"test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_all_model_files_unchanged\", \"M03.a\", \"tests/fixtures/initial_conditions_reorganization/manifest.json\", \"before_python_sha256/src/hpv/models/tr4/parameters.py\", \"src/hpv/models/tr4/parameters.py\", \"src/hpv/models/tr4/parameters.py\", \"before\", \"2513cd0714e27d06d57c72101bb3ab2094609bdf139337a3411d4035bd81f24a\"]",
+      "key": "src/hpv/models/tr4/parameters.py",
+      "manifest": "tests/fixtures/initial_conditions_reorganization/manifest.json",
+      "method": "test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_all_model_files_unchanged",
+      "operation": "sha256",
+      "original_execution": "no_observado_en_B1.1",
+      "original_expression": "self.assertEqual(hashlib.sha256((ROOT/name).read_bytes()).hexdigest(),digest,name)",
+      "path": "src/hpv/models/tr4/parameters.py",
+      "point": "M03.a",
+      "purposes": [
+        "T"
+      ],
+      "section": "before_python_sha256/src/hpv/models/tr4/parameters.py",
+      "stage": "before"
+    },
+    {
+      "dependencies": [],
+      "e_tranche": "E27",
+      "enabled": true,
+      "expected": "84fe49c863f77bd42058f83a9f70b859f18214cd562620c280b284bf8fadcd41",
+      "expected_sha256": "84fe49c863f77bd42058f83a9f70b859f18214cd562620c280b284bf8fadcd41",
+      "guard_paths": [],
+      "id": "[\"test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_all_model_files_unchanged\", \"M03.a\", \"tests/fixtures/initial_conditions_reorganization/manifest.json\", \"before_python_sha256/src/hpv/models/tr6/__init__.py\", \"src/hpv/models/tr6/__init__.py\", \"src/hpv/models/tr6/__init__.py\", \"before\", \"84fe49c863f77bd42058f83a9f70b859f18214cd562620c280b284bf8fadcd41\"]",
+      "key": "src/hpv/models/tr6/__init__.py",
+      "manifest": "tests/fixtures/initial_conditions_reorganization/manifest.json",
+      "method": "test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_all_model_files_unchanged",
+      "operation": "sha256",
+      "original_execution": "no_observado_en_B1.1",
+      "original_expression": "self.assertEqual(hashlib.sha256((ROOT/name).read_bytes()).hexdigest(),digest,name)",
+      "path": "src/hpv/models/tr6/__init__.py",
+      "point": "M03.a",
+      "purposes": [
+        "T"
+      ],
+      "section": "before_python_sha256/src/hpv/models/tr6/__init__.py",
+      "stage": "before"
+    },
+    {
+      "dependencies": [],
+      "e_tranche": "E26",
+      "enabled": true,
+      "expected": "9719cfd09282313b40c539a7e6c53446c0bab2f97b99183744f9a66cdbb54710",
+      "expected_sha256": "9719cfd09282313b40c539a7e6c53446c0bab2f97b99183744f9a66cdbb54710",
+      "guard_paths": [],
+      "id": "[\"test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_all_model_files_unchanged\", \"M03.a\", \"tests/fixtures/initial_conditions_reorganization/manifest.json\", \"before_python_sha256/src/hpv/models/tr6/equations.py\", \"src/hpv/models/tr6/equations.py\", \"src/hpv/models/tr6/equations.py\", \"before\", \"9719cfd09282313b40c539a7e6c53446c0bab2f97b99183744f9a66cdbb54710\"]",
+      "key": "src/hpv/models/tr6/equations.py",
+      "manifest": "tests/fixtures/initial_conditions_reorganization/manifest.json",
+      "method": "test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_all_model_files_unchanged",
+      "operation": "sha256",
+      "original_execution": "no_observado_en_B1.1",
+      "original_expression": "self.assertEqual(hashlib.sha256((ROOT/name).read_bytes()).hexdigest(),digest,name)",
+      "path": "src/hpv/models/tr6/equations.py",
+      "point": "M03.a",
+      "purposes": [
+        "T"
+      ],
+      "section": "before_python_sha256/src/hpv/models/tr6/equations.py",
+      "stage": "before"
+    },
+    {
+      "dependencies": [],
+      "e_tranche": "E25",
+      "enabled": true,
+      "expected": "97777c9d10e58c8ad9fdacf42617c4c6df81e2e295af3490c386f7a7592064c7",
+      "expected_sha256": "97777c9d10e58c8ad9fdacf42617c4c6df81e2e295af3490c386f7a7592064c7",
+      "guard_paths": [],
+      "id": "[\"test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_all_model_files_unchanged\", \"M03.a\", \"tests/fixtures/initial_conditions_reorganization/manifest.json\", \"before_python_sha256/src/hpv/models/tr6/initial_conditions.py\", \"src/hpv/models/tr6/initial_conditions.py\", \"src/hpv/models/tr6/initial_conditions.py\", \"before\", \"97777c9d10e58c8ad9fdacf42617c4c6df81e2e295af3490c386f7a7592064c7\"]",
+      "key": "src/hpv/models/tr6/initial_conditions.py",
+      "manifest": "tests/fixtures/initial_conditions_reorganization/manifest.json",
+      "method": "test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_all_model_files_unchanged",
+      "operation": "sha256",
+      "original_execution": "no_observado_en_B1.1",
+      "original_expression": "self.assertEqual(hashlib.sha256((ROOT/name).read_bytes()).hexdigest(),digest,name)",
+      "path": "src/hpv/models/tr6/initial_conditions.py",
+      "point": "M03.a",
+      "purposes": [
+        "T"
+      ],
+      "section": "before_python_sha256/src/hpv/models/tr6/initial_conditions.py",
+      "stage": "before"
+    },
+    {
+      "dependencies": [],
+      "e_tranche": null,
+      "enabled": true,
+      "expected": "f6bb35286f7452483c5b99d0e743063fa90a2bfcbd780b06501d25558e39ee80",
+      "expected_sha256": "f6bb35286f7452483c5b99d0e743063fa90a2bfcbd780b06501d25558e39ee80",
+      "guard_paths": [],
+      "id": "[\"test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_all_model_files_unchanged\", \"M03.a\", \"tests/fixtures/initial_conditions_reorganization/manifest.json\", \"before_python_sha256/src/hpv/models/tr6/parameters.py\", \"src/hpv/models/tr6/parameters.py\", \"src/hpv/models/tr6/parameters.py\", \"before\", \"f6bb35286f7452483c5b99d0e743063fa90a2bfcbd780b06501d25558e39ee80\"]",
+      "key": "src/hpv/models/tr6/parameters.py",
+      "manifest": "tests/fixtures/initial_conditions_reorganization/manifest.json",
+      "method": "test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_all_model_files_unchanged",
+      "operation": "sha256",
+      "original_execution": "no_observado_en_B1.1",
+      "original_expression": "self.assertEqual(hashlib.sha256((ROOT/name).read_bytes()).hexdigest(),digest,name)",
+      "path": "src/hpv/models/tr6/parameters.py",
+      "point": "M03.a",
+      "purposes": [
+        "T"
+      ],
+      "section": "before_python_sha256/src/hpv/models/tr6/parameters.py",
+      "stage": "before"
+    },
+    {
+      "dependencies": [],
+      "e_tranche": null,
+      "enabled": true,
+      "expected": "dd4a0a785fe83875a94997e3116d1ce2f282ca9243967958f7c1351b5e62f22a",
+      "expected_sha256": "dd4a0a785fe83875a94997e3116d1ce2f282ca9243967958f7c1351b5e62f22a",
+      "guard_paths": [],
+      "id": "[\"test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_all_model_files_unchanged\", \"M03.a\", \"tests/fixtures/initial_conditions_reorganization/manifest.json\", \"before_python_sha256/src/hpv/models/tr8/__init__.py\", \"src/hpv/models/tr8/__init__.py\", \"src/hpv/models/tr8/__init__.py\", \"before\", \"dd4a0a785fe83875a94997e3116d1ce2f282ca9243967958f7c1351b5e62f22a\"]",
+      "key": "src/hpv/models/tr8/__init__.py",
+      "manifest": "tests/fixtures/initial_conditions_reorganization/manifest.json",
+      "method": "test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_all_model_files_unchanged",
+      "operation": "sha256",
+      "original_execution": "no_observado_en_B1.1",
+      "original_expression": "self.assertEqual(hashlib.sha256((ROOT/name).read_bytes()).hexdigest(),digest,name)",
+      "path": "src/hpv/models/tr8/__init__.py",
+      "point": "M03.a",
+      "purposes": [
+        "T"
+      ],
+      "section": "before_python_sha256/src/hpv/models/tr8/__init__.py",
+      "stage": "before"
+    },
+    {
+      "dependencies": [],
+      "e_tranche": null,
+      "enabled": true,
+      "expected": "43d28b4b73ae1d415235fc7e67b6d7e65c0d02997dce2d41935bf7cd8c97b008",
+      "expected_sha256": "43d28b4b73ae1d415235fc7e67b6d7e65c0d02997dce2d41935bf7cd8c97b008",
+      "guard_paths": [],
+      "id": "[\"test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_all_model_files_unchanged\", \"M03.a\", \"tests/fixtures/initial_conditions_reorganization/manifest.json\", \"before_python_sha256/src/hpv/models/tr8/equations.py\", \"src/hpv/models/tr8/equations.py\", \"src/hpv/models/tr8/equations.py\", \"before\", \"43d28b4b73ae1d415235fc7e67b6d7e65c0d02997dce2d41935bf7cd8c97b008\"]",
+      "key": "src/hpv/models/tr8/equations.py",
+      "manifest": "tests/fixtures/initial_conditions_reorganization/manifest.json",
+      "method": "test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_all_model_files_unchanged",
+      "operation": "sha256",
+      "original_execution": "no_observado_en_B1.1",
+      "original_expression": "self.assertEqual(hashlib.sha256((ROOT/name).read_bytes()).hexdigest(),digest,name)",
+      "path": "src/hpv/models/tr8/equations.py",
+      "point": "M03.a",
+      "purposes": [
+        "T"
+      ],
+      "section": "before_python_sha256/src/hpv/models/tr8/equations.py",
+      "stage": "before"
+    },
+    {
+      "dependencies": [],
+      "e_tranche": null,
+      "enabled": true,
+      "expected": "3ae71e5e71ba734cc789e46cc1f761270c47580651067b8cd8e86b639a845e3a",
+      "expected_sha256": "3ae71e5e71ba734cc789e46cc1f761270c47580651067b8cd8e86b639a845e3a",
+      "guard_paths": [],
+      "id": "[\"test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_all_model_files_unchanged\", \"M03.a\", \"tests/fixtures/initial_conditions_reorganization/manifest.json\", \"before_python_sha256/src/hpv/models/tr8/initial_conditions.py\", \"src/hpv/models/tr8/initial_conditions.py\", \"src/hpv/models/tr8/initial_conditions.py\", \"before\", \"3ae71e5e71ba734cc789e46cc1f761270c47580651067b8cd8e86b639a845e3a\"]",
+      "key": "src/hpv/models/tr8/initial_conditions.py",
+      "manifest": "tests/fixtures/initial_conditions_reorganization/manifest.json",
+      "method": "test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_all_model_files_unchanged",
+      "operation": "sha256",
+      "original_execution": "no_observado_en_B1.1",
+      "original_expression": "self.assertEqual(hashlib.sha256((ROOT/name).read_bytes()).hexdigest(),digest,name)",
+      "path": "src/hpv/models/tr8/initial_conditions.py",
+      "point": "M03.a",
+      "purposes": [
+        "T"
+      ],
+      "section": "before_python_sha256/src/hpv/models/tr8/initial_conditions.py",
+      "stage": "before"
+    },
+    {
+      "dependencies": [],
+      "e_tranche": null,
+      "enabled": true,
+      "expected": "00538a2adb28efb4a337de4fa3bae6cdb6726886629fd9a8b406db669c4aa0e8",
+      "expected_sha256": "00538a2adb28efb4a337de4fa3bae6cdb6726886629fd9a8b406db669c4aa0e8",
+      "guard_paths": [],
+      "id": "[\"test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_all_model_files_unchanged\", \"M03.a\", \"tests/fixtures/initial_conditions_reorganization/manifest.json\", \"before_python_sha256/src/hpv/models/tr8/parameters.py\", \"src/hpv/models/tr8/parameters.py\", \"src/hpv/models/tr8/parameters.py\", \"before\", \"00538a2adb28efb4a337de4fa3bae6cdb6726886629fd9a8b406db669c4aa0e8\"]",
+      "key": "src/hpv/models/tr8/parameters.py",
+      "manifest": "tests/fixtures/initial_conditions_reorganization/manifest.json",
+      "method": "test_initial_conditions_reorganization.InitialConditionsReorganizationTests.test_all_model_files_unchanged",
+      "operation": "sha256",
+      "original_execution": "no_observado_en_B1.1",
+      "original_expression": "self.assertEqual(hashlib.sha256((ROOT/name).read_bytes()).hexdigest(),digest,name)",
+      "path": "src/hpv/models/tr8/parameters.py",
+      "point": "M03.a",
+      "purposes": [
+        "T"
+      ],
+      "section": "before_python_sha256/src/hpv/models/tr8/parameters.py",
+      "stage": "before"
+    }
+  ],
+  "original_outcomes": [
+    {
+      "path": "src/hpv/models/__init__.py",
+      "status": "coincide"
+    },
+    {
+      "path": "src/hpv/models/tr0/__init__.py",
+      "status": "no_coincide"
+    },
+    {
+      "path": "src/hpv/models/tr0/diagnostics.py",
+      "status": "no_coincide"
+    },
+    {
+      "path": "src/hpv/models/tr0/equations.py",
+      "status": "no_coincide"
+    },
+    {
+      "path": "src/hpv/models/tr0/initial_conditions.py",
+      "status": "no_coincide"
+    },
+    {
+      "path": "src/hpv/models/tr0/main.py",
+      "status": "no_coincide"
+    },
+    {
+      "path": "src/hpv/models/tr0/parameters.py",
+      "status": "no_coincide"
+    },
+    {
+      "path": "src/hpv/models/tr0/plotting.py",
+      "status": "no_coincide"
+    },
+    {
+      "path": "src/hpv/models/tr0/simulation.py",
+      "status": "no_coincide"
+    },
+    {
+      "path": "src/hpv/models/tr0/vaccination.py",
+      "status": "no_coincide"
+    },
+    {
+      "path": "src/hpv/models/tr4/__init__.py",
+      "status": "no_coincide"
+    },
+    {
+      "path": "src/hpv/models/tr4/equations.py",
+      "status": "no_coincide"
+    },
+    {
+      "path": "src/hpv/models/tr4/initial_conditions.py",
+      "status": "no_coincide"
+    },
+    {
+      "path": "src/hpv/models/tr4/parameters.py",
+      "status": "no_coincide"
+    },
+    {
+      "path": "src/hpv/models/tr6/__init__.py",
+      "status": "no_coincide"
+    },
+    {
+      "path": "src/hpv/models/tr6/equations.py",
+      "status": "no_coincide"
+    },
+    {
+      "path": "src/hpv/models/tr6/initial_conditions.py",
+      "status": "no_coincide"
+    },
+    {
+      "path": "src/hpv/models/tr6/parameters.py",
+      "status": "no_coincide"
+    },
+    {
+      "path": "src/hpv/models/tr8/__init__.py",
+      "status": "no_coincide"
+    },
+    {
+      "path": "src/hpv/models/tr8/equations.py",
+      "status": "no_coincide"
+    },
+    {
+      "path": "src/hpv/models/tr8/initial_conditions.py",
+      "status": "no_coincide"
+    },
+    {
+      "path": "src/hpv/models/tr8/parameters.py",
+      "status": "no_coincide"
+    }
+  ],
+  "historical_model_approval": false,
+  "pilot_support_sha256": "69e073967167f8908c4183481a6207aad7c9cfb7f03bdb1aa937751cabdcb127"
+}

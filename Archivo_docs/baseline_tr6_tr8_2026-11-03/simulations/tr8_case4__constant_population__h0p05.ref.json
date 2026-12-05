@@ -1,0 +1,30 @@
+{
+  "id": "tr8_case4__constant_population__h0p05",
+  "scenario": "tr8_case4",
+  "model": "tr8",
+  "case": 4,
+  "demography_mode": "constant_population",
+  "step": 0.05,
+  "duration_years": 24.0,
+  "compartments": [
+    "Sf",
+    "Vf",
+    "If",
+    "L",
+    "H",
+    "Cf",
+    "Sm",
+    "Vm",
+    "Im"
+  ],
+  "configuration": "configurations/tr8_case4.json",
+  "storage": "external_csv_reference",
+  "path": "simulations/tr8_case4__constant_population__h0p05.ref.json",
+  "external_path": "docs/constant_population_differentiated_2026-11-03/simulations/tr8_case_4/constant_population/states_dt_0.05.csv",
+  "external_sha256": "6b188aa6bca5b7a8fe6d26650c35d973e9ab467e8b4a6baff5c2b89235651299",
+  "csv_columns": {
+    "t": 0,
+    "year": 1,
+    "states_start": 2
+  }
+}

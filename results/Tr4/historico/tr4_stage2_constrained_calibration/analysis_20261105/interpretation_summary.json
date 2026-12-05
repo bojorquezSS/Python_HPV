@@ -1,0 +1,28 @@
+{
+  "similar_error_definition": "J within 10% of 2B.2; descriptive threshold, not confidence interval or epidemiological validation",
+  "similar_scenarios": [
+    "A_fixed_00",
+    "A_fixed_01",
+    "A_fixed_02",
+    "A_fixed_03",
+    "A_lower_00"
+  ],
+  "less_extreme_definition": "If0 >= 0.001 and beta_m <= 100*anchor2016; purely exploratory comparator",
+  "best_less_extreme_scenario": "C_lower_0p001_cap_100",
+  "best_less_extreme_J_ratio": 2.568499725151887,
+  "all_scenarios_available": true,
+  "exhausted_starts": 5,
+  "nonconverged_selected_scenarios": [
+    "B_cap_10",
+    "C_lower_0p001_cap_10",
+    "C_lower_0p021_cap_10",
+    "C_lower_0p021_cap_100"
+  ],
+  "If0_above_largest_examined_reference": [
+    "B_cap_10",
+    "C_lower_0p001_cap_10",
+    "C_lower_0p021_cap_10",
+    "C_lower_0p021_cap_100"
+  ],
+  "nested_domain_audit": "nested_domain_audit.json"
+}

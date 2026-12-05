@@ -1,0 +1,11 @@
+{
+  "selected_solution.json": "d502d41e957769bdfde73da37c6c53f065f8efe311e6a8b411c04e6fb42c4c8b",
+  "configuration.json": "7c9725850ab9ce6594207c8388e24f55ffe79eb9a83dfc5adf6476d65a0c13b5",
+  "scientific_diagnostics.json": "66d4b41a0a29b8105414d2f1a045536aecf77aa62ae497302ea3c67e391e736b",
+  "protocol_frozen.md": "02fc654100a5ca5a7a19e19201d7cbc92eaf7de41e2ab2cc66642183cf3eb8d0",
+  "source_hashes.json": "a9e140b73de7b30bd5a92b25f2f296931b6220130132de0c187cda53112a5bba",
+  "input_provenance.json": "3d7394e58078a2aa68ac579f69c70fff22baad00f4364764a2b35c193d2f78a8",
+  "training_scales.csv": "f0296aa9a1f01138ea62ea62ccfb98c344cc7e5a10c235439afc88d28f43bb74",
+  "observations_training.csv": "80745e89613bb392819495d68813f34fb95dd0a40804290cb6bb7abd1c65341b",
+  "training_external_inputs.csv": "1e4180d048461f798a8426137083cfef0ee23f49f405a94fe21908f5d964ed25"
+}

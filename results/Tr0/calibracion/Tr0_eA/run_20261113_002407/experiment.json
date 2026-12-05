@@ -1,0 +1,127 @@
+{
+  "config": {
+    "step": 0.01,
+    "seeds": [
+      202200,
+      202201,
+      202202,
+      202203,
+      202204,
+      202205,
+      202206,
+      202207,
+      202208,
+      202209,
+      202210,
+      202211,
+      202212,
+      202213,
+      202214,
+      202215
+    ],
+    "regularizations": [
+      0.001,
+      0.01,
+      0.1
+    ],
+    "selected_regularization": 0.01,
+    "max_nfev": 100
+  },
+  "start": "2022-01-01T00:00:00",
+  "end": "2023-01-01T00:00:00",
+  "comparison_elapsed_year": 1.0,
+  "duration_years": 1.0,
+  "model_observables": [
+    "If",
+    "Cf"
+  ],
+  "observations": {
+    "year": 2022,
+    "components": {
+      "HPV_f": 14118,
+      "LSIL": 32140,
+      "HSIL": 5015,
+      "CC": 3979
+    },
+    "denominator": 24168619.0,
+    "counts": [
+      51273.0,
+      3979.0
+    ],
+    "normalized": [
+      0.002121469993796501,
+      0.00016463497562686557
+    ],
+    "source": "hpv.parameters.transmission.original_observations; hpv.parameters.progression.original_observations; R442",
+    "units": "registros durante 2022; normalizados por población femenina SICAM de referencia, no prevalencias puntuales",
+    "interpretation": "Registros anuales normalizados como proxies de E[If(1)], E[Cf(1)]; hipótesis operativa, no equivalencia epidemiológica demostrada."
+  },
+  "demography_mode": "constant_population_differentiated",
+  "sigma": 0.0003,
+  "vaccine": {
+    "case": 1,
+    "coverage_f": 0.4801,
+    "coverage_m": 0.0,
+    "kF": 0.10315821087998037,
+    "kM": 0.0,
+    "target_years": 1.0,
+    "vaccination_population": "quinquenio_15_19",
+    "coverage_source": "historical_2022",
+    "population_weight": 0.1577056215025227,
+    "effective_coverage_f": 0.09801574153098053,
+    "original_kF": 0.6541187935924669,
+    "reference_year": 2022,
+    "female_source": "Serie 2016-2023 indicada por la investigadora para vacunacion HPV; 2018: OFFICIAL confirmado."
+  },
+  "initial_beta_policy": "matlab_reproduction",
+  "reference_parameters": {
+    "If0": 0.024,
+    "Im0": 0.05,
+    "Cf0": 0.00031800000000000003,
+    "beta_f": 0.0005841459125157296,
+    "beta_m": 0.0008465516389037722,
+    "prC": 0.793419740777667
+  },
+  "prC_interpretation": "Direct HPV-to-CC progression in Tr0; its current central numerical reference is only an initialization/regularization anchor, not an equivalence with HSIL-to-CC in Tr4.",
+  "fixed_parameters": {
+    "bF": 0.03154112430050455,
+    "bM": 0.03391681917536824,
+    "dF": 0.025130344549108972,
+    "dM": 0.025516850844651016,
+    "dc": 0.12924154928481277,
+    "gamma_f": 0.72,
+    "gamma_m": 1.36,
+    "eV": 0.93,
+    "kF": 0.10315821087998037,
+    "kM": 0.0,
+    "sigma": 0.0003
+  },
+  "objective": "sum(((mean_endpoint-y)/y)**2) + lambda*sum(log(theta/theta_ref)**2)",
+  "data_weights": [
+    222190.87185163097,
+    36894004.1758034
+  ],
+  "log_regularization_scales": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "regularization_justification": "Equal relative observational errors; equal log-ratio penalties for six candidates. Exploratory weights, not measured uncertainties or confidence intervals. Lambda sensitivity spans a decade on either side.",
+  "constraints": "Vf0=Vm0=Rf0=Rm0=0; Sf0=1-If0-Cf0>0.5; Sm0=1-Im0>0.5; positive candidate rates and infected states; no independent susceptible estimates.",
+  "rate_ceilings": {
+    "beta_f": 99.8717114445709,
+    "beta_m": 99.97448314915535,
+    "prC": 99.25486965545089
+  },
+  "ceiling_justification": "Computational positivity bounds for Euler-Maruyama: beta_f<1/h-kF-dF, beta_m<1/h-kM-dM, prC<1/h-gamma_f-dF; not epidemiological intervals. Noise bank preserves positive Cf factors.",
+  "identifiability_before_optimization": {
+    "observations": 2,
+    "candidates": 6,
+    "maximum_data_rank": 2,
+    "minimum_local_nullity": 4,
+    "unique_data_estimate": false
+  }
+}

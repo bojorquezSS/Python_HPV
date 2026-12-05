@@ -1,0 +1,10 @@
+{
+  "common_configuration.json": "d3fee2c520f76955511e78074c7c2afc285daa9f9c41e2c74c1f6fb16b9375dc",
+  "observations_all_fit.csv": "7b5bbd5d2a9b88779f3915dc8cb748c1fbdabab3e90377c5a1a6dacee8dcf90e",
+  "scales.csv": "cf4dd323fe97c734e2967ec4740df47c227b9b63d43e340afd29642b577ecc59",
+  "scientific_and_effective_weights.csv": "67e7a1e0912027822c3e054026150357ebf1018785dabc94b0ce27c5bd205c89",
+  "external_input_nodes.csv": "e4536cd83178a61a82b3d35b08532a948cadd638483c67558ea719604212190a",
+  "protocol_frozen.md": "d2e9b9e4bb8c5721b13740dddde7d07fe0e4d918832bdbc571abe773966c8ae0",
+  "source_hashes.json": "503b418e382c87566f0b253aaa8a562ae490ac843262ae46ca1faef997d0e0cd",
+  "input_provenance.json": "5f36262c9d8acbc20fc7e8fc1529c42710c518a17ac2669a53be7c40bff17e88"
+}

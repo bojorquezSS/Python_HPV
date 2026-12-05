@@ -1,0 +1,21 @@
+{
+  "reason": "Correct inherited parameter-plot headings and identify the shared 2019 parameter change",
+  "scope": "Saved numbers only; no integration, optimization or scientific changes",
+  "source_parameters_unchanged": {
+    "M1_B_reference": "69989ab10a2402ec731f74ee86caf3c9e3602518db683fc3695a57387bc7e777",
+    "M3": "2ded1807e6aa775690b20f4292a6c858d342cb60799406b26204865f30a9dec1"
+  },
+  "figures_before": {
+    "transmission_coefficients_M1B_M3.png": "4828b6623b994fb63fa699ab19857d1ab8eeb7ab2ce8b66e2ea9371e9eae6c08",
+    "transmission_coefficients_M1B_M3.pdf": "8b4fc2f4896355dc4f6b4c9c5b2fe2296247fae59f0d43fe3dda634d937e1a32",
+    "progression_rates_M1B_M3.png": "1a436f564716182c4f90005ddd012a200f6622ef6102e609e7c4072216d785cc",
+    "progression_rates_M1B_M3.pdf": "09c32123c4ffc70b139539a5b0840c63ae6cb1acf84797f567fc846883ce67d1"
+  },
+  "figures_after": {
+    "transmission_coefficients_M1B_M3.png": "dcff45af07a8b8117c04f0b8965f71861e6d1e7855ef929b55fee16561a1095d",
+    "transmission_coefficients_M1B_M3.pdf": "3668c375fef300e0273dedce2129d37bc736bec032e6abb1f8a0ee01dd3c79c4",
+    "progression_rates_M1B_M3.png": "07d8ea889e01a3203027ada3910fafd0b871d55c1e5bfa1fb572e6cf31ec3095",
+    "progression_rates_M1B_M3.pdf": "b77200d51a38945c683891ed60c9b13c3da9dc7c99290cb6cd4927940fe5b46f"
+  },
+  "plotting_source_sha256": "db115b0bcf1ae6bfa11cea734b59ba89cfa9f4a89c8305cf179b446e95d99034"
+}

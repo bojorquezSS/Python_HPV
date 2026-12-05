@@ -1,0 +1,22 @@
+%% SBS - 03/09/2026
+
+%
+
+close all
+clear
+clc
+
+%% Paso 1: Carga de Datos %%
+
+load('BD_omegas.mat');
+
+% Lista de grupos
+grupos = {'A16','A18','B16','B18','C16','C18','D16','D18'};
+
+%% Paso 2: Conversión de omega mensual a omega anual
+
+omega_anual = 12 .* omegas;
+
+disp('Omega anual [año^{-1}]:')
+disp(omega_anual)
+

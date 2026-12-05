@@ -1,0 +1,14 @@
+filename,description
+annual_incidence_E1_F1_E2_F2_SICAM.png,"Incidencias anuales de E1, F1, E2 y F2 frente a SICAM."
+interannual_changes_E1_F1_E2_F2.png,Cambios interanuales de los cuatro candidatos y de los registros.
+HPV_f_annual_accumulation_E1_F1_E2_F2.png,HPV femenino: acumulación intranual en ocho paneles; totales SICAM sin trayectoria mensual inventada.
+LSIL_annual_accumulation_E1_F1_E2_F2.png,LSIL: acumulación intranual en ocho paneles; totales SICAM sin trayectoria mensual inventada.
+HSIL_annual_accumulation_E1_F1_E2_F2.png,HSIL: acumulación intranual en ocho paneles; totales SICAM sin trayectoria mensual inventada.
+CC_annual_accumulation_E1_F1_E2_F2.png,CC: acumulación intranual en ocho paneles; totales SICAM sin trayectoria mensual inventada.
+eight_compartments_E1_F1_E2_F2.png,Evolución de los ocho compartimentos de los cuatro candidatos.
+forces_of_infection_E1_F1_E2_F2.png,Fuerzas de infección femenina y masculina.
+vaccination_effective_susceptibility_E1_F1_E2_F2.png,Evolución de Vf y susceptibilidad efectiva femenina.
+transmission_by_period_E1_F1_E2_F2.png,Coeficientes de transmisión de ambos sexos por periodo.
+progression_rates_by_period_E1_F1_E2_F2.png,"PL, PH y PrC por periodo; escalones sin reinicialización de estados."
+competitive_progression_probabilities_E1_F1_E2_F2.png,Probabilidades anuales de progresión con recuperación/regresión y salida demográfica.
+central_seeds_vs_estimated_CI_F1_F2.png,"Referencias centrales frente a If0, L0 y H0 finales de F1/F2."

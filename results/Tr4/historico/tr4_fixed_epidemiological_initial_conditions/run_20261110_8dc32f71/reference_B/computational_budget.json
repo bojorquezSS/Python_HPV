@@ -1,0 +1,22 @@
+{
+  "actual_simulations": 1735,
+  "elapsed_seconds": 65.49152270006016,
+  "failed_simulations": 0,
+  "completed_annual_intervals": 13880,
+  "completed_rhs_calls": 1022207,
+  "cache_hits": 246,
+  "declared": {
+    "starts": 6,
+    "max_simulations": 6000,
+    "max_seconds": 1200.0,
+    "simulations_per_start": 1000,
+    "block_nfev": [
+      10,
+      15,
+      80
+    ],
+    "diagnostic_max_simulations": 120,
+    "strict_seconds": 60.0
+  },
+  "accounting": "One full eight-year trajectory; failed trajectories count"
+}

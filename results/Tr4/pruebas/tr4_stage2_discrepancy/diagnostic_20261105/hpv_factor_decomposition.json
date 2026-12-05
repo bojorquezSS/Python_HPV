@@ -1,0 +1,9 @@
+{
+  "beta_f_ratio": 1.0,
+  "mean_male_fraction_ratio": 0.010256736593257784,
+  "mean_effective_susceptibility_ratio": 0.3816974050128568,
+  "temporal_interaction_factor_ratio": 0.7811903538557722,
+  "normalized_incidence_ratio_2023_2016": 0.00305833659052812,
+  "denominator_ratio_2023_2016": 1.0785714601703358,
+  "case_ratio_2023_2016": 0.003298634562138281
+}

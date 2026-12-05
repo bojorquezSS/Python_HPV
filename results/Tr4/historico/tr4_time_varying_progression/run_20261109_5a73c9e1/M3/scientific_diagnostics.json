@@ -1,0 +1,102 @@
+{
+  "initial_state": {
+    "Sf": 0.9689270398576961,
+    "Vf": 0.027775595742206824,
+    "If": 1.1023164418458936e-23,
+    "L": 0.002868774336441336,
+    "H": 0.00011059006365578294,
+    "Cf": 0.00031800000000000003,
+    "Sm": 0.95,
+    "Im": 0.05
+  },
+  "Bf0": 0.0029793644000971186,
+  "lambda_f0": 0.0005085970413001954,
+  "lambda_m0": 0.46353499559598776,
+  "sojourn_times_years": {
+    "If": 0.36570662635544976,
+    "L": 2.4944556674637117,
+    "H": 1.0440010831029076
+  },
+  "first_exit_progression_1y": {
+    "If": 0.6808422630467349,
+    "L": 0.04733130146658357,
+    "H": 0.45965577640168603
+  },
+  "bibliographic_initial_reference": {
+    "If0": 0.024,
+    "L0": 0.0062832,
+    "H0": 0.0007176
+  },
+  "interpretation": "Numerical candidate conditional on Im0 and external recovery/regression. No hard clinical cutoff was invented; first-exit times are not lifetime cancer risks.",
+  "clinical_success_not_implied": true,
+  "beta_f2": 0.01105150545390029,
+  "beta_m2": 169.03495443348834,
+  "a2": 1.086469695699353,
+  "Im_range": [
+    0.05000000000000001,
+    0.3230695440175476
+  ],
+  "Vf_range": [
+    0.027775595742206824,
+    0.9073551229307294
+  ],
+  "lambda_f_range": [
+    0.0005085970413001955,
+    0.00357040482769901
+  ],
+  "lambda_m_range": [
+    0.46353499559598776,
+    0.6728317530965175
+  ],
+  "numerical_boundary_flags": {
+    "If0": true,
+    "L0": false,
+    "H0": false,
+    "beta_f1": false,
+    "beta_m1": false,
+    "a2": false,
+    "PL": false,
+    "PH": false,
+    "PrC": false,
+    "b2": false
+  },
+  "boundary_flag_note": "Numerical reporting threshold only; not a clinical cutoff",
+  "epidemiological_acceptance": "Not established by this experiment; explicit scientific review required",
+  "b2": 1.1245254144479775,
+  "progression_by_period": {
+    "2016-2018": {
+      "PL": 1.990994006968518,
+      "PH": 0.05745080313851736,
+      "PrC": 0.7144151506246579,
+      "reference_year": 2016,
+      "df": 0.023438261775901505,
+      "sojourn_times_years": {
+        "If": 0.36570662635544976,
+        "L": 2.4944556674637117,
+        "H": 1.0440010831029076
+      },
+      "first_exit_progression_1y": {
+        "If": 0.6808422630467349,
+        "L": 0.04733130146658357,
+        "H": 0.45965577640168603
+      }
+    },
+    "2019-2023": {
+      "PL": 2.238923360849712,
+      "PH": 0.0646048882097104,
+      "PrC": 0.8033779933441076,
+      "reference_year": 2019,
+      "df": 0.02464142421045307,
+      "sojourn_times_years": {
+        "If": 0.3351695277432477,
+        "L": 2.4435162141994424,
+        "H": 0.95418079402898
+      },
+      "first_exit_progression_1y": {
+        "If": 0.7124386168307284,
+        "L": 0.05301822095260973,
+        "H": 0.4977850033058727
+      }
+    }
+  }
+}

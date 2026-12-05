@@ -1,0 +1,23 @@
+{
+  "reference_J_bal": 0.09488761374340161,
+  "F_J_bal": 0.042540690720440824,
+  "signed_J_difference": -0.05234692302296079,
+  "F_search_loss_exceeds_E": false,
+  "interpretation": "F contains E. Worse selected local loss would be a search/selection limitation, not inferior model capacity.",
+  "preflight_reproduction": {
+    "reference_E1": {
+      "max_difference_cases": 0.0,
+      "archived_J_bal": 0.09488761374340161,
+      "reproduced_J_bal": 0.09488761374340161,
+      "absolute_J_difference": 0.0,
+      "passed": true
+    },
+    "reference_E2": {
+      "max_difference_cases": 0.0,
+      "archived_J_bal": 0.46667902466074135,
+      "reproduced_J_bal": 0.46667902466074135,
+      "absolute_J_difference": 0.0,
+      "passed": true
+    }
+  }
+}

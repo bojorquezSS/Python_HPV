@@ -1,0 +1,9 @@
+arm,indicator,concordant,adjacent_pairs,indeterminate
+A_uniform,HPV_f,6,7,0
+A_uniform,LSIL,6,7,0
+A_uniform,HSIL,4,7,0
+A_uniform,CC,5,6,0
+B_temporal,HPV_f,6,7,0
+B_temporal,LSIL,6,7,0
+B_temporal,HSIL,4,7,0
+B_temporal,CC,5,6,0

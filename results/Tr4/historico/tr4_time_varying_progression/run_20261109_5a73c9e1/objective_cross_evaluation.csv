@@ -1,0 +1,5 @@
+candidate,evaluation_weights,J_bal,J_raw_descriptive
+M1_B_reference,uniform_descriptive,0.22005237105167635,0.22005237105167635
+M1_B_reference,temporal_common,0.1350525060009041,0.12818742676815845
+M3,uniform_descriptive,0.22764563669639531,0.22764563669639531
+M3,temporal_common,0.1324911530027202,0.12573584267134594

@@ -1,0 +1,90 @@
+%% Selecctor de grafica a imprimir
+% SBS: 17/04/2026
+% Para simplificar la simulación
+
+function F_Paso5_Graficar(caso,M,nM,cV)
+
+% =========================
+% COLORES
+% =========================
+
+e.Color_S = F_hex2rgb('#1A66CC'); % Azul 
+e.Color_V = F_hex2rgb('#2E7D32'); % Verde
+e.Color_I = F_hex2rgb('#D91919'); % Rojo
+e.Color_R = F_hex2rgb('#bb98de'); % Lila
+e.Color_C = F_hex2rgb('#6F574E'); % Cafe
+
+% =========================
+% PARÁMETROS GRÁFICOS
+% =========================
+
+e.tituxy = 24; % Titulo de ejes
+e.ejesXY = 14; % Numeros de los ejes
+e.Leyend = 14; % Leyendas
+e.GroLin =  2; % Lineas
+e.tisubf = 14; % Titulos de las subfiguras
+
+% =========================
+% SELECTOR DE GRAFICA
+% =========================
+
+titles = {'(A) Female population' '(B) Male population'};
+
+switch caso
+    
+    % =========== Escenarios: control y 2022 ==============
+    case  {0, 1}   
+        
+        gTitle = '';
+        % exportgraphics(gcf, 'Fig2_CasoControl.pdf', 'ContentType', 'vector');
+        % exportgraphics(gcf, 'Fig3_Caso2022.pdf', 'ContentType', 'vector');
+                
+    % =========== Escenarios: Cobertura intermedia y Políticas ideales - OMS. ==============
+    case {2, 3}   
+        gTitle = sprintf('\\bf Caso %.0f. Female vaccination rate %.0f %%', caso, cV(1)*100);
+        
+        % Escenario: Cobertura intermedia - OMS.
+        % exportgraphics(gcf, 'Fig4_CasoM70.pdf', 'ContentType', 'vector');
+        
+        % Escenario: Políticas ideales - OMS.
+        % exportgraphics(gcf, 'Fig4_CasoM90.pdf', 'ContentType', 'vector');
+
+
+    % =========== Escenarios: Realista, Estrategia moderada y Cobertura óptima. ==============   
+    case {4, 5, 6}  
+        gTitle =  sprintf('\\bf Caso %.0f. Vaccination rate %.0f/%.0f ', caso, cV(1)*100,cV(2)*100);
+        
+        % Escenario: Realista.
+        % exportgraphics(gcf, 'Fig5_Caso4820.pdf', 'ContentType', 'vector');
+        
+    	% Escenario: Estrategia moderada.
+        % exportgraphics(gcf, 'Fig5_Caso7040.pdf', 'ContentType', 'vector');
+
+    	% Escenario: Cobertura óptima.
+        % exportgraphics(gcf, 'Fig5_Caso9090.pdf', 'ContentType', 'vector');   
+        
+    % =========== Caso no valido. ==============   
+    otherwise
+        error('Caso no válido');
+end
+    f_fig_Ambas_Pob(M,nM,e,titles,gTitle)
+    f_fig_PobFemenina(M,nM,e)
+    
+    figure('Color','w');
+
+plot(nM.t(:,1), M.If(:,1)*1e5, ...
+    'Color',e.Color_I,'LineWidth',e.GroLin);
+hold on
+
+plot(nM.t(:,1), M.Im(:,1)*1e5, ...
+    '--','Color',e.Color_I,'LineWidth',e.GroLin);
+
+xlabel('Años');
+ylabel('Infectados por 100,000 habitantes iniciales');
+
+legend('Mujeres','Hombres');
+grid on;
+box on;
+
+
+end

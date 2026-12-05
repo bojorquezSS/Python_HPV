@@ -1,0 +1,61 @@
+%% SBS 10/05/2026
+% =========================
+% Inputs: 
+%   t_data       -> tiempos experimentales
+%   GTM_data     -> datos de GTM
+%   IC_low       -> límite inferior IC95%
+%   IC_high      -> límite superior IC95%
+%   k            -> tasa de pérdida de inmunidad
+%   t_max        -> tiempo máximo de simulación
+%   nombreGrupo  -> nombre del grupo 
+% Ejemplo:
+%  f_Graf_CaidaAnticuerpos (t,td,GTM,ICL,ICH,0.02,120,'Grupo A',booster_time, booster_GTM)
+%%
+function f_Graf_CaidaAnticuerposVS(t_data, GTM_data, IC_low, IC_high, t, GTM_model, nombreGrupo, booster_time, booster_GTM)
+  figure;
+  hold on;
+
+  % Banda de intervalo de confianza
+  fill([t_data fliplr(t_data)],  [IC_low fliplr(IC_high)],  [0.85 0.85 0.85], 'EdgeColor','none');
+
+  % Datos experimentales
+  scatter(t_data, GTM_data, 80, 'filled');
+
+  % Graficar
+  plot(t, GTM_model, 'LineWidth',2);
+  
+  GTM_natural = 14.6; % Corresponde al orden de magnitud de inmunidad natural, asociada únicamente con protección parcial
+  % R491 - 7–64 EU/mL % Rango de anticuerpos naturales observados experimentalmente
+  % R492 - 14.6 EU/mL % Nivel asociado con una reducción del riesgo relativo de reinfección cercana al 30–36% respecto a individuos seronegativos.
+  yline(GTM_natural,'r--', 'Natural immunity level', 'LineWidth',2)
+  
+  % Booster (solo si existe)
+  if ~isempty(booster_time) && ~isempty(booster_GTM)
+      scatter(booster_time, booster_GTM, 150, 'filled');
+      xline(booster_time,'--','Booster');
+  end
+  
+  % Línea del pico
+  xline(7,'--','Pico')
+
+  % Línea donde terminan los datos reales
+  if isempty(booster_time)
+    xline(max(t_data),'--');
+  end
+
+  % Etiquetas
+  xlabel('Tiempo (meses)');
+  ylabel('GTM (¿Unidades ELISA?)');
+
+  title(['Caída de anticuerpos del ' nombreGrupo]);
+
+  legend('IC 95%','Datos experimentales','Modelo');
+
+  grid on;
+
+  % Escala logarítmica recomendada para GTM
+  set(gca,'YScale','log');  
+    
+end
+
+%% FIN %%

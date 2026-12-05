@@ -1,0 +1,10 @@
+chart,first,second,cosine
+physical,Vf0,beta_f,-0.6591950488537636
+physical,Vf0,beta_m,-0.50802793080103
+physical,Vf0,Im0,-0.9682511453357767
+physical,Vf0,Cf0,0.987483026604072
+physical,Vf0,PL,-0.7848836768968903
+tangent_Vf0_derived,Sf0,beta_f,0.6591934740246947
+tangent_Vf0_derived,Sf0,beta_m,0.5080262744577654
+tangent_Vf0_derived,Sf0,Im0,0.968250287234869
+tangent_Vf0_derived,Sf0,Cf0,-0.7074147733861605

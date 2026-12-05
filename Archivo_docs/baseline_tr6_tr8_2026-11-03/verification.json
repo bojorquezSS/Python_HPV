@@ -1,0 +1,3068 @@
+{
+  "status": "passed_for_recorded_scope",
+  "run_checks": {
+    "tr6_case0__original__h0p1": {
+      "scenario": "tr6_case0",
+      "model": "tr6",
+      "case": 0,
+      "mode": "original",
+      "step": 0.1,
+      "duration": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Im"
+      ],
+      "status": "passed",
+      "initial_totals": [
+        1.0,
+        1.0
+      ],
+      "final_totals": [
+        1.0506066666109068,
+        1.0771505851942584
+      ],
+      "max_total_change": [
+        0.06995686241645016,
+        0.0989617947684458
+      ],
+      "max_balance_residual": [
+        6.886852199627924e-16,
+        1.0408340855860843e-17
+      ],
+      "max_derivative_sum": [
+        0.009993710321403828,
+        0.011395204996951264
+      ],
+      "roundoff_balance_bound": 1.1196706265154666e-13,
+      "roundoff_population_bound": 1.7124079931818414e-12,
+      "negative_count": 0,
+      "nonfinite_count": 0,
+      "vm_equation_residual": null,
+      "max_abs_Vm": null,
+      "final_state": {
+        "Sf": 0.9399756271639781,
+        "Vf": 0.10925522970240145,
+        "If": 1.2972455109328575e-06,
+        "L": 1.3103328792118489e-05,
+        "H": 5.9704911920989945e-06,
+        "Cf": 0.001355438679032206,
+        "Sm": 1.0771487035479557,
+        "Im": 1.8816463027950822e-06
+      }
+    },
+    "tr6_case0__original__h0p05": {
+      "scenario": "tr6_case0",
+      "model": "tr6",
+      "case": 0,
+      "mode": "original",
+      "step": 0.05,
+      "duration": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Im"
+      ],
+      "status": "passed",
+      "initial_totals": [
+        1.0,
+        1.0
+      ],
+      "final_totals": [
+        1.0506066664059575,
+        1.077150585194555
+      ],
+      "max_total_change": [
+        0.06995686191587946,
+        0.09896179476868383
+      ],
+      "max_balance_residual": [
+        2.3071822230491534e-16,
+        1.214306433183765e-17
+      ],
+      "max_derivative_sum": [
+        0.009993710321403828,
+        0.011395204996951264
+      ],
+      "roundoff_balance_bound": 1.1196706265154666e-13,
+      "roundoff_population_bound": 3.417710559006082e-12,
+      "negative_count": 0,
+      "nonfinite_count": 0,
+      "vm_equation_residual": null,
+      "max_abs_Vm": null,
+      "final_state": {
+        "Sf": 0.9399756259097342,
+        "Vf": 0.10925523092235048,
+        "If": 1.2972449910791301e-06,
+        "L": 1.310332427596329e-05,
+        "H": 5.970489309232921e-06,
+        "Cf": 0.0013554385152964924,
+        "Sm": 1.077148703548834,
+        "Im": 1.8816457209804548e-06
+      }
+    },
+    "tr6_case0__original__h0p025": {
+      "scenario": "tr6_case0",
+      "model": "tr6",
+      "case": 0,
+      "mode": "original",
+      "step": 0.025,
+      "duration": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Im"
+      ],
+      "status": "passed",
+      "initial_totals": [
+        1.0,
+        1.0
+      ],
+      "final_totals": [
+        1.0506066663815539,
+        1.0771505851945748
+      ],
+      "max_total_change": [
+        0.06995686187475125,
+        0.09896206574976674
+      ],
+      "max_balance_residual": [
+        5.030698080332741e-16,
+        1.734723475976807e-17
+      ],
+      "max_derivative_sum": [
+        0.009993710321403828,
+        0.011395204996951264
+      ],
+      "roundoff_balance_bound": 1.1196706265154666e-13,
+      "roundoff_population_bound": 6.828315690654563e-12,
+      "negative_count": 0,
+      "nonfinite_count": 0,
+      "vm_equation_residual": null,
+      "max_abs_Vm": null,
+      "final_state": {
+        "Sf": 0.9399756258090756,
+        "Vf": 0.10925523100618675,
+        "If": 1.29724496244758e-06,
+        "L": 1.3103324027753949e-05,
+        "H": 5.97048920664542e-06,
+        "Cf": 0.001355438508094774,
+        "Sm": 1.0771487035488854,
+        "Im": 1.8816456893749196e-06
+      }
+    },
+    "tr6_case0__constant_population__h0p1": {
+      "scenario": "tr6_case0",
+      "model": "tr6",
+      "case": 0,
+      "mode": "constant_population",
+      "step": 0.1,
+      "duration": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Im"
+      ],
+      "status": "passed",
+      "initial_totals": [
+        1.0,
+        1.0
+      ],
+      "final_totals": [
+        1.0,
+        1.0
+      ],
+      "max_total_change": [
+        5.551115123125783e-16,
+        3.3306690738754696e-16
+      ],
+      "max_balance_residual": [
+        3.0818446752900464e-16,
+        1.3877787807814457e-17
+      ],
+      "max_derivative_sum": [
+        3.0818446752900464e-16,
+        1.3877787807814457e-17
+      ],
+      "roundoff_balance_bound": 1.1194810102218645e-13,
+      "roundoff_population_bound": 1.7124079931818414e-12,
+      "negative_count": 0,
+      "nonfinite_count": 0,
+      "vm_equation_residual": null,
+      "max_abs_Vm": null,
+      "final_state": {
+        "Sf": 0.8884885509336574,
+        "Vf": 0.1042756740363974,
+        "If": 1.2965944951982138e-06,
+        "L": 1.3098110012204796e-05,
+        "H": 5.968284266184485e-06,
+        "Cf": 0.0072154120411717804,
+        "Sm": 0.9999981665648064,
+        "Im": 1.8334351936554142e-06
+      }
+    },
+    "tr6_case0__constant_population__h0p05": {
+      "scenario": "tr6_case0",
+      "model": "tr6",
+      "case": 0,
+      "mode": "constant_population",
+      "step": 0.05,
+      "duration": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Im"
+      ],
+      "status": "passed",
+      "initial_totals": [
+        1.0,
+        1.0
+      ],
+      "final_totals": [
+        1.0,
+        0.9999999999999997
+      ],
+      "max_total_change": [
+        6.661338147750939e-16,
+        6.661338147750939e-16
+      ],
+      "max_balance_residual": [
+        3.9914902980053846e-16,
+        1.3877787807814457e-17
+      ],
+      "max_derivative_sum": [
+        3.9914902980053846e-16,
+        1.3877787807814457e-17
+      ],
+      "roundoff_balance_bound": 1.1194810102218645e-13,
+      "roundoff_population_bound": 3.417710559006082e-12,
+      "negative_count": 0,
+      "nonfinite_count": 0,
+      "vm_equation_residual": null,
+      "max_abs_Vm": null,
+      "final_state": {
+        "Sf": 0.8884885497472262,
+        "Vf": 0.10427567518159087,
+        "If": 1.2965939768582068e-06,
+        "L": 1.309810551112734e-05,
+        "H": 5.968282390089526e-06,
+        "Cf": 0.007215412089304958,
+        "Sm": 0.9999981665653692,
+        "Im": 1.8334346304710566e-06
+      }
+    },
+    "tr6_case0__constant_population__h0p025": {
+      "scenario": "tr6_case0",
+      "model": "tr6",
+      "case": 0,
+      "mode": "constant_population",
+      "step": 0.025,
+      "duration": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Im"
+      ],
+      "status": "passed",
+      "initial_totals": [
+        1.0,
+        1.0
+      ],
+      "final_totals": [
+        1.0000000000000007,
+        0.9999999999999993
+      ],
+      "max_total_change": [
+        1.1102230246251565e-15,
+        8.881784197001252e-16
+      ],
+      "max_balance_residual": [
+        4.710858439449517e-16,
+        2.0816681711721685e-17
+      ],
+      "max_derivative_sum": [
+        4.710858439449517e-16,
+        2.0816681711721685e-17
+      ],
+      "roundoff_balance_bound": 1.1194810102218645e-13,
+      "roundoff_population_bound": 6.828315690654563e-12,
+      "negative_count": 0,
+      "nonfinite_count": 0,
+      "vm_equation_residual": null,
+      "max_abs_Vm": null,
+      "final_state": {
+        "Sf": 0.8884885496517145,
+        "Vf": 0.10427567525983775,
+        "If": 1.2965939483201516e-06,
+        "L": 1.3098105263852756e-05,
+        "H": 5.968282287922601e-06,
+        "Cf": 0.007215412106948303,
+        "Sm": 0.9999981665653994,
+        "Im": 1.8334345998830066e-06
+      }
+    },
+    "tr6_case0__constant_population_differentiated__h0p1": {
+      "scenario": "tr6_case0",
+      "model": "tr6",
+      "case": 0,
+      "mode": "constant_population_differentiated",
+      "step": 0.1,
+      "duration": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Im"
+      ],
+      "status": "passed",
+      "initial_totals": [
+        1.0,
+        1.0
+      ],
+      "final_totals": [
+        0.9999999999999999,
+        1.0000000000000002
+      ],
+      "max_total_change": [
+        5.551115123125783e-16,
+        6.661338147750939e-16
+      ],
+      "max_balance_residual": [
+        2.31043482956661e-16,
+        6.938893903907228e-18
+      ],
+      "max_derivative_sum": [
+        2.31043482956661e-16,
+        6.938893903907228e-18
+      ],
+      "roundoff_balance_bound": 1.1194714621432835e-13,
+      "roundoff_population_bound": 1.7124079931818414e-12,
+      "negative_count": 0,
+      "nonfinite_count": 0,
+      "vm_equation_residual": null,
+      "max_abs_Vm": null,
+      "final_state": {
+        "Sf": 0.8941386056223719,
+        "Vf": 0.10448565952687719,
+        "If": 1.2969533246623045e-06,
+        "L": 1.31006168418422e-05,
+        "H": 5.969293667362105e-06,
+        "Cf": 0.0013553679869170747,
+        "Sm": 0.9999981662561078,
+        "Im": 1.8337438924138962e-06
+      }
+    },
+    "tr6_case0__constant_population_differentiated__h0p05": {
+      "scenario": "tr6_case0",
+      "model": "tr6",
+      "case": 0,
+      "mode": "constant_population_differentiated",
+      "step": 0.05,
+      "duration": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Im"
+      ],
+      "status": "passed",
+      "initial_totals": [
+        1.0,
+        1.0
+      ],
+      "final_totals": [
+        0.9999999999999999,
+        0.9999999999999992
+      ],
+      "max_total_change": [
+        5.551115123125783e-16,
+        7.771561172376096e-16
+      ],
+      "max_balance_residual": [
+        4.2717565595928875e-16,
+        1.3877787807814457e-17
+      ],
+      "max_derivative_sum": [
+        4.2717565595928875e-16,
+        1.3877787807814457e-17
+      ],
+      "roundoff_balance_bound": 1.1194714621432835e-13,
+      "roundoff_population_bound": 3.417710559006082e-12,
+      "negative_count": 0,
+      "nonfinite_count": 0,
+      "vm_equation_residual": null,
+      "max_abs_Vm": null,
+      "final_state": {
+        "Sf": 0.894138604561076,
+        "Vf": 0.10448566075744542,
+        "If": 1.2969528062284549e-06,
+        "L": 1.3100612340242648e-05,
+        "H": 5.969291791078146e-06,
+        "Cf": 0.001355367824540971,
+        "Sm": 0.99999816625667,
+        "Im": 1.8337433291711992e-06
+      }
+    },
+    "tr6_case0__constant_population_differentiated__h0p025": {
+      "scenario": "tr6_case0",
+      "model": "tr6",
+      "case": 0,
+      "mode": "constant_population_differentiated",
+      "step": 0.025,
+      "duration": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Im"
+      ],
+      "status": "passed",
+      "initial_totals": [
+        1.0,
+        1.0
+      ],
+      "final_totals": [
+        1.0000000000000002,
+        0.9999999999999986
+      ],
+      "max_total_change": [
+        1.1102230246251565e-15,
+        1.4432899320127035e-15
+      ],
+      "max_balance_residual": [
+        1.0207763453951024e-15,
+        1.3877787807814457e-17
+      ],
+      "max_derivative_sum": [
+        1.0207763453951024e-15,
+        1.3877787807814457e-17
+      ],
+      "roundoff_balance_bound": 1.1194714621432835e-13,
+      "roundoff_population_bound": 6.828315690654563e-12,
+      "negative_count": 0,
+      "nonfinite_count": 0,
+      "vm_equation_residual": null,
+      "max_abs_Vm": null,
+      "final_state": {
+        "Sf": 0.8941386044846565,
+        "Vf": 0.10448566084135855,
+        "If": 1.2969527776861775e-06,
+        "L": 1.310061209294635e-05,
+        "H": 5.969291688903756e-06,
+        "Cf": 0.0013553678174254254,
+        "Sm": 0.9999981662567,
+        "Im": 1.8337432985808353e-06
+      }
+    },
+    "tr8_case0__original__h0p1": {
+      "scenario": "tr8_case0",
+      "model": "tr8",
+      "case": 0,
+      "mode": "original",
+      "step": 0.1,
+      "duration": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Vm",
+        "Im"
+      ],
+      "status": "passed",
+      "initial_totals": [
+        1.0,
+        1.0
+      ],
+      "final_totals": [
+        1.0506066666109068,
+        1.0771505851942584
+      ],
+      "max_total_change": [
+        0.06995686241645016,
+        0.0989617947684458
+      ],
+      "max_balance_residual": [
+        6.886852199627924e-16,
+        1.0408340855860843e-17
+      ],
+      "max_derivative_sum": [
+        0.009993710321403828,
+        0.011395204996951264
+      ],
+      "roundoff_balance_bound": 1.1196706265154666e-13,
+      "roundoff_population_bound": 1.7124079931818414e-12,
+      "negative_count": 0,
+      "nonfinite_count": 0,
+      "vm_equation_residual": 0.0,
+      "max_abs_Vm": 0.0,
+      "final_state": {
+        "Sf": 0.9399756271639781,
+        "Vf": 0.10925522970240145,
+        "If": 1.2972455109328575e-06,
+        "L": 1.3103328792118489e-05,
+        "H": 5.9704911920989945e-06,
+        "Cf": 0.001355438679032206,
+        "Sm": 1.0771487035479557,
+        "Vm": 0.0,
+        "Im": 1.8816463027950822e-06
+      }
+    },
+    "tr8_case0__original__h0p05": {
+      "scenario": "tr8_case0",
+      "model": "tr8",
+      "case": 0,
+      "mode": "original",
+      "step": 0.05,
+      "duration": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Vm",
+        "Im"
+      ],
+      "status": "passed",
+      "initial_totals": [
+        1.0,
+        1.0
+      ],
+      "final_totals": [
+        1.0506066664059575,
+        1.077150585194555
+      ],
+      "max_total_change": [
+        0.06995686191587946,
+        0.09896179476868383
+      ],
+      "max_balance_residual": [
+        2.3071822230491534e-16,
+        1.214306433183765e-17
+      ],
+      "max_derivative_sum": [
+        0.009993710321403828,
+        0.011395204996951264
+      ],
+      "roundoff_balance_bound": 1.1196706265154666e-13,
+      "roundoff_population_bound": 3.417710559006082e-12,
+      "negative_count": 0,
+      "nonfinite_count": 0,
+      "vm_equation_residual": 0.0,
+      "max_abs_Vm": 0.0,
+      "final_state": {
+        "Sf": 0.9399756259097342,
+        "Vf": 0.10925523092235048,
+        "If": 1.2972449910791301e-06,
+        "L": 1.310332427596329e-05,
+        "H": 5.970489309232921e-06,
+        "Cf": 0.0013554385152964924,
+        "Sm": 1.077148703548834,
+        "Vm": 0.0,
+        "Im": 1.8816457209804548e-06
+      }
+    },
+    "tr8_case0__original__h0p025": {
+      "scenario": "tr8_case0",
+      "model": "tr8",
+      "case": 0,
+      "mode": "original",
+      "step": 0.025,
+      "duration": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Vm",
+        "Im"
+      ],
+      "status": "passed",
+      "initial_totals": [
+        1.0,
+        1.0
+      ],
+      "final_totals": [
+        1.0506066663815539,
+        1.0771505851945748
+      ],
+      "max_total_change": [
+        0.06995686187475125,
+        0.09896206574976674
+      ],
+      "max_balance_residual": [
+        5.030698080332741e-16,
+        1.734723475976807e-17
+      ],
+      "max_derivative_sum": [
+        0.009993710321403828,
+        0.011395204996951264
+      ],
+      "roundoff_balance_bound": 1.1196706265154666e-13,
+      "roundoff_population_bound": 6.828315690654563e-12,
+      "negative_count": 0,
+      "nonfinite_count": 0,
+      "vm_equation_residual": 0.0,
+      "max_abs_Vm": 0.0,
+      "final_state": {
+        "Sf": 0.9399756258090756,
+        "Vf": 0.10925523100618675,
+        "If": 1.29724496244758e-06,
+        "L": 1.3103324027753949e-05,
+        "H": 5.97048920664542e-06,
+        "Cf": 0.001355438508094774,
+        "Sm": 1.0771487035488854,
+        "Vm": 0.0,
+        "Im": 1.8816456893749196e-06
+      }
+    },
+    "tr8_case0__constant_population__h0p1": {
+      "scenario": "tr8_case0",
+      "model": "tr8",
+      "case": 0,
+      "mode": "constant_population",
+      "step": 0.1,
+      "duration": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Vm",
+        "Im"
+      ],
+      "status": "passed",
+      "initial_totals": [
+        1.0,
+        1.0
+      ],
+      "final_totals": [
+        1.0,
+        1.0
+      ],
+      "max_total_change": [
+        5.551115123125783e-16,
+        3.3306690738754696e-16
+      ],
+      "max_balance_residual": [
+        3.0818446752900464e-16,
+        1.3877787807814457e-17
+      ],
+      "max_derivative_sum": [
+        3.0818446752900464e-16,
+        1.3877787807814457e-17
+      ],
+      "roundoff_balance_bound": 1.1194810102218645e-13,
+      "roundoff_population_bound": 1.7124079931818414e-12,
+      "negative_count": 0,
+      "nonfinite_count": 0,
+      "vm_equation_residual": 0.0,
+      "max_abs_Vm": 0.0,
+      "final_state": {
+        "Sf": 0.8884885509336574,
+        "Vf": 0.1042756740363974,
+        "If": 1.2965944951982138e-06,
+        "L": 1.3098110012204796e-05,
+        "H": 5.968284266184485e-06,
+        "Cf": 0.0072154120411717804,
+        "Sm": 0.9999981665648064,
+        "Vm": 0.0,
+        "Im": 1.8334351936554142e-06
+      }
+    },
+    "tr8_case0__constant_population__h0p05": {
+      "scenario": "tr8_case0",
+      "model": "tr8",
+      "case": 0,
+      "mode": "constant_population",
+      "step": 0.05,
+      "duration": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Vm",
+        "Im"
+      ],
+      "status": "passed",
+      "initial_totals": [
+        1.0,
+        1.0
+      ],
+      "final_totals": [
+        1.0,
+        0.9999999999999997
+      ],
+      "max_total_change": [
+        6.661338147750939e-16,
+        6.661338147750939e-16
+      ],
+      "max_balance_residual": [
+        3.9914902980053846e-16,
+        1.3877787807814457e-17
+      ],
+      "max_derivative_sum": [
+        3.9914902980053846e-16,
+        1.3877787807814457e-17
+      ],
+      "roundoff_balance_bound": 1.1194810102218645e-13,
+      "roundoff_population_bound": 3.417710559006082e-12,
+      "negative_count": 0,
+      "nonfinite_count": 0,
+      "vm_equation_residual": 0.0,
+      "max_abs_Vm": 0.0,
+      "final_state": {
+        "Sf": 0.8884885497472262,
+        "Vf": 0.10427567518159087,
+        "If": 1.2965939768582068e-06,
+        "L": 1.309810551112734e-05,
+        "H": 5.968282390089526e-06,
+        "Cf": 0.007215412089304958,
+        "Sm": 0.9999981665653692,
+        "Vm": 0.0,
+        "Im": 1.8334346304710566e-06
+      }
+    },
+    "tr8_case0__constant_population__h0p025": {
+      "scenario": "tr8_case0",
+      "model": "tr8",
+      "case": 0,
+      "mode": "constant_population",
+      "step": 0.025,
+      "duration": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Vm",
+        "Im"
+      ],
+      "status": "passed",
+      "initial_totals": [
+        1.0,
+        1.0
+      ],
+      "final_totals": [
+        1.0000000000000007,
+        0.9999999999999993
+      ],
+      "max_total_change": [
+        1.1102230246251565e-15,
+        8.881784197001252e-16
+      ],
+      "max_balance_residual": [
+        4.710858439449517e-16,
+        2.0816681711721685e-17
+      ],
+      "max_derivative_sum": [
+        4.710858439449517e-16,
+        2.0816681711721685e-17
+      ],
+      "roundoff_balance_bound": 1.1194810102218645e-13,
+      "roundoff_population_bound": 6.828315690654563e-12,
+      "negative_count": 0,
+      "nonfinite_count": 0,
+      "vm_equation_residual": 0.0,
+      "max_abs_Vm": 0.0,
+      "final_state": {
+        "Sf": 0.8884885496517145,
+        "Vf": 0.10427567525983775,
+        "If": 1.2965939483201516e-06,
+        "L": 1.3098105263852756e-05,
+        "H": 5.968282287922601e-06,
+        "Cf": 0.007215412106948303,
+        "Sm": 0.9999981665653994,
+        "Vm": 0.0,
+        "Im": 1.8334345998830066e-06
+      }
+    },
+    "tr8_case0__constant_population_differentiated__h0p1": {
+      "scenario": "tr8_case0",
+      "model": "tr8",
+      "case": 0,
+      "mode": "constant_population_differentiated",
+      "step": 0.1,
+      "duration": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Vm",
+        "Im"
+      ],
+      "status": "passed",
+      "initial_totals": [
+        1.0,
+        1.0
+      ],
+      "final_totals": [
+        0.9999999999999999,
+        1.0000000000000002
+      ],
+      "max_total_change": [
+        5.551115123125783e-16,
+        6.661338147750939e-16
+      ],
+      "max_balance_residual": [
+        2.31043482956661e-16,
+        6.938893903907228e-18
+      ],
+      "max_derivative_sum": [
+        2.31043482956661e-16,
+        6.938893903907228e-18
+      ],
+      "roundoff_balance_bound": 1.1194714621432835e-13,
+      "roundoff_population_bound": 1.7124079931818414e-12,
+      "negative_count": 0,
+      "nonfinite_count": 0,
+      "vm_equation_residual": 0.0,
+      "max_abs_Vm": 0.0,
+      "final_state": {
+        "Sf": 0.8941386056223719,
+        "Vf": 0.10448565952687719,
+        "If": 1.2969533246623045e-06,
+        "L": 1.31006168418422e-05,
+        "H": 5.969293667362105e-06,
+        "Cf": 0.0013553679869170747,
+        "Sm": 0.9999981662561078,
+        "Vm": 0.0,
+        "Im": 1.8337438924138962e-06
+      }
+    },
+    "tr8_case0__constant_population_differentiated__h0p05": {
+      "scenario": "tr8_case0",
+      "model": "tr8",
+      "case": 0,
+      "mode": "constant_population_differentiated",
+      "step": 0.05,
+      "duration": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Vm",
+        "Im"
+      ],
+      "status": "passed",
+      "initial_totals": [
+        1.0,
+        1.0
+      ],
+      "final_totals": [
+        0.9999999999999999,
+        0.9999999999999992
+      ],
+      "max_total_change": [
+        5.551115123125783e-16,
+        7.771561172376096e-16
+      ],
+      "max_balance_residual": [
+        4.2717565595928875e-16,
+        1.3877787807814457e-17
+      ],
+      "max_derivative_sum": [
+        4.2717565595928875e-16,
+        1.3877787807814457e-17
+      ],
+      "roundoff_balance_bound": 1.1194714621432835e-13,
+      "roundoff_population_bound": 3.417710559006082e-12,
+      "negative_count": 0,
+      "nonfinite_count": 0,
+      "vm_equation_residual": 0.0,
+      "max_abs_Vm": 0.0,
+      "final_state": {
+        "Sf": 0.894138604561076,
+        "Vf": 0.10448566075744542,
+        "If": 1.2969528062284549e-06,
+        "L": 1.3100612340242648e-05,
+        "H": 5.969291791078146e-06,
+        "Cf": 0.001355367824540971,
+        "Sm": 0.99999816625667,
+        "Vm": 0.0,
+        "Im": 1.8337433291711992e-06
+      }
+    },
+    "tr8_case0__constant_population_differentiated__h0p025": {
+      "scenario": "tr8_case0",
+      "model": "tr8",
+      "case": 0,
+      "mode": "constant_population_differentiated",
+      "step": 0.025,
+      "duration": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Vm",
+        "Im"
+      ],
+      "status": "passed",
+      "initial_totals": [
+        1.0,
+        1.0
+      ],
+      "final_totals": [
+        1.0000000000000002,
+        0.9999999999999986
+      ],
+      "max_total_change": [
+        1.1102230246251565e-15,
+        1.4432899320127035e-15
+      ],
+      "max_balance_residual": [
+        1.0207763453951024e-15,
+        1.3877787807814457e-17
+      ],
+      "max_derivative_sum": [
+        1.0207763453951024e-15,
+        1.3877787807814457e-17
+      ],
+      "roundoff_balance_bound": 1.1194714621432835e-13,
+      "roundoff_population_bound": 6.828315690654563e-12,
+      "negative_count": 0,
+      "nonfinite_count": 0,
+      "vm_equation_residual": 0.0,
+      "max_abs_Vm": 0.0,
+      "final_state": {
+        "Sf": 0.8941386044846565,
+        "Vf": 0.10448566084135855,
+        "If": 1.2969527776861775e-06,
+        "L": 1.310061209294635e-05,
+        "H": 5.969291688903756e-06,
+        "Cf": 0.0013553678174254254,
+        "Sm": 0.9999981662567,
+        "Vm": 0.0,
+        "Im": 1.8337432985808353e-06
+      }
+    },
+    "tr6_case1__original__h0p1": {
+      "scenario": "tr6_case1",
+      "model": "tr6",
+      "case": 1,
+      "mode": "original",
+      "step": 0.1,
+      "duration": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Im"
+      ],
+      "status": "passed",
+      "initial_totals": [
+        1.0,
+        1.0
+      ],
+      "final_totals": [
+        1.0506078811252049,
+        1.0771505851942589
+      ],
+      "max_total_change": [
+        0.06995704124299085,
+        0.09896179476844646
+      ],
+      "max_balance_residual": [
+        6.886852199627924e-16,
+        1.0408340855860843e-17
+      ],
+      "max_derivative_sum": [
+        0.009993710321403828,
+        0.011395204996951264
+      ],
+      "roundoff_balance_bound": 1.1196706265154666e-13,
+      "roundoff_population_bound": 1.7124079931818414e-12,
+      "negative_count": 0,
+      "nonfinite_count": 0,
+      "vm_equation_residual": null,
+      "max_abs_Vm": null,
+      "final_state": {
+        "Sf": 0.17274532380879656,
+        "Vf": 0.8764886770682726,
+        "If": 1.2575782690198209e-06,
+        "L": 1.2833735080909976e-05,
+        "H": 5.863000714653369e-06,
+        "Cf": 0.0013539259340710234,
+        "Sm": 1.0771487372769064,
+        "Im": 1.8479173524638386e-06
+      }
+    },
+    "tr6_case1__original__h0p05": {
+      "scenario": "tr6_case1",
+      "model": "tr6",
+      "case": 1,
+      "mode": "original",
+      "step": 0.05,
+      "duration": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Im"
+      ],
+      "status": "passed",
+      "initial_totals": [
+        1.0,
+        1.0
+      ],
+      "final_totals": [
+        1.050607880919904,
+        1.077150585194555
+      ],
+      "max_total_change": [
+        0.06995704074236198,
+        0.09896179476868339
+      ],
+      "max_balance_residual": [
+        2.3071822230491534e-16,
+        1.0408340855860843e-17
+      ],
+      "max_derivative_sum": [
+        0.009993710321403828,
+        0.011395204996951264
+      ],
+      "roundoff_balance_bound": 1.1196706265154666e-13,
+      "roundoff_population_bound": 3.417710559006082e-12,
+      "negative_count": 0,
+      "nonfinite_count": 0,
+      "vm_equation_residual": null,
+      "max_abs_Vm": null,
+      "final_state": {
+        "Sf": 0.17274532380164376,
+        "Vf": 0.8764886770402484,
+        "If": 1.257577757106342e-06,
+        "L": 1.2833730638107254e-05,
+        "H": 5.862998857985918e-06,
+        "Cf": 0.001353925770758712,
+        "Sm": 1.077148737277776,
+        "Im": 1.8479167790526858e-06
+      }
+    },
+    "tr6_case1__original__h0p025": {
+      "scenario": "tr6_case1",
+      "model": "tr6",
+      "case": 1,
+      "mode": "original",
+      "step": 0.025,
+      "duration": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Im"
+      ],
+      "status": "passed",
+      "initial_totals": [
+        1.0,
+        1.0
+      ],
+      "final_totals": [
+        1.0506078808954813,
+        1.077150585194574
+      ],
+      "max_total_change": [
+        0.06995704070123154,
+        0.09896206574976762
+      ],
+      "max_balance_residual": [
+        5.030698080332741e-16,
+        1.734723475976807e-17
+      ],
+      "max_derivative_sum": [
+        0.009993710321403828,
+        0.011395204996951264
+      ],
+      "roundoff_balance_bound": 1.1196706265154666e-13,
+      "roundoff_population_bound": 6.828315690654563e-12,
+      "negative_count": 0,
+      "nonfinite_count": 0,
+      "vm_equation_residual": null,
+      "max_abs_Vm": null,
+      "final_state": {
+        "Sf": 0.17274532379920804,
+        "Vf": 0.8764886770258142,
+        "If": 1.2575777288925224e-06,
+        "L": 1.2833730393795718e-05,
+        "H": 5.862998756776081e-06,
+        "Cf": 0.0013539257635797252,
+        "Sm": 1.0771487372778261,
+        "Im": 1.8479167478891724e-06
+      }
+    },
+    "tr6_case1__constant_population__h0p1": {
+      "scenario": "tr6_case1",
+      "model": "tr6",
+      "case": 1,
+      "mode": "constant_population",
+      "step": 0.1,
+      "duration": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Im"
+      ],
+      "status": "passed",
+      "initial_totals": [
+        1.0,
+        1.0
+      ],
+      "final_totals": [
+        0.9999999999999992,
+        0.9999999999999999
+      ],
+      "max_total_change": [
+        1.1102230246251565e-15,
+        5.551115123125783e-16
+      ],
+      "max_balance_residual": [
+        3.0818446752900464e-16,
+        1.3877787807814457e-17
+      ],
+      "max_derivative_sum": [
+        3.0818446752900464e-16,
+        1.3877787807814457e-17
+      ],
+      "roundoff_balance_bound": 1.1194810102218645e-13,
+      "roundoff_population_bound": 1.7124079931818414e-12,
+      "negative_count": 0,
+      "nonfinite_count": 0,
+      "vm_equation_residual": null,
+      "max_abs_Vm": null,
+      "final_state": {
+        "Sf": 0.1671464743062252,
+        "Vf": 0.8256208327377151,
+        "If": 1.257521699999743e-06,
+        "L": 1.2832790675933872e-05,
+        "H": 5.862534308263638e-06,
+        "Cf": 0.007212740109374655,
+        "Sm": 0.9999981989098652,
+        "Im": 1.801090134710815e-06
+      }
+    },
+    "tr6_case1__constant_population__h0p05": {
+      "scenario": "tr6_case1",
+      "model": "tr6",
+      "case": 1,
+      "mode": "constant_population",
+      "step": 0.05,
+      "duration": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Im"
+      ],
+      "status": "passed",
+      "initial_totals": [
+        1.0,
+        1.0
+      ],
+      "final_totals": [
+        0.9999999999999997,
+        1.0000000000000004
+      ],
+      "max_total_change": [
+        7.771561172376096e-16,
+        6.661338147750939e-16
+      ],
+      "max_balance_residual": [
+        3.9914902980053846e-16,
+        1.3877787807814457e-17
+      ],
+      "max_derivative_sum": [
+        3.9914902980053846e-16,
+        1.3877787807814457e-17
+      ],
+      "roundoff_balance_bound": 1.1194810102218645e-13,
+      "roundoff_population_bound": 3.417710559006082e-12,
+      "negative_count": 0,
+      "nonfinite_count": 0,
+      "vm_equation_residual": null,
+      "max_abs_Vm": null,
+      "final_state": {
+        "Sf": 0.1671464743192222,
+        "Vf": 0.825620832682617,
+        "If": 1.2575211895015883e-06,
+        "L": 1.2832786246890341e-05,
+        "H": 5.862532457896781e-06,
+        "Cf": 0.007212740158266112,
+        "Sm": 0.999998198910421,
+        "Im": 1.8010895795569083e-06
+      }
+    },
+    "tr6_case1__constant_population__h0p025": {
+      "scenario": "tr6_case1",
+      "model": "tr6",
+      "case": 1,
+      "mode": "constant_population",
+      "step": 0.025,
+      "duration": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Im"
+      ],
+      "status": "passed",
+      "initial_totals": [
+        1.0,
+        1.0
+      ],
+      "final_totals": [
+        1.0000000000000009,
+        0.9999999999999997
+      ],
+      "max_total_change": [
+        8.881784197001252e-16,
+        7.771561172376096e-16
+      ],
+      "max_balance_residual": [
+        4.710858439449517e-16,
+        2.0816681711721685e-17
+      ],
+      "max_derivative_sum": [
+        4.710858439449517e-16,
+        2.0816681711721685e-17
+      ],
+      "roundoff_balance_bound": 1.1194810102218645e-13,
+      "roundoff_population_bound": 6.828315690654563e-12,
+      "negative_count": 0,
+      "nonfinite_count": 0,
+      "vm_equation_residual": null,
+      "max_abs_Vm": null,
+      "final_state": {
+        "Sf": 0.1671464743180011,
+        "Vf": 0.8256208326665275,
+        "If": 1.257521161376363e-06,
+        "L": 1.2832786003444856e-05,
+        "H": 5.862532357083321e-06,
+        "Cf": 0.007212740175950294,
+        "Sm": 0.9999981989104503,
+        "Im": 1.8010895493916957e-06
+      }
+    },
+    "tr6_case1__constant_population_differentiated__h0p1": {
+      "scenario": "tr6_case1",
+      "model": "tr6",
+      "case": 1,
+      "mode": "constant_population_differentiated",
+      "step": 0.1,
+      "duration": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Im"
+      ],
+      "status": "passed",
+      "initial_totals": [
+        1.0,
+        1.0
+      ],
+      "final_totals": [
+        0.9999999999999998,
+        1.0000000000000004
+      ],
+      "max_total_change": [
+        5.551115123125783e-16,
+        8.881784197001252e-16
+      ],
+      "max_balance_residual": [
+        2.31043482956661e-16,
+        7.318364664277155e-18
+      ],
+      "max_derivative_sum": [
+        2.31043482956661e-16,
+        7.318364664277155e-18
+      ],
+      "roundoff_balance_bound": 1.1194714621432835e-13,
+      "roundoff_population_bound": 1.7124079931818414e-12,
+      "negative_count": 0,
+      "nonfinite_count": 0,
+      "vm_equation_residual": null,
+      "max_abs_Vm": null,
+      "final_state": {
+        "Sf": 0.16812294883812415,
+        "Vf": 0.8305032222591395,
+        "If": 1.2576175886621893e-06,
+        "L": 1.2833508460161332e-05,
+        "H": 5.862830786223341e-06,
+        "Cf": 0.0013538749459010746,
+        "Sm": 0.9999981988191758,
+        "Im": 1.801180824566471e-06
+      }
+    },
+    "tr6_case1__constant_population_differentiated__h0p05": {
+      "scenario": "tr6_case1",
+      "model": "tr6",
+      "case": 1,
+      "mode": "constant_population_differentiated",
+      "step": 0.05,
+      "duration": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Im"
+      ],
+      "status": "passed",
+      "initial_totals": [
+        1.0,
+        1.0
+      ],
+      "final_totals": [
+        1.0000000000000002,
+        0.9999999999999997
+      ],
+      "max_total_change": [
+        6.661338147750939e-16,
+        7.771561172376096e-16
+      ],
+      "max_balance_residual": [
+        4.2717565595928875e-16,
+        1.3877787807814457e-17
+      ],
+      "max_derivative_sum": [
+        4.2717565595928875e-16,
+        1.3877787807814457e-17
+      ],
+      "roundoff_balance_bound": 1.1194714621432835e-13,
+      "roundoff_population_bound": 3.417710559006082e-12,
+      "negative_count": 0,
+      "nonfinite_count": 0,
+      "vm_equation_residual": null,
+      "max_abs_Vm": null,
+      "final_state": {
+        "Sf": 0.1681229488586762,
+        "Vf": 0.8305032224073376,
+        "If": 1.2576170781295636e-06,
+        "L": 1.2833504030971166e-05,
+        "H": 5.862828935800848e-06,
+        "Cf": 0.0013538747839416346,
+        "Sm": 0.9999981988197303,
+        "Im": 1.8011802693956712e-06
+      }
+    },
+    "tr6_case1__constant_population_differentiated__h0p025": {
+      "scenario": "tr6_case1",
+      "model": "tr6",
+      "case": 1,
+      "mode": "constant_population_differentiated",
+      "step": 0.025,
+      "duration": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Im"
+      ],
+      "status": "passed",
+      "initial_totals": [
+        1.0,
+        1.0
+      ],
+      "final_totals": [
+        1.000000000000001,
+        1.0000000000000007
+      ],
+      "max_total_change": [
+        1.7763568394002505e-15,
+        8.881784197001252e-16
+      ],
+      "max_balance_residual": [
+        1.0207763453951024e-15,
+        1.3877787807814457e-17
+      ],
+      "max_derivative_sum": [
+        1.0207763453951024e-15,
+        1.3877787807814457e-17
+      ],
+      "roundoff_balance_bound": 1.1194714621432835e-13,
+      "roundoff_population_bound": 6.828315690654563e-12,
+      "negative_count": 0,
+      "nonfinite_count": 0,
+      "vm_equation_residual": null,
+      "max_abs_Vm": null,
+      "final_state": {
+        "Sf": 0.1681229488599061,
+        "Vf": 0.8305032224135741,
+        "If": 1.2576170500026644e-06,
+        "L": 1.28335037875194e-05,
+        "H": 5.862828834985102e-06,
+        "Cf": 0.0013538747768484403,
+        "Sm": 0.9999981988197615,
+        "Im": 1.80118023922977e-06
+      }
+    },
+    "tr8_case1__original__h0p1": {
+      "scenario": "tr8_case1",
+      "model": "tr8",
+      "case": 1,
+      "mode": "original",
+      "step": 0.1,
+      "duration": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Vm",
+        "Im"
+      ],
+      "status": "passed",
+      "initial_totals": [
+        1.0,
+        1.0
+      ],
+      "final_totals": [
+        1.0506078811252049,
+        1.0771505851942589
+      ],
+      "max_total_change": [
+        0.06995704124299085,
+        0.09896179476844646
+      ],
+      "max_balance_residual": [
+        6.886852199627924e-16,
+        1.0408340855860843e-17
+      ],
+      "max_derivative_sum": [
+        0.009993710321403828,
+        0.011395204996951264
+      ],
+      "roundoff_balance_bound": 1.1196706265154666e-13,
+      "roundoff_population_bound": 1.7124079931818414e-12,
+      "negative_count": 0,
+      "nonfinite_count": 0,
+      "vm_equation_residual": 0.0,
+      "max_abs_Vm": 0.0,
+      "final_state": {
+        "Sf": 0.17274532380879656,
+        "Vf": 0.8764886770682726,
+        "If": 1.2575782690198209e-06,
+        "L": 1.2833735080909976e-05,
+        "H": 5.863000714653369e-06,
+        "Cf": 0.0013539259340710234,
+        "Sm": 1.0771487372769064,
+        "Vm": 0.0,
+        "Im": 1.8479173524638386e-06
+      }
+    },
+    "tr8_case1__original__h0p05": {
+      "scenario": "tr8_case1",
+      "model": "tr8",
+      "case": 1,
+      "mode": "original",
+      "step": 0.05,
+      "duration": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Vm",
+        "Im"
+      ],
+      "status": "passed",
+      "initial_totals": [
+        1.0,
+        1.0
+      ],
+      "final_totals": [
+        1.050607880919904,
+        1.077150585194555
+      ],
+      "max_total_change": [
+        0.06995704074236198,
+        0.09896179476868339
+      ],
+      "max_balance_residual": [
+        2.3071822230491534e-16,
+        1.0408340855860843e-17
+      ],
+      "max_derivative_sum": [
+        0.009993710321403828,
+        0.011395204996951264
+      ],
+      "roundoff_balance_bound": 1.1196706265154666e-13,
+      "roundoff_population_bound": 3.417710559006082e-12,
+      "negative_count": 0,
+      "nonfinite_count": 0,
+      "vm_equation_residual": 0.0,
+      "max_abs_Vm": 0.0,
+      "final_state": {
+        "Sf": 0.17274532380164376,
+        "Vf": 0.8764886770402484,
+        "If": 1.257577757106342e-06,
+        "L": 1.2833730638107254e-05,
+        "H": 5.862998857985918e-06,
+        "Cf": 0.001353925770758712,
+        "Sm": 1.077148737277776,
+        "Vm": 0.0,
+        "Im": 1.8479167790526858e-06
+      }
+    },
+    "tr8_case1__original__h0p025": {
+      "scenario": "tr8_case1",
+      "model": "tr8",
+      "case": 1,
+      "mode": "original",
+      "step": 0.025,
+      "duration": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Vm",
+        "Im"
+      ],
+      "status": "passed",
+      "initial_totals": [
+        1.0,
+        1.0
+      ],
+      "final_totals": [
+        1.0506078808954813,
+        1.077150585194574
+      ],
+      "max_total_change": [
+        0.06995704070123154,
+        0.09896206574976762
+      ],
+      "max_balance_residual": [
+        5.030698080332741e-16,
+        1.734723475976807e-17
+      ],
+      "max_derivative_sum": [
+        0.009993710321403828,
+        0.011395204996951264
+      ],
+      "roundoff_balance_bound": 1.1196706265154666e-13,
+      "roundoff_population_bound": 6.828315690654563e-12,
+      "negative_count": 0,
+      "nonfinite_count": 0,
+      "vm_equation_residual": 0.0,
+      "max_abs_Vm": 0.0,
+      "final_state": {
+        "Sf": 0.17274532379920804,
+        "Vf": 0.8764886770258142,
+        "If": 1.2575777288925224e-06,
+        "L": 1.2833730393795718e-05,
+        "H": 5.862998756776081e-06,
+        "Cf": 0.0013539257635797252,
+        "Sm": 1.0771487372778261,
+        "Vm": 0.0,
+        "Im": 1.8479167478891724e-06
+      }
+    },
+    "tr8_case1__constant_population__h0p1": {
+      "scenario": "tr8_case1",
+      "model": "tr8",
+      "case": 1,
+      "mode": "constant_population",
+      "step": 0.1,
+      "duration": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Vm",
+        "Im"
+      ],
+      "status": "passed",
+      "initial_totals": [
+        1.0,
+        1.0
+      ],
+      "final_totals": [
+        0.9999999999999992,
+        0.9999999999999999
+      ],
+      "max_total_change": [
+        1.1102230246251565e-15,
+        5.551115123125783e-16
+      ],
+      "max_balance_residual": [
+        3.0818446752900464e-16,
+        1.3877787807814457e-17
+      ],
+      "max_derivative_sum": [
+        3.0818446752900464e-16,
+        1.3877787807814457e-17
+      ],
+      "roundoff_balance_bound": 1.1194810102218645e-13,
+      "roundoff_population_bound": 1.7124079931818414e-12,
+      "negative_count": 0,
+      "nonfinite_count": 0,
+      "vm_equation_residual": 0.0,
+      "max_abs_Vm": 0.0,
+      "final_state": {
+        "Sf": 0.1671464743062252,
+        "Vf": 0.8256208327377151,
+        "If": 1.257521699999743e-06,
+        "L": 1.2832790675933872e-05,
+        "H": 5.862534308263638e-06,
+        "Cf": 0.007212740109374655,
+        "Sm": 0.9999981989098652,
+        "Vm": 0.0,
+        "Im": 1.801090134710815e-06
+      }
+    },
+    "tr8_case1__constant_population__h0p05": {
+      "scenario": "tr8_case1",
+      "model": "tr8",
+      "case": 1,
+      "mode": "constant_population",
+      "step": 0.05,
+      "duration": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Vm",
+        "Im"
+      ],
+      "status": "passed",
+      "initial_totals": [
+        1.0,
+        1.0
+      ],
+      "final_totals": [
+        0.9999999999999997,
+        1.0000000000000004
+      ],
+      "max_total_change": [
+        7.771561172376096e-16,
+        6.661338147750939e-16
+      ],
+      "max_balance_residual": [
+        3.9914902980053846e-16,
+        1.3877787807814457e-17
+      ],
+      "max_derivative_sum": [
+        3.9914902980053846e-16,
+        1.3877787807814457e-17
+      ],
+      "roundoff_balance_bound": 1.1194810102218645e-13,
+      "roundoff_population_bound": 3.417710559006082e-12,
+      "negative_count": 0,
+      "nonfinite_count": 0,
+      "vm_equation_residual": 0.0,
+      "max_abs_Vm": 0.0,
+      "final_state": {
+        "Sf": 0.1671464743192222,
+        "Vf": 0.825620832682617,
+        "If": 1.2575211895015883e-06,
+        "L": 1.2832786246890341e-05,
+        "H": 5.862532457896781e-06,
+        "Cf": 0.007212740158266112,
+        "Sm": 0.999998198910421,
+        "Vm": 0.0,
+        "Im": 1.8010895795569083e-06
+      }
+    },
+    "tr8_case1__constant_population__h0p025": {
+      "scenario": "tr8_case1",
+      "model": "tr8",
+      "case": 1,
+      "mode": "constant_population",
+      "step": 0.025,
+      "duration": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Vm",
+        "Im"
+      ],
+      "status": "passed",
+      "initial_totals": [
+        1.0,
+        1.0
+      ],
+      "final_totals": [
+        1.0000000000000009,
+        0.9999999999999997
+      ],
+      "max_total_change": [
+        8.881784197001252e-16,
+        7.771561172376096e-16
+      ],
+      "max_balance_residual": [
+        4.710858439449517e-16,
+        2.0816681711721685e-17
+      ],
+      "max_derivative_sum": [
+        4.710858439449517e-16,
+        2.0816681711721685e-17
+      ],
+      "roundoff_balance_bound": 1.1194810102218645e-13,
+      "roundoff_population_bound": 6.828315690654563e-12,
+      "negative_count": 0,
+      "nonfinite_count": 0,
+      "vm_equation_residual": 0.0,
+      "max_abs_Vm": 0.0,
+      "final_state": {
+        "Sf": 0.1671464743180011,
+        "Vf": 0.8256208326665275,
+        "If": 1.257521161376363e-06,
+        "L": 1.2832786003444856e-05,
+        "H": 5.862532357083321e-06,
+        "Cf": 0.007212740175950294,
+        "Sm": 0.9999981989104503,
+        "Vm": 0.0,
+        "Im": 1.8010895493916957e-06
+      }
+    },
+    "tr8_case1__constant_population_differentiated__h0p1": {
+      "scenario": "tr8_case1",
+      "model": "tr8",
+      "case": 1,
+      "mode": "constant_population_differentiated",
+      "step": 0.1,
+      "duration": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Vm",
+        "Im"
+      ],
+      "status": "passed",
+      "initial_totals": [
+        1.0,
+        1.0
+      ],
+      "final_totals": [
+        0.9999999999999998,
+        1.0000000000000004
+      ],
+      "max_total_change": [
+        5.551115123125783e-16,
+        8.881784197001252e-16
+      ],
+      "max_balance_residual": [
+        2.31043482956661e-16,
+        7.318364664277155e-18
+      ],
+      "max_derivative_sum": [
+        2.31043482956661e-16,
+        7.318364664277155e-18
+      ],
+      "roundoff_balance_bound": 1.1194714621432835e-13,
+      "roundoff_population_bound": 1.7124079931818414e-12,
+      "negative_count": 0,
+      "nonfinite_count": 0,
+      "vm_equation_residual": 0.0,
+      "max_abs_Vm": 0.0,
+      "final_state": {
+        "Sf": 0.16812294883812415,
+        "Vf": 0.8305032222591395,
+        "If": 1.2576175886621893e-06,
+        "L": 1.2833508460161332e-05,
+        "H": 5.862830786223341e-06,
+        "Cf": 0.0013538749459010746,
+        "Sm": 0.9999981988191758,
+        "Vm": 0.0,
+        "Im": 1.801180824566471e-06
+      }
+    },
+    "tr8_case1__constant_population_differentiated__h0p05": {
+      "scenario": "tr8_case1",
+      "model": "tr8",
+      "case": 1,
+      "mode": "constant_population_differentiated",
+      "step": 0.05,
+      "duration": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Vm",
+        "Im"
+      ],
+      "status": "passed",
+      "initial_totals": [
+        1.0,
+        1.0
+      ],
+      "final_totals": [
+        1.0000000000000002,
+        0.9999999999999997
+      ],
+      "max_total_change": [
+        6.661338147750939e-16,
+        7.771561172376096e-16
+      ],
+      "max_balance_residual": [
+        4.2717565595928875e-16,
+        1.3877787807814457e-17
+      ],
+      "max_derivative_sum": [
+        4.2717565595928875e-16,
+        1.3877787807814457e-17
+      ],
+      "roundoff_balance_bound": 1.1194714621432835e-13,
+      "roundoff_population_bound": 3.417710559006082e-12,
+      "negative_count": 0,
+      "nonfinite_count": 0,
+      "vm_equation_residual": 0.0,
+      "max_abs_Vm": 0.0,
+      "final_state": {
+        "Sf": 0.1681229488586762,
+        "Vf": 0.8305032224073376,
+        "If": 1.2576170781295636e-06,
+        "L": 1.2833504030971166e-05,
+        "H": 5.862828935800848e-06,
+        "Cf": 0.0013538747839416346,
+        "Sm": 0.9999981988197303,
+        "Vm": 0.0,
+        "Im": 1.8011802693956712e-06
+      }
+    },
+    "tr8_case1__constant_population_differentiated__h0p025": {
+      "scenario": "tr8_case1",
+      "model": "tr8",
+      "case": 1,
+      "mode": "constant_population_differentiated",
+      "step": 0.025,
+      "duration": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Vm",
+        "Im"
+      ],
+      "status": "passed",
+      "initial_totals": [
+        1.0,
+        1.0
+      ],
+      "final_totals": [
+        1.000000000000001,
+        1.0000000000000007
+      ],
+      "max_total_change": [
+        1.7763568394002505e-15,
+        8.881784197001252e-16
+      ],
+      "max_balance_residual": [
+        1.0207763453951024e-15,
+        1.3877787807814457e-17
+      ],
+      "max_derivative_sum": [
+        1.0207763453951024e-15,
+        1.3877787807814457e-17
+      ],
+      "roundoff_balance_bound": 1.1194714621432835e-13,
+      "roundoff_population_bound": 6.828315690654563e-12,
+      "negative_count": 0,
+      "nonfinite_count": 0,
+      "vm_equation_residual": 0.0,
+      "max_abs_Vm": 0.0,
+      "final_state": {
+        "Sf": 0.1681229488599061,
+        "Vf": 0.8305032224135741,
+        "If": 1.2576170500026644e-06,
+        "L": 1.28335037875194e-05,
+        "H": 5.862828834985102e-06,
+        "Cf": 0.0013538747768484403,
+        "Sm": 0.9999981988197615,
+        "Vm": 0.0,
+        "Im": 1.80118023922977e-06
+      }
+    },
+    "tr8_case4__original__h0p1": {
+      "scenario": "tr8_case4",
+      "model": "tr8",
+      "case": 4,
+      "mode": "original",
+      "step": 0.1,
+      "duration": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Vm",
+        "Im"
+      ],
+      "status": "passed",
+      "initial_totals": [
+        1.0,
+        1.0
+      ],
+      "final_totals": [
+        1.0506081868621513,
+        1.0771505851942589
+      ],
+      "max_total_change": [
+        0.06995708607170226,
+        0.09896179476844691
+      ],
+      "max_balance_residual": [
+        6.886852199627924e-16,
+        4.683753385137379e-17
+      ],
+      "max_derivative_sum": [
+        0.009993710321403828,
+        0.011395204996951264
+      ],
+      "roundoff_balance_bound": 1.1196706265154666e-13,
+      "roundoff_population_bound": 1.7124079931818414e-12,
+      "negative_count": 0,
+      "nonfinite_count": 0,
+      "vm_equation_residual": 0.0,
+      "max_abs_Vm": 0.6818333707125007,
+      "final_state": {
+        "Sf": 0.17274543009881232,
+        "Vf": 0.8764893351113535,
+        "If": 1.2493637111970055e-06,
+        "L": 1.2775424314973788e-05,
+        "H": 5.8393774904006735e-06,
+        "Cf": 0.0013535574864689643,
+        "Sm": 0.39834332517875426,
+        "Vm": 0.6788064957381799,
+        "Im": 7.642773247223744e-07
+      }
+    },
+    "tr8_case4__original__h0p05": {
+      "scenario": "tr8_case4",
+      "model": "tr8",
+      "case": 4,
+      "mode": "original",
+      "step": 0.05,
+      "duration": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Vm",
+        "Im"
+      ],
+      "status": "passed",
+      "initial_totals": [
+        1.0,
+        1.0
+      ],
+      "final_totals": [
+        1.0506081866567698,
+        1.077150585194555
+      ],
+      "max_total_change": [
+        0.06995708557106406,
+        0.09896179476868361
+      ],
+      "max_balance_residual": [
+        2.3071822230491534e-16,
+        4.6458063091003865e-17
+      ],
+      "max_derivative_sum": [
+        0.009993710321403828,
+        0.011395204996951264
+      ],
+      "roundoff_balance_bound": 1.1196706265154666e-13,
+      "roundoff_population_bound": 3.417710559006082e-12,
+      "negative_count": 0,
+      "nonfinite_count": 0,
+      "vm_equation_residual": 0.0,
+      "max_abs_Vm": 0.6818343681227891,
+      "final_state": {
+        "Sf": 0.17274543009163118,
+        "Vf": 0.8764893350831552,
+        "If": 1.2493632017960141e-06,
+        "L": 1.2775419887144457e-05,
+        "H": 5.839375639314689e-06,
+        "Cf": 0.0013535573232551828,
+        "Sm": 0.3983433250090838,
+        "Vm": 0.6788064959083937,
+        "Im": 7.642770777014612e-07
+      }
+    },
+    "tr8_case4__original__h0p025": {
+      "scenario": "tr8_case4",
+      "model": "tr8",
+      "case": 4,
+      "mode": "original",
+      "step": 0.025,
+      "duration": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Vm",
+        "Im"
+      ],
+      "status": "passed",
+      "initial_totals": [
+        1.0,
+        1.0
+      ],
+      "final_totals": [
+        1.0506081866323427,
+        1.077150585194575
+      ],
+      "max_total_change": [
+        0.06995708552993074,
+        0.09896206574976696
+      ],
+      "max_balance_residual": [
+        5.030698080332741e-16,
+        5.2909066017292616e-17
+      ],
+      "max_derivative_sum": [
+        0.009993710321403828,
+        0.011395204996951264
+      ],
+      "roundoff_balance_bound": 1.1196706265154666e-13,
+      "roundoff_population_bound": 6.828315690654563e-12,
+      "negative_count": 0,
+      "nonfinite_count": 0,
+      "vm_equation_residual": 0.0,
+      "max_abs_Vm": 0.6818343681441792,
+      "final_state": {
+        "Sf": 0.17274543008919388,
+        "Vf": 0.8764893350687114,
+        "If": 1.2493631737167087e-06,
+        "L": 1.2775419643623223e-05,
+        "H": 5.8393755383954445e-06,
+        "Cf": 0.001353557316081424,
+        "Sm": 0.39834332499864755,
+        "Vm": 0.6788064959188632,
+        "Im": 7.642770642252386e-07
+      }
+    },
+    "tr8_case4__constant_population__h0p1": {
+      "scenario": "tr8_case4",
+      "model": "tr8",
+      "case": 4,
+      "mode": "constant_population",
+      "step": 0.1,
+      "duration": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Vm",
+        "Im"
+      ],
+      "status": "passed",
+      "initial_totals": [
+        1.0,
+        1.0
+      ],
+      "final_totals": [
+        1.0000000000000002,
+        0.9999999999999998
+      ],
+      "max_total_change": [
+        5.551115123125783e-16,
+        5.551115123125783e-16
+      ],
+      "max_balance_residual": [
+        3.0818446752900464e-16,
+        4.084731684839138e-17
+      ],
+      "max_derivative_sum": [
+        3.0818446752900464e-16,
+        4.084731684839138e-17
+      ],
+      "roundoff_balance_bound": 1.1194810102218645e-13,
+      "roundoff_population_bound": 1.7124079931818414e-12,
+      "negative_count": 0,
+      "nonfinite_count": 0,
+      "vm_equation_residual": 0.0,
+      "max_abs_Vm": 0.6245558849388473,
+      "final_state": {
+        "Sf": 0.16714658004376728,
+        "Vf": 0.8256214865364819,
+        "If": 1.249309716625469e-06,
+        "L": 1.277454215709259e-05,
+        "H": 5.838943492879087e-06,
+        "Cf": 0.007212070624384275,
+        "Sm": 0.3754433624373555,
+        "Vm": 0.6245558849388473,
+        "Im": 7.526237970156685e-07
+      }
+    },
+    "tr8_case4__constant_population__h0p05": {
+      "scenario": "tr8_case4",
+      "model": "tr8",
+      "case": 4,
+      "mode": "constant_population",
+      "step": 0.05,
+      "duration": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Vm",
+        "Im"
+      ],
+      "status": "passed",
+      "initial_totals": [
+        1.0,
+        1.0
+      ],
+      "final_totals": [
+        0.9999999999999978,
+        0.9999999999999996
+      ],
+      "max_total_change": [
+        2.3314683517128287e-15,
+        6.661338147750939e-16
+      ],
+      "max_balance_residual": [
+        3.9914902980053846e-16,
+        3.551693851132007e-17
+      ],
+      "max_derivative_sum": [
+        3.9914902980053846e-16,
+        3.551693851132007e-17
+      ],
+      "roundoff_balance_bound": 1.1194810102218645e-13,
+      "roundoff_population_bound": 3.417710559006082e-12,
+      "negative_count": 0,
+      "nonfinite_count": 0,
+      "vm_equation_residual": 0.0,
+      "max_abs_Vm": 0.6245558850947732,
+      "final_state": {
+        "Sf": 0.16714658005673577,
+        "Vf": 0.825621486481209,
+        "If": 1.2493092085815214e-06,
+        "L": 1.2774537742990117e-05,
+        "H": 5.838941648067451e-06,
+        "Cf": 0.007212070673453421,
+        "Sm": 0.3754433622816666,
+        "Vm": 0.6245558850947732,
+        "Im": 7.526235596871811e-07
+      }
+    },
+    "tr8_case4__constant_population__h0p025": {
+      "scenario": "tr8_case4",
+      "model": "tr8",
+      "case": 4,
+      "mode": "constant_population",
+      "step": 0.025,
+      "duration": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Vm",
+        "Im"
+      ],
+      "status": "passed",
+      "initial_totals": [
+        1.0,
+        1.0
+      ],
+      "final_totals": [
+        1.0,
+        0.9999999999999999
+      ],
+      "max_total_change": [
+        6.661338147750939e-16,
+        6.661338147750939e-16
+      ],
+      "max_balance_residual": [
+        4.710858439449517e-16,
+        4.502149521246057e-17
+      ],
+      "max_derivative_sum": [
+        4.710858439449517e-16,
+        4.502149521246057e-17
+      ],
+      "roundoff_balance_bound": 1.1194810102218645e-13,
+      "roundoff_population_bound": 6.828315690654563e-12,
+      "negative_count": 0,
+      "nonfinite_count": 0,
+      "vm_equation_residual": 0.0,
+      "max_abs_Vm": 0.6245558851043627,
+      "final_state": {
+        "Sf": 0.1671465800555134,
+        "Vf": 0.8256214864651111,
+        "If": 1.2493091805876284e-06,
+        "L": 1.2774537500333362e-05,
+        "H": 5.838941547543271e-06,
+        "Cf": 0.007212070691147005,
+        "Sm": 0.3754433622720904,
+        "Vm": 0.6245558851043627,
+        "Im": 7.526235467643357e-07
+      }
+    },
+    "tr8_case4__constant_population_differentiated__h0p1": {
+      "scenario": "tr8_case4",
+      "model": "tr8",
+      "case": 4,
+      "mode": "constant_population_differentiated",
+      "step": 0.1,
+      "duration": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Vm",
+        "Im"
+      ],
+      "status": "passed",
+      "initial_totals": [
+        1.0,
+        1.0
+      ],
+      "final_totals": [
+        1.0,
+        1.0000000000000004
+      ],
+      "max_total_change": [
+        5.551115123125783e-16,
+        4.440892098500626e-16
+      ],
+      "max_balance_residual": [
+        2.31043482956661e-16,
+        3.905795974731667e-17
+      ],
+      "max_derivative_sum": [
+        2.31043482956661e-16,
+        3.905795974731667e-17
+      ],
+      "roundoff_balance_bound": 1.1194714621432835e-13,
+      "roundoff_population_bound": 1.7124079931818414e-12,
+      "negative_count": 0,
+      "nonfinite_count": 0,
+      "vm_equation_residual": 0.0,
+      "max_abs_Vm": 0.6245558848927766,
+      "final_state": {
+        "Sf": 0.16812297094290093,
+        "Vf": 0.8305036593988139,
+        "If": 1.2493547433409813e-06,
+        "L": 1.2774893273310076e-05,
+        "H": 5.839090788876526e-06,
+        "Cf": 0.0013535063194796977,
+        "Sm": 0.37544336246451565,
+        "Vm": 0.6245558848927766,
+        "Im": 7.526427080681243e-07
+      }
+    },
+    "tr8_case4__constant_population_differentiated__h0p05": {
+      "scenario": "tr8_case4",
+      "model": "tr8",
+      "case": 4,
+      "mode": "constant_population_differentiated",
+      "step": 0.05,
+      "duration": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Vm",
+        "Im"
+      ],
+      "status": "passed",
+      "initial_totals": [
+        1.0,
+        1.0
+      ],
+      "final_totals": [
+        0.9999999999999998,
+        0.9999999999999992
+      ],
+      "max_total_change": [
+        4.440892098500626e-16,
+        1.3322676295501878e-15
+      ],
+      "max_balance_residual": [
+        4.2717565595928875e-16,
+        4.56178064073276e-17
+      ],
+      "max_derivative_sum": [
+        4.2717565595928875e-16,
+        4.56178064073276e-17
+      ],
+      "roundoff_balance_bound": 1.1194714621432835e-13,
+      "roundoff_population_bound": 3.417710559006082e-12,
+      "negative_count": 0,
+      "nonfinite_count": 0,
+      "vm_equation_residual": 0.0,
+      "max_abs_Vm": 0.6245558850487023,
+      "final_state": {
+        "Sf": 0.1681229709634471,
+        "Vf": 0.8305036595468958,
+        "If": 1.249354235281387e-06,
+        "L": 1.2774888859137635e-05,
+        "H": 5.839088944038499e-06,
+        "Cf": 0.001353506157618513,
+        "Sm": 0.37544336230882613,
+        "Vm": 0.6245558850487023,
+        "Im": 7.526424707362157e-07
+      }
+    },
+    "tr8_case4__constant_population_differentiated__h0p025": {
+      "scenario": "tr8_case4",
+      "model": "tr8",
+      "case": 4,
+      "mode": "constant_population_differentiated",
+      "step": 0.025,
+      "duration": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Vm",
+        "Im"
+      ],
+      "status": "passed",
+      "initial_totals": [
+        1.0,
+        1.0
+      ],
+      "final_totals": [
+        1.0,
+        1.0000000000000009
+      ],
+      "max_total_change": [
+        6.661338147750939e-16,
+        1.5543122344752192e-15
+      ],
+      "max_balance_residual": [
+        1.0207763453951024e-15,
+        5.453536927602087e-17
+      ],
+      "max_derivative_sum": [
+        1.0207763453951024e-15,
+        5.453536927602087e-17
+      ],
+      "roundoff_balance_bound": 1.1194714621432835e-13,
+      "roundoff_population_bound": 6.828315690654563e-12,
+      "negative_count": 0,
+      "nonfinite_count": 0,
+      "vm_equation_residual": 0.0,
+      "max_abs_Vm": 0.6245558850582926,
+      "final_state": {
+        "Sf": 0.1681229709646766,
+        "Vf": 0.8305036595531256,
+        "If": 1.2493542072867288e-06,
+        "L": 1.2774888616477815e-05,
+        "H": 5.839088843513208e-06,
+        "Cf": 0.001353506150530523,
+        "Sm": 0.37544336229925046,
+        "Vm": 0.6245558850582926,
+        "Im": 7.526424578132285e-07
+      }
+    },
+    "tr6_case1_diagnostic__constant_population__h0p05": {
+      "scenario": "tr6_case1_diagnostic",
+      "model": "tr6",
+      "case": 1,
+      "mode": "constant_population",
+      "step": 0.05,
+      "duration": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Im"
+      ],
+      "status": "passed",
+      "initial_totals": [
+        1.2999999999999998,
+        0.7
+      ],
+      "final_totals": [
+        1.3000000000000003,
+        0.7000000000000007
+      ],
+      "max_total_change": [
+        1.5543122344752192e-15,
+        7.771561172376096e-16
+      ],
+      "max_balance_residual": [
+        1.6467946797882327e-15,
+        1.3877787807814457e-17
+      ],
+      "max_derivative_sum": [
+        1.6467946797882327e-15,
+        1.3877787807814457e-17
+      ],
+      "roundoff_balance_bound": 1.4394681034227273e-13,
+      "roundoff_population_bound": 4.443023726707906e-12,
+      "negative_count": 0,
+      "nonfinite_count": 0,
+      "vm_equation_residual": null,
+      "max_abs_Vm": null,
+      "final_state": {
+        "Sf": 0.21657807672445759,
+        "Vf": 1.0687947230508095,
+        "If": 1.4038868442464355e-05,
+        "L": 0.00010551357783098117,
+        "H": 4.403208017423668e-05,
+        "Cf": 0.014463615698285671,
+        "Sm": 0.699934622670395,
+        "Im": 6.53773296058043e-05
+      }
+    },
+    "tr6_case1_diagnostic__constant_population_differentiated__h0p05": {
+      "scenario": "tr6_case1_diagnostic",
+      "model": "tr6",
+      "case": 1,
+      "mode": "constant_population_differentiated",
+      "step": 0.05,
+      "duration": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Im"
+      ],
+      "status": "passed",
+      "initial_totals": [
+        1.2999999999999998,
+        0.7
+      ],
+      "final_totals": [
+        1.2999999999999978,
+        0.6999999999999996
+      ],
+      "max_total_change": [
+        2.4424906541753444e-15,
+        6.661338147750939e-16
+      ],
+      "max_balance_residual": [
+        1.511919929531036e-15,
+        1.3877787807814457e-17
+      ],
+      "max_derivative_sum": [
+        1.511919929531036e-15,
+        1.3877787807814457e-17
+      ],
+      "roundoff_balance_bound": 1.4394556909205716e-13,
+      "roundoff_population_bound": 4.443023726707906e-12,
+      "negative_count": 0,
+      "nonfinite_count": 0,
+      "vm_equation_residual": null,
+      "max_abs_Vm": null,
+      "final_state": {
+        "Sf": 0.21852506069956448,
+        "Vf": 1.0779708097330223,
+        "If": 1.4232219339506588e-05,
+        "L": 0.00010674001462977878,
+        "H": 4.4512113714467506e-05,
+        "Cf": 0.0033386452197271686,
+        "Sm": 0.6999339105112802,
+        "Im": 6.608948871940999e-05
+      }
+    },
+    "tr8_case4_diagnostic__constant_population__h0p05": {
+      "scenario": "tr8_case4_diagnostic",
+      "model": "tr8",
+      "case": 4,
+      "mode": "constant_population",
+      "step": 0.05,
+      "duration": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Vm",
+        "Im"
+      ],
+      "status": "passed",
+      "initial_totals": [
+        1.2999999999999998,
+        0.7
+      ],
+      "final_totals": [
+        1.299999999999998,
+        0.7000000000000004
+      ],
+      "max_total_change": [
+        2.886579864025407e-15,
+        7.771561172376096e-16
+      ],
+      "max_balance_residual": [
+        1.6467946797882327e-15,
+        3.252606517456513e-17
+      ],
+      "max_derivative_sum": [
+        1.6467946797882327e-15,
+        3.252606517456513e-17
+      ],
+      "roundoff_balance_bound": 1.4394681034227273e-13,
+      "roundoff_population_bound": 4.443023726707906e-12,
+      "negative_count": 0,
+      "nonfinite_count": 0,
+      "vm_equation_residual": 0.0,
+      "max_abs_Vm": 0.4371170116537257,
+      "final_state": {
+        "Sf": 0.21665926698206253,
+        "Vf": 1.0692831554680788,
+        "If": 6.624356164990652e-06,
+        "L": 5.83536412832049e-05,
+        "H": 2.558837458987641e-05,
+        "Cf": 0.013967011177818423,
+        "Sm": 0.2628670295032577,
+        "Vm": 0.4371170116537257,
+        "Im": 1.595884301711822e-05
+      }
+    },
+    "tr8_case4_diagnostic__constant_population_differentiated__h0p05": {
+      "scenario": "tr8_case4_diagnostic",
+      "model": "tr8",
+      "case": 4,
+      "mode": "constant_population_differentiated",
+      "step": 0.05,
+      "duration": 24.0,
+      "compartments": [
+        "Sf",
+        "Vf",
+        "If",
+        "L",
+        "H",
+        "Cf",
+        "Sm",
+        "Vm",
+        "Im"
+      ],
+      "status": "passed",
+      "initial_totals": [
+        1.2999999999999998,
+        0.7
+      ],
+      "final_totals": [
+        1.2999999999999994,
+        0.7000000000000004
+      ],
+      "max_total_change": [
+        1.3322676295501878e-15,
+        6.661338147750939e-16
+      ],
+      "max_balance_residual": [
+        1.511919929531036e-15,
+        5.2909066017292616e-17
+      ],
+      "max_derivative_sum": [
+        1.511919929531036e-15,
+        5.2909066017292616e-17
+      ],
+      "roundoff_balance_bound": 1.4394556909205716e-13,
+      "roundoff_population_bound": 4.443023726707906e-12,
+      "negative_count": 0,
+      "nonfinite_count": 0,
+      "vm_equation_residual": 0.0,
+      "max_abs_Vm": 0.43711671587860246,
+      "final_state": {
+        "Sf": 0.21854448108674318,
+        "Vf": 1.0782979597628999,
+        "If": 6.677497977701968e-06,
+        "L": 5.8754261733321363e-05,
+        "H": 2.5755191183209512e-05,
+        "Cf": 0.0030663721994618307,
+        "Sm": 0.26286722142810015,
+        "Vm": 0.43711671587860246,
+        "Im": 1.606269329775758e-05
+      }
+    }
+  },
+  "comparisons": [
+    {
+      "check": "A_no_male_vaccination",
+      "mode": "original",
+      "step": 0.1,
+      "status": "passed",
+      "max_shared_difference": 0.0,
+      "max_abs_Vm": 0.0
+    },
+    {
+      "check": "B_female_matched_control",
+      "mode": "original",
+      "step": 0.1,
+      "status": "passed",
+      "max_shared_difference": 0.0,
+      "max_abs_Vm": 0.0
+    },
+    {
+      "check": "B_only_male_vaccination_rhs",
+      "mode": "original",
+      "step": 0.1,
+      "status": "passed",
+      "max_rhs_difference_residual": 5.551115123125783e-17,
+      "before_activation_difference": 0.0,
+      "activation_year": 2024,
+      "female_rate_2024": 0.6539264674066639,
+      "male_rate_2024": 0.2231435513142097
+    },
+    {
+      "check": "A_no_male_vaccination",
+      "mode": "original",
+      "step": 0.05,
+      "status": "passed",
+      "max_shared_difference": 0.0,
+      "max_abs_Vm": 0.0
+    },
+    {
+      "check": "B_female_matched_control",
+      "mode": "original",
+      "step": 0.05,
+      "status": "passed",
+      "max_shared_difference": 0.0,
+      "max_abs_Vm": 0.0
+    },
+    {
+      "check": "B_only_male_vaccination_rhs",
+      "mode": "original",
+      "step": 0.05,
+      "status": "passed",
+      "max_rhs_difference_residual": 5.551115123125783e-17,
+      "before_activation_difference": 0.0,
+      "activation_year": 2024,
+      "female_rate_2024": 0.6539264674066639,
+      "male_rate_2024": 0.2231435513142097
+    },
+    {
+      "check": "A_no_male_vaccination",
+      "mode": "original",
+      "step": 0.025,
+      "status": "passed",
+      "max_shared_difference": 0.0,
+      "max_abs_Vm": 0.0
+    },
+    {
+      "check": "B_female_matched_control",
+      "mode": "original",
+      "step": 0.025,
+      "status": "passed",
+      "max_shared_difference": 0.0,
+      "max_abs_Vm": 0.0
+    },
+    {
+      "check": "B_only_male_vaccination_rhs",
+      "mode": "original",
+      "step": 0.025,
+      "status": "passed",
+      "max_rhs_difference_residual": 8.326672684688674e-17,
+      "before_activation_difference": 0.0,
+      "activation_year": 2024,
+      "female_rate_2024": 0.6539264674066639,
+      "male_rate_2024": 0.2231435513142097
+    },
+    {
+      "check": "A_no_male_vaccination",
+      "mode": "constant_population",
+      "step": 0.1,
+      "status": "passed",
+      "max_shared_difference": 0.0,
+      "max_abs_Vm": 0.0
+    },
+    {
+      "check": "B_female_matched_control",
+      "mode": "constant_population",
+      "step": 0.1,
+      "status": "passed",
+      "max_shared_difference": 0.0,
+      "max_abs_Vm": 0.0
+    },
+    {
+      "check": "B_only_male_vaccination_rhs",
+      "mode": "constant_population",
+      "step": 0.1,
+      "status": "passed",
+      "max_rhs_difference_residual": 2.7755575615628914e-17,
+      "before_activation_difference": 0.0,
+      "activation_year": 2024,
+      "female_rate_2024": 0.6539264674066639,
+      "male_rate_2024": 0.2231435513142097
+    },
+    {
+      "check": "A_no_male_vaccination",
+      "mode": "constant_population",
+      "step": 0.05,
+      "status": "passed",
+      "max_shared_difference": 0.0,
+      "max_abs_Vm": 0.0
+    },
+    {
+      "check": "B_female_matched_control",
+      "mode": "constant_population",
+      "step": 0.05,
+      "status": "passed",
+      "max_shared_difference": 0.0,
+      "max_abs_Vm": 0.0
+    },
+    {
+      "check": "B_only_male_vaccination_rhs",
+      "mode": "constant_population",
+      "step": 0.05,
+      "status": "passed",
+      "max_rhs_difference_residual": 2.7755575615628914e-17,
+      "before_activation_difference": 0.0,
+      "activation_year": 2024,
+      "female_rate_2024": 0.6539264674066639,
+      "male_rate_2024": 0.2231435513142097
+    },
+    {
+      "check": "A_no_male_vaccination",
+      "mode": "constant_population",
+      "step": 0.025,
+      "status": "passed",
+      "max_shared_difference": 0.0,
+      "max_abs_Vm": 0.0
+    },
+    {
+      "check": "B_female_matched_control",
+      "mode": "constant_population",
+      "step": 0.025,
+      "status": "passed",
+      "max_shared_difference": 0.0,
+      "max_abs_Vm": 0.0
+    },
+    {
+      "check": "B_only_male_vaccination_rhs",
+      "mode": "constant_population",
+      "step": 0.025,
+      "status": "passed",
+      "max_rhs_difference_residual": 2.7755575615628914e-17,
+      "before_activation_difference": 0.0,
+      "activation_year": 2024,
+      "female_rate_2024": 0.6539264674066639,
+      "male_rate_2024": 0.2231435513142097
+    },
+    {
+      "check": "A_no_male_vaccination",
+      "mode": "constant_population_differentiated",
+      "step": 0.1,
+      "status": "passed",
+      "max_shared_difference": 0.0,
+      "max_abs_Vm": 0.0
+    },
+    {
+      "check": "B_female_matched_control",
+      "mode": "constant_population_differentiated",
+      "step": 0.1,
+      "status": "passed",
+      "max_shared_difference": 0.0,
+      "max_abs_Vm": 0.0
+    },
+    {
+      "check": "B_only_male_vaccination_rhs",
+      "mode": "constant_population_differentiated",
+      "step": 0.1,
+      "status": "passed",
+      "max_rhs_difference_residual": 2.7755575615628914e-17,
+      "before_activation_difference": 0.0,
+      "activation_year": 2024,
+      "female_rate_2024": 0.6539264674066639,
+      "male_rate_2024": 0.2231435513142097
+    },
+    {
+      "check": "A_no_male_vaccination",
+      "mode": "constant_population_differentiated",
+      "step": 0.05,
+      "status": "passed",
+      "max_shared_difference": 0.0,
+      "max_abs_Vm": 0.0
+    },
+    {
+      "check": "B_female_matched_control",
+      "mode": "constant_population_differentiated",
+      "step": 0.05,
+      "status": "passed",
+      "max_shared_difference": 0.0,
+      "max_abs_Vm": 0.0
+    },
+    {
+      "check": "B_only_male_vaccination_rhs",
+      "mode": "constant_population_differentiated",
+      "step": 0.05,
+      "status": "passed",
+      "max_rhs_difference_residual": 5.551115123125783e-17,
+      "before_activation_difference": 0.0,
+      "activation_year": 2024,
+      "female_rate_2024": 0.6539264674066639,
+      "male_rate_2024": 0.2231435513142097
+    },
+    {
+      "check": "A_no_male_vaccination",
+      "mode": "constant_population_differentiated",
+      "step": 0.025,
+      "status": "passed",
+      "max_shared_difference": 0.0,
+      "max_abs_Vm": 0.0
+    },
+    {
+      "check": "B_female_matched_control",
+      "mode": "constant_population_differentiated",
+      "step": 0.025,
+      "status": "passed",
+      "max_shared_difference": 0.0,
+      "max_abs_Vm": 0.0
+    },
+    {
+      "check": "B_only_male_vaccination_rhs",
+      "mode": "constant_population_differentiated",
+      "step": 0.025,
+      "status": "passed",
+      "max_rhs_difference_residual": 5.551115123125783e-17,
+      "before_activation_difference": 0.0,
+      "activation_year": 2024,
+      "female_rate_2024": 0.6539264674066639,
+      "male_rate_2024": 0.2231435513142097
+    }
+  ],
+  "rk4_stage_checks": [
+    {
+      "scenario": "tr6_case1_diagnostic",
+      "mode": "constant_population",
+      "calls": 9,
+      "distinct_Cf_values": 8,
+      "status": "passed"
+    },
+    {
+      "scenario": "tr6_case1_diagnostic",
+      "mode": "constant_population_differentiated",
+      "calls": 9,
+      "distinct_Cf_values": 8,
+      "status": "passed"
+    },
+    {
+      "scenario": "tr8_case4_diagnostic",
+      "mode": "constant_population",
+      "calls": 9,
+      "distinct_Cf_values": 8,
+      "status": "passed"
+    },
+    {
+      "scenario": "tr8_case4_diagnostic",
+      "mode": "constant_population_differentiated",
+      "calls": 9,
+      "distinct_Cf_values": 8,
+      "status": "passed"
+    }
+  ],
+  "default_original": {
+    "status": "passed",
+    "models": [
+      "tr6",
+      "tr8"
+    ]
+  },
+  "existing_python_references": {
+    "status": "passed",
+    "count": 27,
+    "max_difference": 0.0
+  },
+  "tolerances": {
+    "machine_epsilon": 2.220446049250313e-16,
+    "algebraic": "64*eps*max(1,sum(abs(rhs)))",
+    "conservation": "32*eps*sample_count*max(1,abs(initial_total))",
+    "reproduction": "exact arrays; rtol=atol=0",
+    "nonnegativity": "strict x>=0"
+  },
+  "independent_reproduction": {
+    "status": "passed",
+    "source": "frozen_snapshot",
+    "runs": 49,
+    "max_numerical_difference": 0.0,
+    "inventory_verified": true
+  },
+  "protected_files": {
+    "status": "passed",
+    "count": 1226
+  },
+  "not_verified": [
+    "Universal MATLAB equivalence",
+    "All parameter combinations",
+    "Historical 26 failures resolved"
+  ]
+}

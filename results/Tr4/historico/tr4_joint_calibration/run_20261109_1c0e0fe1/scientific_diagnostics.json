@@ -1,0 +1,32 @@
+{
+  "initial_state": {
+    "Sf": 0.9672197833090481,
+    "Vf": 0.027775595742206824,
+    "If": 5.130246883979845e-20,
+    "L": 0.004659615226553327,
+    "H": 2.7005722191754424e-05,
+    "Cf": 0.00031800000000000003,
+    "Sm": 0.95,
+    "Im": 0.05
+  },
+  "Bf0": 0.0046866209487450815,
+  "lambda_f0": 0.0005551864067549512,
+  "lambda_m0": 0.4804030780323387,
+  "sojourn_times_years": {
+    "If": 0.514614029872466,
+    "L": 2.578301866761972,
+    "H": 0.9560066353497552
+  },
+  "first_exit_progression_1y": {
+    "If": 0.528974901146684,
+    "L": 0.036814318372120056,
+    "H": 0.4977028481042393
+  },
+  "bibliographic_initial_reference": {
+    "If0": 0.024,
+    "L0": 0.0062832,
+    "H0": 0.0007176
+  },
+  "interpretation": "Numerical candidate conditional on Im0 and external recovery/regression. No hard clinical cutoff was invented; first-exit times are not lifetime cancer risks.",
+  "clinical_success_not_implied": true
+}

@@ -1,0 +1,46 @@
+{
+  "strength": 0.01,
+  "start_label": "Tr0_neutral_infection_block",
+  "initial_theta": [
+    0.02908920000558685,
+    0.05000000000000001,
+    0.00031799999999999987,
+    1.2630348494821029,
+    1.830406066211859,
+    0.7934197407776667
+  ],
+  "theta": [
+    0.036089199999997865,
+    0.4999999999999991,
+    7.726729629467391e-05,
+    0.8319139816580788,
+    0.0008525802124283419,
+    0.0009959594639836339
+  ],
+  "prediction": [
+    0.0017004491950478751,
+    0.00017690024325510238
+  ],
+  "residual": [
+    -0.1984571075620935,
+    0.07449976884641596
+  ],
+  "data_objective": 0.04493543910008176,
+  "regularization_objective": 1.0470477100865518,
+  "total_objective": 1.0919831491866336,
+  "success": true,
+  "message": "`ftol` termination condition is satisfied.",
+  "nfev": 24,
+  "simulations_evaluations": 103,
+  "optimality": 6.875508336001701e-07,
+  "initial_prediction": [
+    5.642896788555018e-07,
+    0.006755783982719504
+  ],
+  "initial_relative_residual": [
+    -0.9997340100588246,
+    40.03492564077665
+  ],
+  "initial_total_objective": 1603.794739153384,
+  "experiment": "Tr0_eC"
+}

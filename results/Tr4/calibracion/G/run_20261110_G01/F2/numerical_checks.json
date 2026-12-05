@@ -1,0 +1,18 @@
+{
+  "finite": true,
+  "nonnegative_within_tolerance": true,
+  "min_state": 0.0,
+  "min_accumulator": 0.0,
+  "max_balance_error": 1.5543122344752192e-15,
+  "negative_tolerance": 2e-13,
+  "max_quadrature_error_normalized": 1.1648017619880768e-14,
+  "rtol": 1e-11,
+  "atol": 1e-14,
+  "rhs_calls": 853,
+  "method": "LSODA",
+  "demography_mode": "constant_population_differentiated",
+  "start_year": 2016,
+  "end_year_exclusive": 2024,
+  "complete_annual_intervals": 8,
+  "state_continuity_2022_error": 0.0
+}

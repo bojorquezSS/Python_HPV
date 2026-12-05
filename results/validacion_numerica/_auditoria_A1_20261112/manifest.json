@@ -1,0 +1,91 @@
+{
+  "version": "remaining-organization-A1-20261112",
+  "status": "A1_complete_pending_review",
+  "baseline_A0_manifest_sha256": "3ce7956da085f40fd4a8f2ca41d6a32e8e591b16250bc42ade9677d24f71e586",
+  "baseline_stage6_identity_sha256": "a320ba626a989a4ee6c755ce5fda56e43770b85632d7c65d99818cc74ff7f9d3",
+  "new_files": {
+    "results/validacion_numerica/_auditoria_A1_20261112/A2_groups.csv": {
+      "size_bytes": 81896,
+      "sha256": "1e54fe94a3c584703ba52f9c85e5347ff3a071fde0ac08cd35000cb60313796f"
+    },
+    "results/validacion_numerica/_auditoria_A1_20261112/A2_groups.json": {
+      "size_bytes": 445173,
+      "sha256": "ff9ee7e9b4e48f3cddeffae30e179bf6179afead3611a38c675a681a8d7385cb"
+    },
+    "results/validacion_numerica/_auditoria_A1_20261112/build_catalog.py": {
+      "size_bytes": 23336,
+      "sha256": "0aa5c0f2cf11dbaa6af52295181e38a629b4d94891029cf3bcb477521fb605a6"
+    },
+    "results/validacion_numerica/_auditoria_A1_20261112/individual_review.json": {
+      "size_bytes": 424525,
+      "sha256": "0bc5f351fd70ca41fa1bd356d97e1e06b8860eb07e3a51772da9308cedb8209f"
+    },
+    "results/validacion_numerica/_auditoria_A1_20261112/informe.md": {
+      "size_bytes": 5179,
+      "sha256": "d721b30e371593e234d56298e6b5892bffe104f93753213579e05e4d88769d19"
+    },
+    "results/validacion_numerica/_auditoria_A1_20261112/preflight.json": {
+      "size_bytes": 660605,
+      "sha256": "5b6bf93905a2f80c176d76800b0d3ad561193ed778746a158df6f7c54e65cde5"
+    },
+    "results/validacion_numerica/_auditoria_A1_20261112/references.csv": {
+      "size_bytes": 243196,
+      "sha256": "dd27607afc1b118266cd447620c8132bd840b78abd670600cbd0d53b60408eae"
+    },
+    "results/validacion_numerica/_auditoria_A1_20261112/verification.json": {
+      "size_bytes": 9125,
+      "sha256": "993fbc9f7bfbf596a91941b49afd1c5bfda66641430aa273ef2e0ba9d08cba20"
+    },
+    "results/validacion_numerica/catalog.json": {
+      "size_bytes": 12016,
+      "sha256": "0bb8022b0320685f110109f49caaff8ae1127a1ed7e36b6d01a1e21667bb5622"
+    },
+    "results/validacion_numerica/compartida/README.md": {
+      "size_bytes": 2160,
+      "sha256": "e9e6dbcf6d72d03058909e192e470960ccef55f2f0213df9bb1c9cd9111f296e"
+    },
+    "results/validacion_numerica/README.md": {
+      "size_bytes": 1642,
+      "sha256": "b9785176be8f42056924fc6e33394a5c78755e17baa1b565ed5e664da4035efa"
+    },
+    "results/validacion_numerica/retrospectivo_tr4/README.md": {
+      "size_bytes": 2214,
+      "sha256": "22369c01f717b08127085e1d3c5c32ca3f1983eb5c651547a0233e7ab6c00178"
+    }
+  },
+  "self_excluded": true,
+  "historical_referenced_paths": [
+    "results/lsoda_current_sources.json",
+    "results/lsoda_differentiated_tests.txt",
+    "results/lsoda_final_focused.txt",
+    "results/lsoda_full_tests.txt",
+    "results/lsoda_initial_tests.txt",
+    "results/lsoda_scientific_tests.txt",
+    "results/lsoda_tests.txt",
+    "results/lsoda_tr0_tests.txt",
+    "results/lsoda_validation.json",
+    "results/odeint_interface_baseline.npz",
+    "results/retrospective_lsoda_comparison_run.txt",
+    "results/retrospective_lsoda_final_tests.txt",
+    "results/retrospective_lsoda_focused_tests.txt",
+    "results/retrospective_lsoda_initial_tests.txt",
+    "results/rk4_regression_tests.txt",
+    "results/solve_ivp_focused_tests.txt",
+    "results/solve_ivp_full_tests.txt",
+    "results/solve_ivp_initial_focused.txt",
+    "results/solve_ivp_lsoda_validation.json",
+    "results/solve_ivp_test_classification.json",
+    "results/retrospective_lsoda_validation/h10_beta0.3_0.5.npz",
+    "results/retrospective_lsoda_validation/h10_beta10.0_10.0.npz",
+    "results/retrospective_lsoda_validation/h10_beta1_1.npz",
+    "results/retrospective_lsoda_validation/h10_beta1e-06_1e-06.npz",
+    "results/retrospective_lsoda_validation/h10_beta2.0_3.0.npz",
+    "results/retrospective_lsoda_validation/h15_beta1_1.npz",
+    "results/retrospective_lsoda_validation/h20_beta1_1.npz",
+    "results/retrospective_lsoda_validation/h30_beta1_1.npz",
+    "results/retrospective_lsoda_validation/h5_beta1_1.npz",
+    "results/retrospective_lsoda_validation/summary.json"
+  ],
+  "moves": 0,
+  "A2_started": false
+}

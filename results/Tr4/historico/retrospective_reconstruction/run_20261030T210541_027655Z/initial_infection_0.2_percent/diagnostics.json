@@ -1,0 +1,44 @@
+{
+  "minimum_state": 0.0,
+  "max_balance_residual": [
+    1.0408340855860843e-17,
+    8.673617379884035e-18
+  ],
+  "refinement_max_state_difference": 2.997416036079961e-11,
+  "refinement_case_relative_difference": [
+    -1.4648327859002468e-12,
+    2.6677712252304493e-12,
+    -2.340504345661752e-11,
+    -2.7855355681958078e-11,
+    2.418564187674248e-10
+  ],
+  "relative_case_sensitivity_log_beta": [
+    [
+      1.9068122354094688,
+      1.75570024864473
+    ],
+    [
+      2.507695992945787,
+      3.1314307006739357
+    ],
+    [
+      1.867232208673174,
+      1.7006986844807164
+    ],
+    [
+      2.7005216953645346,
+      2.4100878602645732
+    ],
+    [
+      4.083153325923687,
+      3.557890545363812
+    ]
+  ],
+  "weighted_residual_jacobian_log_beta_singular_values": [
+    6.428539632940928,
+    0.31836009451815295
+  ],
+  "conditional_jacobian_rank": 2,
+  "conditional_condition_number": 20.192667811179994,
+  "interpretation": "Sensibilidad local con CI, horizonte y tasas fijos; no prueba identificabilidad histórica."
+}

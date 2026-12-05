@@ -1,0 +1,377 @@
+
+"""
+    SBS - 22/10/2026 - 29/10/2026
+
+    PARAMETRIZACIÓN DEL MODELO Tr6
+
+    Adapta la parametrización centralizada para el modelo Tr6,
+    incorporando la pérdida de inmunidad sin crear una base
+    de parámetros independiente.
+
+    Componentes:
+        Tr6Parameters: organiza los parámetros del modelo.
+        Tr6ParameterSeries: almacena las series temporales.
+        adapt_parameters(): adapta los datos centralizados.
+        at_time(): selecciona los parámetros en un instante.
+        OmegaSelection: define los criterios de selección de omega.
+        select_omega(): obtiene la tasa anual de pérdida de inmunidad.
+
+    Consideraciones:
+        Reutiliza las tasas demograficas centrales anuales directamente,
+        incluyendo muC una sola vez en J_d, sin division por poblacion.
+
+        Omega requiere grupo, umbral, variante y procedencia
+        explícitos. Distingue la tasa anual omega del coeficiente
+        de decaimiento de anticuerpos K.
+
+        Las betas pueden ser explicitas o calcularse con las CI fijas de
+        Tr6 de 2016. La vacunacion puede ser explicita o un escenario compartido.
+
+    Origen:
+        MATLAB: 10 - Trs/main1_modelos_Tr.m y mod_Tr6HPV.m.
+
+    Integración:
+        Proporciona los parámetros temporales y la tasa de pérdida
+        de inmunidad utilizados en las ecuaciones de Tr6.
+"""
+
+from dataclasses import dataclass                   # Define los contenedores de parámetros y de selección.
+from copy import deepcopy                           # Copia los metadatos centrales sin compartir estructuras modificables.
+import numpy as np                                  # Gestiona series, validaciones y selección temporal.
+from hpv.data import CalculatedDataset, Metadata    # Reutiliza los resultados centrales y sus estructuras de trazabilidad.
+from hpv.utils.vaccination import VaccinationSchedule
+from .initial_conditions import initial_conditions
+from hpv.parameters.waning import GROUPS            # Reutiliza los ocho grupos de anticuerpos sin duplicar sus nombres.
+
+SOURCE = "Matlab/10 - Trs/mod_Tr6HPV.m"             # Procedencia de las ecuaciones; no carga archivos.
+MAIN_SOURCE = "Matlab/10 - Trs/main1_modelos_Tr.m"  # Procedencia del calendario y de las convenciones originales.
+
+# Impide reasignar atributos; los arreglos y diccionarios internos siguen siendo mutables.
+@dataclass(frozen=True)
+# Agrupa los parámetros instantáneos de Tr6, incluida la pérdida de protección femenina.
+class Tr6Parameters:
+    """
+    Entradas instantáneas: tasas en años^-1; A_f/A_m en cantidades normalizadas por año.
+
+    J_* conserva las tasas centrales anuales sin division adicional por N.
+    r_I corresponde a pf.rL de MATLAB y r_L a pf.rH; eV es adimensional.
+    None indica un valor pendiente, no cero. 
+    Las entradas explícitas de prueba no constituyen calibración.
+    """
+    A_f: float
+    A_m: float
+    J_d: float
+    J_df: float
+    J_dm: float
+    PL: float
+    PH: float
+    PrC: float
+    gamma_f: float
+    gamma_m: float
+    r_I: float
+    r_L: float
+    eV: float
+    beta_f: float | None = None  # Coeficiente pendiente, separado de la incidencia femenina normalizada.
+    beta_m: float | None = None  # Coeficiente pendiente; no se aplica el ajuste de Tr0.
+    k_f: float | None = None     # Tasa de vacunación femenina pendiente, en años^-1.
+    omega: float | None = None   # Pérdida de protección femenina en años^-1, distinta del decaimiento mensual K.
+
+# Impide reasignar atributos; los arreglos y diccionarios internos siguen siendo mutables.
+@dataclass(frozen=True)
+# Conserva series centrales independientes, incidencias y la selección explícita de omega.
+class Tr6ParameterSeries:
+    """Copia independiente con años alineados; selección lineal o por valor previo, con extrapolación."""
+    years: np.ndarray
+    values: dict
+    incidence_f: np.ndarray
+    incidence_m: np.ndarray
+    metadata: dict
+    omega_selection: 'OmegaSelection | None' = None
+
+    # Selecciona los parámetros para el tiempo solicitado mediante la interpolación ya definida.
+    def at_time(self, t: float) -> Tr6Parameters:
+        """Equivalente a interp1(...,2016+t,'linear'/'previous','extrap') de MATLAB."""
+        # Exige tiempo transcurrido escalar y finito, expresado en años desde 2016.
+        if not np.isscalar(t) or not np.isfinite(t):
+            raise ValueError("t must be a finite elapsed time in years.")
+        year = 2016.0 + float(t)  # Convierte tiempo transcurrido en año del calendario.
+        # Obtiene un escalar o interpola una serie según el tipo de parámetro.
+        def select(name):
+            value = self.values[name]
+            # Conserva un parámetro pendiente como None, sin sustituirlo por cero.
+            if value is None:
+                return None
+            # Devuelve directamente los parámetros constantes.
+            if np.ndim(value) == 0:
+                return float(value)
+            # Selecciona el valor anual previo de vacunación y extiende los extremos fuera del calendario.
+            if name == "k_f":
+                index = np.clip(np.searchsorted(self.years, year, side="right")-1,
+                                0, len(self.years)-1)
+                return float(value[index])
+            index = int(np.clip(np.searchsorted(self.years, year)-1, 0, len(self.years)-2))  # Usa el tramo extremo para extrapolar linealmente fuera del calendario.
+            x0, x1 = self.years[index:index+2]
+            y0, y1 = value[index:index+2]
+            return float(y0+(year-x0)*(y1-y0)/(x1-x0))  # Conserva la interpolación o extrapolación lineal original.
+        return Tr6Parameters(**{name: select(name) for name in self.values})
+
+# Conserva los vectores de beta de HPV y la referencia fija de 2016.
+@dataclass(frozen=True)
+class Tr6BetaSeries:
+    years: np.ndarray
+    beta_f: np.ndarray
+    beta_m: np.ndarray
+    metadata: dict
+
+
+# Calcula las betas anuales de HPV con las CI centrales de Tr6 de 2016.
+def calculate_beta_for_tr6(general: CalculatedDataset) -> Tr6BetaSeries:
+    """Transforma incidencias centrales con una referencia fija; no calibra trayectorias."""
+    years = np.array(general.projections.years, dtype=float, copy=True)
+    if not np.array_equal(years, np.arange(2016, 2041)):
+        raise ValueError("Tr6 beta calendar requires 2016-2040.")
+    reference = initial_conditions(general)
+    state = reference.state
+    if reference.year != 2016 or state.shape != (8,) or not np.all(np.isfinite(state)) or np.any(state < 0):
+        raise ValueError("Tr6 beta requires finite nonnegative reference states from 2016.")
+    sf, vf, infected, low, high, cancer, sm, im = state
+    nf, nm = float(np.sum(state[:6])), float(np.sum(state[6:]))
+    totals = np.array([nf, nm, reference.N0F, reference.N0M])
+    if not np.all(np.isfinite(totals)) or np.any(totals <= 0):
+        raise ValueError("Tr6 beta reference populations must be finite and positive.")
+    if not np.allclose(totals, 1.0, rtol=0, atol=1e-12):
+        raise ValueError("Tr6 beta reference populations must be normalized to one.")
+    selected = [general.at_year(int(y)) for y in years]
+    efficacy = np.array([y.pV["eV"] for y in selected], dtype=float)
+    if not np.all(np.isfinite(efficacy)) or np.any((efficacy < 0) | (efficacy > 1)) or not np.all(efficacy == efficacy[0]):
+        raise ValueError("Tr6 beta requires fixed finite efficacy between zero and one.")
+    df = (sf + (1-efficacy[0])*vf)*(im/nm)
+    dm = sm*((infected+low+high)/nf)
+    if not np.all(np.isfinite([df, dm])) or df <= 0 or dm <= 0:
+        raise ValueError("Tr6 beta reference denominators must be finite and strictly positive.")
+    incidence_f = np.array([y.pf["incidence_f"] for y in selected], dtype=float)
+    incidence_m = np.array([y.pm["incidence_m"] for y in selected], dtype=float)
+    if any(x.shape != (25,) or not np.all(np.isfinite(x)) or np.any(x < 0)
+           for x in (incidence_f, incidence_m)):
+        raise ValueError("Tr6 incidences must be finite nonnegative 25-year vectors.")
+    with np.errstate(over="ignore", divide="ignore", invalid="ignore"):
+        beta_f, beta_m = incidence_f/df, incidence_m/dm
+    if not np.all(np.isfinite(beta_f)) or not np.all(np.isfinite(beta_m)):
+        raise ValueError("Tr6 calculated beta vectors must be finite.")
+    metadata = {
+        "mode": "tr6_calculated", "units": "year^-1",
+        "source": "hpv.data.CalculatedDataset.at_year: pf.incidence_f, pm.incidence_m; Tr6 CI 2016",
+        "reference_year": reference.year, "reference_state": tuple(map(float, state)),
+        "reference_source": reference.source, "reference_units": reference.units,
+        "reference_totals": (nf, nm), "eV": float(efficacy[0]),
+        "denominator_f": float(df), "denominator_m": float(dm),
+        "formula_f": "incidence_f / ((Sf0+(1-eV)*Vf0)*Im0/Nm0)",
+        "formula_m": "incidence_m / (Sm0*(If0+L0+H0)/Nf0)",
+        "historical_years": (2016, 2023), "projected_years": (2024, 2040),
+        "status": "provisional epidemiological CI; not validated trajectory calibration",
+    }
+    return Tr6BetaSeries(years, beta_f, beta_m, metadata)
+
+
+# Adapta las tasas centrales y selecciona betas explícitas o calculadas para HPV.
+def adapt_parameters(general: CalculatedDataset, *, beta_f=None, beta_m=None,
+                     beta_source: str | None = None, k_f=None,
+                     vaccination_source: str | None = None,
+                     beta_mode: str = "explicit",
+                     vaccination_schedule: VaccinationSchedule | None = None,
+                     omega_selection: 'OmegaSelection | None' = None) -> Tr6ParameterSeries:
+    """
+    Copia central de 2016–2040; beta y k externos requieren procedencia explícita.
+
+    Un escalar proporcionado es constante; un vector debe contener un valor por año central.
+    explicit conserva las llamadas existentes; tr6_calculated usa las CI fijas de 2016.
+    vaccination_schedule aporta solo k_f, sin combinarse con k_f o su fuente explicitos.
+    No aplica ajustes de otros modelos ni impone vacunación predeterminada.
+    omega_selection conserva la seleccion central explicita; None indica pendiente.
+    """
+    if beta_mode not in ("explicit", "tr6_calculated"):
+        raise ValueError("beta_mode must be explicit or tr6_calculated.")
+    calculated = None
+    if beta_mode == "tr6_calculated":
+        if beta_f is not None or beta_m is not None or beta_source is not None:
+            raise ValueError("Calculated beta cannot be combined with explicit beta or beta_source.")
+        calculated = calculate_beta_for_tr6(general)
+        beta_f, beta_m = calculated.beta_f, calculated.beta_m
+        beta_source = calculated.metadata["source"]
+    years = np.array(general.projections.years, dtype=float, copy=True)  # Copia el calendario central histórico y proyectado.
+    # Exige el calendario original completo de 2016 a 2040.
+    if not np.array_equal(years, np.arange(2016, 2041)):
+        raise ValueError("Tr6 MATLAB calendar requires 2016-2040.")
+    if vaccination_schedule is not None:
+        if k_f is not None or vaccination_source is not None:
+            raise ValueError("vaccination_schedule cannot be combined with k_f or vaccination_source.")
+        if not isinstance(vaccination_schedule, VaccinationSchedule):
+            raise ValueError("vaccination_schedule must be a VaccinationSchedule.")
+        if not np.array_equal(np.asarray(vaccination_schedule.years), years):
+            raise ValueError("Tr6 vaccination schedule must align exactly with 2016-2040.")
+        rates = np.asarray(vaccination_schedule.k_f, dtype=float)
+        if rates.shape != years.shape or not np.all(np.isfinite(rates)) or np.any(rates < 0):
+            raise ValueError("Tr6 vaccination k_f must be a finite nonnegative 25-year vector.")
+        k_f = rates
+        vaccination_source = "hpv.utils.vaccination_schedule; " + vaccination_schedule.scenario
+    selected = [general.at_year(int(y)) for y in years]  # Selecciona resultados existentes, sin recalcular los módulos centrales.
+    # Extrae una serie anual de los resultados centrales seleccionados.
+    def series(group, key):
+        return np.array([getattr(y, group)[key] for y in selected], dtype=float)
+    # Recupera el parámetro solo si permanece constante durante todo el calendario.
+    def fixed(group, key):
+        values = series(group, key)
+        # Comprueba la constancia temporal exigida por la formulación original.
+        if not np.all(values == values[0]):
+            raise ValueError(f"{group}.{key} must be fixed as in MATLAB.")
+        return float(values[0])
+    # Valida y copia valores externos junto con su procedencia explícita.
+    def supplied(value, source, name):
+        # Conserva los valores pendientes como None, sin sustituirlos por cero.
+        if value is None:
+            return None
+        # Exige procedencia explícita para los parámetros proporcionados.
+        if not source or not source.strip():
+            raise ValueError(f"{name} requires explicit provenance.")
+        x = np.array(value, dtype=float, copy=True)
+        # Admite solo escalares finitos o vectores finitos alineados con los 25 años.
+        if x.shape not in ((), years.shape) or not np.all(np.isfinite(x)):
+            raise ValueError(f"{name} must be finite scalar or aligned 25-year vector.")
+        return float(x) if x.ndim == 0 else x
+    omega, omega_metadata = select_omega(general, omega_selection)
+    values = {
+        "A_f": series("pf", "Af"), "A_m": series("pm", "Am"),
+        "J_d": series("pf", "d"),    # Tasa central de egreso de CC; incluye muC una sola vez.
+        "J_df": series("pf", "df"),  # Tasa central de egreso femenino sin CC.
+        "J_dm": series("pm", "dm"),  # Tasa central de egreso masculino.
+        **{n: series("pf", n) for n in ("PL", "PH", "PrC")},
+        "gamma_f": fixed("pf", "gammaf"), "gamma_m": fixed("pm", "gammam"),
+        "r_I": fixed("pf", "rL"), "r_L": fixed("pf", "rH"),                 # Conserva la correspondencia de nombres de regresión de lesiones de MATLAB.
+        "eV": fixed("pV", "eV"),
+        "beta_f": supplied(beta_f, beta_source, "beta_f"),
+        "beta_m": supplied(beta_m, beta_source, "beta_m"),
+        "k_f": supplied(k_f, vaccination_source, "k_f"),
+        "omega": omega,
+    }
+    metadata = {"central": deepcopy(general.metadata),
+                "calendar": Metadata("pV.t_dem", MAIN_SOURCE, "calendar year",
+                                     tuple(map(int, years)), "configuration"),
+                "compositions": {"J_d": "pf.d", "J_df": "pf.df", "J_dm": "pm.dm"},
+                "names": {"r_I": "pf.rL", "r_L": "pf.rH"},
+                "units": {name: ("dimensionless" if name == "eV" else
+                           "normalized persons/year" if name in ("A_f", "A_m")
+                           else "year^-1") for name in values}}
+    # Registra la procedencia y el estado de beta y de la tasa de vacunación.
+    for name, source in (("beta_f", beta_source), ("beta_m", beta_source),
+                         ("k_f", vaccination_source)):
+        metadata[name] = Metadata(name, source or "pending; absent from central model calibration",
+                                  "year^-1", tuple(map(int, years)), "model_specific",
+                                  "pending" if values[name] is None else "explicitly supplied; not validated calibration")
+    if vaccination_schedule is not None:
+        metadata["vaccination_schedule"] = {
+            "scenario": vaccination_schedule.scenario,
+            "years": tuple(map(int, years)),
+            "coverage_f": np.array(vaccination_schedule.coverage_f, dtype=float, copy=True),
+            "selected_coverage_f": vaccination_schedule.selected_coverage[0],
+            "target_years": vaccination_schedule.target_years,
+            "source": deepcopy(vaccination_schedule.metadata),
+            "used_rates": "k_f only; Tr6 has no male vaccination compartment",
+            "temporal_selection": "previous; endpoint values outside calendar",
+        }
+        metadata["k_f"] = Metadata("k_f", vaccination_source, "year^-1",
+                                   tuple(map(int, years)), "scenario",
+                                   "Shared schedule female rates; previous annual selection.")
+    metadata["beta_mode"] = beta_mode
+    if calculated is not None:
+        metadata["beta_calculation"] = deepcopy(calculated.metadata)
+        for name in ("beta_f", "beta_m"):
+            metadata[name] = Metadata(name, beta_source, "year^-1", tuple(map(int, years)),
+                                      "model_specific", calculated.metadata["status"])
+    metadata["omega"] = omega_metadata
+    return Tr6ParameterSeries(years, values, series("pf", "incidence_f"),
+                              series("pm", "incidence_m"), metadata, omega_selection)
+
+
+# Impide reasignar atributos; los arreglos y diccionarios internos siguen siendo mutables.
+@dataclass(frozen=True)
+# Define grupo experimental, umbral relativo, variante y rama central para seleccionar omega.
+class OmegaSelection:
+    """
+    Selección central explícita, sin inferir grupo, umbral, perturbación ni rama.
+
+    group: A16/A18/B16/B18/C16/C18/D16/D18.
+    alpha: uno de los umbrales centrales actuales, originalmente 0.01 o 0.05.
+    variant: low, central, high; perturbaciones originales ±10 %, no límites de confianza ajustados.
+    source: group o matlab_matrix; ambas ramas usan el genotipo seleccionado.
+    """
+    group: str
+    alpha: float
+    variant: str
+    source: str
+
+
+# Selecciona omega anual por grupo o matriz corregida, sin recalcular K ni cambiar ecuaciones.
+def select_omega(general: CalculatedDataset,
+                 selection: OmegaSelection | None) -> tuple[float | None, Metadata]:
+    """
+    Lee resultados centrales actuales, sin repetir ajustes, recalcular omega ni cargar archivos .mat.
+
+    Devuelve una tasa anual y su procedencia. Los valores por grupo y las matrices
+    con estructura MATLAB son ramas de selección explícitas y separadas.
+    """
+    source = "Matlab/4 - Perdida de inmunidad/Decaimiento_D_Anticuerpos.m"
+    # Deja omega pendiente si no existe una selección explícita.
+    if selection is None:
+        return None, Metadata("pf.omega", source, "year^-1", (), "model_specific",
+                              "pending: explicit group, alpha, variant and source required")
+    # Exige el contenedor de selección propio del adaptador.
+    if not isinstance(selection, OmegaSelection):
+        raise ValueError("omega_selection must be OmegaSelection or None.")
+    # Comprueba que el grupo experimental exista en la parametrización de anticuerpos.
+    if selection.group not in GROUPS:
+        raise ValueError("Unknown omega group.")
+    # Admite las variantes originales baja, central y alta.
+    if selection.variant not in ("low", "central", "high"):
+        raise ValueError("Omega variant must be low, central or high.")
+    # Selecciona la rama de resultados directos por grupo o la matriz anual corregida.
+    if selection.source not in ("group", "matlab_matrix"):
+        raise ValueError("Omega source must be group or matlab_matrix.")
+    # Exige un umbral relativo escalar y finito, excluyendo booleanos.
+    if (isinstance(selection.alpha, (bool, np.bool_))
+            or not np.isscalar(selection.alpha) or not np.isfinite(selection.alpha)):
+        raise ValueError("Omega alpha must be a finite relative threshold.")
+    waning = general.waning                                 # Reutiliza K y omega calculadas centralmente a partir de los datos experimentales.
+    hits = np.flatnonzero(waning.alpha == selection.alpha)  # Identifica el umbral relativo solicitado sin aproximarlo a otro valor.
+    # Exige coincidencia exacta con un único umbral calculado en la base central.
+    if len(hits) != 1:
+        raise ValueError("Omega alpha must match one current central threshold.")
+    index = int(hits[0])
+    # Selecciona la rama de resultados directos por grupo o la matriz anual corregida.
+    if selection.source == "group":
+        attr = {"low": "omega_low_annual", "central": "omega_annual",
+                "high": "omega_high_annual"}[selection.variant]
+        path = f"waning.{attr}.{selection.group}"
+        value = getattr(waning, attr)[selection.group][index]
+        note = "Direct group result, distinct from MATLAB matrix assembly."
+    # Selecciona la celda correspondiente de la matriz anual por población y genotipo.
+    else:
+        matrix = ("Omega_Mujeres_HPV" if selection.group[0] in ("A", "B")
+                  else "Omega_Ninnas_HPV") + selection.group[1:]
+        second_group = selection.group[0] in ("B", "D")
+        row = (len(waning.alpha) if second_group else 0) + index         # A/C ocupan el primer bloque de filas; B/D, el segundo.
+        column = {"low": 0, "central": 1, "high": 2}[selection.variant]  # Selecciona la perturbación -10 %, el valor central o +10 %; no son intervalos de confianza.
+        path = f"waning.matrices_annual.{matrix}[{row},{column}]"
+        value = waning.matrices_annual[matrix][row, column]
+        # Las celdas B18/D18 ya corresponden a HPV18; no cambia la selección ni la unidad anual.
+        note = ("Celda de la matriz corregida: genotipo consistente con el grupo seleccionado. "
+                "Los índices de esta ruta comienzan en cero.")
+    # Comprueba que omega sea un escalar finito antes de devolverlo.
+    if not np.isscalar(value) or not np.isfinite(value):
+        raise ValueError("Selected central omega must be a finite scalar.")
+    return float(value), Metadata(
+        "pf.omega", source, "year^-1", (), "model_specific",
+        f"{path}; requested group={selection.group}, alpha={selection.alpha}, "
+        f"variant={selection.variant}, source={selection.source}. {note} "
+        "Annual result already converted by central waning; do not multiply by 12 again.")
+
+# # END # #

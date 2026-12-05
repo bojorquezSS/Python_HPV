@@ -1,0 +1,17 @@
+{
+  "reference_prevalence": 0.024,
+  "reference_interpretation_not_selected": true,
+  "Bf0_archived": 0.002379135384773428,
+  "reference_to_Bf0_ratio": 10.087698309899077,
+  "initial_If_0024_LSIL_direct_lower_bound_cases": 399199.5178991318,
+  "initial_If_0024_min_prediction_to_observed_ratio": 36.96976457669308,
+  "allowed_first_progression_for_If_0024_without_exceeding_LSIL2016": 0.019903625018211503,
+  "necessary_If0_upper_for_exact_LSIL2016": 0.0006491791407059802,
+  "necessary_L0_upper_for_exact_HSIL2016": 0.003520983100275733,
+  "H_survival_no_exit_2016": 0.3370773774378909,
+  "H_progression_first_exit_2017": 0.5143213740604443,
+  "necessary_H0_upper_for_exact_CC2017": 0.0006406155707554802,
+  "necessary_Bf0_upper_from_three_observation_ceilings": 0.0048107778117371935,
+  "aggregate_0024_minimum_max_prediction_to_observation_ratio": 4.988798264897104,
+  "scope": "Necessary bounds with fitted 2016/2017 progression/recovery/regression/demography and current count operator. No new bounds imposed; no claims about all alternative fits."
+}

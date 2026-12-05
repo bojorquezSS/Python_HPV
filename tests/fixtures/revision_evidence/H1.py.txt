@@ -1,0 +1,1 @@
+"""Tr0 migration: explicit equations and Euler–Maruyama, no diagnostics/plots."""

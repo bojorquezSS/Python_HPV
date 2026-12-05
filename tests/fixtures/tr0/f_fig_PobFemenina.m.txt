@@ -1,0 +1,65 @@
+% SBS: Graficar a la población femenina
+
+
+function f_fig_PobFemenina(M,nM,e)
+
+    % =============================
+    % Desempaquetar resultados
+    % =============================
+    t = nM.t;
+
+    Nf = M.Nf;
+    Sf = M.Sf;
+    Vf = M.Vf;
+    If = M.If;
+    Rf = M.Rf;
+    Cf = M.Cf;
+
+    % Seleccionar primera simulación
+    t  = t(:,1);
+    Nf = Nf(:,1);
+    Sf = Sf(:,1);
+    Vf = Vf(:,1);
+    If = If(:,1);
+    Rf = Rf(:,1);
+    Cf = Cf(:,1);
+
+    % =============================
+    % FIGURA: POBLACIÓN FEMENINA
+    % =============================
+    figureHandle = figure;
+    set(figureHandle, 'Units', 'inches', ...
+        'Position', [1, 1, 7, 5]);
+    set(figureHandle, 'Color', 'w');
+    set(figureHandle, 'InvertHardcopy', 'off');
+
+    hold on
+    grid on
+
+    plot(t,Nf,'k','LineWidth',e.GroLin)
+    plot(t,Sf,'Color',e.Color_S,'LineWidth',e.GroLin)
+    plot(t,Vf,'Color',e.Color_V,'LineWidth',e.GroLin)
+    plot(t,If,'Color',e.Color_I,'LineWidth',e.GroLin)
+    plot(t,Rf,'Color',e.Color_R,'LineWidth',e.GroLin)
+    plot(t,Cf,'Color',e.Color_C,'LineWidth',e.GroLin)
+
+    % =============================
+    % Formato
+    % =============================
+    title('Female population')
+
+    xlabel('Year')
+    ylabel('Population')
+
+    legend('N','S','V','I','R','C','Location','best')
+
+    xlim([min(t) max(t)])
+
+    box on
+    hold off
+
+end
+
+
+%% END %%
+

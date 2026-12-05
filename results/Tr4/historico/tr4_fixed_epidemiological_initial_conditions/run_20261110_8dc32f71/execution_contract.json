@@ -1,0 +1,145 @@
+{
+  "names": [
+    "beta_f1",
+    "beta_m1",
+    "a2",
+    "PL",
+    "PH",
+    "PrC"
+  ],
+  "free_parameters": 6,
+  "all_initial_conditions_fixed": true,
+  "initial_state": [
+    0.9686811999999999,
+    0.0,
+    0.024,
+    0.0062832,
+    0.0007176,
+    0.00031800000000000003,
+    0.95,
+    0.05
+  ],
+  "conditioning": {
+    "vf0": 0.0,
+    "cf0": 0.00031800000000000003,
+    "im0": 0.05,
+    "gamma_f": 0.72,
+    "gamma_m": 1.36,
+    "r_I": 0.32,
+    "r_L": 0.22,
+    "eV": 0.93
+  },
+  "budget": {
+    "starts": 6,
+    "block_nfev": [
+      15,
+      80
+    ],
+    "CI_block": "absent; all eight states fixed",
+    "simulations_per_start": 1000,
+    "max_simulations": 6000,
+    "max_seconds": 1200.0,
+    "diagnostic_max_simulations": 120,
+    "diagnostic_max_seconds": 60.0
+  },
+  "seeds": [
+    {
+      "label": "reference_A_rates",
+      "theta": [
+        0.010482947459255418,
+        175.85498595142008,
+        1.0348804526391873,
+        2.449666988281436,
+        0.0660770725249304,
+        0.8432773018628599
+      ]
+    },
+    {
+      "label": "reference_B_rates",
+      "theta": [
+        0.010098273026854438,
+        179.73059534979762,
+        1.045430834228871,
+        2.451304102902968,
+        0.06610679178100064,
+        0.8437956613180275
+      ]
+    },
+    {
+      "label": "numeric_rates_reference",
+      "theta": [
+        0.1,
+        1.0,
+        1.0,
+        0.1,
+        0.1,
+        0.05
+      ]
+    },
+    {
+      "label": "independent_1",
+      "theta": [
+        0.18883486579455078,
+        5.668443229540628,
+        1.2265941982562525,
+        0.3153171294522032,
+        0.06199903866934461,
+        0.1241804952376538
+      ]
+    },
+    {
+      "label": "independent_2",
+      "theta": [
+        0.07752877689054974,
+        0.6551860691977416,
+        1.2447364055144174,
+        0.0605180734907816,
+        0.37699275264957854,
+        0.010714707366400454
+      ]
+    },
+    {
+      "label": "independent_3",
+      "theta": [
+        0.14033582372297868,
+        0.15087419900306825,
+        1.9883834644305203,
+        0.2468925480760373,
+        0.1075737972361601,
+        0.20934931505852683
+      ]
+    }
+  ],
+  "selection_rule": "Numerically admissible and strictly verified candidates; joint solver convergence preferred, then lowest J_bal in that category; otherwise lowest J_bal provisional. Seed order breaks ties. J_raw is descriptive only. No clinical acceptance is implied.",
+  "method": "least_squares/trf, linear loss, LSODA",
+  "rtol": 1e-09,
+  "atol": 1e-12,
+  "max_step": 0.2,
+  "optimizer": {
+    "ftol": 1e-07,
+    "xtol": 1e-07,
+    "gtol": 1e-06
+  },
+  "coordinate_scales": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "rate_encoding_scales": [
+    0.1,
+    1.0,
+    1.0,
+    0.1,
+    0.1,
+    0.05
+  ],
+  "created_utc": "2026-11-10T18:04:32.841163+00:00",
+  "versions": {
+    "python": "3.13.16",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1"
+  }
+}

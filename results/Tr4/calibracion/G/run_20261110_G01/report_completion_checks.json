@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "numeric_artifact_audit": "artifact_checks.json",
+  "numeric_artifact_audit_sha256": "666a14da648408e6b4aa6adbfad535065e347c4c3e56fc2e63bc25ca98d56249",
+  "audited_report_preserved": "G:\\Mi unidad\\4 - Simulación\\Python_HPV\\results\\tr4_joint_epidemiological_CI_experiment_G\\run_20261110_G01\\report_before_scientific_assessment.md",
+  "audited_report_sha256": "c6d142bac3921613cd11d6b6539d71d4f025bfee74268cc343adbec20396ba7f",
+  "final_report": "G:\\Mi unidad\\4 - Simulación\\Python_HPV\\docs\\tr4_joint_epidemiological_CI_experiment_G_results.md",
+  "final_report_sha256": "dce04a2433a9fb49d3566a096a6af68b818d892a06e16a91922fdd0260eac8db",
+  "only_report_change": "Inserted scientific assessment from frozen outputs; removing it reproduces the audited report byte for byte, including Windows line endings",
+  "valid_report_links": 15,
+  "unchanged_PNGs": 13,
+  "frozen_selected_solution_unchanged": true,
+  "additional_simulations": 0,
+  "additional_optimizations": 0,
+  "remaining_work": false
+}

@@ -1,0 +1,9 @@
+compartment,initial,status
+Sf,0.9694115435411176,balance
+Vf,0.027775595742206824,conditioned
+If,1.4785745437915927e-17,estimated
+L,0.0023873061442157262,estimated
+H,0.00010755457245996976,estimated
+Cf,0.00031800000000000003,conditioned
+Sm,0.95,balance
+Im,0.05,conditioned

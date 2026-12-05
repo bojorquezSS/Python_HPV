@@ -1,0 +1,8 @@
+age_group,python_key,available,units,years
+15-19,P15_19_f,True,persons,2016-2040
+20-24,P20_24_f,False,persons,not available
+25-29,P25_29_f,False,persons,not available
+30-34,P30_34_f,False,persons,not available
+35-39,P35_39_f,False,persons,not available
+40-44,P40_44_f,False,persons,not available
+45-49,P45_49_f,True,persons,2016-2040

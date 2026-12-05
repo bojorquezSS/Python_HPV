@@ -1,0 +1,13 @@
+model,indicator,concordant,adjacent_pairs,indeterminate
+reference_A,HPV_f,6,7,0
+reference_A,LSIL,6,7,0
+reference_A,HSIL,4,7,0
+reference_A,CC,5,6,0
+reference_B,HPV_f,6,7,0
+reference_B,LSIL,6,7,0
+reference_B,HSIL,4,7,0
+reference_B,CC,5,6,0
+fixed_CI_M1,HPV_f,4,7,0
+fixed_CI_M1,LSIL,2,7,0
+fixed_CI_M1,HSIL,3,7,0
+fixed_CI_M1,CC,1,6,0

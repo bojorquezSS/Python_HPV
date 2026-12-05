@@ -1,0 +1,28 @@
+--- captured/Decaimiento_D_Anticuerpos.m
++++ current/Decaimiento_D_Anticuerpos.m
+@@ -182,7 +182,7 @@
+     omega_low.A18(1) omega.A18(1) omega_high.A18(1); % alpha1 =  0.01
+     omega_low.A18(2) omega.A18(2) omega_high.A18(2); % alpha2 =  0.05
+ 
+-    omega_low.B18(1) omega.B16(1) omega_high.B18(1); % alpha1 =  0.01
++    omega_low.B18(1) omega.B18(1) omega_high.B18(1); % alpha1 =  0.01
+     omega_low.B18(2) omega.B18(2) omega_high.B18(2)  % alpha2 =  0.05
+ ];
+ 
+--- captured/CaidaDeAnticuerpos.m
++++ current/CaidaDeAnticuerpos.m
+@@ -94,10 +94,10 @@
+ t_cross.D16 = t_peak + (1/K.D16) * log(GTM.D16(1) / protect.alpha1.D16);
+ 
+ % HPV 18
+-% t_cross.A18 = t_peak + (1/K.A18) * log(GTM.A18(2) / protect.alpha.p1);
+-% t_cross.B16 = t_peak + (1/K.B16) * log(GTM.B16(2) / protect.alpha.p1);
+-% t_cross.C16 = t_peak + (1/K.C16) * log(GTM.C16(1) / protect.alpha.p1);
+-% t_cross.D16 = t_peak + (1/K.D16) * log(GTM.D16(1) / protect.alpha.p1);
++t_cross.A18 = t_peak + (1/K.A18) * log(GTM.A18(2) / protect.alpha.A18);
++t_cross.B18 = t_peak + (1/K.B18) * log(GTM.B18(2) / protect.alpha.B18);
++t_cross.C18 = t_peak + (1/K.C18) * log(GTM.C18(1) / protect.alpha.C18);
++t_cross.D18 = t_peak + (1/K.D18) * log(GTM.D18(1) / protect.alpha.D18);
+ 
+ 
+ %% Paso 4: Graficar %%

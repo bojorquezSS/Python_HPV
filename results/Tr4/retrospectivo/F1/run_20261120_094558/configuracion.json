@@ -1,0 +1,90 @@
+{
+  "model": "Tr4",
+  "scenario": "F1",
+  "source": "results\\Tr4\\calibracion\\F1\\run_20261113_181039\\configuracion.json",
+  "references_checked": [
+    {
+      "run": "run_20261113_181039",
+      "configuration_available": true,
+      "same_scientific_inputs": true,
+      "vaccination_formulation": "weighted_coverage"
+    },
+    {
+      "run": "run_20261113_185442",
+      "configuration_available": false,
+      "figures_only": true
+    },
+    {
+      "run": "run_20261113_190517",
+      "configuration_available": true,
+      "same_scientific_inputs": true,
+      "vaccination_formulation": "weighted_coverage"
+    },
+    {
+      "run": "run_20261114_104806",
+      "configuration_available": true,
+      "same_scientific_inputs": true,
+      "vaccination_formulation": "weighted_coverage"
+    }
+  ],
+  "target_2016": {
+    "Sf": 0.9937866589361608,
+    "If": 4.729309105847177e-20,
+    "L": 0.005731222156955274,
+    "H": 0.0001641189068838744,
+    "Cf": 0.00031800000000000003,
+    "Sm": 0.95,
+    "Im": 0.05
+  },
+  "parameters": {
+    "A_f": 0.023438261775901505,
+    "A_m": 0.02476341649762792,
+    "J_d": 0.12907997095512397,
+    "J_df": 0.023438261775901505,
+    "J_dm": 0.02476341649762792,
+    "PL": 1.069501436328598,
+    "PH": 0.03812838538124897,
+    "PrC": 0.5589570586172514,
+    "gamma_f": 0.72,
+    "gamma_m": 1.36,
+    "r_I": 0.32,
+    "r_L": 0.22,
+    "eV": 0.93,
+    "beta_f": 0.02582234288651114,
+    "beta_m": 11.549532161172326,
+    "k_f": 0.0
+  },
+  "historical_policy": "constant_2016_selected_rates",
+  "demography_mode": "constant_population_differentiated",
+  "vaccination": {
+    "k_f": 0,
+    "k_m": 0,
+    "Vf": 0,
+    "male_vaccination_state_in_Tr4": false
+  },
+  "horizons": [
+    5,
+    10,
+    15,
+    20,
+    30
+  ],
+  "budgets": [
+    0.001,
+    0.0001,
+    0.01
+  ],
+  "main_budget": 0.001,
+  "budget_origin": "Semilla previa: 0.1% por sexo; se permite repartir la carga femenina entre If/L/H/Cf; sensibilidad 0.01% y 1%",
+  "fitted": "Solo estados históricos; sin ajuste de betas, progresiones ni SICAM",
+  "objective": "sum(((state_2016-target)/max(target,.001))**2), siete compartimentos",
+  "endpoint_tolerance": "1e-7 + .01*abs(target), criterio numérico condicionado",
+  "bounds_method": "z'=A*z domina el subsistema infectado porque Sf/Nf y Sm/Nm <=1; exp(A*n); máximo sobre simplex femenino y semilla masculina",
+  "lower_bound_method": "If(T)>=r_I*L(T)/2*(1-exp(-loss*delta))/loss; delta=min(n,L(T)/(2*(PL+r_L))); usa L'<=PL+r_L y estados normalizados",
+  "method": "LSODA",
+  "rtol": 1e-10,
+  "atol": 1e-13,
+  "refinement_rtol": 2e-12,
+  "refinement_atol": 2e-15,
+  "note": "No hay extrapolación temporal, renormalización posterior, integración hacia atrás ni monotonicidad impuesta"
+}

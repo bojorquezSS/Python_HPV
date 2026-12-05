@@ -1,0 +1,123 @@
+{
+  "specification": {
+    "name": "A_fixed_07",
+    "family": "A_fixed_profile",
+    "fixed_If0": 0.015,
+    "lower_If0": 0.0,
+    "beta_m_cap": 1000.0,
+    "beta_m_multiplier": null
+  },
+  "selection": {
+    "scenario": "A_fixed_07",
+    "available": true,
+    "selected_start": "central_prior_PL",
+    "theta": [
+      0.015,
+      0.0007147480304565346,
+      3.6627080592762634e-05,
+      0.009048701824791809,
+      725.8047067220762,
+      0.08885400916872653
+    ],
+    "J": 7.927904069481054,
+    "delta_J": 3.8392331403380586,
+    "converged": true,
+    "active_constraints": {
+      "If0_fixed": true,
+      "If0_lower_active": false,
+      "beta_m_cap_active": false,
+      "beta_f_numerical_upper_active": false,
+      "a_L_numerical_upper_active": false,
+      "Sf0": 0.9561550291467439,
+      "Sf0_near_zero": false,
+      "other_near_zero_parameters": []
+    },
+    "checks": {
+      "min_state": 3.6627080592762634e-05,
+      "min_accumulator": -2.675996514849233e-16,
+      "max_balance_error": 1.7763568394002505e-15,
+      "end_t": 8.0,
+      "method": "LSODA",
+      "demography_mode": "constant_population_differentiated"
+    },
+    "between_start_J_gap": 9.314930426995716e-08
+  },
+  "starts": [
+    {
+      "label": "projected_2B2",
+      "theta_initial": [
+        0.015,
+        0.0007668060705986359,
+        0.00013423902659760446,
+        0.07843114737444641,
+        57.7514998139949,
+        1.040956703319367
+      ],
+      "theta": [
+        0.015,
+        0.0007147473996484433,
+        3.662382680189814e-05,
+        0.009049998987171117,
+        725.54087828881,
+        0.08885376940352548
+      ],
+      "J": 7.927904162630358,
+      "success": true,
+      "status": 2,
+      "message": "`ftol` termination condition is satisfied.",
+      "nfev": 34,
+      "njev": 32,
+      "active_free_coordinate_mask": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "optimality": 0.021564184229825145,
+      "budget_exhausted": false,
+      "actual_simulations": 194,
+      "elapsed_seconds": 11.31884859999991,
+      "final_is_budget_checkpoint": false,
+      "scenario": "A_fixed_07"
+    },
+    {
+      "label": "central_prior_PL",
+      "theta_initial": [
+        0.015,
+        0.0062832,
+        0.0007176,
+        0.025636122368848546,
+        0.06014420963108964,
+        0.04645124347556341
+      ],
+      "theta": [
+        0.015,
+        0.0007147480304565346,
+        3.6627080592762634e-05,
+        0.009048701824791809,
+        725.8047067220762,
+        0.08885400916872653
+      ],
+      "J": 7.927904069481054,
+      "success": true,
+      "status": 2,
+      "message": "`ftol` termination condition is satisfied.",
+      "nfev": 33,
+      "njev": 32,
+      "active_free_coordinate_mask": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "optimality": 0.009931114909328532,
+      "budget_exhausted": false,
+      "actual_simulations": 193,
+      "elapsed_seconds": 10.46375789999729,
+      "final_is_budget_checkpoint": false,
+      "scenario": "A_fixed_07"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "protected_files": 1680,
+  "changed": [],
+  "missing": [],
+  "passed": true,
+  "authorized_changes": [
+    "docs/tr4_joint_calibration_protocol.md",
+    "docs/tr4_joint_calibration_results.md"
+  ],
+  "new_modules": [
+    "src/hpv/models/tr4/joint_temporal_calibration.py",
+    "src/hpv/models/tr4/joint_temporal_report.py",
+    "tests/test_tr4_joint_temporal_calibration.py"
+  ]
+}

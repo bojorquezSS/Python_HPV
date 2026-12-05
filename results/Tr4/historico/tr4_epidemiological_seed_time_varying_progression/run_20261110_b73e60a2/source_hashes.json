@@ -1,0 +1,9 @@
+{
+  "src/hpv/models/tr4/epidemiological_seed_time_varying_progression_calibration.py": "4a2a0270b2fa7275c139e0737349a9c4814cd7fb68184922dfde73821fd7b18b",
+  "docs/tr4_epidemiological_seed_time_varying_progression_protocol.md": "26773d60161f71930359f6fea493c60b0acbcb3674912838c99755db1ae39f93",
+  "src/hpv/models/tr4/epidemiological_seed_time_varying_progression_report.py": "ff9d792f1f14f30c10ebac29d57f6a6e22ce44321c398ad9c7f8ca0d9c35442e",
+  "tests/test_tr4_epidemiological_seed_time_varying_progression.py": "aad69803529f92f9ab20c21b14ebb4baada11b39e15d310737bf07297c12281e",
+  "src/hpv/models/tr4/time_varying_progression_calibration.py": "b2c5f52579d808580bafc0824c014f20fbf2d3d7a47868b4113b34c35cb31814",
+  "src/hpv/models/tr4/equations.py": "e6eeb48ab0482372a7bff2b1c6173980c9dba51ae7f9e08e23b343d4577ca0bc",
+  "src/hpv/parameters/initial_conditions.py": "bb3e4b87d1ce5533dc2a45963ba6ba32d4358fd12e46eea9cebf518b16ad20da"
+}

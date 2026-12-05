@@ -1,0 +1,148 @@
+{
+  "model": "Tr0",
+  "parameter_policy": "ea_2022_2023_rates_constant_over_2016_2040",
+  "methodology_note": "Las tres tasas del último bloque eA (2022–2023) se mantienen constantes en TODO 2016–2040. No es una reproducción de la calibración histórica por bloques.",
+  "source": "G:\\Mi unidad\\4 - Simulación\\Python_HPV\\results\\Tr0\\calibracion\\Tr0_eA\\run_20261113_163241",
+  "source_block": 4,
+  "other_parameters_reference_year": 2022,
+  "initial_reference_year": 2016,
+  "initial_conditions": {
+    "N0F": 1.0,
+    "N0M": 1.0,
+    "S0F": 0.975682,
+    "V0F": 0.0,
+    "I0F": 0.024,
+    "R0F": 0.0,
+    "C0F": 0.000318,
+    "S0M": 0.95,
+    "V0M": 0.0,
+    "I0M": 0.05,
+    "R0M": 0.0
+  },
+  "fixed_parameters": {
+    "beta_f": 0.12368387736771283,
+    "beta_m": 31.908541382633743,
+    "prC": 0.06892497055705349,
+    "gamma_f": 0.72,
+    "gamma_m": 1.36,
+    "bF": 0.03154112430050455,
+    "bM": 0.03391681917536824,
+    "dF": 0.025130344549108972,
+    "dM": 0.025516850844651016,
+    "dc": 0.12924154928481277,
+    "eV": 0.93,
+    "sigma": 0.0003
+  },
+  "demography_mode": "constant_population_differentiated",
+  "start": "2016-01-01",
+  "end_exclusive": "2041-01-01",
+  "years": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026,
+    2027,
+    2028,
+    2029,
+    2030,
+    2031,
+    2032,
+    2033,
+    2034,
+    2035,
+    2036,
+    2037,
+    2038,
+    2039,
+    2040
+  ],
+  "step_years": 0.1,
+  "integrator": "Euler-Maruyama; original Tr0 drift and sigma*Cf*dW",
+  "trajectories": 16,
+  "seed": 123,
+  "generator": "NumPy PCG64; new shared bank",
+  "bank_sha256": "236b08352b8a56b14e979e986b55a544b2592f6cb98def1d99a754883ab3e28d",
+  "vaccination_formulation": "weighted_coverage, both sexes",
+  "vaccination_formula": "k_s(y)=-log(1-c_s(y)*P15_19_s(y)/P15_49_s(y)); T=1 year; no second weight",
+  "coverage_interpretation": "Nominal coverage applies to the sex-specific 15–19 cohort proxy, not the entire population.",
+  "historical_vaccination": "2016–2023 historical female coverage; male coverage zero",
+  "prospective_coverages": {
+    "E1": [
+      0.0,
+      0.0
+    ],
+    "E2": [
+      0.48,
+      0.0
+    ],
+    "E3": [
+      0.7,
+      0.0
+    ],
+    "E4": [
+      0.9,
+      0.0
+    ],
+    "E5": [
+      0.48,
+      0.2
+    ],
+    "E6": [
+      0.7,
+      0.4
+    ],
+    "E7": [
+      0.9,
+      0.9
+    ]
+  },
+  "divergence_start": "2024-01-01; identical states at this boundary; common subsequent increments",
+  "units": "States and annual entries normalized by fixed sex-specific reference populations; presentation x100000.",
+  "quadrature": "Composite trapezoid on original step 0.1 years; each path before averaging; annual boundaries unique",
+  "cc_interpretation": "Entries prC*If, not observed clinical diagnoses or Brownian fluctuations",
+  "bands": "Pointwise min-max of 16 paths (or selected trajectory count); descriptive, not confidence intervals",
+  "protected_original_hashes": {
+    "G:\\Mi unidad\\4 - Simulación\\Python_HPV\\results\\Tr0\\calibracion\\Tr0_eA\\run_20261113_163241": {
+      "experiment.json": "e26865126a2512e9cfd489f5827129367448f16e658078bce205faa887053a03",
+      "seeds.csv": "7806492671923877f6477f857656b193aadec875a1eb055db5af72dbb4ff4092",
+      "initializations.csv": "06c26a39d8d734a438004c8a27c67632c2d5dfd0fd0371a11e2f71672d3db251",
+      "vaccination_history.csv": "67817e50f92be3d03adc36204cba59567d822b118b2d2ec0860567f030d35242",
+      "optimization_starts.csv": "bf44bd36cafa23702ad4b11a92bf64629e3b393224b59a43073a3d1ce1b7dabd",
+      "annual_observations_predictions.csv": "2188636719f52b070319146aa8ccac05eebaccbd266566a5813604d1176495f7",
+      "residuals.csv": "43bafabc2eb70e74929dbf8bebeab7f3249202428644b848757198489b32ac73",
+      "parameters.csv": "1456148114d9a24ea484fe7e6e569e0b578cec114215d7cffbb89d987f10c315",
+      "block_parameters.csv": "686e7f0c532f3ee458bb4bd45ff060762cc3cd96c3de5543c11bed588e0a4395",
+      "initial_conditions.json": "2618b696857018a8167bfff8d1307632aaad077dbbd53ddf3217de7fb458c4a5",
+      "population_diagnostics.json": "d2d9d19415b0ad7c4000b859e5cc9a17f3ec4c54646dbe61ceac32a2b1bf348b",
+      "indicator_metrics.csv": "bcecaf29eac15a51ed2b17728a2396062467c306bf8580a8c586f2b9a198b748",
+      "fit_metrics.json": "ec6bbb6f2fad59b9aeaf5620398444d40b561e05d4582d56a715023b074366cb",
+      "metrics.csv": "57b001d2b79dcf9d2eba88b95a95f94c3bb3bb84647fa3bf79ee350921e56e86",
+      "identifiability.json": "340b59f67b1969231c62e7496f72c3ec7229c32c3f8f599bfdf15ee6bf6a6c4f",
+      "numerical_checks.json": "f5a0761cb57306e62483f37fcef53d6d65d44afa8e7734e5d03a1562954b235b",
+      "trajectory_mean.csv": "b01ac2550a52852746612081651fc11e71b76775218b8170a0831ccae33c66af",
+      "ensemble.npz": "9fa082ff046675e554b55ec6917c2df867f090dc8753b3ec986f33a84c2823c8",
+      "figuras\\Tr0_eA_bloques_vs_SICAM_2016_2023.png": "6e5bd0ac4e5344c9bcfcfe590ea9eab952005552bf6a5ac653b983554884c2ec"
+    },
+    "G:\\Mi unidad\\4 - Simulación\\Python_HPV\\results\\Tr0\\contrafactual\\historico\\run_21ad81882e8b": {
+      "paired_trajectories.npz": "763a29171eb5680bea992398dd7bba8a8bb893e4320228e4b22a829c29eb7b95",
+      "endpoint_comparison.csv": "79d7015b8398f4020f6659149115c635db456836bc812a7d8669dc3fcee3e80e",
+      "annual_parameters.csv": "fe686653f3025a21359df147b78c3ec2808f5b2d7f4049f923dd7adcf0c7b40b",
+      "vaccination_verification.csv": "cd1f48c48c97cc4a8a4a2aac1835ad5eac73b651082745f0a3baa7265fa8cac9",
+      "trajectory_comparison.csv": "3acd4c6c5c7e7723e11eaa5ed419c6e1b41d9d3737c67d7a65013d231f8c898d",
+      "configuration.json": "dcfd36a19dfa56a9d5e49db4d663c0b308a0a62b0667034ce70fb567da29e0b9",
+      "verification.json": "c94b69bd6fa6968d3e784fa839d0fc4d90f0c6e7fd1f713d3c9fa10b37c325b8",
+      "figures\\Tr0_If_Im_Cf_historical_vs_no_vaccination_2016_2023.png": "6baa96b6ed8fc24c250abb6757e3235e8687d0cf86df910da7e2f65901091069",
+      "figures\\Tr0_If_Im_Cf_historical_vs_no_vaccination_2016_2023.pdf": "5e47919dfb3a725737ca78be33ad5b2ceb303351ffa67190f022b8baa9994b1d",
+      "prevalence_incidence\\annual_incidence_2016_2023.csv": "1a2ed682b50a71e79c94cfab7d79683af441ab9f577824f4b5e99c532dea8d25",
+      "prevalence_incidence\\Tr0_prevalence_incidence_historical_vs_no_vaccination_2016_2023.png": "3db857339fb2bf269737c579046c594ec18fb857c72f2b27a68969be1ae58bf5",
+      "prevalence_incidence\\Tr0_prevalence_incidence_historical_vs_no_vaccination_2016_2023.pdf": "1169cdb5da28453109eceff281b9d9450c310f022c000fdec4c627f8cbb4cd0d"
+    }
+  }
+}

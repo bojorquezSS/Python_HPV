@@ -1,0 +1,18 @@
+parameter,block,period,unit,role,Tr0_eA,Tr0_eB,Tr0_eC
+If0,,Inicio de 2016,proporción,condición inicial estimada,0.0029912371868767375,0.0029912371868767375,0.026976702785897855
+Im0,,Inicio de 2016,proporción,condición inicial estimada,0.007022172445090459,0.007022172445090459,6.993775340586067e-10
+Cf0,,Inicio de 2016,proporción,condición inicial estimada,2.922000739631298e-07,2.922000739631298e-07,0.4730232972141013
+Sf0,,Inicio de 2016,proporción,calculado por balance,0.9970084706130493,0.9970084706130493,0.5000000000000009
+Sm0,,Inicio de 2016,proporción,calculado por balance,0.9929778275549095,0.9929778275549095,0.9999999993006224
+beta_f,1,2016–2018,año^-1,tasa efectiva; betas con multiplicador común por bloque,0.08782972616874932,0.08782972616874932,48.267494709074036
+beta_m,1,2016–2018,año^-1,tasa efectiva; betas con multiplicador común por bloque,22.658720859381088,22.658720859381088,0.013526528630152346
+prC,1,2016–2018,año^-1,tasa efectiva; betas con multiplicador común por bloque,0.040563397649205184,0.040563397649205184,0.012466300591273047
+beta_f,2,2019,año^-1,tasa efectiva; betas con multiplicador común por bloque,0.09997267953039105,0.09997267953039105,79.3370048660166
+beta_m,2,2019,año^-1,tasa efectiva; betas con multiplicador común por bloque,25.791416390063752,25.791416390063752,0.022233477710393
+prC,2,2019,año^-1,tasa efectiva; betas con multiplicador común por bloque,0.043530024106247754,0.043530024106247754,0.02863399580992608
+beta_f,3,2020–2021,año^-1,tasa efectiva; betas con multiplicador común por bloque,0.0831023002804237,0.0831023002804237,65.93864031286027
+beta_m,3,2020–2021,año^-1,tasa efectiva; betas con multiplicador común por bloque,21.43911756264332,21.43911756264332,0.018478707283258806
+prC,3,2020–2021,año^-1,tasa efectiva; betas con multiplicador común por bloque,0.03966905853624137,0.03966905853624137,0.032312033589823506
+beta_f,4,2022–2023,año^-1,tasa efectiva; betas con multiplicador común por bloque,0.12368387736771283,0.12368387736771283,98.17731343897135
+beta_m,4,2022–2023,año^-1,tasa efectiva; betas con multiplicador común por bloque,31.908541382633743,31.908541382633743,0.027513303706107415
+prC,4,2022–2023,año^-1,tasa efectiva; betas con multiplicador común por bloque,0.06892497055705349,0.06892497055705349,0.06615321057127169

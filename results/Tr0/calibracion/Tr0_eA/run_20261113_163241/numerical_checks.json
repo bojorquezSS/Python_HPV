@@ -1,0 +1,57 @@
+{
+  "step": 0.01,
+  "refined_step": 0.005,
+  "coupled_brownian": true,
+  "refined_objectives": {
+    "J_bal": 0.010880891019372148,
+    "J_raw": 0.010306281548921112,
+    "J_uniform": 0.029529174535368442
+  },
+  "relative_prediction_change": [
+    [
+      -0.0014719683577763367,
+      0.0006230761393568441
+    ],
+    [
+      -0.00041415699811137154,
+      6.143287330552049e-05
+    ],
+    [
+      -0.00025602034158973456,
+      -0.00029280246514186425
+    ],
+    [
+      -0.00033342569112633676,
+      -0.00043792335826386774
+    ],
+    [
+      -0.00019200707403628576,
+      -0.00045029958115881035
+    ],
+    [
+      5.108391537843619e-05,
+      -0.00025220592068890573
+    ],
+    [
+      0.00011549850352471965,
+      1.9370769806581797e-05
+    ],
+    [
+      0.0002647960360896724,
+      7.357848486831787e-05
+    ]
+  ],
+  "refined_population": {
+    "Nf_min": 0.9999993628027773,
+    "Nf_max": 1.0000005347133432,
+    "max_abs_Nf_minus_1": 6.371972226526523e-07,
+    "Nf_ensemble_mean_final": 1.0000000266851716,
+    "max_abs_Nm_minus_1": 3.552713678800501e-15,
+    "max_female_stochastic_balance_roundoff": 4.490162896620388e-16,
+    "min_state": 0.0,
+    "all_finite": true,
+    "trajectory_count": 16,
+    "interpretation": "Nf closeness is reported descriptively; no scientific acceptance threshold imposed. dNf=sigma*Cf*dW; dNm=0. No clipping or renormalization."
+  },
+  "scientific_acceptance_threshold": null
+}

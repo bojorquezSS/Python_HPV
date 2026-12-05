@@ -1,0 +1,2 @@
+J_bal,J_raw,J_uniform,success,termination,nfev,optimality
+0.010880347823334559,0.01030578974579525,0.029544812179232237,True,`ftol` termination condition is satisfied.,200,5.0559492946120055e-06

@@ -1,0 +1,9 @@
+{
+  "src\\hpv\\models\\tr4\\time_varying_beta_calibration.py": "8d4a4596e34e76a2657e0138e7cdb709b666601c37f535207fb7d2117b6cbfa2",
+  "src\\hpv\\models\\tr4\\equations.py": "e6eeb48ab0482372a7bff2b1c6173980c9dba51ae7f9e08e23b343d4577ca0bc",
+  "src\\hpv\\models\\tr4\\time_varying_beta_report.py": "4a01b54f63d8451188338d4fd8be4b4ed023c85eb05f1876e1270f9862cfa63e",
+  "src\\hpv\\models\\tr4\\joint_temporal_calibration.py": "1fb85dde2dad739b0665e00b564105b359ac4c4ac1d8564afa45b6bf4ae7689b",
+  "src\\hpv\\models\\tr4\\parameters.py": "29b07fcb579a43d384efac07dfac6fa03ab2ed07165af7f5022d13882a793391",
+  "tests\\test_tr4_time_varying_beta.py": "bb97285fb7818ecd8634d9d488009698066b11dbc72d097f20e7e6c823b05f61",
+  "docs\\tr4_time_varying_beta_protocol.md": "e9a7c554ea657c907dfc45937dae5c2d98fda077da4323da11d79fec7c5353ec"
+}

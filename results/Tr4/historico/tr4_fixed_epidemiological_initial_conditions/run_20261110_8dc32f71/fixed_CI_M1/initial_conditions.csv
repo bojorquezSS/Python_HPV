@@ -1,0 +1,9 @@
+compartment,initial,status
+Sf,0.9686811999999999,fixed_balance
+Vf,0.0,fixed_zero_vaccination
+If,0.024,fixed_epidemiological
+L,0.0062832,fixed_epidemiological
+H,0.0007176,fixed_epidemiological
+Cf,0.00031800000000000003,fixed_epidemiological
+Sm,0.95,fixed_balance
+Im,0.05,fixed_epidemiological

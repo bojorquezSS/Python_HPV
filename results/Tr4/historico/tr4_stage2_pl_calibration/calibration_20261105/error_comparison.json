@@ -1,0 +1,106 @@
+{
+  "historical": {
+    "HPV_f": {
+      "SSE_relative": 7.553891487382389,
+      "SSE_cases": 2380963190.1138725,
+      "RMSE_cases": 17251.678143422283,
+      "MAE_cases": 16381.733652648918,
+      "sum_signed_error_cases": -131053.86922119134,
+      "sum_absolute_error_cases": 131053.86922119134,
+      "mean_absolute_relative_error": 0.969298076678671,
+      "max_absolute_relative_error": 0.9988002619349471
+    },
+    "HPV_m": {
+      "SSE_relative": 1.3133707753765373,
+      "SSE_cases": 660778167.300405,
+      "RMSE_cases": 9088.304072408153,
+      "MAE_cases": 8183.55881360437,
+      "sum_signed_error_cases": -57349.93932648892,
+      "sum_absolute_error_cases": 65468.47050883496,
+      "mean_absolute_relative_error": 0.3721610580235654,
+      "max_absolute_relative_error": 0.6454113022750073
+    },
+    "LSIL": {
+      "SSE_relative": 546.7297442408633,
+      "SSE_cases": 73433093797.59528,
+      "RMSE_cases": 95807.811397085,
+      "MAE_cases": 56746.02946323281,
+      "sum_signed_error_cases": 438968.92253609496,
+      "sum_absolute_error_cases": 453968.23570586246,
+      "mean_absolute_relative_error": 3.7942129882452518,
+      "max_absolute_relative_error": 23.098902031687906
+    },
+    "HSIL": {
+      "SSE_relative": 427.8322704825694,
+      "SSE_cases": 6075842108.661904,
+      "RMSE_cases": 27558.669481358094,
+      "MAE_cases": 25423.412614923487,
+      "sum_signed_error_cases": 203387.30091938793,
+      "sum_absolute_error_cases": 203387.30091938793,
+      "mean_absolute_relative_error": 6.621200886656785,
+      "max_absolute_relative_error": 11.125279990403913
+    },
+    "CC": {
+      "SSE_relative": 514.9096879154175,
+      "SSE_cases": 3275160108.2331867,
+      "RMSE_cases": 20233.512140237744,
+      "MAE_cases": 19421.13771541875,
+      "sum_signed_error_cases": 155369.10172335,
+      "sum_absolute_error_cases": 155369.10172335,
+      "mean_absolute_relative_error": 7.420320421367493,
+      "max_absolute_relative_error": 11.313016657582915
+    }
+  },
+  "calibrated": {
+    "HPV_f": {
+      "SSE_relative": 7.568165810210206,
+      "SSE_cases": 2383155824.9643917,
+      "RMSE_cases": 17259.619871843905,
+      "MAE_cases": 16392.005849571236,
+      "sum_signed_error_cases": -131136.0467965699,
+      "sum_absolute_error_cases": 131136.0467965699,
+      "mean_absolute_relative_error": 0.9701874561005976,
+      "max_absolute_relative_error": 0.999736537291738
+    },
+    "HPV_m": {
+      "SSE_relative": 3.76276998488276,
+      "SSE_cases": 1840495785.9737098,
+      "RMSE_cases": 15167.793947925114,
+      "MAE_cases": 14016.867082935358,
+      "sum_signed_error_cases": -112134.93666348288,
+      "sum_absolute_error_cases": 112134.93666348288,
+      "mean_absolute_relative_error": 0.645263021264434,
+      "max_absolute_relative_error": 0.9365665470850595
+    },
+    "LSIL": {
+      "SSE_relative": 5.158464125403689,
+      "SSE_cases": 4573208717.38084,
+      "RMSE_cases": 23909.226036670552,
+      "MAE_cases": 22272.406025924545,
+      "sum_signed_error_cases": -165996.81731257643,
+      "sum_absolute_error_cases": 178179.24820739636,
+      "mean_absolute_relative_error": 0.7884319942864931,
+      "max_absolute_relative_error": 0.9734077146765496
+    },
+    "HSIL": {
+      "SSE_relative": 41.98764032576169,
+      "SSE_cases": 755113207.1122074,
+      "RMSE_cases": 9715.407911612663,
+      "MAE_cases": 5926.080333059525,
+      "sum_signed_error_cases": 36229.927413831865,
+      "sum_absolute_error_cases": 47408.6426644762,
+      "mean_absolute_relative_error": 1.4468702588100557,
+      "max_absolute_relative_error": 5.977337754061297
+    },
+    "CC": {
+      "SSE_relative": 106.11506439928428,
+      "SSE_cases": 395661404.44149965,
+      "RMSE_cases": 7032.615129181139,
+      "MAE_cases": 5558.584100644959,
+      "sum_signed_error_cases": 38557.56791574123,
+      "sum_absolute_error_cases": 44468.672805159666,
+      "mean_absolute_relative_error": 2.5134238160601856,
+      "max_absolute_relative_error": 8.317981228520132
+    }
+  }
+}

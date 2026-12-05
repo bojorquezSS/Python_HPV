@@ -1,0 +1,8 @@
+{
+  "tests": 16,
+  "failures": 0,
+  "errors": 0,
+  "optimizer_blocked": true,
+  "final_version_passed": true,
+  "log": "focused_tests_final.txt"
+}

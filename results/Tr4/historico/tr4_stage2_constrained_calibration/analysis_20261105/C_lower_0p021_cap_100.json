@@ -1,0 +1,125 @@
+{
+  "specification": {
+    "name": "C_lower_0p021_cap_100",
+    "family": "C_combined",
+    "fixed_If0": null,
+    "lower_If0": 0.021,
+    "beta_m_cap": 6.0144209631089645,
+    "beta_m_multiplier": 100
+  },
+  "selection": {
+    "scenario": "C_lower_0p021_cap_100",
+    "available": true,
+    "selected_start": "central_prior_PL",
+    "theta": [
+      0.9696203997488062,
+      0.0007421858187637763,
+      4.013734405243996e-05,
+      0.01750346048641098,
+      6.014420963108962,
+      0.001468820950994919
+    ],
+    "J": 10.190560813420335,
+    "delta_J": 6.10188988427734,
+    "converged": false,
+    "active_constraints": {
+      "If0_fixed": false,
+      "If0_lower_active": false,
+      "beta_m_cap_active": true,
+      "beta_f_numerical_upper_active": false,
+      "a_L_numerical_upper_active": false,
+      "Sf0": 0.0015036813461708487,
+      "Sf0_near_zero": false,
+      "other_near_zero_parameters": []
+    },
+    "checks": {
+      "min_state": 4.013734405243996e-05,
+      "min_accumulator": -7.018591763309978e-17,
+      "max_balance_error": 1.3322676295501878e-15,
+      "end_t": 8.0,
+      "method": "LSODA",
+      "demography_mode": "constant_population_differentiated"
+    },
+    "between_start_J_gap": 1.3732838322964689
+  },
+  "starts": [
+    {
+      "label": "projected_2B2",
+      "theta_initial": [
+        0.021,
+        0.0007668060705986359,
+        0.00013423902659760446,
+        0.07843114737444641,
+        5.713699914953516,
+        1.040956703319367
+      ],
+      "theta": [
+        0.02100000000000003,
+        0.0008175298840023937,
+        1.0401111460428361e-05,
+        0.145090886418612,
+        6.014420963108875,
+        0.06385909118961368
+      ],
+      "J": 11.563844645716804,
+      "success": true,
+      "status": 2,
+      "message": "`ftol` termination condition is satisfied.",
+      "nfev": 10,
+      "njev": 10,
+      "active_free_coordinate_mask": [
+        -1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "optimality": 0.004326800555680604,
+      "budget_exhausted": false,
+      "actual_simulations": 70,
+      "elapsed_seconds": 3.6366524000186473,
+      "final_is_budget_checkpoint": false,
+      "scenario": "C_lower_0p021_cap_100"
+    },
+    {
+      "label": "central_prior_PL",
+      "theta_initial": [
+        0.024,
+        0.0062832,
+        0.0007176,
+        0.025636122368848546,
+        0.06014420963108964,
+        0.04645124347556341
+      ],
+      "theta": [
+        0.9696203997488062,
+        0.0007421858187637763,
+        4.013734405243996e-05,
+        0.01750346048641098,
+        6.014420963108962,
+        0.001468820950994919
+      ],
+      "J": 10.190560813420335,
+      "success": false,
+      "status": 0,
+      "message": "The maximum number of function evaluations is exceeded.",
+      "nfev": 70,
+      "njev": 58,
+      "active_free_coordinate_mask": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "optimality": 2.614043705891726,
+      "budget_exhausted": true,
+      "actual_simulations": 418,
+      "elapsed_seconds": 22.540090199996484,
+      "final_is_budget_checkpoint": false,
+      "scenario": "C_lower_0p021_cap_100"
+    }
+  ]
+}

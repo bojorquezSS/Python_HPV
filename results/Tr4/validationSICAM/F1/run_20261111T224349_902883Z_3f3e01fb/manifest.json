@@ -1,0 +1,34 @@
+{
+  "status": "complete",
+  "calibration": "F1",
+  "operation": "simulation_without_recalibration",
+  "files_sha256": {
+    "accumulation_endpoint_checks.csv": "577638fd3682b792b1aea5a4d807241ead03792d59bea28896bdb7b0c7c2031a",
+    "annual_accumulation_curves.csv": "8a1b07b63f3583421e99fb1db8f6712de086d5fcbdd356d63450095e110adb35",
+    "annual_predictions_2016_2023.csv": "488d1ef8871b13b0d499d252783ba4242fb2c0d7b6585e521ead9fe2c1c24b60",
+    "boundary_states.json": "f2712daba961efa275ecd68230a899c7c6b3860c4165321d86111997b3f14f0e",
+    "configuration.json": "d86d99664a44edff4a932594b97569788c682e5b48027dc17dac15472c7e7613",
+    "estimated_parameters.csv": "721488eab12cf614e46a6a96bb54a41ea44d3e549ee7508069dc8fc454d8c656",
+    "figures/annual_incidence.png": "a8f2daf11b32de18733554abb60614b992c8ed07ffaab0491533cd071c2a0f45",
+    "figures/CC_annual_accumulation.png": "7157556d3e79329faa37bccff2de0dd5d4d7457d40a0fe89b45d192b8b731e12",
+    "figures/eight_compartments.png": "dd7e3931f28f8fadc52fd73f547f3ec7600128beb50188eb86115d9b2a18c897",
+    "figures/HPV_f_annual_accumulation.png": "efe5f787856d9a816de28113e5cea9db55779e5b22b3f57817e719cd379f08e3",
+    "figures/HSIL_annual_accumulation.png": "d3e8f458ce956133050729ac2417366b890d64d3918731ff4ae4443fd8480d4c",
+    "figures/LSIL_annual_accumulation.png": "93907237452715259cb0d53471b5bfb2179461a3872832228a1982759d485938",
+    "initial_conditions.csv": "ed319e440508769bb1b2e5379609ca9f62a9a3f1f2d006d19bd16b6131db2533",
+    "numerical_checks.json": "f6dda1de7ce3c27b2609c04438478142f28bc6c3d42865e17784a9ff6e82bf71",
+    "objective_contributions.csv": "bcbdff45e062ad41721a59390c9f5bebc08079c0ee506c6b727c95cb2760c145",
+    "parameters.json": "ed59a08f729ebd709c7c14068c3c7d1d64b77bb56f44e6e121e8d70064a0c215",
+    "sources.json": "6374b5304edaf48293ba461acf1c13e7a2d2a2c711696b107b1dbdef7566c9c0",
+    "trajectories.csv": "427f81c0442fdcdd1e2710d65f795a0c103504807df274c4c0b77505d5a606a3",
+    "verification.json": "0a5200a54f13ce5c99fc7781974b9b70c28a8b9ea32b7c346d81ae4b5fc02b61"
+  },
+  "figures": [
+    "figures/eight_compartments.png",
+    "figures/annual_incidence.png",
+    "figures/HPV_f_annual_accumulation.png",
+    "figures/LSIL_annual_accumulation.png",
+    "figures/HSIL_annual_accumulation.png",
+    "figures/CC_annual_accumulation.png"
+  ]
+}

@@ -1,0 +1,220 @@
+{
+  "label": "numeric_seed_5",
+  "theta": {
+    "If0": 5.130246883979845e-20,
+    "L0": 0.004659615226553327,
+    "H0": 2.7005722191754424e-05,
+    "beta_f": 0.011103728135099022,
+    "beta_m": 102.50521287858247,
+    "PL": 1.1997656579614298,
+    "PH": 0.04441391833203755,
+    "PrC": 0.8025795826861821
+  },
+  "converged": true,
+  "J": 0.17912876684014223,
+  "selection_rule": "Admissible, numerically verified joint-block converged candidates first; lowest training objective within that category; otherwise lowest admissible training objective explicitly provisional; deterministic seed-order tie break. Clinical problems are reported, not converted to new post-hoc thresholds.",
+  "conditioning": {
+    "vf0": 0.027775595742206824,
+    "cf0": 0.00031800000000000003,
+    "im0": 0.05,
+    "gamma_f": 0.72,
+    "gamma_m": 1.36,
+    "r_I": 0.32,
+    "r_L": 0.22,
+    "eV": 0.93
+  },
+  "numerical_checks_passed": true,
+  "clinical_validation_claim": false,
+  "best_nonconverged": {
+    "label": "bibliographic_CI_numeric_rates",
+    "order": 0,
+    "theta_initial": [
+      0.024,
+      0.0062832,
+      0.0007176,
+      0.1,
+      1.0,
+      0.1,
+      0.1,
+      0.1
+    ],
+    "theta": [
+      3.376082606409637e-25,
+      0.0046528180089011545,
+      3.6086279210396245e-05,
+      0.011226489778748641,
+      100.98008861227503,
+      1.2011720456219155,
+      0.04447732651080153,
+      0.7872466540589939
+    ],
+    "J": 0.1791396601907355,
+    "success": false,
+    "status": 0,
+    "message": "The maximum number of function evaluations is exceeded.",
+    "nfev": 58,
+    "njev": 47,
+    "actual_simulations": 357,
+    "elapsed_seconds": 6.073693000013009,
+    "budget_exhausted": true,
+    "blocks": [
+      {
+        "label": "A_CI",
+        "indices": [
+          0,
+          1,
+          2
+        ],
+        "theta_initial": [
+          0.024,
+          0.0062832,
+          0.0007176,
+          0.1,
+          1.0,
+          0.1,
+          0.1,
+          0.1
+        ],
+        "theta": [
+          0.014824649638832354,
+          0.0014437740813265164,
+          0.0021824030284460835,
+          0.1,
+          1.0,
+          0.1,
+          0.1,
+          0.10000000000000003
+        ],
+        "J": 1.665922991363065,
+        "success": true,
+        "status": 1,
+        "message": "`gtol` termination condition is satisfied.",
+        "nfev": 8,
+        "njev": 8,
+        "optimality": 6.387173077182451e-07,
+        "active_mask": [
+          0,
+          0,
+          0
+        ],
+        "actual_simulations": 32,
+        "elapsed_seconds": 0.521583899972029,
+        "budget_exhausted": false,
+        "numerical_failure": false
+      },
+      {
+        "label": "B_rates",
+        "indices": [
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "theta_initial": [
+          0.014824649638832354,
+          0.0014437740813265164,
+          0.0021824030284460835,
+          0.1,
+          1.0,
+          0.1,
+          0.1,
+          0.10000000000000003
+        ],
+        "theta": [
+          0.014824649638832354,
+          0.0014437740813265164,
+          0.0021824030284460835,
+          0.006341962155151522,
+          95.58075744137967,
+          0.15255874248134443,
+          0.07740520846577599,
+          0.10033890099819794
+        ],
+        "J": 0.9545272650065432,
+        "success": false,
+        "status": 0,
+        "message": "The maximum number of function evaluations is exceeded.",
+        "nfev": 15,
+        "njev": 12,
+        "optimality": 0.006315593729493543,
+        "active_mask": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "actual_simulations": 74,
+        "elapsed_seconds": 1.2483408000553027,
+        "budget_exhausted": true,
+        "numerical_failure": false
+      },
+      {
+        "label": "C_joint",
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "theta_initial": [
+          0.014824649638832354,
+          0.0014437740813265164,
+          0.0021824030284460835,
+          0.006341962155151522,
+          95.58075744137967,
+          0.15255874248134443,
+          0.07740520846577599,
+          0.10033890099819794
+        ],
+        "theta": [
+          3.376082606409637e-25,
+          0.0046528180089011545,
+          3.6086279210396245e-05,
+          0.011226489778748641,
+          100.98008861227503,
+          1.2011720456219155,
+          0.04447732651080153,
+          0.7872466540589939
+        ],
+        "J": 0.1791396601907355,
+        "success": false,
+        "status": 0,
+        "message": "The maximum number of function evaluations is exceeded.",
+        "nfev": 35,
+        "njev": 27,
+        "optimality": 0.008909674839526857,
+        "active_mask": [
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "actual_simulations": 251,
+        "elapsed_seconds": 4.303564099944197,
+        "budget_exhausted": true,
+        "numerical_failure": false
+      }
+    ],
+    "active_mask": [
+      -1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "frozen_utc": "2026-11-09T19:43:28.992107+00:00"
+}

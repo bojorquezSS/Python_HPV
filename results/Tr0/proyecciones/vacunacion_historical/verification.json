@@ -1,0 +1,64 @@
+{
+  "reproducible_exactly": true,
+  "originals_unchanged": true,
+  "fixed_parameter_policy": "ea_2022_2023_rates_constant_over_2016_2040",
+  "bank_sha256": "236b08352b8a56b14e979e986b55a544b2592f6cb98def1d99a754883ab3e28d",
+  "scenario_checks": {
+    "E1": {
+      "minimum_state": 0.0,
+      "all_finite": true,
+      "shared_history_exact": true,
+      "max_male_population_error": 1.1102230246251565e-15,
+      "max_female_population_deviation": 7.697119196126145e-06,
+      "max_female_stochastic_balance_residual": 4.025080183622142e-16
+    },
+    "E2": {
+      "minimum_state": 0.0,
+      "all_finite": true,
+      "shared_history_exact": true,
+      "max_male_population_error": 1.1102230246251565e-15,
+      "max_female_population_deviation": 7.688879756884148e-06,
+      "max_female_stochastic_balance_residual": 3.9331164930497624e-16
+    },
+    "E3": {
+      "minimum_state": 0.0,
+      "all_finite": true,
+      "shared_history_exact": true,
+      "max_male_population_error": 1.1102230246251565e-15,
+      "max_female_population_deviation": 7.686690115304984e-06,
+      "max_female_stochastic_balance_residual": 4.3333346968054175e-16
+    },
+    "E4": {
+      "minimum_state": 0.0,
+      "all_finite": true,
+      "shared_history_exact": true,
+      "max_male_population_error": 1.5543122344752192e-15,
+      "max_female_population_deviation": 7.685081102382085e-06,
+      "max_female_stochastic_balance_residual": 3.968924281499346e-16
+    },
+    "E5": {
+      "minimum_state": 0.0,
+      "all_finite": true,
+      "shared_history_exact": true,
+      "max_male_population_error": 1.2212453270876722e-15,
+      "max_female_population_deviation": 7.68750571344956e-06,
+      "max_female_stochastic_balance_residual": 4.19011806829864e-16
+    },
+    "E6": {
+      "minimum_state": 0.0,
+      "all_finite": true,
+      "shared_history_exact": true,
+      "max_male_population_error": 8.881784197001252e-16,
+      "max_female_population_deviation": 7.684766974103141e-06,
+      "max_female_stochastic_balance_residual": 3.9571225317405824e-16
+    },
+    "E7": {
+      "minimum_state": 0.0,
+      "all_finite": true,
+      "shared_history_exact": true,
+      "max_male_population_error": 1.3322676295501878e-15,
+      "max_female_population_deviation": 7.682002694742174e-06,
+      "max_female_stochastic_balance_residual": 4.2968843213687783e-16
+    }
+  }
+}

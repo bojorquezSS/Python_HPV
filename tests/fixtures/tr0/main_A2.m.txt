@@ -1,0 +1,239 @@
+%% Modelo SVIR(1+C) - BOSS - 28/09/2026 %%
+  % Parametros: Mx 2022.
+
+% Tr0 - Replicación de articulo 267 con datos de Mexico.
+% kF - Variando kV fila 1 (F)
+% kM - Variando kV fila 2 (M)
+
+% Simular EDEstocasticas: Euler-Maruyama.
+% Ruido aleatorio: Winner - Movimiento browniano.
+   
+close all
+clear
+clc
+
+%% === Paso 1: Parametros  Fijos === %% 
+   
+load('BD_Caso2022Mx.mat'); % Carga Datos Fijos
+
+% Lista de casos (Cobertura de vacunación):
+% 0 → [ 0  0] Control;                     %=%  1 → [48  0] Escenario 2022;
+% 2 → [70  0] Cobertura intermedia - OMS;  %=%  3 → [90  0] Políticas ideales - OMS; 
+% 4 → [48 20] Realista;                    %=%  5 → [70 40] Estrategia moderada. ;
+% 6 → [90 90]Cobertura óptima ; 
+
+casoCober = 0;
+
+% A alcanzar en T años.
+T = 1;
+           
+[kV, cV] = F_Set_EsqVac(casoCober, T); % Se selecciona la cobertura y se calcula la tasa de vacunación
+
+param.kF = kV(1,:);   param.kM  = kV(2,:); % vacunación
+
+%% === Paso 2: Condiciones iniciales -> Por prevalencia === %%
+  % Valores extraidos de main_BD_ParamRev2016_2040 
+escala = 100000; % 100,000 Habitantes 
+
+X0.N0F = 1; % Número inicial de mujeres.
+X0.N0M = 1; % Número inicial de Hombres.
+  
+% Se supone vacunación nula al inicio de la simulación.
+% Comparara 90% = 0.9 vs 90% = ln(z)/T donde z = % normalizado a 1 y T periodo
+X0.V0F = 0;                    X0.V0M = 0;     % Vacunados
+
+% CC positivo a HPV 16
+ % Prevalencia general de CC × proporción positiva a HPV 16
+ %     =  R521* R520(Normalizado)
+X0.C0F = (0.530 * 60) / escala; % HPV 16 en CC: 53.0 % (IC 95 %: 51.0–55.0). R521
+                   % CC general: 60 casos por cada 100,000 mujeres. R520
+
+% Infeccion activa, acotado a HPV 16
+X0.I0F = 0.024; % Mujeres infectadas: [2.4 % (IC 95 %: 2.1–2.8)]. R521
+X0.I0M = 0.05;  % Hombres infectados: [5.0 % (IC 95 %: 4.0–7.0)]. R523 - Mundial
+
+% Recuperados
+X0.R0F = 0; %(param.gamma_f/param.dF)*X0.I0F;
+X0.R0M = 0; %(param.gamma_m/param.dM)*X0.I0M; 
+
+%%
+X0.S0F = X0.N0F - X0.V0F - X0.I0F - X0.R0F - X0.C0F;  % Suceptibles F
+X0.S0M = X0.N0M - X0.V0M - X0.I0M - X0.R0M;           % Suceptibles M
+
+%% === Paso 3: Elementos necesarios por simulación === %%
+
+[s.numRows, s.numCols] = size(kV); % numRows = # Sexo, NumCols = # de esquemas de vacunación.
+
+s.delta = 0.1;             % Paso de integración. 
+s.Tempo = 25;              % Años
+s.Ts    = s.Tempo/s.delta; % Tiempo de simulacion.
+s.sim   = s.numCols;       % Número de simulaciones.
+
+%% === Paso 4: Simulación del modelo === %%
+
+
+%% ==============================================
+% Revisión de beta - Modelo Tr0
+% ===============================================
+
+%% Revisión de coeficientes de transmisión
+
+% Valores originales: incidencias normalizadas
+betaF_actual = param.beta_f;
+betaM_actual = param.beta_m;
+
+% Coeficientes revisados para las ecuaciones de Tr0
+betaF_revisada = betaF_actual / ...
+    (X0.S0F * (X0.I0M/X0.N0M));
+
+betaM_revisada = betaM_actual / ...
+    (X0.S0M * (X0.I0F/X0.N0F));
+
+%% Resultados
+
+fprintf('\n=== Comparación de beta ===\n');
+
+fprintf('Mujeres:\n');
+fprintf('Actual:  %.8f\n',betaF_actual);
+fprintf('Revisada: %.8f\n',betaF_revisada);
+
+fprintf('\nHombres:\n');
+fprintf('Actual:  %.8f\n',betaM_actual);
+fprintf('Revisada: %.8f\n',betaM_revisada);
+
+%% Comparación
+fprintf('\n=== Revisión de coeficientes beta ===\n');
+
+fprintf('Beta femenina actual:  %.8f\n',betaF_actual);
+fprintf('Beta femenina revisada: %.8f\n',betaF_revisada);
+
+fprintf('Beta masculina actual:  %.8f\n',betaM_actual);
+fprintf('Beta masculina revisada: %.8f\n',betaM_revisada);
+
+
+%% Análisis de no negatividad
+
+% param.sigma = 0.3;
+% 
+% s.sim = 1;
+% numSim = 100;
+% 
+% minCf = zeros(numSim,1);
+% negativos = false(numSim,1);
+% 
+% rng(123); % Reproducibilidad
+% 
+% for j = 1:numSim
+% 
+%     [M,nM] = modTr0(s,X0,param);
+% 
+%     minCf(j) = min(M.Cf(:));
+%     negativos(j) = any(M.Cf(:) < 0);
+% 
+% end
+% 
+% %% Resultados
+% 
+% fprintf('\n=== Análisis estocástico ===\n');
+% fprintf('Sigma: %.6f\n',param.sigma);
+% fprintf('Simulaciones: %d\n',numSim);
+% fprintf('Trayectorias con Cf negativo: %d\n',sum(negativos));
+% fprintf('Porcentaje: %.2f %%\n',100*mean(negativos));
+% fprintf('Mínimo global de Cf: %.8f\n',min(minCf));
+
+[M, nM] = modTr0(s,X0,param);
+
+
+%% ==============================================
+% Comparación de entradas y salidas de HPV
+% Instante inicial
+% ===============================================
+
+N0f = X0.N0F;
+N0m = X0.N0M;
+
+% Mujeres
+Entrada_f = param.beta_f * (X0.I0M/N0m) * X0.S0F;
+
+Salida_f = (param.prC + param.gamma_f + param.dF) * X0.I0F;
+
+% Hombres
+Entrada_m = param.beta_m * (X0.I0F/N0f) * X0.S0M;
+
+Salida_m = (param.gamma_m + param.dM) * X0.I0M;
+
+% Relaciones entre entradas y salidas
+Relacion_f = Entrada_f/Salida_f;
+Relacion_m = Entrada_m/Salida_m;
+
+fprintf('\n=== Flujos iniciales de HPV ===\n');
+
+fprintf('\nMujeres:\n');
+fprintf('Entrada: %.8f\n',Entrada_f);
+fprintf('Salida: %.8f\n',Salida_f);
+fprintf('Relación entrada/salida: %.6f\n',Relacion_f);
+
+fprintf('\nHombres:\n');
+fprintf('Entrada: %.8f\n',Entrada_m);
+fprintf('Salida: %.8f\n',Salida_m);
+fprintf('Relación entrada/salida: %.6f\n',Relacion_m);
+
+
+%% === Paso 5: Figuras ===  %%
+
+F_Paso5_Graficar(casoCober,M,nM,cV)
+ 
+%% === Paso 6: Analisis === %% 
+
+
+%% 6.1 Verificación de poblaciones negativas
+
+fprintf('\n ===> Verificación de compartimentos ===\n');
+
+fprintf('Mínimo Sf: %.8f\n', min(M.Sf(:)));
+fprintf('Mínimo Vf: %.8f\n', min(M.Vf(:)));
+fprintf('Mínimo If: %.8f\n', min(M.If(:)));
+fprintf('Mínimo Rf: %.8f\n', min(M.Rf(:)));
+fprintf('Mínimo Cf: %.8f\n', min(M.Cf(:)));
+
+fprintf('\nMínimo Nf-Vf: %.8f\n', min(M.Nf(:)-M.Vf(:)));
+
+fprintf('Número de valores negativos de Cf: %d\n', nnz(M.Cf < 0));
+
+
+
+
+% ===========================================================================
+% Metricas: Cambio absoluto, Cambio relativo, valor inicial y valor final.
+% ===========================================================================
+        
+%[Sf_abs_change, Sf_rel_change, Sf_Fold, Sf_0, Sf_fin] = f_P6_metricas(Sf, 'Sf');
+%[Sm_abs_change, Sm_rel_change, Sm_Fold, Sm_0, Sm_fin] = f_P6_metricas(Sm, 'Sm');
+
+[Vf_abs_change, Vf_rel_change, Vf_Fold, Vf_0, Vf_fin] = F_Paso6_metricas(M.Vf, 'Vf');
+if ismember(casoCober, [4 41 42 43])
+    [Vm_abs_change, Vm_rel_change, Vm_0, Vm_fin] = F_Paso6_metricas(M.Vm, 'Vm');
+end
+
+[If_abs_change, If_rel_change, If_Fold, If_0, If_fin] = F_Paso6_metricas(M.If, 'If');
+[Im_abs_change, Im_rel_change, Im_Fold, Im_0, Im_fin] = F_Paso6_metricas(M.Im, 'Im');
+
+[Cf_abs_change, Cf_rel_change, Cf_Fold, Cf_0, Cf_fin] = F_Paso6_metricas(M.Cf, 'Cf');
+
+% =============================
+% Muertes acumuladas por CC.
+% =============================
+
+deltaD = F_Paso6_muertes_acumuladas(nM.t, M.If, param.dc, param.dF);
+
+% =========================
+% R0
+% =========================
+
+R0 = F_Paso6_calcular_R0(param,X0);
+
+%% === Paso 7: Guardar Datos ===  %% 
+
+save('BD_param.mat');
+        
+ %% FIN %%

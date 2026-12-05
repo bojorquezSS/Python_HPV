@@ -1,0 +1,92 @@
+{
+  "model": "Tr8",
+  "candidate": "G",
+  "group": "B16",
+  "origin": "calibrated_in_Tr6_transferred_to_Tr8",
+  "optimization_performed": false,
+  "source_Tr6_run": "G:\\Mi unidad\\4 - Simulación\\Python_HPV\\results\\Tr6\\calibracion\\F1_G_calibration_HPV16\\run_20261112_184442",
+  "source_Tr6_parameters": "G:\\Mi unidad\\4 - Simulación\\Python_HPV\\results\\Tr6\\calibracion\\F1_G_calibration_HPV16\\run_20261112_184442\\G_B16_parameters.json",
+  "source_calibration_converged": true,
+  "source_calibration_status": "converged",
+  "alpha": 0.01,
+  "omega_variant": "central",
+  "omega_fixed": 0.1967471761661783,
+  "k_m": 0.0,
+  "Vm0": 0.0,
+  "parameter_names": [
+    "If0",
+    "L0",
+    "H0",
+    "beta_f1",
+    "beta_m1",
+    "a2",
+    "a3",
+    "a4",
+    "PL1",
+    "PH1",
+    "PrC1",
+    "b2",
+    "b3",
+    "b4"
+  ],
+  "parameters": {
+    "If0": 0.021,
+    "L0": 0.007233599999739553,
+    "H0": 0.0008555999918818733,
+    "beta_f1": 0.006499318548261703,
+    "beta_m1": 41.76761183333279,
+    "a2": 1.665868024539884,
+    "a3": 1.0253268890954716,
+    "a4": 1.2666800339895303,
+    "PL1": 0.12311690888095397,
+    "PH1": 0.019538287292136212,
+    "PrC1": 0.1537676144097091,
+    "b2": 2.376406121244401,
+    "b3": 1.8039847215241318,
+    "b4": 4.578861084685761
+  },
+  "conditioning": {
+    "vf0": 0.0,
+    "cf0": 0.00031800000000000003,
+    "im0": 0.05,
+    "gamma_f": 0.72,
+    "gamma_m": 1.36,
+    "r_I": 0.32,
+    "r_L": 0.22,
+    "eV": 0.93
+  },
+  "compartments": [
+    "Sf",
+    "Vf",
+    "If",
+    "L",
+    "H",
+    "Cf",
+    "Sm",
+    "Vm",
+    "Im"
+  ],
+  "initial_state": [
+    0.9705928000083784,
+    0.0,
+    0.021,
+    0.007233599999739553,
+    0.0008555999918818733,
+    0.00031800000000000003,
+    0.95,
+    0.0,
+    0.05
+  ],
+  "strict_tolerances": {
+    "rtol": 1e-11,
+    "atol": 1e-14
+  },
+  "max_step": 0.2,
+  "demography_mode": "constant_population_differentiated",
+  "scientific_inputs": "src/hpv/calibrations/tr4/selected/scientific_configuration.json",
+  "state_comparison_tolerances": {
+    "rtol": 1e-10,
+    "atol": 1e-13
+  },
+  "incidence_comparison_atol": "normalized atol multiplied by the original annual denominator"
+}

@@ -1,0 +1,12 @@
+{
+  "unittest_returncode": 0,
+  "log": "validation_tr4_clean.txt",
+  "compiled_files": [
+    "src\\hpv\\models\\tr4\\stage2_discrepancy_diagnostics.py",
+    "examples\\tr4_stage2_discrepancy_report.py",
+    "tests\\test_tr4_stage2_discrepancy.py"
+  ],
+  "function_comments_checked": 29,
+  "protected_hashes_match": true,
+  "protected_files": 283
+}

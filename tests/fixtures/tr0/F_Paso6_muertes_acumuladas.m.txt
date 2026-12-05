@@ -1,0 +1,28 @@
+%% SBS - 09/04/2026
+% =========================
+% Inputs: 
+%   t    = tiempo.
+%   If   = Compartimento (tiempo x escenarios).
+% df, dc = muertes.
+% =========================
+% Uotputs
+%   deltaD = Muertes por CC acumuladas por esenario.
+% =========================
+% Ejemplo:
+% =========================
+%  deltaD = f_P6_muertes_acumuladas(t, If, dc, dF);
+%%
+function deltaD = f_P6_muertes_acumuladas(t, If, dc, dF)
+
+    fprintf('\n ===> Calculo de muertes acumuladas por CC. \n');
+    
+    % Asegurar dimensiones compatibles
+    n  = min(length(t), size(If,1));
+    t  = t(1:n);
+    If = If(1:n,:);  % todas las columnas (escenarios)
+
+    deltaD = trapz(t, (dc - dF).*If);
+ 
+end
+
+%% FIN %%

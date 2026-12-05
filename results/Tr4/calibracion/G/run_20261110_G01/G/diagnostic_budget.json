@@ -1,0 +1,21 @@
+{
+  "actual_simulations": 26,
+  "elapsed_seconds": 2.813737800111994,
+  "preflight": {
+    "tests_passed": true,
+    "tests": 8,
+    "actual_simulations": 5,
+    "elapsed_seconds": 0.5508237000321969,
+    "archived_F2_reproduction": {
+      "max_difference_cases": 0.0,
+      "archived_J_bal": 0.15308835184301736,
+      "reproduced_J_bal": 0.15308835184301736
+    },
+    "analytic_mock_calls": 30,
+    "scope": "Five fixed full trajectories; all charged to G diagnostic allowance; no calibration"
+  },
+  "post_search_simulations": 21,
+  "max_simulations": 180,
+  "max_seconds": 90.0,
+  "scope": "Focused fixed trajectories, strict candidates and one local 14-parameter Jacobian; counters persisted in finally"
+}

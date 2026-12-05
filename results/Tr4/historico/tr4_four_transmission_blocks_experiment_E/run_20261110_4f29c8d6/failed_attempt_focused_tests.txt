@@ -1,0 +1,24 @@
+test_E2_interval_in_transformed_coordinates (__main__.ExperimentETests.test_E2_interval_in_transformed_coordinates) ... ok
+test_annual_integrals_precision_and_accumulator_resets (__main__.ExperimentETests.test_annual_integrals_precision_and_accumulator_resets) ... ok
+test_annual_state_continuity_and_only_accumulator_resets (__main__.ExperimentETests.test_annual_state_continuity_and_only_accumulator_resets) ... ok
+test_block_factors_independent_and_left_limits (__main__.ExperimentETests.test_block_factors_independent_and_left_limits) ... ok
+test_central_seeds_and_fixed_conditioning (__main__.ExperimentETests.test_central_seeds_and_fixed_conditioning) ... ok
+test_exact_D_nesting_and_frozen_D_reproduction (__main__.ExperimentETests.test_exact_D_nesting_and_frozen_D_reproduction) ... ok
+test_providers_apply_to_derivatives_and_accumulator_flows (__main__.ExperimentETests.test_providers_apply_to_derivatives_and_accumulator_flows) ... ERROR
+test_reproducibility_independent_seeds_and_caches (__main__.ExperimentETests.test_reproducibility_independent_seeds_and_caches) ... ok
+test_same_31_residuals_data_weights_scales (__main__.ExperimentETests.test_same_31_residuals_data_weights_scales) ... ok
+test_twelve_coordinates_roundtrip_and_no_new_L_H_bounds (__main__.ExperimentETests.test_twelve_coordinates_roundtrip_and_no_new_L_H_bounds) ... ok
+
+======================================================================
+ERROR: test_providers_apply_to_derivatives_and_accumulator_flows (__main__.ExperimentETests.test_providers_apply_to_derivatives_and_accumulator_flows)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "G:\Mi unidad\4 - Simulación\Python_HPV\tests\test_tr4_four_transmission_blocks_experiment_E.py", line 105, in test_providers_apply_to_derivatives_and_accumulator_flows
+    self.assertAlmostEqual(rhs[5],flow[3]-p.d*state[5],places=16)
+                                          ^^^
+AttributeError: 'Tr4Parameters' object has no attribute 'd'
+
+----------------------------------------------------------------------
+Ran 10 tests in 1.404s
+
+FAILED (errors=1)

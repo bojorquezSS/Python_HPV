@@ -1,0 +1,156 @@
+{
+  "saved_matlab": {
+    "R0": 0.0035490984094627906,
+    "R0_abs_error": 0.0,
+    "death_indicator": 0.0015004989897704191,
+    "death_abs_error": 4.336808689942018e-19,
+    "dfe": {
+      "Sf": 1.2551011482897825,
+      "Vf": 0.0,
+      "Sm": 1.3291929863076373,
+      "Vm": 0.0,
+      "Nf": 1.2551011482897825,
+      "Nm": 1.3291929863076373
+    },
+    "metrics_Cf": {
+      "x0": 0.00031800000000000003,
+      "xfin": 0.0005351233197031343,
+      "abs_change": 0.00021712331970313425,
+      "rel_change": 0.6827777349155164,
+      "fold": 1.6827777349155164,
+      "minimum": 0.00031800000000000003,
+      "maximum": 0.010303103333206208
+    }
+  },
+  "deterministic": [
+    {
+      "beta_mode": "matlab_reproduction",
+      "case": 0,
+      "R0_original": 0.0035490984094627906,
+      "death_indicator_original": 0.0015004989897703356,
+      "annual_cases_100k_year0": 928.0230042747577,
+      "annual_cases_100k_total25": 1143.5133447192286
+    },
+    {
+      "beta_mode": "matlab_reproduction",
+      "case": 1,
+      "R0_original": 0.0011468431405778903,
+      "death_indicator_original": 0.0015001305844847355,
+      "annual_cases_100k_year0": 927.9579121621939,
+      "annual_cases_100k_total25": 1143.2325872090794
+    },
+    {
+      "beta_mode": "matlab_reproduction",
+      "case": 2,
+      "R0_original": 0.0010588862052436192,
+      "death_indicator_original": 0.0014999517790319735,
+      "annual_cases_100k_year0": 927.9132150581553,
+      "annual_cases_100k_total25": 1143.096321591618
+    },
+    {
+      "beta_mode": "matlab_reproduction",
+      "case": 3,
+      "R0_original": 0.0010040901287346833,
+      "death_indicator_original": 0.0014997438953451168,
+      "annual_cases_100k_year0": 927.8446630312161,
+      "annual_cases_100k_total25": 1142.9378957801443
+    },
+    {
+      "beta_mode": "matlab_reproduction",
+      "case": 4,
+      "R0_original": 0.00046646222876353097,
+      "death_indicator_original": 0.0015001305701549952,
+      "annual_cases_100k_year0": 927.9579109147687,
+      "annual_cases_100k_total25": 1143.2325762885464
+    },
+    {
+      "beta_mode": "matlab_reproduction",
+      "case": 5,
+      "R0_original": 0.0003579056834785531,
+      "death_indicator_original": 0.0014999517613925298,
+      "annual_cases_100k_year0": 927.9132129711061,
+      "annual_cases_100k_total25": 1143.0963081487973
+    },
+    {
+      "beta_mode": "matlab_reproduction",
+      "case": 6,
+      "R0_original": 0.0002843421936062974,
+      "death_indicator_original": 0.001499743868298812,
+      "annual_cases_100k_year0": 927.8446583845678,
+      "annual_cases_100k_total25": 1142.9378751684603
+    },
+    {
+      "beta_mode": "tr0_calculated",
+      "case": 0,
+      "R0_original": 0.10641711221030065,
+      "death_indicator_original": 0.0015279307389743158,
+      "annual_cases_100k_year0": 937.7099315856003,
+      "annual_cases_100k_total25": 1164.418771179092
+    },
+    {
+      "beta_mode": "tr0_calculated",
+      "case": 1,
+      "R0_original": 0.03438725025293511,
+      "death_indicator_original": 0.0015202340604761075,
+      "annual_cases_100k_year0": 936.3651639494088,
+      "annual_cases_100k_total25": 1158.553219364184
+    },
+    {
+      "beta_mode": "tr0_calculated",
+      "case": 2,
+      "R0_original": 0.03174992607162055,
+      "death_indicator_original": 0.0015165159922414528,
+      "annual_cases_100k_year0": 935.4422033367185,
+      "annual_cases_100k_total25": 1155.7197215265387
+    },
+    {
+      "beta_mode": "tr0_calculated",
+      "case": 3,
+      "R0_original": 0.030106905915575247,
+      "death_indicator_original": 0.0015122081565459703,
+      "annual_cases_100k_year0": 934.0275975261693,
+      "annual_cases_100k_total25": 1152.4367685634065
+    },
+    {
+      "beta_mode": "tr0_calculated",
+      "case": 4,
+      "R0_original": 0.013986527735563494,
+      "death_indicator_original": 0.0015202209353036827,
+      "annual_cases_100k_year0": 936.3640335441858,
+      "annual_cases_100k_total25": 1158.5432168184166
+    },
+    {
+      "beta_mode": "tr0_calculated",
+      "case": 5,
+      "R0_original": 0.010731539361628073,
+      "death_indicator_original": 0.0015164999188819318,
+      "annual_cases_100k_year0": 935.4403137849731,
+      "annual_cases_100k_total25": 1155.7074722006591
+    },
+    {
+      "beta_mode": "tr0_calculated",
+      "case": 6,
+      "R0_original": 0.008525792083546231,
+      "death_indicator_original": 0.0015121836315798774,
+      "annual_cases_100k_year0": 934.0233970975747,
+      "annual_cases_100k_total25": 1152.4180783635484
+    }
+  ],
+  "R0_max_decimal_error_14_cases": 1.3877787807814457e-17,
+  "numpy_ensemble_example": {
+    "seed": 123,
+    "generator": "NumPy PCG64; not MATLAB rng(123)",
+    "ordering": "250 normals consumed by deterministic path before the 100 stochastic paths",
+    "case": 0,
+    "beta_mode": "matlab_reproduction",
+    "sigma": 0.1,
+    "trajectory_count": 100,
+    "Cf_mean25": 0.0005357555550460297,
+    "Cf_p025_25": 0.00017329289554293947,
+    "Cf_p975_25": 0.0010286362998254825,
+    "negative_count": 0,
+    "negative_percent": 0.0,
+    "minimum": 0.00013361369243913572,
+    "validation": "Reproducible Python example only; no matching MATLAB increments/ensemble available."
+  }
+}

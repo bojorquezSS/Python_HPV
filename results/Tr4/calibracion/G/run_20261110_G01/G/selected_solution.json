@@ -1,0 +1,28 @@
+{
+  "model": "G",
+  "theta": {
+    "If0": 0.021000000005588076,
+    "L0": 0.007233599999999998,
+    "H0": 0.0008555999999987742,
+    "beta_f1": 0.007603002949283847,
+    "beta_m1": 37.432806544548,
+    "a2": 2.45789308517256,
+    "a3": 1.7090823578715209,
+    "a4": 2.2209356289653885,
+    "PL1": 0.1231935733599253,
+    "PH1": 0.019444164354859638,
+    "PrC1": 0.1526180242942624,
+    "b2": 2.39729045694773,
+    "b3": 1.817149130284749,
+    "b4": 4.615652207738548
+  },
+  "label": "lower_quartile_F2_rates",
+  "converged": true,
+  "provisional": false,
+  "selection_rule": "Numerically admissible and strictly verified candidates; joint solver convergence preferred, then lowest J_bal in that category; otherwise lowest J_bal provisional. Seed order breaks ties. J_raw is descriptive only. No clinical acceptance is implied.",
+  "status": "Numerical descriptive candidate; epidemiological acceptance not established",
+  "J_bal": 0.5258325528419844,
+  "J_raw": 0.49925127793266694,
+  "J_uniform": 0.5267356689679984,
+  "frozen_utc": "2026-11-11T02:05:01.115713+00:00"
+}

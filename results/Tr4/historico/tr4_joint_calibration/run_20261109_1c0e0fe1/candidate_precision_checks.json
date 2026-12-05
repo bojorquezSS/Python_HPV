@@ -1,0 +1,134 @@
+[
+  {
+    "label": "numeric_seed_5",
+    "passed": true,
+    "J_strict": 0.17912876684014223,
+    "max_difference_training_scale": 3.564893169864686e-09,
+    "checks": {
+      "finite": true,
+      "nonnegative_within_tolerance": true,
+      "min_state": 5.130246883979845e-20,
+      "min_accumulator": 0.0,
+      "max_balance_error": 8.881784197001252e-16,
+      "negative_tolerance": 2e-13,
+      "max_quadrature_error_normalized": 3.629301720264877e-14,
+      "rtol": 1e-11,
+      "atol": 1e-14,
+      "rhs_calls": 610,
+      "method": "LSODA",
+      "demography_mode": "constant_population_differentiated",
+      "start_year": 2016,
+      "end_year_exclusive": 2022
+    }
+  },
+  {
+    "label": "numeric_seed_2",
+    "passed": true,
+    "J_strict": 0.1791287724305219,
+    "max_difference_training_scale": 3.562767947872559e-09,
+    "checks": {
+      "finite": true,
+      "nonnegative_within_tolerance": true,
+      "min_state": 6.888689524250957e-20,
+      "min_accumulator": 0.0,
+      "max_balance_error": 8.881784197001252e-16,
+      "negative_tolerance": 2e-13,
+      "max_quadrature_error_normalized": 3.629204142069353e-14,
+      "rtol": 1e-11,
+      "atol": 1e-14,
+      "rhs_calls": 610,
+      "method": "LSODA",
+      "demography_mode": "constant_population_differentiated",
+      "start_year": 2016,
+      "end_year_exclusive": 2022
+    }
+  },
+  {
+    "label": "numeric_seed_4",
+    "passed": true,
+    "J_strict": 0.17912878212526928,
+    "max_difference_training_scale": 3.565121358438848e-09,
+    "checks": {
+      "finite": true,
+      "nonnegative_within_tolerance": true,
+      "min_state": 2.3932665208209957e-37,
+      "min_accumulator": 0.0,
+      "max_balance_error": 8.881784197001252e-16,
+      "negative_tolerance": 2e-13,
+      "max_quadrature_error_normalized": 3.630353396372188e-14,
+      "rtol": 1e-11,
+      "atol": 1e-14,
+      "rhs_calls": 610,
+      "method": "LSODA",
+      "demography_mode": "constant_population_differentiated",
+      "start_year": 2016,
+      "end_year_exclusive": 2022
+    }
+  },
+  {
+    "label": "numeric_seed_1",
+    "passed": true,
+    "J_strict": 0.17912882258897445,
+    "max_difference_training_scale": 3.5658097848763012e-09,
+    "checks": {
+      "finite": true,
+      "nonnegative_within_tolerance": true,
+      "min_state": 8.347621435533297e-25,
+      "min_accumulator": 0.0,
+      "max_balance_error": 1.1102230246251565e-15,
+      "negative_tolerance": 2e-13,
+      "max_quadrature_error_normalized": 3.629767927199046e-14,
+      "rtol": 1e-11,
+      "atol": 1e-14,
+      "rhs_calls": 610,
+      "method": "LSODA",
+      "demography_mode": "constant_population_differentiated",
+      "start_year": 2016,
+      "end_year_exclusive": 2022
+    }
+  },
+  {
+    "label": "bibliographic_CI_numeric_rates",
+    "passed": true,
+    "J_strict": 0.17913966012712162,
+    "max_difference_training_scale": 3.5966575070572687e-09,
+    "checks": {
+      "finite": true,
+      "nonnegative_within_tolerance": true,
+      "min_state": 3.376082606409637e-25,
+      "min_accumulator": 0.0,
+      "max_balance_error": 1.1102230246251565e-15,
+      "negative_tolerance": 2e-13,
+      "max_quadrature_error_normalized": 3.6297137170904215e-14,
+      "rtol": 1e-11,
+      "atol": 1e-14,
+      "rhs_calls": 610,
+      "method": "LSODA",
+      "demography_mode": "constant_population_differentiated",
+      "start_year": 2016,
+      "end_year_exclusive": 2022
+    }
+  },
+  {
+    "label": "numeric_seed_3",
+    "passed": true,
+    "J_strict": 0.17982806751115854,
+    "max_difference_training_scale": 3.57502226357207e-09,
+    "checks": {
+      "finite": true,
+      "nonnegative_within_tolerance": true,
+      "min_state": 1.553174855588925e-16,
+      "min_accumulator": 0.0,
+      "max_balance_error": 1.5543122344752192e-15,
+      "negative_tolerance": 2e-13,
+      "max_quadrature_error_normalized": 3.646410430546698e-14,
+      "rtol": 1e-11,
+      "atol": 1e-14,
+      "rhs_calls": 609,
+      "method": "LSODA",
+      "demography_mode": "constant_population_differentiated",
+      "start_year": 2016,
+      "end_year_exclusive": 2022
+    }
+  }
+]

@@ -1,0 +1,146 @@
+# Pruebas científicas — Python_HPV
+
+## 1. Objetivo
+
+Esta carpeta contiene las pruebas automatizadas utilizadas para comprobar el funcionamiento de los modelos matemáticos de HPV y CC desarrollados en Python.
+
+Las pruebas permiten verificar ecuaciones, parámetros, condiciones iniciales, métodos numéricos, simulaciones y resultados de referencia, facilitando la detección de errores durante el desarrollo científico.
+
+## 2. Preparación de la terminal
+
+Abrir la terminal PowerShell de VS Code y ejecutar desde la raíz del proyecto:
+
+```powershell
+Set-Location -LiteralPath 'G:\Mi unidad\4 - Simulación\Python_HPV'
+$pythonHPV = '.\.venv\Scripts\python.exe'
+```
+
+Esta preparación se realiza una vez por sesión.
+
+## 3. Ejecución de pruebas
+
+### Modelos matemáticos
+
+**Tr0**
+
+```powershell
+& $pythonHPV -m pytest tests/test_tr0.py -v
+```
+
+**Tr4**
+
+```powershell
+& $pythonHPV -m pytest tests/test_tr4.py tests/test_tr4_simulation.py -v
+```
+
+**Tr6**
+
+```powershell
+& $pythonHPV -m pytest tests/test_tr6.py tests/test_tr6_simulation.py -v
+```
+
+**Tr8**
+
+```powershell
+& $pythonHPV -m pytest tests/test_tr8.py tests/test_tr8_simulation.py -v
+```
+
+Estas pruebas permiten revisar componentes de cada modelo sin ejecutar toda la suite.
+
+### Datos y parametrización
+
+```powershell
+& $pythonHPV -m pytest tests/test_centralized_data.py tests/test_demography.py tests/test_progression.py tests/test_transmission.py -v
+```
+
+### Alternativas demográficas
+
+```powershell
+& $pythonHPV -m pytest tests/test_demography_modes.py tests/test_demography_differentiated.py -v
+```
+
+### Métodos numéricos
+
+```powershell
+& $pythonHPV -m pytest tests/test_lsoda_integration.py -v
+```
+
+### Calibración seleccionada F1/G
+
+```powershell
+& $pythonHPV -m pytest tests/test_tr4_selected_scientific.py tests/test_tr4_selected_simulation.py -v
+```
+
+Estas pruebas comprueban la configuración científica y el funcionamiento de los candidatos seleccionados, sin solicitar una nueva calibración.
+
+### Reconstrucción retrospectiva
+
+```powershell
+& $pythonHPV -m pytest tests/test_retrospective_reconstruction.py tests/test_retrospective_lsoda.py -v
+```
+
+### Anticuerpos y pérdida de protección
+
+```powershell
+& $pythonHPV -m pytest tests/test_waning.py tests/test_waning_month61.py tests/test_antibody_crossings.py -v
+```
+
+### Regresiones científicas Tr6/Tr8
+
+Se dispone de un ejecutor específico que selecciona las comprobaciones científicas y separa las verificaciones históricas:
+
+```powershell
+& $pythonHPV tests/run_tr6_tr8_scientific_tests.py
+```
+
+## 4. Pruebas individuales y carpetas
+
+Para ejecutar un archivo concreto:
+
+```powershell
+& $pythonHPV -m pytest tests/test_vaccination_schedule.py -v
+```
+
+Para ejecutar todas las pruebas contenidas en una subcarpeta temática:
+
+```powershell
+& $pythonHPV -m pytest tests/models/ -v
+```
+
+Las demás subcarpetas temáticas se irán utilizando conforme se incorporen nuevas pruebas.
+
+## 5. Interpretación de resultados
+
+Pytest presenta los resultados mediante estados como:
+
+| Estado | Significado |
+|---|---|
+| `PASSED` | La comprobación fue satisfactoria |
+| `FAILED` | La comprobación no cumplió el resultado esperado |
+| `SKIPPED` | La prueba se omitió bajo las condiciones actuales |
+| `ERROR` | No fue posible preparar o ejecutar correctamente la prueba |
+
+Una prueba satisfactoria indica que se cumplió el criterio programado, pero no demuestra por sí sola la validez epidemiológica del modelo.
+
+## 6. Pruebas históricas
+
+La carpeta conserva pruebas desarrolladas durante la migración MATLAB–Python, las calibraciones anteriores y las auditorías de integridad.
+
+Algunas utilizan rutas, referencias y contratos históricos que pueden no corresponder a la organización actual del proyecto.
+
+Estas comprobaciones deben distinguirse de las pruebas científicas vigentes y ejecutarse explícitamente cuando sea necesario recuperar una referencia histórica.
+
+No se recomienda ejecutar toda la suite como comprobación cotidiana sin considerar estas diferencias.
+
+## 7. Organización
+
+- `tests/models/`: pruebas de modelos matemáticos.
+- `tests/parameters/`: datos y parametrización.
+- `tests/numerical_methods/`: integración numérica.
+- `tests/calibration/`: calibración y retrospectivo.
+- `tests/antibodies/`: anticuerpos y pérdida de protección.
+- `tests/fixtures/`: datos y resultados de referencia.
+
+Las pruebas anteriores que permanecen en la raíz se conservan para mantener la compatibilidad con referencias existentes.
+
+El código científico se encuentra en `src/hpv/`, los ejecutores en `examples/` y la documentación metodológica en `docs/`.

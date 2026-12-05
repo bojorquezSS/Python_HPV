@@ -1,0 +1,20 @@
+{
+  "status": "incomplete",
+  "message": "NameError for missing ARMS alias after the first diagnostic center trajectory; no E1 Jacobian retained or repeated",
+  "local_jacobian_available": false,
+  "parameter_names": [
+    "If0",
+    "L0",
+    "H0",
+    "beta_f1",
+    "beta_m1",
+    "a2",
+    "a3",
+    "a4",
+    "PL1",
+    "PH1",
+    "PrC1",
+    "b2"
+  ],
+  "substitute": "Use six retained candidate trajectories/parameter spread and structural interpretation; not confidence intervals"
+}

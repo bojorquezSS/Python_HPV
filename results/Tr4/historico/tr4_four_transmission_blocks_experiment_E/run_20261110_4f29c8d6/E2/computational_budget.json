@@ -1,0 +1,21 @@
+{
+  "actual_simulations": 2622,
+  "elapsed_seconds": 145.69488620001357,
+  "failed_simulations": 0,
+  "cache_hits": 265,
+  "completed_rhs_calls": 1674755,
+  "completed_annual_intervals": 20976,
+  "declared": {
+    "starts": 6,
+    "block_nfev": [
+      10,
+      15,
+      80
+    ],
+    "simulations_per_start": 1300,
+    "max_simulations": 7800,
+    "max_seconds": 1560.0,
+    "diagnostic_max_simulations": 140,
+    "diagnostic_max_seconds": 60.0
+  }
+}

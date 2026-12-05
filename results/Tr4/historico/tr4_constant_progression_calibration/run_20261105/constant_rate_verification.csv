@@ -1,0 +1,12 @@
+candidate,PL_range,PH_range,PrC_range,beta_f_range,beta_m_range
+previous_central,0.0,0.0,0.0,0.0,0.0
+previous_joint,0.0,0.0,0.0,0.0,0.0
+small_reservoir,0.0,0.0,0.0,0.0,0.0
+vaccinated_seed,0.0,0.0,0.0,0.0,0.0
+cancer_stock_seed,0.0,0.0,0.0,0.0,0.0
+male_reservoir_seed,0.0,0.0,0.0,0.0,0.0
+fast_progression_seed,0.0,0.0,0.0,0.0,0.0
+simplex_seed_20261105,0.0,0.0,0.0,0.0,0.0
+strict_male_reservoir_seed,0.0,0.0,0.0,0.0,0.0
+strict_simplex_seed_20261105,0.0,0.0,0.0,0.0,0.0
+strict_vaccinated_seed,0.0,0.0,0.0,0.0,0.0

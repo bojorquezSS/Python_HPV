@@ -1,0 +1,90 @@
+%% SBS 05/02/2026
+
+% Selector de CI del modelo
+%
+% Uso:
+%     ci = F_CIset('Tr1-HPV', caso, pf, pm, pV) 
+% mod    → Modelo a tratar Tr#
+% caso   → Caso seleccionado a simular
+% pf     → Datos población f
+% pm     → Datos población m
+
+%%
+function ci = Set_CI(mod, pf, pm)
+    n = str2double(mod(3));
+    
+    ci.C0 = pf.prevCC*pf.N0F;                                % Pasientes con CC
+    ci.I0F = (pf.prevIf)*pf.N0F;  ci.I0M = pm.prevIm*pm.N0M; % Infectados iniciales
+    ci.V0F = pf.prevVf*pf.N0F;    ci.V0M = pm.prevVm*pm.N0M; % Vacunados
+    
+%     disp(ci.C0);
+%     disp(ci.I0F); disp(ci.I0M);
+%     disp(ci.V0F); disp(ci.V0M);
+
+    % Lesiones
+    if n == 1 || n == 3 || n == 5 || n == 7 
+        ci.L10 = 0; ci.L20 = 0; ci.L30 = 0; % NIC 1, 2  y 3
+    else
+        ci.L0 = pf.prevLs*pf.N0F;  ci.H0 = pf.prevHs*pf.N0F;     % LSIL y HSIL
+%         disp(ci.L0); disp(ci.H0);
+    end
+
+   
+    switch mod
+        % =========== % =========== % =========== % =========== % =========== %
+        case {'Tr1-HPV', 'Tr2-HPV'}
+            % Recuperados
+            ci.R0F = pf.gammaf*ci.I0F;
+            ci.R0M = pm.gammam*ci.I0M; 
+            % Suceptibles
+             % f
+            if n == 1
+                ci.S0F = pf.N0F - (ci.V0F + ci.I0F + ci.R0F + ci.L10 + ci.L20 + ci.L30 + ci.C0);
+            else
+                ci.S0F = pf.N0F - (ci.V0F + ci.I0F + ci.R0F + ci.L0 + ci.H0 + ci.L30 + ci.C0);
+            end
+              % m  
+            ci.S0M = pm.N0M - (ci.I0M + ci.R0M);
+       
+        % =========== % =========== % =========== % =========== % =========== %
+        case {'Tr3-HPV', 'Tr5-HPV' , 'Tr7-HPV'}
+            % Suceptibles
+             % f
+            ci.S0F = pf.N0F - (ci.V0F + ci.I0F + ci.L10 + ci.L20 + ci.L30 + ci.C0);
+             % m
+            if n == 7
+                ci.S0M = pm.N0M - (ci.V0M + ci.I0M);
+            else
+                ci.S0M = pm.N0M - (ci.I0M);
+            end
+              
+        % =========== % =========== % =========== % =========== % =========== %
+        case {'Tr4-HPV', 'Tr6-HPV', 'Tr8-HPV'}
+            % Suceptibles
+             % f
+            ci.S0F = pf.N0F - (ci.V0F + ci.I0F + ci.L0 + ci.H0 + ci.C0);
+             % m
+            if n == 7
+                ci.S0M = pm.N0M - (ci.V0M + ci.I0M);
+            else
+                ci.S0M = pm.N0M - (ci.I0M);
+            end
+            
+        otherwise 
+            error('Error: Modelo no defino');
+    end
+    
+    
+    % =========== % =========== % =========== % =========== % =========== %
+    
+    % --- Revisión de positividad ---
+    if ci.S0F < 0 
+        error('S0F es negativo: Revise condiciones iniciales');
+    end
+    if ci.S0M < 0
+        error('S0M es negativo: Revise condiciones iniciales');
+    end
+
+end
+
+%% END

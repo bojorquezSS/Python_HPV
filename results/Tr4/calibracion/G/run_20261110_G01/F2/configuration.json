@@ -1,0 +1,239 @@
+{
+  "model": "F1/F2: E plus shared progression factors b3 and b4",
+  "names": [
+    "If0",
+    "L0",
+    "H0",
+    "beta_f1",
+    "beta_m1",
+    "a2",
+    "a3",
+    "a4",
+    "PL1",
+    "PH1",
+    "PrC1",
+    "b2",
+    "b3",
+    "b4"
+  ],
+  "free_parameters": 14,
+  "conditioning": {
+    "vf0": 0.0,
+    "cf0": 0.00031800000000000003,
+    "im0": 0.05,
+    "gamma_f": 0.72,
+    "gamma_m": 1.36,
+    "r_I": 0.32,
+    "r_L": 0.22,
+    "eV": 0.93
+  },
+  "budget": {
+    "starts": 6,
+    "block_nfev": [
+      10,
+      15,
+      80
+    ],
+    "simulations_per_start": 1500,
+    "max_simulations": 9000,
+    "max_seconds": 1800.0,
+    "diagnostic_max_simulations": 180,
+    "diagnostic_max_seconds": 90.0
+  },
+  "seeds": [
+    {
+      "label": "nested_archived_E2",
+      "theta": [
+        0.021000000000000005,
+        0.06492461973705092,
+        0.14545757542798562,
+        0.011517108392120485,
+        2.725596146749606,
+        1.6483830115970068,
+        0.7773644818296581,
+        1.2942445395081439,
+        0.035904717352665975,
+        0.002403316458944096,
+        0.001686130938641479,
+        1.7925567762233943,
+        1.7925567762233943,
+        1.7925567762233943
+      ]
+    },
+    {
+      "label": "central_E_rates",
+      "theta": [
+        0.024,
+        0.0062832,
+        0.0007176,
+        0.011517108392120485,
+        2.725596146749606,
+        1.6483830115970068,
+        0.7773644818296581,
+        1.2942445395081439,
+        0.035904717352665975,
+        0.002403316458944096,
+        0.001686130938641479,
+        1.7925567762233943,
+        1.7925567762233943,
+        1.7925567762233943
+      ]
+    },
+    {
+      "label": "central_numeric_rates",
+      "theta": [
+        0.024,
+        0.0062832,
+        0.0007176,
+        0.1,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.1,
+        0.1,
+        0.05,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "label": "central_transient_progressions",
+      "theta": [
+        0.024,
+        0.0062832,
+        0.0007176,
+        0.011517108392120485,
+        2.725596146749606,
+        1.6483830115970068,
+        0.7773644818296581,
+        1.2942445395081439,
+        0.035904717352665975,
+        0.002403316458944096,
+        0.001686130938641479,
+        1.7925567762233943,
+        0.8962783881116971,
+        2.6888351643350914
+      ]
+    },
+    {
+      "label": "alternative_small_CI",
+      "theta": [
+        0.0215,
+        0.00062832,
+        7.176e-05,
+        0.18883486579455078,
+        5.668443229540628,
+        1.2265941982562525,
+        0.8,
+        1.2,
+        0.3153171294522032,
+        0.06199903866934461,
+        0.1241804952376538,
+        0.8,
+        0.8,
+        1.2
+      ]
+    },
+    {
+      "label": "alternative_large_CI",
+      "theta": [
+        0.0275,
+        0.0094248,
+        0.0010764,
+        0.009826668065168662,
+        158.60322257909425,
+        1.0968956613099596,
+        1.0968956613099596,
+        1.0968956613099596,
+        1.9966110299781445,
+        0.05756105958300384,
+        0.7160990180475848,
+        1.123172509231233,
+        1.123172509231233,
+        1.123172509231233
+      ]
+    }
+  ],
+  "central_epidemiological_seed": [
+    0.024,
+    0.0062832,
+    0.0007176
+  ],
+  "central_full_seed_state": [
+    0.9686811999999999,
+    0.0,
+    0.024,
+    0.0062832,
+    0.0007176,
+    0.00031800000000000003,
+    0.95,
+    0.05
+  ],
+  "authorized_scenarios": [
+    "F1",
+    "F2"
+  ],
+  "F2_authorization": "User authorizes F2 with E2 interval solely as a conditional R521 scenario.",
+  "F2_If0_interval": [
+    0.021,
+    0.028
+  ],
+  "R521_operational_equivalence_verified": false,
+  "prevalence_residuals": 0,
+  "selection_rule": "Numerically admissible and strictly verified candidates; joint solver convergence preferred, then lowest J_bal in that category; otherwise lowest J_bal provisional. Seed order breaks ties. J_raw is descriptive only. No clinical acceptance is implied.",
+  "coordinate_scales": [
+    0.01,
+    0.005,
+    0.001,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "rate_encoding_scales": [
+    0.1,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.1,
+    0.1,
+    0.05,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "rtol": 1e-09,
+  "atol": 1e-12,
+  "strict_rtol": 1e-11,
+  "strict_atol": 1e-14,
+  "max_step": 0.2,
+  "optimizer": {
+    "method": "TRF",
+    "loss": "linear",
+    "ftol": 1e-07,
+    "xtol": 1e-07,
+    "gtol": 1e-06
+  },
+  "diagnostic": "One local feasible 31x14 Jacobian per variant, no intervals/profiles/MCMC; finally-persisted counters",
+  "created_utc": "2026-11-10T21:29:44.642959+00:00",
+  "versions": {
+    "python": "3.13.16",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1"
+  },
+  "scenario": "F2",
+  "If0_interval": [
+    0.021,
+    0.028
+  ]
+}

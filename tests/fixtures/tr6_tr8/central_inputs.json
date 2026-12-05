@@ -1,0 +1,2572 @@
+{
+  "original_data": {
+    "demography": {
+      "P15_19_m": [
+        5856871,
+        5847759,
+        5841073,
+        5830645,
+        5800500,
+        5763717,
+        5763955,
+        5768790,
+        5793558,
+        5800343,
+        5813325,
+        5776564,
+        5755849,
+        5692954,
+        5629599,
+        5572848,
+        5505660,
+        5428826,
+        5387709,
+        5336976,
+        5304703,
+        5271861,
+        5216848,
+        5185157,
+        5137797
+      ],
+      "Nm_datos": [
+        32395433,
+        32661942,
+        32963013,
+        33292562,
+        33521831,
+        33697514,
+        33988771,
+        34246138,
+        34560865,
+        34807155,
+        35096359,
+        35266309,
+        35564806,
+        35735993,
+        35894127,
+        36071541,
+        36178277,
+        36206491,
+        36338590,
+        36364730,
+        36427378,
+        36384058,
+        36269244,
+        36230398,
+        36160048
+      ],
+      "P15_19_f": [
+        5666681,
+        5670370,
+        5665627,
+        5647119,
+        5618427,
+        5589928,
+        5571193,
+        5564568,
+        5564987,
+        5563771,
+        5552393,
+        5525315,
+        5483373,
+        5431776,
+        5374631,
+        5312014,
+        5246424,
+        5186298,
+        5133152,
+        5085738,
+        5049834,
+        5021076,
+        4987097,
+        4945825,
+        4898899
+      ],
+      "Nf_datos": [
+        33866746,
+        34153811,
+        34429935,
+        34689270,
+        34920702,
+        35124131,
+        35326534,
+        35530472,
+        35720978,
+        35896579,
+        36056351,
+        36199898,
+        36327781,
+        36440649,
+        36535010,
+        36602958,
+        36641190,
+        36658003,
+        36657719,
+        36639103,
+        36604349,
+        36548740,
+        36468812,
+        36365690,
+        36236511
+      ],
+      "P45_49_m": [
+        3455758,
+        3520792,
+        3578399,
+        3631232,
+        3654698,
+        3660792,
+        3660927,
+        3652673,
+        3650102,
+        3649406,
+        3663616,
+        3699570,
+        3772873,
+        3865470,
+        3971533,
+        4094965,
+        4215714,
+        4327959,
+        4444074,
+        4545625,
+        4653829,
+        4746558,
+        4825778,
+        4894107,
+        4943240
+      ],
+      "P45_49_f": [
+        3757511,
+        3854661,
+        3951283,
+        4042905,
+        4120099,
+        4176773,
+        4219707,
+        4252152,
+        4275120,
+        4296374,
+        4324084,
+        4364120,
+        4417170,
+        4480686,
+        4550676,
+        4622365,
+        4692434,
+        4759970,
+        4825998,
+        4893901,
+        4966238,
+        5038932,
+        5104592,
+        5156962,
+        5190193
+      ],
+      "Def_m_15_49": [
+        111070,
+        126058,
+        130489,
+        132996,
+        188111,
+        197503,
+        135101,
+        136205,
+        137064,
+        137922,
+        138615,
+        139259,
+        139728,
+        140083,
+        140250,
+        140239,
+        140018,
+        139613,
+        139014,
+        138267,
+        137404,
+        136425,
+        135342,
+        134145,
+        132807
+      ],
+      "Def_f_15_49": [
+        43570,
+        45145,
+        46414,
+        47538,
+        67475,
+        72727,
+        45212,
+        44702,
+        44013,
+        43416,
+        42749,
+        42160,
+        41538,
+        40961,
+        40356,
+        39762,
+        39139,
+        38512,
+        37861,
+        37205,
+        36542,
+        35861,
+        35165,
+        34449,
+        33711
+      ],
+      "Nf_15mas": [
+        46370379,
+        47094119,
+        47825286,
+        48553789,
+        49200056,
+        49759495,
+        50399857,
+        51126951,
+        51846191,
+        52551277,
+        53235734,
+        53896016,
+        54533667,
+        55152279,
+        55751349,
+        56325579,
+        56874087,
+        57406534,
+        57927302,
+        58433929,
+        58926244,
+        59398595,
+        59847955,
+        60276631,
+        60683980
+      ],
+      "Def_f_15mas": [
+        293210,
+        298101,
+        305019,
+        316033,
+        478267,
+        500999,
+        326843,
+        334676,
+        341858,
+        349656,
+        357192,
+        365195,
+        373146,
+        381483,
+        389887,
+        398619,
+        407493,
+        416668,
+        426014,
+        435636,
+        445468,
+        455525,
+        465789,
+        476275,
+        486950
+      ],
+      "Def_CC_15_49": [
+        1278,
+        1279,
+        1299,
+        1349,
+        1420,
+        1425,
+        1526
+      ],
+      "Def_CC_15mas": [
+        4061,
+        4137,
+        4022,
+        4211,
+        4275,
+        4241,
+        4500
+      ]
+    },
+    "sicam": {
+      "Pob_F": [
+        22604760,
+        22906326,
+        23203138,
+        23485575,
+        23738279,
+        23957350,
+        24168619,
+        24380849
+      ],
+      "Pob_M": [
+        20821319,
+        21118686,
+        21439364,
+        21772805,
+        22027835,
+        22239878,
+        22514043,
+        22773100
+      ],
+      "casos_HPV_f": [
+        27319,
+        22360,
+        18316,
+        22393,
+        6686,
+        10349,
+        14118,
+        15900
+      ]
+    },
+    "lesions": {
+      "casos_LSIL": [
+        10798,
+        35321,
+        32592,
+        34019,
+        15929,
+        26044,
+        32140,
+        33705
+      ],
+      "casos_HSIL": [
+        4317,
+        4052,
+        3865,
+        4609,
+        2231,
+        3745,
+        5015,
+        5325
+      ],
+      "casos_CC": [
+        2544,
+        3043,
+        3203,
+        2246,
+        2950,
+        3979,
+        4133
+      ]
+    },
+    "antibodies": {
+      "GTM": {
+        "A16": [
+          6.0,
+          6619.0,
+          1034.0,
+          693.0,
+          569.0
+        ],
+        "A18": [
+          4.0,
+          3397.0,
+          439.0,
+          370.0,
+          245.0
+        ],
+        "B16": [
+          9.0,
+          5115.0,
+          807.0,
+          199.0,
+          1412.0
+        ],
+        "B18": [
+          4.0,
+          3291.0,
+          403.0,
+          160.0,
+          715.0
+        ],
+        "C16": [
+          17861.0,
+          2330.0,
+          1304.0,
+          1206.0
+        ],
+        "C18": [
+          8912.0,
+          1009.0,
+          585.0,
+          555.0
+        ],
+        "D16": [
+          10189.0,
+          1418.0,
+          777.0,
+          4462.0
+        ],
+        "D18": [
+          5749.0,
+          613.0,
+          363.0,
+          2232.0
+        ]
+      },
+      "ICL": {
+        "A16": [
+          5.0,
+          5886.0,
+          952.0,
+          466.0,
+          507.0
+        ],
+        "A18": [
+          3.0,
+          3061.0,
+          397.0,
+          236.0,
+          215.0
+        ],
+        "B16": [
+          4.0,
+          3998.0,
+          654.0,
+          59.0,
+          980.0
+        ],
+        "B18": [
+          4.0,
+          2654.0,
+          332.0,
+          53.0,
+          506.0
+        ],
+        "C16": [
+          16351.0,
+          2159.0,
+          1170.0,
+          1107.0
+        ],
+        "C18": [
+          8200.0,
+          932.0,
+          517.0,
+          502.0
+        ],
+        "D16": [
+          9597.0,
+          1343.0,
+          680.0,
+          3981.0
+        ],
+        "D18": [
+          5417.0,
+          577.0,
+          312.0,
+          1979.0
+        ]
+      },
+      "ICH": {
+        "A16": [
+          7.0,
+          7444.0,
+          1123.0,
+          1030.0,
+          638.0
+        ],
+        "A18": [
+          4.0,
+          3770.0,
+          486.0,
+          581.0,
+          279.0
+        ],
+        "B16": [
+          21.0,
+          6545.0,
+          996.0,
+          675.0,
+          2032.0
+        ],
+        "B18": [
+          4.0,
+          4080.0,
+          490.0,
+          485.0,
+          1010.0
+        ],
+        "C16": [
+          19511.0,
+          2514.0,
+          1453.0,
+          1314.0
+        ],
+        "C18": [
+          9685.0,
+          1113.0,
+          661.0,
+          614.0
+        ],
+        "D16": [
+          10817.0,
+          1497.0,
+          889.0,
+          5001.0
+        ],
+        "D18": [
+          6102.0,
+          652.0,
+          423.0,
+          2518.0
+        ]
+      }
+    },
+    "fit_titers": {
+      "A16": [
+        6619.0,
+        1034.0,
+        693.0,
+        569.0
+      ],
+      "A18": [
+        3397.0,
+        439.0,
+        370.0,
+        245.0
+      ],
+      "B16": [
+        5115.0,
+        807.0,
+        199.0
+      ],
+      "B18": [
+        3291.0,
+        403.0,
+        160.0
+      ],
+      "C16": [
+        17861.0,
+        2330.0,
+        1304.0,
+        1206.0
+      ],
+      "C18": [
+        8912.0,
+        1009.0,
+        585.0,
+        555.0
+      ],
+      "D16": [
+        10189.0,
+        1418.0,
+        777.0
+      ],
+      "D18": [
+        5749.0,
+        613.0,
+        363.0
+      ]
+    }
+  },
+  "constants": {
+    "demography": {
+      "muertes_CC_GLOBOCAN": 4967,
+      "prevalencia5_CC": 40434
+    },
+    "demography_assumptions": {
+      "cohort_width": 5
+    },
+    "transmission": {
+      "male_factors": [
+        1.2,
+        1.5
+      ],
+      "gammaf": 0.72,
+      "gammam": 1.36,
+      "gammamR": 1.63,
+      "gammamL": 1.17,
+      "eV": 0.93
+    },
+    "progression": {
+      "rL": 0.32,
+      "rH": 0.22
+    },
+    "reconstruction": {
+      "tasa_CC_2016": 6.08
+    },
+    "initial_conditions": {
+      "coverage": 0.83,
+      "initial_male_vaccinated": 0,
+      "CI_If": 0.024,
+      "CI_Im": 0.05,
+      "hpv16_L": 0.119,
+      "prevalence_L": 0.0528,
+      "hpv16_H": 0.312,
+      "prevalence_H": 0.0023,
+      "hpv16_C": 0.53,
+      "prevalence_C_100k": 60
+    },
+    "legacy_K_monthly": {
+      "A16": 0.04519774011299438,
+      "A18": 0.030508474576271247,
+      "B16": 0.07329240214888716,
+      "B18": 0.06830391404451268,
+      "C16": 0.0531073446327684,
+      "C18": 0.05310734463276842,
+      "D16": 0.042210283960092104,
+      "D18": 0.06331542594013814
+    },
+    "natural_thresholds": [
+      64,
+      14.6,
+      7
+    ]
+  },
+  "configurations": {
+    "demography_years": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025,
+      2026,
+      2027,
+      2028,
+      2029,
+      2030,
+      2031,
+      2032,
+      2033,
+      2034,
+      2035,
+      2036,
+      2037,
+      2038,
+      2039,
+      2040
+    ],
+    "cc_years": [
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023
+    ],
+    "historical_years": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023
+    ],
+    "measurement_times": {
+      "td": {
+        "m": [
+          0.0,
+          7.0,
+          21.0,
+          48.0,
+          61.0
+        ],
+        "n": [
+          7.0,
+          21.0,
+          48.0,
+          61.0
+        ]
+      },
+      "tf": {
+        "m": [
+          0.0,
+          7.0,
+          21.0,
+          48.0
+        ],
+        "n": [
+          7.0,
+          21.0,
+          48.0
+        ]
+      },
+      "t_peak_months": 7.0
+    },
+    "fit_times": {
+      "t1_months": [
+        7.0,
+        21.0,
+        48.0,
+        61.0
+      ],
+      "t2_months": [
+        7.0,
+        21.0,
+        48.0
+      ]
+    },
+    "waning": {
+      "alpha": [
+        0.01,
+        0.05
+      ],
+      "low_factor": 0.9,
+      "high_factor": 1.1
+    },
+    "curve_times_months": [
+      7.0,
+      8.0,
+      9.0,
+      10.0,
+      11.0,
+      12.0,
+      13.0,
+      14.0,
+      15.0,
+      16.0,
+      17.0,
+      18.0,
+      19.0,
+      20.0,
+      21.0,
+      22.0,
+      23.0,
+      24.0,
+      25.0,
+      26.0,
+      27.0,
+      28.0,
+      29.0,
+      30.0,
+      31.0,
+      32.0,
+      33.0,
+      34.0,
+      35.0,
+      36.0,
+      37.0,
+      38.0,
+      39.0,
+      40.0,
+      41.0,
+      42.0,
+      43.0,
+      44.0,
+      45.0,
+      46.0,
+      47.0,
+      48.0,
+      49.0,
+      50.0,
+      51.0,
+      52.0,
+      53.0,
+      54.0,
+      55.0,
+      56.0,
+      57.0,
+      58.0,
+      59.0,
+      60.0,
+      61.0,
+      62.0,
+      63.0,
+      64.0,
+      65.0,
+      66.0,
+      67.0,
+      68.0,
+      69.0,
+      70.0,
+      71.0,
+      72.0,
+      73.0,
+      74.0,
+      75.0,
+      76.0,
+      77.0,
+      78.0,
+      79.0,
+      80.0,
+      81.0,
+      82.0,
+      83.0,
+      84.0,
+      85.0,
+      86.0,
+      87.0,
+      88.0,
+      89.0,
+      90.0,
+      91.0,
+      92.0,
+      93.0,
+      94.0,
+      95.0,
+      96.0,
+      97.0,
+      98.0,
+      99.0,
+      100.0,
+      101.0,
+      102.0,
+      103.0,
+      104.0,
+      105.0,
+      106.0,
+      107.0,
+      108.0,
+      109.0,
+      110.0,
+      111.0,
+      112.0,
+      113.0,
+      114.0,
+      115.0,
+      116.0,
+      117.0,
+      118.0,
+      119.0,
+      120.0,
+      121.0,
+      122.0,
+      123.0,
+      124.0,
+      125.0,
+      126.0,
+      127.0,
+      128.0,
+      129.0,
+      130.0,
+      131.0,
+      132.0,
+      133.0,
+      134.0,
+      135.0,
+      136.0,
+      137.0,
+      138.0,
+      139.0,
+      140.0,
+      141.0,
+      142.0,
+      143.0,
+      144.0,
+      145.0,
+      146.0,
+      147.0,
+      148.0,
+      149.0,
+      150.0
+    ],
+    "logistic_settings": {
+      "incidence_f": [
+        1.5,
+        0.35
+      ],
+      "incidence_m": [
+        1.5,
+        0.35
+      ],
+      "PL": [
+        1.2,
+        0.2
+      ],
+      "PH": [
+        1.2,
+        0.2
+      ],
+      "PrC": [
+        1.2,
+        0.15
+      ]
+    },
+    "midpoint_years": {
+      "incidence_f": 2028,
+      "incidence_m": 2028,
+      "PL": 2028,
+      "PH": 2028,
+      "PrC": 2028
+    }
+  },
+  "metadata": {
+    "original_data.demography.P15_19_m": {
+      "matlab_name": "pob.P15_19_m",
+      "source": "Matlab/9 - Parametrización Revisada/main_BD_ParamRev2016_2040.m",
+      "units": "persons",
+      "years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026,
+        2027,
+        2028,
+        2029,
+        2030,
+        2031,
+        2032,
+        2033,
+        2034,
+        2035,
+        2036,
+        2037,
+        2038,
+        2039,
+        2040
+      ],
+      "classification": "original_supplied_series",
+      "notes": "Original supplied series; future entries are not observed.",
+      "times": [],
+      "time_unit": "",
+      "references": "Not explicitly specified for this item; see source comments."
+    },
+    "original_data.demography.Nm_datos": {
+      "matlab_name": "pob.Nm_datos",
+      "source": "Matlab/9 - Parametrización Revisada/main_BD_ParamRev2016_2040.m",
+      "units": "persons",
+      "years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026,
+        2027,
+        2028,
+        2029,
+        2030,
+        2031,
+        2032,
+        2033,
+        2034,
+        2035,
+        2036,
+        2037,
+        2038,
+        2039,
+        2040
+      ],
+      "classification": "original_supplied_series",
+      "notes": "Original supplied series; future entries are not observed.",
+      "times": [],
+      "time_unit": "",
+      "references": "Not explicitly specified for this item; see source comments."
+    },
+    "original_data.demography.P15_19_f": {
+      "matlab_name": "pob.P15_19_f",
+      "source": "Matlab/9 - Parametrización Revisada/main_BD_ParamRev2016_2040.m",
+      "units": "persons",
+      "years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026,
+        2027,
+        2028,
+        2029,
+        2030,
+        2031,
+        2032,
+        2033,
+        2034,
+        2035,
+        2036,
+        2037,
+        2038,
+        2039,
+        2040
+      ],
+      "classification": "original_supplied_series",
+      "notes": "Original supplied series; future entries are not observed.",
+      "times": [],
+      "time_unit": "",
+      "references": "Not explicitly specified for this item; see source comments."
+    },
+    "original_data.demography.Nf_datos": {
+      "matlab_name": "pob.Nf_datos",
+      "source": "Matlab/9 - Parametrización Revisada/main_BD_ParamRev2016_2040.m",
+      "units": "persons",
+      "years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026,
+        2027,
+        2028,
+        2029,
+        2030,
+        2031,
+        2032,
+        2033,
+        2034,
+        2035,
+        2036,
+        2037,
+        2038,
+        2039,
+        2040
+      ],
+      "classification": "original_supplied_series",
+      "notes": "Original supplied series; future entries are not observed.",
+      "times": [],
+      "time_unit": "",
+      "references": "Not explicitly specified for this item; see source comments."
+    },
+    "original_data.demography.P45_49_m": {
+      "matlab_name": "pob.P45_49_m",
+      "source": "Matlab/9 - Parametrización Revisada/main_BD_ParamRev2016_2040.m",
+      "units": "persons",
+      "years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026,
+        2027,
+        2028,
+        2029,
+        2030,
+        2031,
+        2032,
+        2033,
+        2034,
+        2035,
+        2036,
+        2037,
+        2038,
+        2039,
+        2040
+      ],
+      "classification": "original_supplied_series",
+      "notes": "Original supplied series; future entries are not observed.",
+      "times": [],
+      "time_unit": "",
+      "references": "Not explicitly specified for this item; see source comments."
+    },
+    "original_data.demography.P45_49_f": {
+      "matlab_name": "pob.P45_49_f",
+      "source": "Matlab/9 - Parametrización Revisada/main_BD_ParamRev2016_2040.m",
+      "units": "persons",
+      "years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026,
+        2027,
+        2028,
+        2029,
+        2030,
+        2031,
+        2032,
+        2033,
+        2034,
+        2035,
+        2036,
+        2037,
+        2038,
+        2039,
+        2040
+      ],
+      "classification": "original_supplied_series",
+      "notes": "Original supplied series; future entries are not observed.",
+      "times": [],
+      "time_unit": "",
+      "references": "Not explicitly specified for this item; see source comments."
+    },
+    "original_data.demography.Def_m_15_49": {
+      "matlab_name": "pob.Def_m_15_49",
+      "source": "Matlab/9 - Parametrización Revisada/main_BD_ParamRev2016_2040.m",
+      "units": "deaths/year",
+      "years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026,
+        2027,
+        2028,
+        2029,
+        2030,
+        2031,
+        2032,
+        2033,
+        2034,
+        2035,
+        2036,
+        2037,
+        2038,
+        2039,
+        2040
+      ],
+      "classification": "original_supplied_series",
+      "notes": "Original supplied series; future entries are not observed.",
+      "times": [],
+      "time_unit": "",
+      "references": "Not explicitly specified for this item; see source comments."
+    },
+    "original_data.demography.Def_f_15_49": {
+      "matlab_name": "pob.Def_f_15_49",
+      "source": "Matlab/9 - Parametrización Revisada/main_BD_ParamRev2016_2040.m",
+      "units": "deaths/year",
+      "years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026,
+        2027,
+        2028,
+        2029,
+        2030,
+        2031,
+        2032,
+        2033,
+        2034,
+        2035,
+        2036,
+        2037,
+        2038,
+        2039,
+        2040
+      ],
+      "classification": "original_supplied_series",
+      "notes": "Original supplied series; future entries are not observed.",
+      "times": [],
+      "time_unit": "",
+      "references": "Not explicitly specified for this item; see source comments."
+    },
+    "original_data.demography.Nf_15mas": {
+      "matlab_name": "pob.Nf_15mas",
+      "source": "Matlab/9 - Parametrización Revisada/main_BD_ParamRev2016_2040.m",
+      "units": "persons",
+      "years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026,
+        2027,
+        2028,
+        2029,
+        2030,
+        2031,
+        2032,
+        2033,
+        2034,
+        2035,
+        2036,
+        2037,
+        2038,
+        2039,
+        2040
+      ],
+      "classification": "original_supplied_series",
+      "notes": "Original supplied series; future entries are not observed.",
+      "times": [],
+      "time_unit": "",
+      "references": "Not explicitly specified for this item; see source comments."
+    },
+    "original_data.demography.Def_f_15mas": {
+      "matlab_name": "pob.Def_f_15mas",
+      "source": "Matlab/9 - Parametrización Revisada/main_BD_ParamRev2016_2040.m",
+      "units": "deaths/year",
+      "years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026,
+        2027,
+        2028,
+        2029,
+        2030,
+        2031,
+        2032,
+        2033,
+        2034,
+        2035,
+        2036,
+        2037,
+        2038,
+        2039,
+        2040
+      ],
+      "classification": "original_supplied_series",
+      "notes": "Original supplied series; future entries are not observed.",
+      "times": [],
+      "time_unit": "",
+      "references": "Not explicitly specified for this item; see source comments."
+    },
+    "original_data.demography.Def_CC_15_49": {
+      "matlab_name": "pob.Def_CC_15_49",
+      "source": "Matlab/9 - Parametrización Revisada/main_BD_ParamRev2016_2040.m",
+      "units": "deaths/year",
+      "years": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "classification": "original_supplied_series",
+      "notes": "Original supplied series; future entries are not observed.",
+      "times": [],
+      "time_unit": "",
+      "references": "Not explicitly specified for this item; see source comments."
+    },
+    "original_data.demography.Def_CC_15mas": {
+      "matlab_name": "pob.Def_CC_15mas",
+      "source": "Matlab/9 - Parametrización Revisada/main_BD_ParamRev2016_2040.m",
+      "units": "deaths/year",
+      "years": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "classification": "original_supplied_series",
+      "notes": "Original supplied series; future entries are not observed.",
+      "times": [],
+      "time_unit": "",
+      "references": "Not explicitly specified for this item; see source comments."
+    },
+    "original_data.sicam.Pob_F": {
+      "matlab_name": "SICAM.Pob_F",
+      "source": "Matlab/9 - Parametrización Revisada/main_BD_ParamRev2016_2040.m",
+      "units": "persons",
+      "years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "classification": "observed",
+      "notes": "",
+      "times": [],
+      "time_unit": "",
+      "references": "Not explicitly specified for this item; see source comments."
+    },
+    "original_data.sicam.Pob_M": {
+      "matlab_name": "SICAM.Pob_M",
+      "source": "Matlab/9 - Parametrización Revisada/main_BD_ParamRev2016_2040.m",
+      "units": "persons",
+      "years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "classification": "observed",
+      "notes": "",
+      "times": [],
+      "time_unit": "",
+      "references": "Not explicitly specified for this item; see source comments."
+    },
+    "original_data.sicam.casos_HPV_f": {
+      "matlab_name": "SICAM.casos_HPV_f",
+      "source": "Matlab/9 - Parametrización Revisada/main_BD_ParamRev2016_2040.m",
+      "units": "cases/year",
+      "years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "classification": "observed",
+      "notes": "",
+      "times": [],
+      "time_unit": "",
+      "references": "Not explicitly specified for this item; see source comments."
+    },
+    "original_data.lesions.casos_LSIL": {
+      "matlab_name": "SICAM.casos_LSIL",
+      "source": "Matlab/9 - Parametrización Revisada/main_BD_ParamRev2016_2040.m",
+      "units": "cases/year",
+      "years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "classification": "observed",
+      "notes": "",
+      "times": [],
+      "time_unit": "",
+      "references": "Not explicitly specified for this item; see source comments."
+    },
+    "original_data.lesions.casos_HSIL": {
+      "matlab_name": "SICAM.casos_HSIL",
+      "source": "Matlab/9 - Parametrización Revisada/main_BD_ParamRev2016_2040.m",
+      "units": "cases/year",
+      "years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "classification": "observed",
+      "notes": "",
+      "times": [],
+      "time_unit": "",
+      "references": "Not explicitly specified for this item; see source comments."
+    },
+    "original_data.lesions.casos_CC": {
+      "matlab_name": "SICAM.casos_CC",
+      "source": "Matlab/9 - Parametrización Revisada/main_BD_ParamRev2016_2040.m",
+      "units": "cases/year",
+      "years": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "classification": "observed",
+      "notes": "",
+      "times": [],
+      "time_unit": "",
+      "references": "Not explicitly specified for this item; see source comments."
+    },
+    "original_data.antibodies.GTM.A16": {
+      "matlab_name": "GTM.A16",
+      "source": "Matlab/4 - Perdida de inmunidad/BD_param.m",
+      "units": "EU/mL",
+      "years": [],
+      "classification": "original_measurement_summary",
+      "notes": "Time correspondence: measurement_times or fit_times; see group A/B/C/D.",
+      "times": [
+        0.0,
+        7.0,
+        21.0,
+        48.0,
+        61.0
+      ],
+      "time_unit": "month",
+      "references": "BD_param.m: Drive/BD/Mias/INSP; GTM and confidence limits calculated there."
+    },
+    "original_data.antibodies.GTM.A18": {
+      "matlab_name": "GTM.A18",
+      "source": "Matlab/4 - Perdida de inmunidad/BD_param.m",
+      "units": "EU/mL",
+      "years": [],
+      "classification": "original_measurement_summary",
+      "notes": "Time correspondence: measurement_times or fit_times; see group A/B/C/D.",
+      "times": [
+        0.0,
+        7.0,
+        21.0,
+        48.0,
+        61.0
+      ],
+      "time_unit": "month",
+      "references": "BD_param.m: Drive/BD/Mias/INSP; GTM and confidence limits calculated there."
+    },
+    "original_data.antibodies.GTM.B16": {
+      "matlab_name": "GTM.B16",
+      "source": "Matlab/4 - Perdida de inmunidad/BD_param.m",
+      "units": "EU/mL",
+      "years": [],
+      "classification": "original_measurement_summary",
+      "notes": "Time correspondence: measurement_times or fit_times; see group A/B/C/D.",
+      "times": [
+        0.0,
+        7.0,
+        21.0,
+        48.0,
+        61.0
+      ],
+      "time_unit": "month",
+      "references": "BD_param.m: Drive/BD/Mias/INSP; GTM and confidence limits calculated there."
+    },
+    "original_data.antibodies.GTM.B18": {
+      "matlab_name": "GTM.B18",
+      "source": "Matlab/4 - Perdida de inmunidad/BD_param.m",
+      "units": "EU/mL",
+      "years": [],
+      "classification": "original_measurement_summary",
+      "notes": "Time correspondence: measurement_times or fit_times; see group A/B/C/D.",
+      "times": [
+        0.0,
+        7.0,
+        21.0,
+        48.0,
+        61.0
+      ],
+      "time_unit": "month",
+      "references": "BD_param.m: Drive/BD/Mias/INSP; GTM and confidence limits calculated there."
+    },
+    "original_data.antibodies.GTM.C16": {
+      "matlab_name": "GTM.C16",
+      "source": "Matlab/4 - Perdida de inmunidad/BD_param.m",
+      "units": "EU/mL",
+      "years": [],
+      "classification": "original_measurement_summary",
+      "notes": "Time correspondence: measurement_times or fit_times; see group A/B/C/D.",
+      "times": [
+        7.0,
+        21.0,
+        48.0,
+        61.0
+      ],
+      "time_unit": "month",
+      "references": "BD_param.m: Drive/BD/Mias/INSP; GTM and confidence limits calculated there."
+    },
+    "original_data.antibodies.GTM.C18": {
+      "matlab_name": "GTM.C18",
+      "source": "Matlab/4 - Perdida de inmunidad/BD_param.m",
+      "units": "EU/mL",
+      "years": [],
+      "classification": "original_measurement_summary",
+      "notes": "Time correspondence: measurement_times or fit_times; see group A/B/C/D.",
+      "times": [
+        7.0,
+        21.0,
+        48.0,
+        61.0
+      ],
+      "time_unit": "month",
+      "references": "BD_param.m: Drive/BD/Mias/INSP; GTM and confidence limits calculated there."
+    },
+    "original_data.antibodies.GTM.D16": {
+      "matlab_name": "GTM.D16",
+      "source": "Matlab/4 - Perdida de inmunidad/BD_param.m",
+      "units": "EU/mL",
+      "years": [],
+      "classification": "original_measurement_summary",
+      "notes": "Time correspondence: measurement_times or fit_times; see group A/B/C/D.",
+      "times": [
+        7.0,
+        21.0,
+        48.0,
+        61.0
+      ],
+      "time_unit": "month",
+      "references": "BD_param.m: Drive/BD/Mias/INSP; GTM and confidence limits calculated there."
+    },
+    "original_data.antibodies.GTM.D18": {
+      "matlab_name": "GTM.D18",
+      "source": "Matlab/4 - Perdida de inmunidad/BD_param.m",
+      "units": "EU/mL",
+      "years": [],
+      "classification": "original_measurement_summary",
+      "notes": "Time correspondence: measurement_times or fit_times; see group A/B/C/D.",
+      "times": [
+        7.0,
+        21.0,
+        48.0,
+        61.0
+      ],
+      "time_unit": "month",
+      "references": "BD_param.m: Drive/BD/Mias/INSP; GTM and confidence limits calculated there."
+    },
+    "original_data.antibodies.ICL.A16": {
+      "matlab_name": "ICL.A16",
+      "source": "Matlab/4 - Perdida de inmunidad/BD_param.m",
+      "units": "EU/mL",
+      "years": [],
+      "classification": "original_measurement_summary",
+      "notes": "Time correspondence: measurement_times or fit_times; see group A/B/C/D.",
+      "times": [
+        0.0,
+        7.0,
+        21.0,
+        48.0,
+        61.0
+      ],
+      "time_unit": "month",
+      "references": "BD_param.m: Drive/BD/Mias/INSP; GTM and confidence limits calculated there."
+    },
+    "original_data.antibodies.ICL.A18": {
+      "matlab_name": "ICL.A18",
+      "source": "Matlab/4 - Perdida de inmunidad/BD_param.m",
+      "units": "EU/mL",
+      "years": [],
+      "classification": "original_measurement_summary",
+      "notes": "Time correspondence: measurement_times or fit_times; see group A/B/C/D.",
+      "times": [
+        0.0,
+        7.0,
+        21.0,
+        48.0,
+        61.0
+      ],
+      "time_unit": "month",
+      "references": "BD_param.m: Drive/BD/Mias/INSP; GTM and confidence limits calculated there."
+    },
+    "original_data.antibodies.ICL.B16": {
+      "matlab_name": "ICL.B16",
+      "source": "Matlab/4 - Perdida de inmunidad/BD_param.m",
+      "units": "EU/mL",
+      "years": [],
+      "classification": "original_measurement_summary",
+      "notes": "Time correspondence: measurement_times or fit_times; see group A/B/C/D.",
+      "times": [
+        0.0,
+        7.0,
+        21.0,
+        48.0,
+        61.0
+      ],
+      "time_unit": "month",
+      "references": "BD_param.m: Drive/BD/Mias/INSP; GTM and confidence limits calculated there."
+    },
+    "original_data.antibodies.ICL.B18": {
+      "matlab_name": "ICL.B18",
+      "source": "Matlab/4 - Perdida de inmunidad/BD_param.m",
+      "units": "EU/mL",
+      "years": [],
+      "classification": "original_measurement_summary",
+      "notes": "Time correspondence: measurement_times or fit_times; see group A/B/C/D.",
+      "times": [
+        0.0,
+        7.0,
+        21.0,
+        48.0,
+        61.0
+      ],
+      "time_unit": "month",
+      "references": "BD_param.m: Drive/BD/Mias/INSP; GTM and confidence limits calculated there."
+    },
+    "original_data.antibodies.ICL.C16": {
+      "matlab_name": "ICL.C16",
+      "source": "Matlab/4 - Perdida de inmunidad/BD_param.m",
+      "units": "EU/mL",
+      "years": [],
+      "classification": "original_measurement_summary",
+      "notes": "Time correspondence: measurement_times or fit_times; see group A/B/C/D.",
+      "times": [
+        7.0,
+        21.0,
+        48.0,
+        61.0
+      ],
+      "time_unit": "month",
+      "references": "BD_param.m: Drive/BD/Mias/INSP; GTM and confidence limits calculated there."
+    },
+    "original_data.antibodies.ICL.C18": {
+      "matlab_name": "ICL.C18",
+      "source": "Matlab/4 - Perdida de inmunidad/BD_param.m",
+      "units": "EU/mL",
+      "years": [],
+      "classification": "original_measurement_summary",
+      "notes": "Time correspondence: measurement_times or fit_times; see group A/B/C/D.",
+      "times": [
+        7.0,
+        21.0,
+        48.0,
+        61.0
+      ],
+      "time_unit": "month",
+      "references": "BD_param.m: Drive/BD/Mias/INSP; GTM and confidence limits calculated there."
+    },
+    "original_data.antibodies.ICL.D16": {
+      "matlab_name": "ICL.D16",
+      "source": "Matlab/4 - Perdida de inmunidad/BD_param.m",
+      "units": "EU/mL",
+      "years": [],
+      "classification": "original_measurement_summary",
+      "notes": "Time correspondence: measurement_times or fit_times; see group A/B/C/D.",
+      "times": [
+        7.0,
+        21.0,
+        48.0,
+        61.0
+      ],
+      "time_unit": "month",
+      "references": "BD_param.m: Drive/BD/Mias/INSP; GTM and confidence limits calculated there."
+    },
+    "original_data.antibodies.ICL.D18": {
+      "matlab_name": "ICL.D18",
+      "source": "Matlab/4 - Perdida de inmunidad/BD_param.m",
+      "units": "EU/mL",
+      "years": [],
+      "classification": "original_measurement_summary",
+      "notes": "Time correspondence: measurement_times or fit_times; see group A/B/C/D.",
+      "times": [
+        7.0,
+        21.0,
+        48.0,
+        61.0
+      ],
+      "time_unit": "month",
+      "references": "BD_param.m: Drive/BD/Mias/INSP; GTM and confidence limits calculated there."
+    },
+    "original_data.antibodies.ICH.A16": {
+      "matlab_name": "ICH.A16",
+      "source": "Matlab/4 - Perdida de inmunidad/BD_param.m",
+      "units": "EU/mL",
+      "years": [],
+      "classification": "original_measurement_summary",
+      "notes": "Time correspondence: measurement_times or fit_times; see group A/B/C/D.",
+      "times": [
+        0.0,
+        7.0,
+        21.0,
+        48.0,
+        61.0
+      ],
+      "time_unit": "month",
+      "references": "BD_param.m: Drive/BD/Mias/INSP; GTM and confidence limits calculated there."
+    },
+    "original_data.antibodies.ICH.A18": {
+      "matlab_name": "ICH.A18",
+      "source": "Matlab/4 - Perdida de inmunidad/BD_param.m",
+      "units": "EU/mL",
+      "years": [],
+      "classification": "original_measurement_summary",
+      "notes": "Time correspondence: measurement_times or fit_times; see group A/B/C/D.",
+      "times": [
+        0.0,
+        7.0,
+        21.0,
+        48.0,
+        61.0
+      ],
+      "time_unit": "month",
+      "references": "BD_param.m: Drive/BD/Mias/INSP; GTM and confidence limits calculated there."
+    },
+    "original_data.antibodies.ICH.B16": {
+      "matlab_name": "ICH.B16",
+      "source": "Matlab/4 - Perdida de inmunidad/BD_param.m",
+      "units": "EU/mL",
+      "years": [],
+      "classification": "original_measurement_summary",
+      "notes": "Time correspondence: measurement_times or fit_times; see group A/B/C/D.",
+      "times": [
+        0.0,
+        7.0,
+        21.0,
+        48.0,
+        61.0
+      ],
+      "time_unit": "month",
+      "references": "BD_param.m: Drive/BD/Mias/INSP; GTM and confidence limits calculated there."
+    },
+    "original_data.antibodies.ICH.B18": {
+      "matlab_name": "ICH.B18",
+      "source": "Matlab/4 - Perdida de inmunidad/BD_param.m",
+      "units": "EU/mL",
+      "years": [],
+      "classification": "original_measurement_summary",
+      "notes": "Time correspondence: measurement_times or fit_times; see group A/B/C/D.",
+      "times": [
+        0.0,
+        7.0,
+        21.0,
+        48.0,
+        61.0
+      ],
+      "time_unit": "month",
+      "references": "BD_param.m: Drive/BD/Mias/INSP; GTM and confidence limits calculated there."
+    },
+    "original_data.antibodies.ICH.C16": {
+      "matlab_name": "ICH.C16",
+      "source": "Matlab/4 - Perdida de inmunidad/BD_param.m",
+      "units": "EU/mL",
+      "years": [],
+      "classification": "original_measurement_summary",
+      "notes": "Time correspondence: measurement_times or fit_times; see group A/B/C/D.",
+      "times": [
+        7.0,
+        21.0,
+        48.0,
+        61.0
+      ],
+      "time_unit": "month",
+      "references": "BD_param.m: Drive/BD/Mias/INSP; GTM and confidence limits calculated there."
+    },
+    "original_data.antibodies.ICH.C18": {
+      "matlab_name": "ICH.C18",
+      "source": "Matlab/4 - Perdida de inmunidad/BD_param.m",
+      "units": "EU/mL",
+      "years": [],
+      "classification": "original_measurement_summary",
+      "notes": "Time correspondence: measurement_times or fit_times; see group A/B/C/D.",
+      "times": [
+        7.0,
+        21.0,
+        48.0,
+        61.0
+      ],
+      "time_unit": "month",
+      "references": "BD_param.m: Drive/BD/Mias/INSP; GTM and confidence limits calculated there."
+    },
+    "original_data.antibodies.ICH.D16": {
+      "matlab_name": "ICH.D16",
+      "source": "Matlab/4 - Perdida de inmunidad/BD_param.m",
+      "units": "EU/mL",
+      "years": [],
+      "classification": "original_measurement_summary",
+      "notes": "Time correspondence: measurement_times or fit_times; see group A/B/C/D.",
+      "times": [
+        7.0,
+        21.0,
+        48.0,
+        61.0
+      ],
+      "time_unit": "month",
+      "references": "BD_param.m: Drive/BD/Mias/INSP; GTM and confidence limits calculated there."
+    },
+    "original_data.antibodies.ICH.D18": {
+      "matlab_name": "ICH.D18",
+      "source": "Matlab/4 - Perdida de inmunidad/BD_param.m",
+      "units": "EU/mL",
+      "years": [],
+      "classification": "original_measurement_summary",
+      "notes": "Time correspondence: measurement_times or fit_times; see group A/B/C/D.",
+      "times": [
+        7.0,
+        21.0,
+        48.0,
+        61.0
+      ],
+      "time_unit": "month",
+      "references": "BD_param.m: Drive/BD/Mias/INSP; GTM and confidence limits calculated there."
+    },
+    "original_data.fit_titers.A16": {
+      "matlab_name": "lnA.A16 (values before log)",
+      "source": "Matlab/4 - Perdida de inmunidad/Decaimiento_D_Anticuerpos.m",
+      "units": "EU/mL",
+      "years": [],
+      "classification": "original_fit_data",
+      "notes": "Time correspondence: measurement_times or fit_times; see group A/B/C/D.",
+      "times": [
+        7.0,
+        21.0,
+        48.0,
+        61.0
+      ],
+      "time_unit": "month",
+      "references": "Decaimiento_D_Anticuerpos.m: INSP, antibody titles, ABCD - Ln."
+    },
+    "original_data.fit_titers.A18": {
+      "matlab_name": "lnA.A18 (values before log)",
+      "source": "Matlab/4 - Perdida de inmunidad/Decaimiento_D_Anticuerpos.m",
+      "units": "EU/mL",
+      "years": [],
+      "classification": "original_fit_data",
+      "notes": "Time correspondence: measurement_times or fit_times; see group A/B/C/D.",
+      "times": [
+        7.0,
+        21.0,
+        48.0,
+        61.0
+      ],
+      "time_unit": "month",
+      "references": "Decaimiento_D_Anticuerpos.m: INSP, antibody titles, ABCD - Ln."
+    },
+    "original_data.fit_titers.B16": {
+      "matlab_name": "lnA.B16 (values before log)",
+      "source": "Matlab/4 - Perdida de inmunidad/Decaimiento_D_Anticuerpos.m",
+      "units": "EU/mL",
+      "years": [],
+      "classification": "original_fit_data",
+      "notes": "Time correspondence: measurement_times or fit_times; see group A/B/C/D.",
+      "times": [
+        7.0,
+        21.0,
+        48.0
+      ],
+      "time_unit": "month",
+      "references": "Decaimiento_D_Anticuerpos.m: INSP, antibody titles, ABCD - Ln."
+    },
+    "original_data.fit_titers.B18": {
+      "matlab_name": "lnA.B18 (values before log)",
+      "source": "Matlab/4 - Perdida de inmunidad/Decaimiento_D_Anticuerpos.m",
+      "units": "EU/mL",
+      "years": [],
+      "classification": "original_fit_data",
+      "notes": "Time correspondence: measurement_times or fit_times; see group A/B/C/D.",
+      "times": [
+        7.0,
+        21.0,
+        48.0
+      ],
+      "time_unit": "month",
+      "references": "Decaimiento_D_Anticuerpos.m: INSP, antibody titles, ABCD - Ln."
+    },
+    "original_data.fit_titers.C16": {
+      "matlab_name": "lnA.C16 (values before log)",
+      "source": "Matlab/4 - Perdida de inmunidad/Decaimiento_D_Anticuerpos.m",
+      "units": "EU/mL",
+      "years": [],
+      "classification": "original_fit_data",
+      "notes": "Time correspondence: measurement_times or fit_times; see group A/B/C/D.",
+      "times": [
+        7.0,
+        21.0,
+        48.0,
+        61.0
+      ],
+      "time_unit": "month",
+      "references": "Decaimiento_D_Anticuerpos.m: INSP, antibody titles, ABCD - Ln."
+    },
+    "original_data.fit_titers.C18": {
+      "matlab_name": "lnA.C18 (values before log)",
+      "source": "Matlab/4 - Perdida de inmunidad/Decaimiento_D_Anticuerpos.m",
+      "units": "EU/mL",
+      "years": [],
+      "classification": "original_fit_data",
+      "notes": "Time correspondence: measurement_times or fit_times; see group A/B/C/D.",
+      "times": [
+        7.0,
+        21.0,
+        48.0,
+        61.0
+      ],
+      "time_unit": "month",
+      "references": "Decaimiento_D_Anticuerpos.m: INSP, antibody titles, ABCD - Ln."
+    },
+    "original_data.fit_titers.D16": {
+      "matlab_name": "lnA.D16 (values before log)",
+      "source": "Matlab/4 - Perdida de inmunidad/Decaimiento_D_Anticuerpos.m",
+      "units": "EU/mL",
+      "years": [],
+      "classification": "original_fit_data",
+      "notes": "Time correspondence: measurement_times or fit_times; see group A/B/C/D.",
+      "times": [
+        7.0,
+        21.0,
+        48.0
+      ],
+      "time_unit": "month",
+      "references": "Decaimiento_D_Anticuerpos.m: INSP, antibody titles, ABCD - Ln."
+    },
+    "original_data.fit_titers.D18": {
+      "matlab_name": "lnA.D18 (values before log)",
+      "source": "Matlab/4 - Perdida de inmunidad/Decaimiento_D_Anticuerpos.m",
+      "units": "EU/mL",
+      "years": [],
+      "classification": "original_fit_data",
+      "notes": "Time correspondence: measurement_times or fit_times; see group A/B/C/D.",
+      "times": [
+        7.0,
+        21.0,
+        48.0
+      ],
+      "time_unit": "month",
+      "references": "Decaimiento_D_Anticuerpos.m: INSP, antibody titles, ABCD - Ln."
+    },
+    "constants.demography.muertes_CC_GLOBOCAN": {
+      "matlab_name": "pob.muertes_CC_GLOBOCAN",
+      "source": "Matlab/9 - Parametrización Revisada/main_BD_ParamRev2016_2040.m",
+      "units": "deaths/year",
+      "years": [],
+      "classification": "constants",
+      "notes": "Calendar year not explicitly identified for this constant.",
+      "times": [],
+      "time_unit": "",
+      "references": "Not explicitly specified for this item; see source comments."
+    },
+    "constants.demography.prevalencia5_CC": {
+      "matlab_name": "pob.prevalencia5_CC",
+      "source": "Matlab/9 - Parametrización Revisada/main_BD_ParamRev2016_2040.m",
+      "units": "persons",
+      "years": [],
+      "classification": "constants",
+      "notes": "Calendar year not explicitly identified for this constant.",
+      "times": [],
+      "time_unit": "",
+      "references": "Not explicitly specified for this item; see source comments."
+    },
+    "constants.demography_assumptions.cohort_width": {
+      "matlab_name": "pob.f15 / cohort width 5",
+      "source": "Matlab/9 - Parametrización Revisada/main_BD_ParamRev2016_2040.m",
+      "units": "year",
+      "years": [],
+      "classification": "constants",
+      "notes": "",
+      "times": [],
+      "time_unit": "",
+      "references": "Not explicitly specified for this item; see source comments."
+    },
+    "constants.transmission.male_factors": {
+      "matlab_name": "SICAM.factor_HPV_m: mean([1.2 1.5])",
+      "source": "Matlab/9 - Parametrización Revisada/main_BD_ParamRev2016_2040.m",
+      "units": "1",
+      "years": [],
+      "classification": "constants",
+      "notes": "",
+      "times": [],
+      "time_unit": "",
+      "references": "Not explicitly specified for this item; see source comments."
+    },
+    "constants.transmission.gammaf": {
+      "matlab_name": "pf.gammaf",
+      "source": "Matlab/9 - Parametrización Revisada/main_BD_ParamRev2016_2040.m",
+      "units": "year^-1",
+      "years": [],
+      "classification": "constants",
+      "notes": "",
+      "times": [],
+      "time_unit": "",
+      "references": "Not explicitly specified for this item; see source comments."
+    },
+    "constants.transmission.gammam": {
+      "matlab_name": "pm.gammam",
+      "source": "Matlab/9 - Parametrización Revisada/main_BD_ParamRev2016_2040.m",
+      "units": "year^-1",
+      "years": [],
+      "classification": "constants",
+      "notes": "",
+      "times": [],
+      "time_unit": "",
+      "references": "Not explicitly specified for this item; see source comments."
+    },
+    "constants.transmission.gammamR": {
+      "matlab_name": "pm.gammamR",
+      "source": "Matlab/9 - Parametrización Revisada/main_BD_ParamRev2016_2040.m",
+      "units": "year^-1",
+      "years": [],
+      "classification": "constants",
+      "notes": "",
+      "times": [],
+      "time_unit": "",
+      "references": "Not explicitly specified for this item; see source comments."
+    },
+    "constants.transmission.gammamL": {
+      "matlab_name": "pm.gammamL",
+      "source": "Matlab/9 - Parametrización Revisada/main_BD_ParamRev2016_2040.m",
+      "units": "year^-1",
+      "years": [],
+      "classification": "constants",
+      "notes": "",
+      "times": [],
+      "time_unit": "",
+      "references": "Not explicitly specified for this item; see source comments."
+    },
+    "constants.transmission.eV": {
+      "matlab_name": "pV.eV",
+      "source": "Matlab/9 - Parametrización Revisada/main_BD_ParamRev2016_2040.m",
+      "units": "1",
+      "years": [],
+      "classification": "constants",
+      "notes": "",
+      "times": [],
+      "time_unit": "",
+      "references": "Not explicitly specified for this item; see source comments."
+    },
+    "constants.progression.rL": {
+      "matlab_name": "pf.rL",
+      "source": "Matlab/9 - Parametrización Revisada/main_BD_ParamRev2016_2040.m",
+      "units": "year^-1",
+      "years": [],
+      "classification": "constants",
+      "notes": "",
+      "times": [],
+      "time_unit": "",
+      "references": "R451"
+    },
+    "constants.progression.rH": {
+      "matlab_name": "pf.rH",
+      "source": "Matlab/9 - Parametrización Revisada/main_BD_ParamRev2016_2040.m",
+      "units": "year^-1",
+      "years": [],
+      "classification": "constants",
+      "notes": "",
+      "times": [],
+      "time_unit": "",
+      "references": "R451"
+    },
+    "constants.reconstruction.tasa_CC_2016": {
+      "matlab_name": "SICAM.tasa_CC_2016",
+      "source": "Matlab/9 - Parametrización Revisada/main_BD_ParamRev2016_2040.m",
+      "units": "cases/100000/year",
+      "years": [
+        2016
+      ],
+      "classification": "constants",
+      "notes": "",
+      "times": [],
+      "time_unit": "",
+      "references": "Not explicitly specified for this item; see source comments."
+    },
+    "constants.initial_conditions.coverage": {
+      "matlab_name": "pf.CI_Vf: factor 0.83",
+      "source": "Matlab/9 - Parametrización Revisada/main_BD_ParamRev2016_2040.m",
+      "units": "1",
+      "years": [
+        2012
+      ],
+      "classification": "constants",
+      "notes": "",
+      "times": [],
+      "time_unit": "",
+      "references": "R521"
+    },
+    "constants.initial_conditions.initial_male_vaccinated": {
+      "matlab_name": "pm.CI_Vm",
+      "source": "Matlab/9 - Parametrización Revisada/main_BD_ParamRev2016_2040.m",
+      "units": "1",
+      "years": [
+        2016
+      ],
+      "classification": "constants",
+      "notes": "",
+      "times": [],
+      "time_unit": "",
+      "references": "Not explicitly specified for this item; see source comments."
+    },
+    "constants.initial_conditions.CI_If": {
+      "matlab_name": "pf.CI_If",
+      "source": "Matlab/9 - Parametrización Revisada/main_BD_ParamRev2016_2040.m",
+      "units": "1",
+      "years": [
+        2016
+      ],
+      "classification": "constants",
+      "notes": "",
+      "times": [],
+      "time_unit": "",
+      "references": "R521"
+    },
+    "constants.initial_conditions.CI_Im": {
+      "matlab_name": "pm.CI_Im",
+      "source": "Matlab/9 - Parametrización Revisada/main_BD_ParamRev2016_2040.m",
+      "units": "1",
+      "years": [
+        2016
+      ],
+      "classification": "constants",
+      "notes": "",
+      "times": [],
+      "time_unit": "",
+      "references": "R523"
+    },
+    "constants.initial_conditions.hpv16_L": {
+      "matlab_name": "pf.CI_L: first factor",
+      "source": "Matlab/9 - Parametrización Revisada/main_BD_ParamRev2016_2040.m",
+      "units": "1",
+      "years": [
+        2016
+      ],
+      "classification": "constants",
+      "notes": "",
+      "times": [],
+      "time_unit": "",
+      "references": "R521"
+    },
+    "constants.initial_conditions.prevalence_L": {
+      "matlab_name": "pf.CI_L: second factor",
+      "source": "Matlab/9 - Parametrización Revisada/main_BD_ParamRev2016_2040.m",
+      "units": "1",
+      "years": [
+        2016
+      ],
+      "classification": "constants",
+      "notes": "",
+      "times": [],
+      "time_unit": "",
+      "references": "R522"
+    },
+    "constants.initial_conditions.hpv16_H": {
+      "matlab_name": "pf.CI_H: first factor",
+      "source": "Matlab/9 - Parametrización Revisada/main_BD_ParamRev2016_2040.m",
+      "units": "1",
+      "years": [
+        2016
+      ],
+      "classification": "constants",
+      "notes": "",
+      "times": [],
+      "time_unit": "",
+      "references": "R521"
+    },
+    "constants.initial_conditions.prevalence_H": {
+      "matlab_name": "pf.CI_H: second factor",
+      "source": "Matlab/9 - Parametrización Revisada/main_BD_ParamRev2016_2040.m",
+      "units": "1",
+      "years": [
+        2016
+      ],
+      "classification": "constants",
+      "notes": "",
+      "times": [],
+      "time_unit": "",
+      "references": "R522"
+    },
+    "constants.initial_conditions.hpv16_C": {
+      "matlab_name": "pf.CI_C: first factor",
+      "source": "Matlab/9 - Parametrización Revisada/main_BD_ParamRev2016_2040.m",
+      "units": "1",
+      "years": [
+        2016
+      ],
+      "classification": "constants",
+      "notes": "",
+      "times": [],
+      "time_unit": "",
+      "references": "R521"
+    },
+    "constants.initial_conditions.prevalence_C_100k": {
+      "matlab_name": "pf.CI_C: second factor",
+      "source": "Matlab/9 - Parametrización Revisada/main_BD_ParamRev2016_2040.m",
+      "units": "persons/100000",
+      "years": [
+        2016
+      ],
+      "classification": "constants",
+      "notes": "",
+      "times": [],
+      "time_unit": "",
+      "references": "R520"
+    },
+    "constants.legacy_K_monthly.A16": {
+      "matlab_name": "K.A16",
+      "source": "tests/fixtures/waning/matlab4/k_8Grupos.mat (snapshot antiguo de MATLAB)",
+      "units": "month^-1",
+      "years": [],
+      "classification": "constants",
+      "notes": "Referencia histórica no operativa; el recálculo usa K estimada desde las entradas actuales.",
+      "times": [],
+      "time_unit": "",
+      "references": "Not explicitly specified for this item; see source comments."
+    },
+    "constants.legacy_K_monthly.A18": {
+      "matlab_name": "K.A18",
+      "source": "tests/fixtures/waning/matlab4/k_8Grupos.mat (snapshot antiguo de MATLAB)",
+      "units": "month^-1",
+      "years": [],
+      "classification": "constants",
+      "notes": "Referencia histórica no operativa; el recálculo usa K estimada desde las entradas actuales.",
+      "times": [],
+      "time_unit": "",
+      "references": "Not explicitly specified for this item; see source comments."
+    },
+    "constants.legacy_K_monthly.B16": {
+      "matlab_name": "K.B16",
+      "source": "tests/fixtures/waning/matlab4/k_8Grupos.mat (snapshot antiguo de MATLAB)",
+      "units": "month^-1",
+      "years": [],
+      "classification": "constants",
+      "notes": "Referencia histórica no operativa; el recálculo usa K estimada desde las entradas actuales.",
+      "times": [],
+      "time_unit": "",
+      "references": "Not explicitly specified for this item; see source comments."
+    },
+    "constants.legacy_K_monthly.B18": {
+      "matlab_name": "K.B18",
+      "source": "tests/fixtures/waning/matlab4/k_8Grupos.mat (snapshot antiguo de MATLAB)",
+      "units": "month^-1",
+      "years": [],
+      "classification": "constants",
+      "notes": "Referencia histórica no operativa; el recálculo usa K estimada desde las entradas actuales.",
+      "times": [],
+      "time_unit": "",
+      "references": "Not explicitly specified for this item; see source comments."
+    },
+    "constants.legacy_K_monthly.C16": {
+      "matlab_name": "K.C16",
+      "source": "tests/fixtures/waning/matlab4/k_8Grupos.mat (snapshot antiguo de MATLAB)",
+      "units": "month^-1",
+      "years": [],
+      "classification": "constants",
+      "notes": "Referencia histórica no operativa; el recálculo usa K estimada desde las entradas actuales.",
+      "times": [],
+      "time_unit": "",
+      "references": "Not explicitly specified for this item; see source comments."
+    },
+    "constants.legacy_K_monthly.C18": {
+      "matlab_name": "K.C18",
+      "source": "tests/fixtures/waning/matlab4/k_8Grupos.mat (snapshot antiguo de MATLAB)",
+      "units": "month^-1",
+      "years": [],
+      "classification": "constants",
+      "notes": "Referencia histórica no operativa; el recálculo usa K estimada desde las entradas actuales.",
+      "times": [],
+      "time_unit": "",
+      "references": "Not explicitly specified for this item; see source comments."
+    },
+    "constants.legacy_K_monthly.D16": {
+      "matlab_name": "K.D16",
+      "source": "tests/fixtures/waning/matlab4/k_8Grupos.mat (snapshot antiguo de MATLAB)",
+      "units": "month^-1",
+      "years": [],
+      "classification": "constants",
+      "notes": "Referencia histórica no operativa; el recálculo usa K estimada desde las entradas actuales.",
+      "times": [],
+      "time_unit": "",
+      "references": "Not explicitly specified for this item; see source comments."
+    },
+    "constants.legacy_K_monthly.D18": {
+      "matlab_name": "K.D18",
+      "source": "tests/fixtures/waning/matlab4/k_8Grupos.mat (snapshot antiguo de MATLAB)",
+      "units": "month^-1",
+      "years": [],
+      "classification": "constants",
+      "notes": "Referencia histórica no operativa; el recálculo usa K estimada desde las entradas actuales.",
+      "times": [],
+      "time_unit": "",
+      "references": "Not explicitly specified for this item; see source comments."
+    },
+    "constants.natural_thresholds": {
+      "matlab_name": "protect.Up, protect.Nat, protect.Down",
+      "source": "Matlab/4 - Perdida de inmunidad/CaidaDeAnticuerpos.m",
+      "units": "EU/mL",
+      "years": [],
+      "classification": "constants",
+      "notes": "",
+      "times": [],
+      "time_unit": "",
+      "references": "R491; R492"
+    },
+    "configurations.demography_years": {
+      "matlab_name": "demography_years",
+      "source": "Matlab/9 - Parametrización Revisada/main_BD_ParamRev2016_2040.m",
+      "units": "calendar_year",
+      "years": [],
+      "classification": "configurations",
+      "notes": "",
+      "times": [],
+      "time_unit": "",
+      "references": "Not explicitly specified for this item; see source comments."
+    },
+    "configurations.cc_years": {
+      "matlab_name": "cc_years",
+      "source": "Matlab/9 - Parametrización Revisada/main_BD_ParamRev2016_2040.m",
+      "units": "calendar_year",
+      "years": [],
+      "classification": "configurations",
+      "notes": "",
+      "times": [],
+      "time_unit": "",
+      "references": "Not explicitly specified for this item; see source comments."
+    },
+    "configurations.historical_years": {
+      "matlab_name": "historical_years",
+      "source": "Matlab/9 - Parametrización Revisada/main_BD_ParamRev2016_2040.m",
+      "units": "calendar_year",
+      "years": [],
+      "classification": "configurations",
+      "notes": "",
+      "times": [],
+      "time_unit": "",
+      "references": "Not explicitly specified for this item; see source comments."
+    },
+    "configurations.measurement_times.td.m": {
+      "matlab_name": "td.m",
+      "source": "Matlab/4 - Perdida de inmunidad/BD_param.m",
+      "units": "month",
+      "years": [],
+      "classification": "configurations",
+      "notes": "",
+      "times": [],
+      "time_unit": "",
+      "references": "Not explicitly specified for this item; see source comments."
+    },
+    "configurations.measurement_times.td.n": {
+      "matlab_name": "td.n",
+      "source": "Matlab/4 - Perdida de inmunidad/BD_param.m",
+      "units": "month",
+      "years": [],
+      "classification": "configurations",
+      "notes": "",
+      "times": [],
+      "time_unit": "",
+      "references": "Not explicitly specified for this item; see source comments."
+    },
+    "configurations.measurement_times.tf.m": {
+      "matlab_name": "tf.m",
+      "source": "Matlab/4 - Perdida de inmunidad/BD_param.m",
+      "units": "month",
+      "years": [],
+      "classification": "configurations",
+      "notes": "",
+      "times": [],
+      "time_unit": "",
+      "references": "Not explicitly specified for this item; see source comments."
+    },
+    "configurations.measurement_times.tf.n": {
+      "matlab_name": "tf.n",
+      "source": "Matlab/4 - Perdida de inmunidad/BD_param.m",
+      "units": "month",
+      "years": [],
+      "classification": "configurations",
+      "notes": "",
+      "times": [],
+      "time_unit": "",
+      "references": "Not explicitly specified for this item; see source comments."
+    },
+    "configurations.measurement_times.t_peak_months": {
+      "matlab_name": "t_peak",
+      "source": "Matlab/4 - Perdida de inmunidad/BD_param.m",
+      "units": "month",
+      "years": [],
+      "classification": "configurations",
+      "notes": "",
+      "times": [],
+      "time_unit": "",
+      "references": "Not explicitly specified for this item; see source comments."
+    },
+    "configurations.fit_times.t1_months": {
+      "matlab_name": "t1",
+      "source": "Matlab/4 - Perdida de inmunidad/Decaimiento_D_Anticuerpos.m",
+      "units": "month",
+      "years": [],
+      "classification": "configurations",
+      "notes": "",
+      "times": [],
+      "time_unit": "",
+      "references": "Not explicitly specified for this item; see source comments."
+    },
+    "configurations.fit_times.t2_months": {
+      "matlab_name": "t2",
+      "source": "Matlab/4 - Perdida de inmunidad/Decaimiento_D_Anticuerpos.m",
+      "units": "month",
+      "years": [],
+      "classification": "configurations",
+      "notes": "",
+      "times": [],
+      "time_unit": "",
+      "references": "Not explicitly specified for this item; see source comments."
+    },
+    "configurations.waning.alpha": {
+      "matlab_name": "alpha",
+      "source": "Matlab/4 - Perdida de inmunidad/Decaimiento_D_Anticuerpos.m",
+      "units": "1",
+      "years": [],
+      "classification": "configurations",
+      "notes": "",
+      "times": [],
+      "time_unit": "",
+      "references": "Not explicitly specified for this item; see source comments."
+    },
+    "configurations.waning.low_factor": {
+      "matlab_name": "omega_low: factor 0.9",
+      "source": "Matlab/4 - Perdida de inmunidad/Decaimiento_D_Anticuerpos.m",
+      "units": "1",
+      "years": [],
+      "classification": "configurations",
+      "notes": "",
+      "times": [],
+      "time_unit": "",
+      "references": "Not explicitly specified for this item; see source comments."
+    },
+    "configurations.waning.high_factor": {
+      "matlab_name": "omega_high: factor 1.1",
+      "source": "Matlab/4 - Perdida de inmunidad/Decaimiento_D_Anticuerpos.m",
+      "units": "1",
+      "years": [],
+      "classification": "configurations",
+      "notes": "",
+      "times": [],
+      "time_unit": "",
+      "references": "Not explicitly specified for this item; see source comments."
+    },
+    "configurations.curve_times_months": {
+      "matlab_name": "t",
+      "source": "Matlab/4 - Perdida de inmunidad/CaidaDeAnticuerpos.m",
+      "units": "month",
+      "years": [],
+      "classification": "configurations",
+      "notes": "",
+      "times": [],
+      "time_unit": "",
+      "references": "Not explicitly specified for this item; see source comments."
+    },
+    "configurations.logistic_settings.incidence_f": {
+      "matlab_name": "logistic_settings.incidence_f",
+      "source": "Matlab/9 - Parametrización Revisada/main_BD_ParamRev2016_2040.m",
+      "units": "(dimensionless saturation factor, year^-1 speed)",
+      "years": [],
+      "classification": "configurations",
+      "notes": "",
+      "times": [],
+      "time_unit": "",
+      "references": "Not explicitly specified for this item; see source comments."
+    },
+    "configurations.logistic_settings.incidence_m": {
+      "matlab_name": "logistic_settings.incidence_m",
+      "source": "Matlab/9 - Parametrización Revisada/main_BD_ParamRev2016_2040.m",
+      "units": "(dimensionless saturation factor, year^-1 speed)",
+      "years": [],
+      "classification": "configurations",
+      "notes": "",
+      "times": [],
+      "time_unit": "",
+      "references": "Not explicitly specified for this item; see source comments."
+    },
+    "configurations.logistic_settings.PL": {
+      "matlab_name": "logistic_settings.PL",
+      "source": "Matlab/9 - Parametrización Revisada/main_BD_ParamRev2016_2040.m",
+      "units": "(dimensionless saturation factor, year^-1 speed)",
+      "years": [],
+      "classification": "configurations",
+      "notes": "",
+      "times": [],
+      "time_unit": "",
+      "references": "Not explicitly specified for this item; see source comments."
+    },
+    "configurations.logistic_settings.PH": {
+      "matlab_name": "logistic_settings.PH",
+      "source": "Matlab/9 - Parametrización Revisada/main_BD_ParamRev2016_2040.m",
+      "units": "(dimensionless saturation factor, year^-1 speed)",
+      "years": [],
+      "classification": "configurations",
+      "notes": "",
+      "times": [],
+      "time_unit": "",
+      "references": "Not explicitly specified for this item; see source comments."
+    },
+    "configurations.logistic_settings.PrC": {
+      "matlab_name": "logistic_settings.PrC",
+      "source": "Matlab/9 - Parametrización Revisada/main_BD_ParamRev2016_2040.m",
+      "units": "(dimensionless saturation factor, year^-1 speed)",
+      "years": [],
+      "classification": "configurations",
+      "notes": "",
+      "times": [],
+      "time_unit": "",
+      "references": "Not explicitly specified for this item; see source comments."
+    },
+    "configurations.midpoint_years.incidence_f": {
+      "matlab_name": "t0",
+      "source": "Matlab/9 - Parametrización Revisada/main_BD_ParamRev2016_2040.m",
+      "units": "calendar_year",
+      "years": [],
+      "classification": "configurations",
+      "notes": "",
+      "times": [],
+      "time_unit": "",
+      "references": "Not explicitly specified for this item; see source comments."
+    },
+    "configurations.midpoint_years.incidence_m": {
+      "matlab_name": "t0",
+      "source": "Matlab/9 - Parametrización Revisada/main_BD_ParamRev2016_2040.m",
+      "units": "calendar_year",
+      "years": [],
+      "classification": "configurations",
+      "notes": "",
+      "times": [],
+      "time_unit": "",
+      "references": "Not explicitly specified for this item; see source comments."
+    },
+    "configurations.midpoint_years.PL": {
+      "matlab_name": "t0",
+      "source": "Matlab/9 - Parametrización Revisada/main_BD_ParamRev2016_2040.m",
+      "units": "calendar_year",
+      "years": [],
+      "classification": "configurations",
+      "notes": "",
+      "times": [],
+      "time_unit": "",
+      "references": "Not explicitly specified for this item; see source comments."
+    },
+    "configurations.midpoint_years.PH": {
+      "matlab_name": "t0",
+      "source": "Matlab/9 - Parametrización Revisada/main_BD_ParamRev2016_2040.m",
+      "units": "calendar_year",
+      "years": [],
+      "classification": "configurations",
+      "notes": "",
+      "times": [],
+      "time_unit": "",
+      "references": "Not explicitly specified for this item; see source comments."
+    },
+    "configurations.midpoint_years.PrC": {
+      "matlab_name": "t0",
+      "source": "Matlab/9 - Parametrización Revisada/main_BD_ParamRev2016_2040.m",
+      "units": "calendar_year",
+      "years": [],
+      "classification": "configurations",
+      "notes": "",
+      "times": [],
+      "time_unit": "",
+      "references": "Not explicitly specified for this item; see source comments."
+    }
+  }
+}

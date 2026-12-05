@@ -1,0 +1,137 @@
+{
+  "vaccination_populations": [
+    "poblacion_total",
+    "quinquenio_15_19"
+  ],
+  "demography_mode": "constant_population_differentiated",
+  "duration_years": 8,
+  "years": [
+    2016,
+    2023
+  ],
+  "integration": "LSODA, annual restarts, rtol=1e-10, atol=1e-13",
+  "other_rates_policy": "Unchanged central rates, including original linear interpolation towards 2024 for non-vaccination parameters during 2023.",
+  "betas": [
+    0.025636122368848543,
+    0.06014420963108964
+  ],
+  "beta_policy": "Fixed archived anchor2016, no new calibration",
+  "initial_state": [
+    0.9409056042577931,
+    0.027775595742206824,
+    0.024,
+    0.0062832,
+    0.0007176,
+    0.00031800000000000003,
+    0.95,
+    0.05
+  ],
+  "baseline_parameters_equal": true,
+  "baseline_8_state_trajectories_bitwise_equal": true,
+  "baseline_augmented_trajectories_bitwise_equal": true,
+  "baseline_annual_incidence_bitwise_equal": true,
+  "max_trajectory_difference_between_populations": 0.5485306563280868,
+  "checks": {
+    "poblacion_total": {
+      "min_state": 0.0002539054798755725,
+      "max_population_error": 1.7763568394002505e-15,
+      "validation": {
+        "demography_mode": "constant_population_differentiated",
+        "max_total_change_f": 1.2212453270876722e-15,
+        "max_total_change_m": 1.7763568394002505e-15,
+        "finite": true,
+        "negative_tolerance": 2e-12,
+        "nonnegative_within_tolerance": true,
+        "minimum_by_compartment": {
+          "Sf": 0.005491965240381245,
+          "Vf": 0.027775595742206824,
+          "If": 0.00042311377385430434,
+          "L": 0.003696517580527532,
+          "H": 0.0007176,
+          "Cf": 0.00031800000000000003,
+          "Sm": 0.95,
+          "Im": 0.0002539054798755725
+        },
+        "max_balance_residual_f": 6.245343326695407e-16,
+        "max_balance_residual_m": 1.3877787807814457e-17,
+        "final_state": {
+          "Sf": 0.03680033879628587,
+          "Vf": 0.9535616925769865,
+          "If": 0.00042311377385430434,
+          "L": 0.003696517580527532,
+          "H": 0.0008164338370996469,
+          "Cf": 0.004701903435245176,
+          "Sm": 0.9997460945201261,
+          "Im": 0.0002539054798755725
+        },
+        "final_Nf": 0.999999999999999,
+        "final_Nm": 1.0000000000000016
+      },
+      "max_8_vs_13_state_integration_difference": 0.0
+    },
+    "quinquenio_15_19": {
+      "min_state": 0.00025747034639855105,
+      "max_population_error": 1.7763568394002505e-15,
+      "validation": {
+        "demography_mode": "constant_population_differentiated",
+        "max_total_change_f": 1.7763568394002505e-15,
+        "max_total_change_m": 1.3322676295501878e-15,
+        "finite": true,
+        "negative_tolerance": 2e-12,
+        "nonnegative_within_tolerance": true,
+        "minimum_by_compartment": {
+          "Sf": 0.08931729243272933,
+          "Vf": 0.027775595742206824,
+          "If": 0.000429317338475561,
+          "L": 0.003748897722662885,
+          "H": 0.0007176,
+          "Cf": 0.00031800000000000003,
+          "Sm": 0.95,
+          "Im": 0.0002574703463967269
+        },
+        "max_balance_residual_f": 1.9353686405224058e-16,
+        "max_balance_residual_m": 1.3877787807814457e-17,
+        "final_state": {
+          "Sf": 0.1458487214670629,
+          "Vf": 0.8443935880864117,
+          "If": 0.000429317338475561,
+          "L": 0.003748897722662885,
+          "H": 0.0008278950594100673,
+          "Cf": 0.0047515803259783294,
+          "Sm": 0.9997425296536041,
+          "Im": 0.0002574703463967269
+        },
+        "final_Nf": 1.0000000000000013,
+        "final_Nm": 1.0000000000000009
+      },
+      "max_8_vs_13_state_integration_difference": 2.017608302651297e-12
+    }
+  },
+  "annual_cases_sum": {
+    "HPV_f": {
+      "total_cases_sum": 6387.111177705708,
+      "quinquenio_cases_sum": 14479.419235439776
+    },
+    "LSIL": {
+      "total_cases_sum": 660345.1373162053,
+      "quinquenio_cases_sum": 669758.8757672677
+    },
+    "HSIL": {
+      "total_cases_sum": 241277.22861532524,
+      "quinquenio_cases_sum": 243864.46911287686
+    },
+    "CC": {
+      "total_cases_sum": 181068.6621920177,
+      "quinquenio_cases_sum": 182856.45365122342
+    }
+  },
+  "test_summary": {
+    "tests_run": 57,
+    "failures": 0,
+    "errors": 0,
+    "least_squares_calls": 0,
+    "antibody_fit_calls": 0
+  },
+  "least_squares_calls": 0,
+  "elapsed_seconds": 4.332553500076756
+}

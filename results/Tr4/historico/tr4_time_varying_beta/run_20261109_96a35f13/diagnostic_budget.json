@@ -1,0 +1,7 @@
+{
+  "actual_simulations": 19,
+  "elapsed_seconds": 0.642929199966602,
+  "max_simulations": 120,
+  "max_seconds": 60.0,
+  "scope": "strict training reevaluation and optional focal diagnostics; no optimization"
+}

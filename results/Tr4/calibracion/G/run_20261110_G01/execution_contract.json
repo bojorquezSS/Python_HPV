@@ -1,0 +1,261 @@
+{
+  "model": "G: F with three jointly bounded conditional CI",
+  "names": [
+    "If0",
+    "L0",
+    "H0",
+    "beta_f1",
+    "beta_m1",
+    "a2",
+    "a3",
+    "a4",
+    "PL1",
+    "PH1",
+    "PrC1",
+    "b2",
+    "b3",
+    "b4"
+  ],
+  "free_parameters": 14,
+  "conditioning": {
+    "vf0": 0.0,
+    "cf0": 0.00031800000000000003,
+    "im0": 0.05,
+    "gamma_f": 0.72,
+    "gamma_m": 1.36,
+    "r_I": 0.32,
+    "r_L": 0.22,
+    "eV": 0.93
+  },
+  "budget": {
+    "starts": 6,
+    "block_nfev": [
+      10,
+      15,
+      80
+    ],
+    "simulations_per_start": 1500,
+    "max_simulations": 9000,
+    "max_seconds": 1800.0,
+    "diagnostic_max_simulations": 180,
+    "diagnostic_max_seconds": 90.0
+  },
+  "domains": {
+    "If0": [
+      0.021,
+      0.028
+    ],
+    "L0": [
+      0.0053856,
+      0.0072336
+    ],
+    "H0": [
+      0.0005911,
+      0.0008556
+    ]
+  },
+  "domains_interpretation": {
+    "If0": "Conditional R521 interpretation for If outside lesions; not independently verified",
+    "L0": "Sensitivity conditional on general LSIL prevalence fixed at 0.0528; not a complete confidence interval",
+    "H0": "Sensitivity conditional on general HSIL prevalence fixed at 0.0023; not a complete confidence interval",
+    "joint_95_percent_region": false
+  },
+  "authorization": "User explicitly approved all three domains and execution of G with fourteen estimated parameters, frozen F equations and budgets; stop after G.",
+  "authorized_scenarios": [
+    "G"
+  ],
+  "seeds": {
+    "G": [
+      {
+        "label": "central_F2_rates",
+        "theta": [
+          0.024,
+          0.0062832,
+          0.0007176,
+          0.010150728129777815,
+          4.13562094288433,
+          1.807822131707288,
+          0.8277001108883222,
+          1.6210326413908498,
+          0.032600404442278165,
+          0.002475541062820709,
+          0.0049113132310369375,
+          1.6669821932218447,
+          1.5586469246141483,
+          3.9416540949073733
+        ]
+      },
+      {
+        "label": "central_F1_rates",
+        "theta": [
+          0.024,
+          0.0062832,
+          0.0007176,
+          0.009170030639152374,
+          118.88968344501393,
+          1.6641879419721683,
+          0.8603577669164413,
+          1.2412274668553755,
+          1.3188651478158828,
+          0.04405497105165605,
+          0.6249397355803421,
+          1.159491982354651,
+          0.8495082349348795,
+          1.544323687496465
+        ]
+      },
+      {
+        "label": "central_E2_rates",
+        "theta": [
+          0.024,
+          0.0062832,
+          0.0007176,
+          0.011517108392120485,
+          2.725596146749606,
+          1.6483830115970068,
+          0.7773644818296581,
+          1.2942445395081439,
+          0.035904717352665975,
+          0.002403316458944096,
+          0.001686130938641479,
+          1.7925567762233943,
+          1.7925567762233943,
+          1.7925567762233943
+        ]
+      },
+      {
+        "label": "central_numeric_rates",
+        "theta": [
+          0.024,
+          0.0062832,
+          0.0007176,
+          0.1,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.1,
+          0.1,
+          0.05,
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "label": "lower_quartile_F2_rates",
+        "theta": [
+          0.02275,
+          0.0058476,
+          0.000657225,
+          0.010150728129777815,
+          4.13562094288433,
+          1.807822131707288,
+          0.8277001108883222,
+          1.6210326413908498,
+          0.032600404442278165,
+          0.002475541062820709,
+          0.0049113132310369375,
+          1.6669821932218447,
+          1.5586469246141483,
+          3.9416540949073733
+        ]
+      },
+      {
+        "label": "upper_quartile_F2_rates",
+        "theta": [
+          0.026250000000000002,
+          0.0067716,
+          0.000789475,
+          0.010150728129777815,
+          4.13562094288433,
+          1.807822131707288,
+          0.8277001108883222,
+          1.6210326413908498,
+          0.032600404442278165,
+          0.002475541062820709,
+          0.0049113132310369375,
+          1.6669821932218447,
+          1.5586469246141483,
+          3.9416540949073733
+        ]
+      }
+    ]
+  },
+  "seed_rule": "First four use exact central CI with F2/F1/embedded E2/numeric rates; last two use 25%/75% box positions and F2 rates. All fourteen coordinates subsequently free.",
+  "central_epidemiological_seed": [
+    0.024,
+    0.0062832,
+    0.0007176
+  ],
+  "central_full_seed_state": [
+    0.9686811999999999,
+    0.0,
+    0.024,
+    0.0062832,
+    0.0007176,
+    0.00031800000000000003,
+    0.95,
+    0.05
+  ],
+  "coordinate_transform": "Three affine unit-box CI; eleven scaled log1p rates/factors",
+  "coordinate_scales": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "rate_encoding_scales": [
+    0.1,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.1,
+    0.1,
+    0.05,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "optimizer": {
+    "method": "TRF",
+    "loss": "linear",
+    "ftol": 1e-07,
+    "xtol": 1e-07,
+    "gtol": 1e-06,
+    "finite_difference": "2e-5*max(abs(z),1), feasible forward/backward"
+  },
+  "selection_rule": "Numerically admissible and strictly verified candidates; joint solver convergence preferred, then lowest J_bal in that category; otherwise lowest J_bal provisional. Seed order breaks ties. J_raw is descriptive only. No clinical acceptance is implied.",
+  "rtol": 1e-09,
+  "atol": 1e-12,
+  "strict_rtol": 1e-11,
+  "strict_atol": 1e-14,
+  "max_step": 0.2,
+  "prevalence_residuals": 0,
+  "references_refitted": false,
+  "source_hashes": {
+    "src/hpv/models/tr4/joint_epidemiological_CI_experiment_G.py": "9a46877d70974792cb027cc9b216aa9268a67007ce5290ebd9d1ba8acc0c082d",
+    "src/hpv/models/tr4/four_progression_blocks_experiment_F.py": "48001f7edc610f5e7b5547e80323c567ac13ad6a8a1cef92be48e9e5f86dbf9b",
+    "src/hpv/models/tr4/equations.py": "e6eeb48ab0482372a7bff2b1c6173980c9dba51ae7f9e08e23b343d4577ca0bc",
+    "src/hpv/parameters/initial_conditions.py": "bb3e4b87d1ce5533dc2a45963ba6ba32d4358fd12e46eea9cebf518b16ad20da",
+    "tests/test_tr4_joint_epidemiological_CI_experiment_G.py": "f8969afe93bb65906d523e48daf7acdee6073eb8e353c5811434becc4f982da6",
+    "docs/tr4_joint_epidemiological_CI_experiment_G_protocol.md": "15703f70324c0fa0b2cdbbad24e9780fdb30bc01d3142d661b846d91ec01be48"
+  },
+  "created_utc": "2026-11-11T01:57:38.847165+00:00",
+  "versions": {
+    "python": "3.13.16",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1"
+  }
+}

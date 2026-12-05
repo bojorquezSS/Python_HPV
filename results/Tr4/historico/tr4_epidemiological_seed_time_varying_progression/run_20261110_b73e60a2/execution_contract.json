@@ -1,0 +1,184 @@
+{
+  "model": "D_M3_zero_Vf0_epidemiological_seeds",
+  "names": [
+    "If0",
+    "L0",
+    "H0",
+    "beta_f1",
+    "beta_m1",
+    "a2",
+    "PL",
+    "PH",
+    "PrC",
+    "b2"
+  ],
+  "free_parameters": 10,
+  "conditioning": {
+    "vf0": 0.0,
+    "cf0": 0.00031800000000000003,
+    "im0": 0.05,
+    "gamma_f": 0.72,
+    "gamma_m": 1.36,
+    "r_I": 0.32,
+    "r_L": 0.22,
+    "eV": 0.93
+  },
+  "central_epidemiological_seed": [
+    0.024,
+    0.0062832,
+    0.0007176
+  ],
+  "central_full_seed_state": [
+    0.9686811999999999,
+    0.0,
+    0.024,
+    0.0062832,
+    0.0007176,
+    0.00031800000000000003,
+    0.95,
+    0.05
+  ],
+  "seeds": [
+    {
+      "label": "epidemiological_primary",
+      "theta": [
+        0.024,
+        0.0062832,
+        0.0007176,
+        0.007774463232203078,
+        35.9645174230277,
+        2.2223483999078364,
+        0.12607889894902483,
+        0.046783940769472177,
+        0.23480447163205953,
+        1.0
+      ]
+    },
+    {
+      "label": "epidemiological_numeric",
+      "theta": [
+        0.024,
+        0.0062832,
+        0.0007176,
+        0.1,
+        1.0,
+        1.0,
+        0.1,
+        0.1,
+        0.05,
+        1.0
+      ]
+    },
+    {
+      "label": "epidemiological_M1B_rates",
+      "theta": [
+        0.024,
+        0.0062832,
+        0.0007176,
+        0.010098273026854438,
+        179.73059534979762,
+        1.045430834228871,
+        2.451304102902968,
+        0.06610679178100064,
+        0.8437956613180275,
+        1.0
+      ]
+    },
+    {
+      "label": "alternative_small_CI",
+      "theta": [
+        0.0024000000000000002,
+        0.00062832,
+        7.176e-05,
+        0.18883486579455078,
+        5.668443229540628,
+        1.2265941982562525,
+        0.3153171294522032,
+        0.06199903866934461,
+        0.1241804952376538,
+        0.8
+      ]
+    },
+    {
+      "label": "alternative_half_CI",
+      "theta": [
+        0.012,
+        0.0031416,
+        0.0003588,
+        0.07752877689054974,
+        0.6551860691977416,
+        1.2447364055144174,
+        0.0605180734907816,
+        0.37699275264957854,
+        0.010714707366400454,
+        1.2
+      ]
+    },
+    {
+      "label": "alternative_large_CI_M3_rates",
+      "theta": [
+        0.036000000000000004,
+        0.0094248,
+        0.0010764,
+        0.010171940826003908,
+        155.5818400665853,
+        1.086469695699353,
+        1.990994006968518,
+        0.05745080313851736,
+        0.7144151506246579,
+        1.1245254144479775
+      ]
+    }
+  ],
+  "budget": {
+    "starts": 6,
+    "block_nfev": [
+      10,
+      15,
+      80
+    ],
+    "simulations_per_start": 1100,
+    "max_simulations": 6600,
+    "max_seconds": 1320.0,
+    "diagnostic_max_simulations": 120,
+    "diagnostic_max_seconds": 60.0
+  },
+  "no_prevalence_residuals_or_priors": true,
+  "selection_rule": "Numerically admissible and strictly verified candidates; joint solver convergence preferred, then lowest J_bal in that category; otherwise lowest J_bal provisional. Seed order breaks ties. J_raw is descriptive only. No clinical acceptance is implied.",
+  "method": "least_squares/trf, linear loss, LSODA",
+  "rtol": 1e-09,
+  "atol": 1e-12,
+  "max_step": 0.2,
+  "optimizer": {
+    "ftol": 1e-07,
+    "xtol": 1e-07,
+    "gtol": 1e-06
+  },
+  "coordinate_scales": [
+    0.01,
+    0.005,
+    0.001,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "rate_encoding_scales": [
+    0.1,
+    1.0,
+    1.0,
+    0.1,
+    0.1,
+    0.05,
+    1.0
+  ],
+  "created_utc": "2026-11-10T18:57:56.841172+00:00",
+  "versions": {
+    "python": "3.13.16",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1"
+  }
+}

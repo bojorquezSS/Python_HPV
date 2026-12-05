@@ -1,0 +1,16 @@
+{
+  "unittest_returncode": 0,
+  "log": "validation_tr4.txt",
+  "compiled_files": [
+    "src\\hpv\\models\\tr4\\stage2_constrained_calibration.py",
+    "examples\\tr4_stage2_constrained_report.py",
+    "tests\\test_tr4_stage2_constrained.py"
+  ],
+  "function_comments_checked": 25,
+  "protected_hashes_match": true,
+  "protected_files": 371,
+  "objectives_equal_sum_of_indicator_SSE": true,
+  "all_25_selected_candidates_respect_constraints": true,
+  "nested_domain_audit_verified": true,
+  "figures_label_nonconverged_candidates": true
+}

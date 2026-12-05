@@ -1,0 +1,26 @@
+{
+  "demography.py": {
+    "before": "595ac46528c3fbdd6c230d77cc0d1187eb3e62fd305919b5b51f4ab28d7a727a",
+    "after": "cdcaa0cb4866bea4d9fcddd11680eb027ccfb632d4ad3b86ce4ea1b5e404b6ae"
+  },
+  "__init__.py": {
+    "before": "76fdfafc3864124655e6a7a774b524a0cfd18ea34bc7918c2fc3e0d8d5775585",
+    "after": "76fdfafc3864124655e6a7a774b524a0cfd18ea34bc7918c2fc3e0d8d5775585"
+  },
+  "transmission.py": {
+    "before": "ba236dabdb7b5d2499b54c8382b0c4bb80c74982990837b3659038bf578f4fa4",
+    "after": "b982e2f78b0108c0794289182e669050c88ab1dab4610bf169c00f2a1540f241"
+  },
+  "progression.py": {
+    "before": "45c79d80443b0804be3f9e4a3b9fac8d1807d67294aa080caf8bfc11823fb4d9",
+    "after": "90a3fde93cf0583cb935e1ec663c10afce71ed795ba6b5431b4500ae7357d8d9"
+  },
+  "waning.py": {
+    "before": "8b7426ff8d7c7f8ca277dfbfca466e51bbfe024b651479635d41b01a475f82b3",
+    "after": "135f02baff9a7c1d210c4d4218b51d944964970c1804a6488244f47a28bbeba6"
+  },
+  "projections.py": {
+    "before": "c4ae8b5869a8b93cb749299415660d8cc5832f31dc300b5e1f267078f60bbaf5",
+    "after": "b791df269166df0bf91e7e5e3fe74d6aebf70b09647b3e29b89b76575a844c48"
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "selected_label": "strict_vaccinated_seed",
+  "converged": false,
+  "theta": {
+    "Vf0": 0.9955971684926825,
+    "If0": 1.1020978229260943e-35,
+    "L0": 0.002584797845349481,
+    "H0": 3.902297809749437e-10,
+    "Cf0": 0.0018180332716903145,
+    "Im0": 0.009798589625116892,
+    "beta_f": 1.5500978950787117,
+    "beta_m": 1.6927757573112743,
+    "PL": 1.8773145820436992,
+    "PH": 0.06830966894071398,
+    "PrC": 1.162316555256802
+  },
+  "J": 3.3111150950327484,
+  "J_reference_2B2": 4.088670929142995,
+  "selected_record": {
+    "label": "strict_vaccinated_seed",
+    "theta_initial": [
+      0.9943077919480059,
+      7.725183985729277e-36,
+      0.0025835438965829518,
+      1.3181379556238322e-08,
+      0.0031086501399281785,
+      0.012353285256010794,
+      1.23015290705702,
+      2.132552126544204,
+      1.8773789548208504,
+      0.0683249335013113,
+      1.1619505038223585
+    ],
+    "theta": [
+      0.9955971684926825,
+      1.1020978229260943e-35,
+      0.002584797845349481,
+      3.902297809749437e-10,
+      0.0018180332716903145,
+      0.009798589625116892,
+      1.5500978950787117,
+      1.6927757573112743,
+      1.8773145820436992,
+      0.06830966894071398,
+      1.162316555256802
+    ],
+    "J": 3.311115095052123,
+    "success": false,
+    "status": 0,
+    "message": "The maximum number of function evaluations is exceeded.",
+    "nfev": 30,
+    "njev": 19,
+    "active_coordinate_mask": [
+      0,
+      -1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "optimality": 0.4980506198836714,
+    "budget_exhausted": true,
+    "numerical_failure": false,
+    "actual_simulations": 239,
+    "elapsed_seconds": 24.433395300002303,
+    "final_is_checkpoint": false,
+    "parent_candidate": "vaccinated_seed",
+    "J_strict": 3.311115095052123,
+    "J_reference_tolerances": 3.3111150950327484
+  },
+  "best_converged_label": "cancer_stock_seed",
+  "not_global_minimum_claim": true,
+  "ensemble_members": {
+    "0.01/all_admissible": [
+      "previous_central",
+      "vaccinated_seed",
+      "male_reservoir_seed",
+      "simplex_seed_20261105",
+      "strict_male_reservoir_seed",
+      "strict_simplex_seed_20261105",
+      "strict_vaccinated_seed"
+    ],
+    "0.01/converged_only": [],
+    "0.01/budget_or_failure_only": [
+      "previous_central",
+      "vaccinated_seed",
+      "male_reservoir_seed",
+      "simplex_seed_20261105",
+      "strict_male_reservoir_seed",
+      "strict_simplex_seed_20261105",
+      "strict_vaccinated_seed"
+    ],
+    "0.05/all_admissible": [
+      "previous_central",
+      "previous_joint",
+      "small_reservoir",
+      "vaccinated_seed",
+      "cancer_stock_seed",
+      "male_reservoir_seed",
+      "fast_progression_seed",
+      "simplex_seed_20261105",
+      "strict_male_reservoir_seed",
+      "strict_simplex_seed_20261105",
+      "strict_vaccinated_seed"
+    ],
+    "0.05/converged_only": [
+      "previous_joint",
+      "small_reservoir",
+      "cancer_stock_seed",
+      "fast_progression_seed"
+    ],
+    "0.05/budget_or_failure_only": [
+      "previous_central",
+      "vaccinated_seed",
+      "male_reservoir_seed",
+      "simplex_seed_20261105",
+      "strict_male_reservoir_seed",
+      "strict_simplex_seed_20261105",
+      "strict_vaccinated_seed"
+    ]
+  }
+}

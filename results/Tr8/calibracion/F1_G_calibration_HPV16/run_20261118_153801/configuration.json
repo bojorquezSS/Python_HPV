@@ -1,0 +1,421 @@
+{
+  "origin": "calibrated_in_Tr6_transferred_to_Tr8",
+  "optimization_performed": false,
+  "source_Tr6_run": "G:\\Mi unidad\\4 - Simulación\\Python_HPV\\results\\Tr6\\calibracion\\F1_G_calibration_HPV16\\run_20261114_121125",
+  "vaccination_formulation": "weighted_coverage",
+  "vaccination_flow": "k_f*Sf; no additional population weight",
+  "k_m": 0.0,
+  "Vf0": 0.0,
+  "Vm0": 0.0,
+  "vaccination_nodes": {
+    "years": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023
+    ],
+    "P15_19_f": [
+      5666681.0,
+      5670370.0,
+      5665627.0,
+      5647119.0,
+      5618427.0,
+      5589928.0,
+      5571193.0,
+      5564568.0
+    ],
+    "P15_49_f": [
+      33866746.0,
+      34153811.0,
+      34429935.0,
+      34689270.0,
+      34920702.0,
+      35124131.0,
+      35326534.0,
+      35530472.0
+    ],
+    "weights": [
+      0.1673228659169086,
+      0.1660245177324428,
+      0.16455526273866042,
+      0.16279152025972296,
+      0.1608910095793607,
+      0.15914779500167564,
+      0.1577056215025227,
+      0.15661396223500773
+    ],
+    "coverage_f": [
+      0.9836,
+      0.9921,
+      0.9884,
+      0.97,
+      0.1122,
+      0.0045,
+      0.4801,
+      0.5775
+    ],
+    "effective_coverage_f": [
+      0.1645787709158713,
+      0.16471292404235652,
+      0.16264642169089194,
+      0.15790777465193126,
+      0.01805197127480427,
+      0.0007161650775075404,
+      0.07571446888336116,
+      0.09044456319071696
+    ],
+    "k_f": [
+      0.17981921536244508,
+      0.17997980967608884,
+      0.17750886243751016,
+      0.1718657394456812,
+      0.018216895933286462,
+      0.0007164216462209604,
+      0.07873423871617574,
+      0.09479932982018868
+    ],
+    "k_f_unweighted": [
+      4.110473944151986,
+      4.8408925195091586,
+      4.456750180869814,
+      3.506557897319981,
+      0.11900878658220215,
+      0.004510155477886019,
+      0.6541187935924669,
+      0.8615658321849086
+    ],
+    "k_f_weighted_rate": [
+      0.6877762806122891,
+      0.8037068459460981,
+      0.7333816969736046,
+      0.5708378909834572,
+      0.01914744382202518,
+      0.0007177812994202886,
+      0.10315821087998037,
+      0.13493323870478027
+    ],
+    "effective_coverage_weighted_rate": [
+      0.49730732545625367,
+      0.5523335458939617,
+      0.5197179276612849,
+      0.434948211505136,
+      0.018965295927716456,
+      0.0007175237560470146,
+      0.09801574153098053,
+      0.12622575595889712
+    ],
+    "k_m": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "target_years": 1.0,
+    "vaccination_formulation": "weighted_coverage",
+    "quinquennia": [
+      "15_19"
+    ]
+  },
+  "method": "LSODA",
+  "rtol": 1e-11,
+  "atol": 1e-14,
+  "max_step": 0.2,
+  "dense": true,
+  "check_quadrature": true,
+  "demography_mode": "constant_population_differentiated",
+  "calendar": {
+    "origin_year": 2016,
+    "end_year_exclusive": 2024,
+    "time_units": "years_since_2016",
+    "parameter_blocks": [
+      {
+        "start_year": 2016,
+        "end_year_exclusive": 2019,
+        "transmission_multiplier": 1.0,
+        "progression_multiplier": 1.0
+      },
+      {
+        "start_year": 2019,
+        "end_year_exclusive": 2020,
+        "transmission_multiplier": "a2",
+        "progression_multiplier": "b2"
+      },
+      {
+        "start_year": 2020,
+        "end_year_exclusive": 2022,
+        "transmission_multiplier": "a3",
+        "progression_multiplier": "b3"
+      },
+      {
+        "start_year": 2022,
+        "end_year_exclusive": 2024,
+        "transmission_multiplier": "a4",
+        "progression_multiplier": "b4"
+      }
+    ],
+    "provider_closures": [
+      2021,
+      2023
+    ],
+    "provider_interpolation": "existing segment_parameter_at; preserve each segment interpolation and closure",
+    "annual_endpoint_policy": "provider fixed to the integrated annual year through its final endpoint",
+    "state_transition": "carry all eight states across annual and 2022 segment boundaries",
+    "accumulator_transition": "reset four annual accumulators to zero at each annual start",
+    "provider_phase_labels_are_not_validation_sets": true
+  },
+  "observation_processing": {
+    "arm": "B_temporal",
+    "temporal_weights": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.3,
+      0.3,
+      1.5,
+      1.5
+    ],
+    "comparable_observations": 31,
+    "annual_prediction_cells": 32,
+    "missing_observation": {
+      "year": 2016,
+      "indicator": "CC"
+    }
+  },
+  "conditioning": {
+    "vf0": 0.0,
+    "cf0": 0.00031800000000000003,
+    "im0": 0.05,
+    "gamma_f": 0.72,
+    "gamma_m": 1.36,
+    "r_I": 0.32,
+    "r_L": 0.22,
+    "eV": 0.93
+  },
+  "demographic_segments": [
+    {
+      "years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021
+      ],
+      "demographic": [
+        [
+          0.023438261775901505,
+          0.02476341649762792,
+          0.12907997095512397
+        ],
+        [
+          0.023855952277483602,
+          0.025418464095000842,
+          0.12908665192608104
+        ],
+        [
+          0.024262448668271614,
+          0.025670250471338894,
+          0.1291345300924163
+        ],
+        [
+          0.02464142421045307,
+          0.025808839824342747,
+          0.12926567887794807
+        ],
+        [
+          0.025490895665058362,
+          0.027416479726301346,
+          0.13247761620139167
+        ],
+        [
+          0.025815271991977234,
+          0.027588426849529613,
+          0.13282516334127453
+        ]
+      ]
+    },
+    {
+      "years": [
+        2022,
+        2023
+      ],
+      "demographic": [
+        [
+          0.025131337777985555,
+          0.025516850844651016,
+          0.12924175184067552
+        ],
+        [
+          0.025155147475593068,
+          0.025309119527580016,
+          0.12930273330733905
+        ]
+      ]
+    }
+  ],
+  "source_methodology": {
+    "vaccination_formulation": "weighted_coverage",
+    "seed_adaptation": "Primary start is the corresponding autonomous selected Tr4 F1/G solution. Archived predecessor rate vectors (E1/E2/F2 and common_configuration) are not read; unavailable rates are replaced by the corresponding selected F1/G rates. Recoverable central CI, 25%/75% G box positions, original numeric rates and explicit progression/transmission perturbations are retained. Six starts and original search budgets are preserved. This is a documented transfer of the initialization strategy, not an exact reproduction of the historical multistart seeds.",
+    "omega_fixed": true,
+    "alpha": 0.01,
+    "variant": "central",
+    "arm": "B_temporal",
+    "search_tolerances": {
+      "rtol": 1e-09,
+      "atol": 1e-12
+    },
+    "strict_tolerances": {
+      "rtol": 1e-11,
+      "atol": 1e-14
+    },
+    "max_step": 0.2,
+    "optimizer": {
+      "method": "trf",
+      "loss": "linear",
+      "ftol": 1e-07,
+      "xtol": 1e-07,
+      "gtol": 1e-06,
+      "jacobian": "Original feasible forward/backward differences: 2e-5*max(abs(z), coordinate_scale)"
+    },
+    "selection": "Strictly verified joint-converged candidates first, then minimum strict J_bal; otherwise provisional minimum strict J_bal; seed order breaks ties",
+    "inputs": "src/hpv/calibrations/tr4/selected/scientific_configuration.json",
+    "epidemiological_acceptance": "Not established by numerical convergence",
+    "fixed_conditioning": {
+      "vf0": 0.0,
+      "cf0": 0.00031800000000000003,
+      "im0": 0.05,
+      "gamma_f": 0.72,
+      "gamma_m": 1.36,
+      "r_I": 0.32,
+      "r_L": 0.22,
+      "eV": 0.93
+    },
+    "calendar": {
+      "origin_year": 2016,
+      "end_year_exclusive": 2024,
+      "time_units": "years_since_2016",
+      "parameter_blocks": [
+        {
+          "start_year": 2016,
+          "end_year_exclusive": 2019,
+          "transmission_multiplier": 1.0,
+          "progression_multiplier": 1.0
+        },
+        {
+          "start_year": 2019,
+          "end_year_exclusive": 2020,
+          "transmission_multiplier": "a2",
+          "progression_multiplier": "b2"
+        },
+        {
+          "start_year": 2020,
+          "end_year_exclusive": 2022,
+          "transmission_multiplier": "a3",
+          "progression_multiplier": "b3"
+        },
+        {
+          "start_year": 2022,
+          "end_year_exclusive": 2024,
+          "transmission_multiplier": "a4",
+          "progression_multiplier": "b4"
+        }
+      ],
+      "provider_closures": [
+        2021,
+        2023
+      ],
+      "provider_interpolation": "existing segment_parameter_at; preserve each segment interpolation and closure",
+      "annual_endpoint_policy": "provider fixed to the integrated annual year through its final endpoint",
+      "state_transition": "carry all eight states across annual and 2022 segment boundaries",
+      "accumulator_transition": "reset four annual accumulators to zero at each annual start",
+      "provider_phase_labels_are_not_validation_sets": true
+    }
+  },
+  "numerical_checks": {
+    "F1_A16": {
+      "finite": true,
+      "nonnegative_within_tolerance": true,
+      "min_state": 0.0,
+      "min_accumulator": 0.0,
+      "max_balance_error": 1.5543122344752192e-15,
+      "negative_tolerance": 2e-13,
+      "max_quadrature_error_normalized": 3.162726157357465e-14,
+      "rtol": 1e-11,
+      "atol": 1e-14,
+      "rhs_calls": 850,
+      "method": "LSODA",
+      "demography_mode": "constant_population_differentiated",
+      "start_year": 2016,
+      "end_year_exclusive": 2024,
+      "complete_annual_intervals": 8,
+      "state_continuity_2022_error": 0.0,
+      "max_abs_Vm": 0.0
+    },
+    "F1_B16": {
+      "finite": true,
+      "nonnegative_within_tolerance": true,
+      "min_state": 0.0,
+      "min_accumulator": 0.0,
+      "max_balance_error": 1.7763568394002505e-15,
+      "negative_tolerance": 2e-13,
+      "max_quadrature_error_normalized": 3.174522276994107e-14,
+      "rtol": 1e-11,
+      "atol": 1e-14,
+      "rhs_calls": 851,
+      "method": "LSODA",
+      "demography_mode": "constant_population_differentiated",
+      "start_year": 2016,
+      "end_year_exclusive": 2024,
+      "complete_annual_intervals": 8,
+      "state_continuity_2022_error": 0.0,
+      "max_abs_Vm": 0.0
+    },
+    "G_A16": {
+      "finite": true,
+      "nonnegative_within_tolerance": true,
+      "min_state": 0.0,
+      "min_accumulator": 0.0,
+      "max_balance_error": 1.2212453270876722e-15,
+      "negative_tolerance": 2e-13,
+      "max_quadrature_error_normalized": 1.3676126203732153e-14,
+      "rtol": 1e-11,
+      "atol": 1e-14,
+      "rhs_calls": 800,
+      "method": "LSODA",
+      "demography_mode": "constant_population_differentiated",
+      "start_year": 2016,
+      "end_year_exclusive": 2024,
+      "complete_annual_intervals": 8,
+      "state_continuity_2022_error": 0.0,
+      "max_abs_Vm": 0.0
+    },
+    "G_B16": {
+      "finite": true,
+      "nonnegative_within_tolerance": true,
+      "min_state": 0.0,
+      "min_accumulator": 0.0,
+      "max_balance_error": 1.9984014443252818e-15,
+      "negative_tolerance": 2e-13,
+      "max_quadrature_error_normalized": 1.3391848394106454e-14,
+      "rtol": 1e-11,
+      "atol": 1e-14,
+      "rhs_calls": 821,
+      "method": "LSODA",
+      "demography_mode": "constant_population_differentiated",
+      "start_year": 2016,
+      "end_year_exclusive": 2024,
+      "complete_annual_intervals": 8,
+      "state_continuity_2022_error": 0.0,
+      "max_abs_Vm": 0.0
+    }
+  }
+}

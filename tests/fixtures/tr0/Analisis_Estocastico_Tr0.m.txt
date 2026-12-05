@@ -1,0 +1,179 @@
+%% SBS 19/10/2026
+
+
+%% ==============================================
+% ANÁLISIS ESTOCÁSTICO - MODELO Tr0
+% ===============================================
+
+% Se asume que s, X0, param y e ya están definidos.
+% Alternativa A: ruido proporcional a Cf.
+% La función modTr0 debe utilizar sigma*Cf(n)*W(n).
+
+clear 
+clc
+close all
+
+%% ==============================================
+% 0. Cargar parámetros
+% ===============================================
+
+load('BD_param.mat');
+
+%% Configuración
+
+numSim = 100;
+sigmaEst = 0.1;
+
+s.sim = 1;    % Una trayectoria por llamada
+rng(123);     % Reproducibilidad
+
+%% ==============================================
+% 1. Modelo determinista
+% ===============================================
+
+paramDet = param;
+paramDet.sigma = 0;
+
+[Mdet,nMdet] = modTr0(s,X0,paramDet);
+
+t = nMdet.t(:,1);
+CfDet = Mdet.Cf(:,1);
+
+numT = length(t);
+
+%% ==============================================
+% 2. Simulaciones estocásticas
+% ===============================================
+
+paramEst = param;
+paramEst.sigma = sigmaEst;
+
+CfSim = zeros(numT,numSim);
+
+for j = 1:numSim
+
+    [Mest,~] = modTr0(s,X0,paramEst);
+
+    CfSim(:,j) = Mest.Cf(:,1);
+
+end
+
+
+%% ==============================================
+% 3. Estadísticas por instante
+% Sin Statistics and Machine Learning Toolbox
+% ===============================================
+
+% Media de las trayectorias
+CfMedia = mean(CfSim,2);
+
+% Ordenar las simulaciones de menor a mayor
+% Cada fila corresponde a un instante de tiempo
+CfOrdenado = sort(CfSim,2);
+
+% Número de simulaciones
+N = size(CfSim,2);
+
+% Posiciones de los percentiles
+pos025 = 1 + (N-1)*0.025;
+pos975 = 1 + (N-1)*0.975;
+
+% Percentil 2.5 con interpolación lineal
+i = floor(pos025);
+a = pos025-i;
+
+CfP025 = (1-a)*CfOrdenado(:,i) ...
+       + a*CfOrdenado(:,i+1);
+
+% Percentil 97.5 con interpolación lineal
+i = floor(pos975);
+a = pos975-i;
+
+CfP975 = (1-a)*CfOrdenado(:,i) ...
+       + a*CfOrdenado(:,i+1);
+
+
+%% ==============================================
+% 4. Verificación de no negatividad
+% ===============================================
+
+negativos = any(CfSim < 0,1);
+
+fprintf('\n=== Análisis estocástico ===\n');
+fprintf('Sigma: %.6f\n',sigmaEst);
+fprintf('Simulaciones: %d\n',numSim);
+fprintf('Trayectorias negativas: %d\n',sum(negativos));
+fprintf('Porcentaje: %.2f %%\n',100*mean(negativos));
+fprintf('Mínimo global Cf: %.8f\n',min(CfSim(:)));
+
+
+
+%% ==============================================
+% 5. Gráfica comparativa de Cf
+% ===============================================
+% =========================
+% COLORES
+% =========================
+
+e.Color_S = F_hex2rgb('#1A66CC'); % Azul 
+e.Color_V = F_hex2rgb('#2E7D32'); % Verde
+e.Color_I = F_hex2rgb('#D91919'); % Rojo
+e.Color_R = F_hex2rgb('#bb98de'); % Lila
+e.Color_C = F_hex2rgb('#6F574E'); % Cafe
+
+% =========================
+% PARÁMETROS GRÁFICOS
+% =========================
+
+e.tituxy = 24; % Titulo de ejes
+e.ejesXY = 14; % Numeros de los ejes
+e.Leyend = 14; % Leyendas
+e.GroLin =  2; % Lineas
+e.tisubf = 14; % Titulos de las subfiguras
+
+figureHandle = figure;
+
+set(figureHandle,'Units','inches', ...
+    'Position',[1,1,8,5]);
+
+set(figureHandle,'Color','w');
+set(figureHandle,'InvertHardcopy','off');
+
+hold on
+grid on
+box on
+
+% Región entre percentiles
+fill([t;flipud(t)], ...
+     [CfP025;flipud(CfP975)], ...
+     e.Color_C, ...
+     'FaceAlpha',0.18, ...
+     'EdgeColor','none', ...
+     'DisplayName','Percentiles 2.5-97.5');
+
+% Media estocástica
+plot(t,CfMedia, ...
+    'Color',e.Color_C, ...
+    'LineWidth',e.GroLin, ...
+    'DisplayName','Media estocástica');
+
+% Modelo determinista
+plot(t,CfDet,'k--', ...
+    'LineWidth',e.GroLin, ...
+    'DisplayName','Determinista');
+
+% Línea de referencia en cero
+yline(0,':','Color',[0.5 0.5 0.5], ...
+    'HandleVisibility','off');
+
+title(sprintf('Cáncer cervicouterino - sigma = %.3f',sigmaEst));
+
+xlabel('Años');
+ylabel('Población normalizada');
+
+legend('Location','best');
+
+xlim([min(t) max(t)]);
+
+hold off
+

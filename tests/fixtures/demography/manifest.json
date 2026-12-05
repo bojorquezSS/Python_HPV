@@ -1,0 +1,23 @@
+{
+  "method": "Read-only byte copies of existing MATLAB outputs; no new MATLAB execution.",
+  "files": {
+    "main_BD_ParamRev2016_2040.m.txt": {
+      "source": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Matlab\\9 - Parametrizaci\u00f3n Revisada\\main_BD_ParamRev2016_2040.m",
+      "sha256": "9fbf82174343751089e2e53b5fab78d06ff39f02e4dc3f7f24f4e3dbc8e86209",
+      "bytes": 33156,
+      "workspace_source": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Matlab\\9 - Parametrizaci\u00f3n Revisada\\main_BD_ParamRev2016_2040.m"
+    },
+    "BD_Rev_2016a2040.mat": {
+      "source": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Matlab\\9 - Parametrizaci\u00f3n Revisada\\BD_Rev_2016a2040.mat",
+      "sha256": "65bdb24adaf35a3cf4baaeeefccddbe7412f8726b9d6f17fbd2a8599a3e08879",
+      "bytes": 4266,
+      "workspace_source": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Matlab\\9 - Parametrizaci\u00f3n Revisada\\BD_Rev_2016a2040.mat"
+    },
+    "BD_Rev_A2.mat": {
+      "source": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Matlab\\9 - Parametrizaci\u00f3n Revisada\\BD_Rev_A2.mat",
+      "sha256": "230ae6fe52c345232cd7805959bef28cd588e4d3137509e96f9fdf5c65a1c66a",
+      "bytes": 574,
+      "workspace_source": "G:\\Mi unidad\\4 - Simulaci\u00f3n\\Matlab\\9 - Parametrizaci\u00f3n Revisada\\BD_Rev_A2.mat"
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "reproducible_exactly": true,
+  "originals_unchanged": true,
+  "fixed_parameter_policy": "ea_2022_2023_rates_constant_over_2016_2040",
+  "bank_sha256": "236b08352b8a56b14e979e986b55a544b2592f6cb98def1d99a754883ab3e28d",
+  "scenario_checks": {
+    "E1": {
+      "minimum_state": 0.0,
+      "all_finite": true,
+      "shared_history_exact": true,
+      "max_male_population_error": 1.3322676295501878e-15,
+      "max_female_population_deviation": 9.942119300276886e-06,
+      "max_female_stochastic_balance_residual": 3.657097307599352e-16
+    },
+    "E2": {
+      "minimum_state": 0.0,
+      "all_finite": true,
+      "shared_history_exact": true,
+      "max_male_population_error": 9.992007221626409e-16,
+      "max_female_population_deviation": 8.684986766649416e-06,
+      "max_female_stochastic_balance_residual": 4.2432581360825165e-16
+    },
+    "E3": {
+      "minimum_state": 0.0,
+      "all_finite": true,
+      "shared_history_exact": true,
+      "max_male_population_error": 9.992007221626409e-16,
+      "max_female_population_deviation": 8.20181631433492e-06,
+      "max_female_stochastic_balance_residual": 4.2610531071642473e-16
+    },
+    "E4": {
+      "minimum_state": 0.0,
+      "all_finite": true,
+      "shared_history_exact": true,
+      "max_male_population_error": 1.3322676295501878e-15,
+      "max_female_population_deviation": 7.793146833745546e-06,
+      "max_female_stochastic_balance_residual": 4.109897033702063e-16
+    },
+    "E5": {
+      "minimum_state": 0.0,
+      "all_finite": true,
+      "shared_history_exact": true,
+      "max_male_population_error": 8.881784197001252e-16,
+      "max_female_population_deviation": 8.46085862782342e-06,
+      "max_female_stochastic_balance_residual": 4.1767705495855862e-16
+    },
+    "E6": {
+      "minimum_state": 0.0,
+      "all_finite": true,
+      "shared_history_exact": true,
+      "max_male_population_error": 1.3322676295501878e-15,
+      "max_female_population_deviation": 7.795108294184061e-06,
+      "max_female_stochastic_balance_residual": 4.420795315384732e-16
+    },
+    "E7": {
+      "minimum_state": 0.0,
+      "all_finite": true,
+      "shared_history_exact": true,
+      "max_male_population_error": 1.2212453270876722e-15,
+      "max_female_population_deviation": 6.972780514757915e-06,
+      "max_female_stochastic_balance_residual": 3.9568095927712413e-16
+    }
+  },
+  "constant_coverages": true,
+  "annual_weighted_rates_verified": true,
+  "e1_zero_vaccination": true,
+  "identical_initial_states": true,
+  "shared_noise_between_scenarios_and_experiments": true,
+  "original_first_em_step_verified": true,
+  "end_exclusive": "2041-01-01",
+  "original_A_files_unchanged": true,
+  "common_history_years": 0
+}

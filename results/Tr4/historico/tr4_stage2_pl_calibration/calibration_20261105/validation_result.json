@@ -1,0 +1,12 @@
+{
+  "unittest_returncode": 0,
+  "log": "validation_tr4.txt",
+  "compiled_files": [
+    "src\\hpv\\models\\tr4\\stage2_pl_calibration.py",
+    "examples\\tr4_stage2_pl_report.py",
+    "tests\\test_tr4_stage2_pl_calibration.py"
+  ],
+  "function_comments_checked": 23,
+  "protected_hashes_match": true,
+  "protected_files": 315
+}

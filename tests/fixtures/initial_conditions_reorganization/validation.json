@@ -1,0 +1,24 @@
+{
+  "tests_run": 216,
+  "failures": 0,
+  "errors": 0,
+  "skipped": [
+    {
+      "test": "test_reference_matches_current_matlab_files_when_available (test_demography.DemographyEquivalenceTests.test_reference_matches_current_matlab_files_when_available) (file='main_BD_ParamRev2016_2040.m.txt')",
+      "reason": "Preexisting MATLAB script differs from the historical snapshot; current-source identity is pending. Frozen MAT references retain independent integrity tests."
+    },
+    {
+      "test": "test_earlier_module_hashes_and_matlab_references_remain_unchanged (test_projections.ProjectionEquivalenceTests.test_earlier_module_hashes_and_matlab_references_remain_unchanged)",
+      "reason": "Preexisting MATLAB script differs from the historical snapshot; current-source identity is pending. Frozen MAT references retain independent integrity tests."
+    },
+    {
+      "test": "test_hash_lineage_sources_and_all_utility_files (test_utils.UtilitiesTests.test_hash_lineage_sources_and_all_utility_files) (source='G:\\\\Mi unidad\\\\4 - Simulación\\\\Matlab\\\\9 - Parametrización Revisada\\\\main_BD_ParamRev2016_2040.m')",
+      "reason": "Preexisting MATLAB script differs from the historical snapshot; current-source identity is pending. Frozen MAT references retain independent integrity tests."
+    }
+  ],
+  "before_after_arrays": 6222,
+  "array_comparison": "exact equality",
+  "matlab_reference_general_values": 460,
+  "matlab_reference_a2_values": 22,
+  "scope": "Python refactor regression and historical MATLAB references; no MATLAB execution."
+}

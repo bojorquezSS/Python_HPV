@@ -1,0 +1,22 @@
+{
+  "actual_simulations": 1918,
+  "elapsed_seconds": 78.70852669992018,
+  "failed_simulations": 0,
+  "completed_annual_intervals": 15344,
+  "completed_rhs_calls": 1138682,
+  "cache_hits": 241,
+  "declared": {
+    "starts": 6,
+    "max_simulations": 6600,
+    "max_seconds": 1320.0,
+    "simulations_per_start": 1100,
+    "block_nfev": [
+      10,
+      15,
+      80
+    ],
+    "diagnostic_max_simulations": 120,
+    "strict_seconds": 60.0
+  },
+  "accounting": "Failed full trajectories count; internal RHS of aborted solver calls unavailable"
+}

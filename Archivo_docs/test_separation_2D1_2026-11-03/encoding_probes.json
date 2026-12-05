@@ -1,0 +1,41 @@
+{
+  "parent": {
+    "utf8_mode": 1,
+    "preferred": "utf-8",
+    "PYTHONUTF8": null,
+    "PYTHONIOENCODING": null
+  },
+  "child_default": {
+    "utf8_mode": 0,
+    "stdout_encoding": "cp1252",
+    "preferred": "cp1252"
+  },
+  "default": {
+    "exit_code": 1,
+    "log": "encoding_probe_default.log",
+    "command": [
+      "G:\\Mi unidad\\4 - Simulación\\Python_HPV\\.venv\\Scripts\\python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "-c",
+      "import sys,unittest\nsys.path.insert(0,'tests')\nsuite=unittest.defaultTestLoader.loadTestsFromName('test_antibody_comparison.AntibodyComparisonTests.test_cli_overlay_implies_compare_and_prints_table')\nresult=unittest.TextTestRunner(verbosity=2).run(suite)\nraise SystemExit(not result.wasSuccessful())\n"
+    ],
+    "environment_override": {}
+  },
+  "inherited_utf8": {
+    "exit_code": 0,
+    "log": "encoding_probe_inherited_utf8.log",
+    "command": [
+      "G:\\Mi unidad\\4 - Simulación\\Python_HPV\\.venv\\Scripts\\python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "-c",
+      "import sys,unittest\nsys.path.insert(0,'tests')\nsuite=unittest.defaultTestLoader.loadTestsFromName('test_antibody_comparison.AntibodyComparisonTests.test_cli_overlay_implies_compare_and_prints_table')\nresult=unittest.TextTestRunner(verbosity=2).run(suite)\nraise SystemExit(not result.wasSuccessful())\n"
+    ],
+    "environment_override": {
+      "PYTHONUTF8": "1"
+    }
+  }
+}

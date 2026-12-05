@@ -1,0 +1,128 @@
+[
+  {
+    "path": "src/hpv/models/tr4/stage2_pl_calibration.py",
+    "resolved_path_expressions": 1,
+    "before_sha256": "43d76a2a806a7cb324e4f88e4d093a562c06137729d4d4db1b54426b8d3d72c1",
+    "after_sha256": "2782b87f0b1db1ad2173e24ce142a61b9a0e9ac6cbf99e97e77e3e9d7ee5ac58"
+  },
+  {
+    "path": "src/hpv/models/tr4/stage2_joint_least_squares.py",
+    "resolved_path_expressions": 1,
+    "before_sha256": "3978a3eade056bec05fe07efe446bcc0a00ec7f2a3f096e99ba7da2b08bbfc6c",
+    "after_sha256": "1b809beddd31948df7fa1bbe3b83b9f3aad65ffd4d8047809b1a9a9537e4931f"
+  },
+  {
+    "path": "src/hpv/models/tr4/stage2_constrained_calibration.py",
+    "resolved_path_expressions": 2,
+    "before_sha256": "4a1042c0062ae669d36fada9753623ff9becf347c9ed3f1ea5238f6fb681f30a",
+    "after_sha256": "03cacaf5e6c6ec6b314a6cb41e0f46aa5e4ace05671f1adc94ffb6d0c0845d11"
+  },
+  {
+    "path": "src/hpv/models/tr4/constant_progression_calibration.py",
+    "resolved_path_expressions": 3,
+    "before_sha256": "f0f5967c8ef250f73bd0c4595e360ba7e8745462699e75ce841f5066b439e609",
+    "after_sha256": "192eea2dfcea97cdf2ccba86f909bd06cf670833da2665bfeda504c068a4d256"
+  },
+  {
+    "path": "src/hpv/models/tr4/zero_initial_vaccination_calibration.py",
+    "resolved_path_expressions": 1,
+    "before_sha256": "ce31907bf4e33f577661988425f84100bd8b7ee616e7e09e332bdfe7e714ee47",
+    "after_sha256": "259b3e2a99d3938c4474e92d9591eb0f8dcad06bba36835c1bd88a685645a750"
+  },
+  {
+    "path": "src/hpv/models/tr4/fixed_epidemiological_initial_conditions_calibration.py",
+    "resolved_path_expressions": 1,
+    "before_sha256": "30b55e469686c596c9b526f54d9e019c450f39959fc618c0237bbef660b1afc1",
+    "after_sha256": "2a128136e5764f6f6c12ce28f3e9e1af330a5a23a344aff36b4d4da63a8dde0d"
+  },
+  {
+    "path": "src/hpv/models/tr4/epidemiological_seed_time_varying_progression_calibration.py",
+    "resolved_path_expressions": 2,
+    "before_sha256": "4a2a0270b2fa7275c139e0737349a9c4814cd7fb68184922dfde73821fd7b18b",
+    "after_sha256": "8270908cea1e97a147d0120eb1d2efca65b0b2779d6e37fe29438b77af935bf3"
+  },
+  {
+    "path": "examples/tr4_deterministic.py",
+    "resolved_path_expressions": 1,
+    "before_sha256": "b07cb1719c0e789a221194ba068bdfb2290be569fd8c8184c2801e7fb456d8ab",
+    "after_sha256": "1c99bf50dcc83792bf2b1cf9162665fb211e18d16adb1ea67baae89407048af1"
+  },
+  {
+    "path": "examples/tr4_constant_progression_consistency_audit.py",
+    "resolved_path_expressions": 1,
+    "before_sha256": "c85c29fdcd3d661c31467dc5163f4565868b0ac6a89f3c1df02e91c4b61584d3",
+    "after_sha256": "70fbb767ef31416c14ef0bef7c3f20f9f78a5903daa3edadf5717edea2f4d89e"
+  },
+  {
+    "path": "examples/tr4_vaccination_scientific_audit.py",
+    "resolved_path_expressions": 2,
+    "before_sha256": "56141c8594fa7224a82dfa2f39c4c3aa0b5ddfb7f919a71e59609eaab78ae98f",
+    "after_sha256": "31bbf3e5154a1ddc059f25fd2ff54f9e18a8096ab9b332ce9107a26c4eb7ef93"
+  },
+  {
+    "path": "examples/tr4_vaccination_quinquennial_study.py",
+    "resolved_path_expressions": 1,
+    "before_sha256": "281f52a27bce3103abce83bd839fe8dc775d165e72ba935ef5f5a4ef39eddf0d",
+    "after_sha256": "37744b0f46b62f2d3a93f7293fc82303ed0836dd7b55d32f0c340b598a1433b7"
+  },
+  {
+    "path": "examples/tr4_vaccination_population_validation.py",
+    "resolved_path_expressions": 2,
+    "before_sha256": "149be305168410295a57fb57318f770de75278e013fe82bfb001a05f83bb3e21",
+    "after_sha256": "6dcd1b5516fa8805d8ba8bb01dc503d909f8a6748d6563c4dc2d5db74f031cc1"
+  },
+  {
+    "path": "examples/audit_tr4_epidemiological_plausibility.py",
+    "resolved_path_expressions": 3,
+    "before_sha256": "64e8e38f3fe2f3e3779c941b3abafb06b6616f173f1266467597b74bae8e17a2",
+    "after_sha256": "74bc59ce751ae6cb04e216f9582f586a40c97406bb1c18d1ca48a598f8164d27"
+  },
+  {
+    "path": "examples/tr4_initial_conditions_progression_compatibility_audit.py",
+    "resolved_path_expressions": 2,
+    "before_sha256": "ca8c1dbc22689bcb86152e8d2434d2e86799d8708e45742b01e0dabc427058c6",
+    "after_sha256": "0f3d0d5d90c18c49ccf9cc51ed557cba1c1f7d9710fbe5076d5ced7f90346162"
+  },
+  {
+    "path": "examples/tr4_E2_F2_trajectory_comparison.py",
+    "resolved_path_expressions": 3,
+    "before_sha256": "7cf8277009b4c15da09627f16acbc24bd67f466d0fb6496e5e2ef7abf3e73a94",
+    "after_sha256": "650ca9bcc516a192a63270be4d20dd018dbbdc6bd72956d5313f32a9b3407c46"
+  },
+  {
+    "path": "examples/audit_tr4_E2_F2_trajectory_comparison.py",
+    "resolved_path_expressions": 1,
+    "before_sha256": "1d40e7d2b3ba127a3eed7ef6df2d639d7c5696d46d97be38deb9994c89fbb088",
+    "after_sha256": "af32387de6217b69cae68e781a37f517e878848f619cfb65da729524c2c2a808"
+  },
+  {
+    "path": "tests/test_tr4_stage2_discrepancy.py",
+    "resolved_path_expressions": 1,
+    "before_sha256": "711d0a7906361fe7c885c141184aa482582a5db7f86a6cef785db1d034b87c21",
+    "after_sha256": "4446d0e456dddc03ccc63b301c7219afd19e08003e49d54767885a81b003145b"
+  },
+  {
+    "path": "tests/test_tr4_stage2_pl_calibration.py",
+    "resolved_path_expressions": 1,
+    "before_sha256": "8cb8fd996ea3dac79a39ecabac6bc7b2a02c91d1f193221d55c6bccc53e91dfd",
+    "after_sha256": "aecbe404a006b4d87cf9c6511e64286ba920d8c0885c93080b0a01d07a45c906"
+  },
+  {
+    "path": "tests/test_tr4_stage2_joint.py",
+    "resolved_path_expressions": 2,
+    "before_sha256": "020ec2eeab50a34ff2f1f41bb65506e4d6300d45037ee19483208b7eb8d9ebb3",
+    "after_sha256": "771e943965d3c5b38b68e6886a35f5092fb052a965c4998faab4aef6bf086d2e"
+  },
+  {
+    "path": "tests/test_tr4_stage2_constrained.py",
+    "resolved_path_expressions": 2,
+    "before_sha256": "9f4964ecf005b196d1d61758dbc25280cbac14d5837a841f1faf46d9a79bbf42",
+    "after_sha256": "3a6084a043d5e34d804ce5207e07be5f233aa32859006718e34724dc08d45ab5"
+  },
+  {
+    "path": "tests/test_tr4_constant_progression.py",
+    "resolved_path_expressions": 3,
+    "before_sha256": "72db1b02ef61031c86ac3d1e193debaaa85b8e5539787f574ea2b28b1e89af38",
+    "after_sha256": "0470845ad08c98b3a8f05cdfea77e8ec14f2a219c181551ec2499f8a07c96f7c"
+  }
+]

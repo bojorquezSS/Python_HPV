@@ -1,0 +1,8 @@
+{
+  "path": "src/hpv/models/tr4/epidemiological_seed_time_varying_progression_report.py",
+  "original_sha256": "ff9d792f1f14f30c10ebac29d57f6a6e22ce44321c398ad9c7f8ca0d9c35442e",
+  "reporting_only_corrected_sha256": "58459b8dd52100c8e66b571616c1055042e140a1bb037c2658d7f023caf3d79f",
+  "reason": "Correct four-way legend labels; preserve original module and partial reporting artifacts. Search, selection, model and objective unchanged.",
+  "extra_simulations": 0,
+  "extra_optimizations": 0
+}
